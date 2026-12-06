@@ -129,7 +129,11 @@
       "ascend1": [],
       "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Murcielago (Sealed)",
+    "weaponRarity": "SR+",
+    "weaponArt": "/Images/ulquiorra/weapon-stamp.png",
+    "coreArt": "/Images/ulquiorra/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -147,5 +151,16 @@
   "rationale": [
     "SR+ Ulquiorra at B6 is stronger than B6 Gin."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ulquiorra/portrait.png",
+    "nameplate": "/Images/ulquiorra/nameplate.png",
+    "titlePlate": "/Images/ulquiorra/title-plate.png",
+    "coreHero": "/Images/ulquiorra/core-hero.png",
+    "boundarySplash": "/Images/ulquiorra/boundary-splash.png",
+    "victorySplash": "/Images/ulquiorra/victory-splash.png",
+    "weaponBanner": "/Images/ulquiorra/weapon-banner.png",
+    "coreBanner": "/Images/ulquiorra/core-banner.png",
+    "foilCard": "/Images/ulquiorra/foil-card.png"
+  }
 }

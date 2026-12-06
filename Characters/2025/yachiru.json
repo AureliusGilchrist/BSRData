@@ -176,6 +176,20 @@
       ],
       "ascend5": [
         "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 30% Crit Rate Bonus for 15s"
+      ],
+      "ascend2": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 18.75% Crit Rate Bonus for 15s"
+      ],
+      "ascend3": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 22.5% Crit Rate Bonus for 15s"
+      ],
+      "ascend4": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 26.25% Crit Rate Bonus for 15s"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -201,11 +215,25 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Sanpo Kenju",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/yachiru/weapon-stamp.png",
+    "coreArt": "/Images/yachiru/core-stamp.png"
   },
   "tier": "B",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/yachiru/portrait.png",
+    "nameplate": "/Images/yachiru/nameplate.png",
+    "titlePlate": "/Images/yachiru/title-plate.png",
+    "coreHero": "/Images/yachiru/core-hero.png",
+    "boundarySplash": "/Images/yachiru/boundary-splash.png",
+    "victorySplash": "/Images/yachiru/victory-splash.png",
+    "weaponBanner": "/Images/yachiru/weapon-banner.png",
+    "coreBanner": "/Images/yachiru/core-banner.png"
+  }
 }

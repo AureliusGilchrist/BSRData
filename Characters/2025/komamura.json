@@ -195,15 +195,71 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Releasing Battlefield Skill (Tenken Ascension - Charged Strike) reduces all enemies' Strike Resistance by 3%, plus an additional 3% when consuming 10+ Build-Up stacks for 20 seconds",
+        "Increases Battlefield Skill DMG by 25%"
+      ],
+      "ascend5": [
+        "Releasing Battlefield Skill (Tenken Ascension - Charged Strike) reduces all enemies' Strike Resistance by 6%, plus an additional 6% when consuming 10+ Build-Up stacks for 20 seconds",
+        "Increases Battlefield Skill DMG by 50%"
+      ],
+      "ascend2": [
+        "Releasing Battlefield Skill (Tenken Ascension - Charged Strike) reduces all enemies' Strike Resistance by 3.75%, plus an additional 3.75% when consuming 10+ Build-Up stacks for 20 seconds",
+        "Increases Battlefield Skill DMG by 31.25%"
+      ],
+      "ascend3": [
+        "Releasing Battlefield Skill (Tenken Ascension - Charged Strike) reduces all enemies' Strike Resistance by 4.5%, plus an additional 4.5% when consuming 10+ Build-Up stacks for 20 seconds",
+        "Increases Battlefield Skill DMG by 37.5%"
+      ],
+      "ascend4": [
+        "Releasing Battlefield Skill (Tenken Ascension - Charged Strike) reduces all enemies' Strike Resistance by 5.25%, plus an additional 5.25% when consuming 10+ Build-Up stacks for 20 seconds",
+        "Increases Battlefield Skill DMG by 43.75%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +50%",
+        "After releasing Technique, tapping Basic Attack triggers a follow-up dealing 200% ATK DMG (counts as Technique) and grants 1 stack of Build-Up",
+        "Follow-up hit reduces enemy Strike Resistance by an extra 5% for 30 seconds"
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%",
+        "After releasing Technique, tapping Basic Attack triggers a follow-up dealing 400% ATK DMG (counts as Technique) and grants 1 stack of Build-Up",
+        "Follow-up hit reduces enemy Strike Resistance by an extra 10% for 30 seconds"
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%",
+        "After releasing Technique, tapping Basic Attack triggers a follow-up dealing 250% ATK DMG (counts as Technique) and grants 1 stack of Build-Up",
+        "Follow-up hit reduces enemy Strike Resistance by an extra 6.25% for 30 seconds"
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%",
+        "After releasing Technique, tapping Basic Attack triggers a follow-up dealing 300% ATK DMG (counts as Technique) and grants 1 stack of Build-Up",
+        "Follow-up hit reduces enemy Strike Resistance by an extra 7.5% for 30 seconds"
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%",
+        "After releasing Technique, tapping Basic Attack triggers a follow-up dealing 350% ATK DMG (counts as Technique) and grants 1 stack of Build-Up",
+        "Follow-up hit reduces enemy Strike Resistance by an extra 8.75% for 30 seconds"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Dark Armor",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/komamura/weapon-stamp.png",
+    "coreArt": "/Images/komamura/core-stamp.png",
+    "coreName": "Inner Fang"
   },
   "stats": {
     "atk": "335",
@@ -221,5 +277,17 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/komamura/portrait.png",
+    "nameplate": "/Images/komamura/nameplate.png",
+    "titlePlate": "/Images/komamura/title-plate.png",
+    "coreHero": "/Images/komamura/core-hero.png",
+    "boundarySplash": "/Images/komamura/boundary-splash.png",
+    "victorySplash": "/Images/komamura/victory-splash.png",
+    "gachaBanner": "/Images/komamura/gacha-banner.png",
+    "weaponBanner": "/Images/komamura/weapon-banner.png",
+    "coreBanner": "/Images/komamura/core-banner.png",
+    "showcaseArt": "/Images/komamura/showcase-art.png"
+  }
 }

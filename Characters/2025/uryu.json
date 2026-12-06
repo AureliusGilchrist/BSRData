@@ -216,11 +216,24 @@
       "ascend1": [],
       "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Ginrei Kojaku",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/uryu/weapon-stamp.png",
+    "coreArt": "/Images/uryu/core-stamp.png"
   },
   "tier": "D",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "nameplate": "/Images/uryu/nameplate.png",
+    "titlePlate": "/Images/uryu/title-plate.png",
+    "coreHero": "/Images/uryu/core-hero.png",
+    "boundarySplash": "/Images/uryu/boundary-splash.png",
+    "victorySplash": "/Images/uryu/victory-splash.png",
+    "weaponBanner": "/Images/uryu/weapon-banner.png",
+    "coreBanner": "/Images/uryu/core-banner.png"
+  }
 }

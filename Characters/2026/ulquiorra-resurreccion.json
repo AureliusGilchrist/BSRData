@@ -229,7 +229,11 @@
         "At the start of battle, every extra 1% Ultimate Charge Rate increases his Crit Rate by 0.8%, up to a maximum of 55%."
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Murcielago",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/ulquiorra-resurreccion/weapon-stamp.png",
+    "coreArt": "/Images/ulquiorra-resurreccion/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -249,5 +253,19 @@
     "Ulquiorra's damage seems to be divided evenly between his Ultimate, Weapon Stamp, B6, and Techniques. His Reishi Rain counts as Ult DMG. Ulquiorra's own stamp set — Fill the Nothingness — is suggested, though Kenpachi's stamp set, Ready to Go, will also work (to a lesser extent). All DMG (Enhanced DMG/Overdrive) passives are highly recommended, followed by Ultimate DMG then Technique.",
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ulquiorra-resurreccion/portrait.png",
+    "nameplate": "/Images/ulquiorra-resurreccion/nameplate.png",
+    "titlePlate": "/Images/ulquiorra-resurreccion/title-plate.png",
+    "coreHero": "/Images/ulquiorra-resurreccion/core-hero.png",
+    "boundarySplash": "/Images/ulquiorra-resurreccion/boundary-splash.png",
+    "victorySplash": "/Images/ulquiorra-resurreccion/victory-splash.png",
+    "gachaBanner": "/Images/ulquiorra-resurreccion/gacha-banner.png",
+    "weaponGachaBanner": "/Images/ulquiorra-resurreccion/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/ulquiorra-resurreccion/weapon-banner.png",
+    "coreBanner": "/Images/ulquiorra-resurreccion/core-banner.png",
+    "foilCard": "/Images/ulquiorra-resurreccion/foil-card.png",
+    "showcaseArt": "/Images/ulquiorra-resurreccion/showcase-art.png"
+  }
 }

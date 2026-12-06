@@ -242,9 +242,39 @@
         "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 1%.",
         "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 5%, and the Explosion stacks are no longer cleared.",
         "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "ascend2": [
+        "Increases Crit Rate by 31.25%.",
+        "Increases Spiritual Pressure gained through the passive skill Bambi Squad Captain to 1.5 times the original amount.",
+        "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 0.63%.",
+        "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 3.13%, and the Explosion stacks are no longer cleared.",
+        "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "ascend3": [
+        "Increases Crit Rate by 37.5%.",
+        "Increases Spiritual Pressure gained through the passive skill Bambi Squad Captain to 1.5 times the original amount.",
+        "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 0.75%.",
+        "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 3.75%, and the Explosion stacks are no longer cleared.",
+        "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "ascend4": [
+        "Increases Crit Rate by 43.75%.",
+        "Increases Spiritual Pressure gained through the passive skill Bambi Squad Captain to 1.5 times the original amount.",
+        "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 0.88%.",
+        "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 4.38%, and the Explosion stacks are no longer cleared.",
+        "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "The Explode",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/bambietta-basterbine/weapon-stamp.png",
+    "coreArt": "/Images/bambietta-basterbine/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -261,5 +291,19 @@
     "atk": "201",
     "def": "119",
     "hp": "581"
+  },
+  "assets": {
+    "portrait": "/Images/bambietta-basterbine/portrait.png",
+    "nameplate": "/Images/bambietta-basterbine/nameplate.png",
+    "titlePlate": "/Images/bambietta-basterbine/title-plate.png",
+    "coreHero": "/Images/bambietta-basterbine/core-hero.png",
+    "boundarySplash": "/Images/bambietta-basterbine/boundary-splash.png",
+    "victorySplash": "/Images/bambietta-basterbine/victory-splash.png",
+    "gachaBanner": "/Images/bambietta-basterbine/gacha-banner.png",
+    "weaponGachaBanner": "/Images/bambietta-basterbine/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/bambietta-basterbine/weapon-banner.png",
+    "coreBanner": "/Images/bambietta-basterbine/core-banner.png",
+    "foilCard": "/Images/bambietta-basterbine/foil-card.png",
+    "showcaseArt": "/Images/bambietta-basterbine/showcase-art.png"
   }
 }

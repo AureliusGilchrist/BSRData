@@ -1,0 +1,9 @@
+{
+  "id": "thunder-of-judgment",
+  "name": "Thunder of Judgment",
+  "ownerSlug": "candice-catnipp",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Base HP by 20%. After using an Entry Skill, the entire team gains 10% Finesse DMG for 30 seconds. After using an Ultimate, the entire team gains 5% Finesse Mastery for 30 seconds."
+  }
+}

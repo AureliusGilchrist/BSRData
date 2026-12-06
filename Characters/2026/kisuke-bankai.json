@@ -10,8 +10,8 @@
   "bestStamp": {
     "mainStats": "1: ATK%  •  2: ATK%  •  3: Ult Charge",
     "notes": "",
-    "setName": "Kisuke Bankai Stamp (3)",
-    "subStatPriority": "Ult Charge \u003e ATK% \u003e Flat ATK\u003e Crit Rate \u003e Crit DMG"
+    "setName": "Always Prepared (3)",
+    "subStatPriority": "Ult Charge > ATK% > Flat ATK> Crit Rate > Crit DMG"
   },
   "bondPriority": [
     {
@@ -78,7 +78,7 @@
           "slot": 3
         }
       ],
-      "subStatPriority": "Ult Charge \u003e ATK% \u003e Flat ATK \u003e Crit Rate \u003e Crit DMG",
+      "subStatPriority": "Ult Charge > ATK% > Flat ATK > Crit Rate > Crit DMG",
       "targets": {
         "ultChargeRate": "None"
       }
@@ -215,9 +215,33 @@
         "Increases ATK by 20%",
         "When the Ultimate - Already Modified hits, applies Mod Dismantling to the target, reducing their Slash Resistance by 15% for 25 seconds.",
         "Increases the maximum stacks of Scar Exposure applied by the character to 12. When his Special attacks hit a target, it now applies 2 stacks of Scar Exposure for each stack of Mod Scars on that target."
+      ],
+      "ascend2": [
+        "Increases ATK by 12.5%",
+        "When the Ultimate - Already Modified hits, applies Mod Dismantling to the target, reducing their Slash Resistance by 9.38% for 25 seconds.",
+        "Increases the maximum stacks of Scar Exposure applied by the character to 9. When his Special attacks hit a target, it now applies 2 stacks of Scar Exposure for each stack of Mod Scars on that target."
+      ],
+      "ascend3": [
+        "Increases ATK by 15%",
+        "When the Ultimate - Already Modified hits, applies Mod Dismantling to the target, reducing their Slash Resistance by 11.25% for 25 seconds.",
+        "Increases the maximum stacks of Scar Exposure applied by the character to 10. When his Special attacks hit a target, it now applies 2 stacks of Scar Exposure for each stack of Mod Scars on that target."
+      ],
+      "ascend4": [
+        "Increases ATK by 17.5%",
+        "When the Ultimate - Already Modified hits, applies Mod Dismantling to the target, reducing their Slash Resistance by 13.13% for 25 seconds.",
+        "Increases the maximum stacks of Scar Exposure applied by the character to 11. When his Special attacks hit a target, it now applies 2 stacks of Scar Exposure for each stack of Mod Scars on that target."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
-    "weaponScope": "team"
+    "weaponScope": "team",
+    "weaponName": "Kannonbiraki Benihime Aratame",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/kisuke-bankai/weapon-stamp.png",
+    "coreArt": "/Images/kisuke-bankai/core-stamp.png"
   },
   "stats": {
     "atk": "327",
@@ -231,5 +255,19 @@
     "atk": "196",
     "def": "120",
     "hp": "600"
+  },
+  "assets": {
+    "portrait": "/Images/kisuke-bankai/portrait.png",
+    "nameplate": "/Images/kisuke-bankai/nameplate.png",
+    "titlePlate": "/Images/kisuke-bankai/title-plate.png",
+    "coreHero": "/Images/kisuke-bankai/core-hero.png",
+    "boundarySplash": "/Images/kisuke-bankai/boundary-splash.png",
+    "victorySplash": "/Images/kisuke-bankai/victory-splash.png",
+    "gachaBanner": "/Images/kisuke-bankai/gacha-banner.png",
+    "weaponGachaBanner": "/Images/kisuke-bankai/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/kisuke-bankai/weapon-banner.png",
+    "coreBanner": "/Images/kisuke-bankai/core-banner.png",
+    "foilCard": "/Images/kisuke-bankai/foil-card.png",
+    "showcaseArt": "/Images/kisuke-bankai/showcase-art.png"
   }
 }

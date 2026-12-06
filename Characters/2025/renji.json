@@ -173,11 +173,25 @@
       "ascend1": [],
       "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Zabimaru",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/renji/weapon-stamp.png",
+    "coreArt": "/Images/renji/core-stamp.png"
   },
   "tier": "D",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/renji/portrait.png",
+    "nameplate": "/Images/renji/nameplate.png",
+    "titlePlate": "/Images/renji/title-plate.png",
+    "coreHero": "/Images/renji/core-hero.png",
+    "boundarySplash": "/Images/renji/boundary-splash.png",
+    "victorySplash": "/Images/renji/victory-splash.png",
+    "weaponBanner": "/Images/renji/weapon-banner.png",
+    "coreBanner": "/Images/renji/core-banner.png"
+  }
 }

@@ -5,7 +5,7 @@
       "id": "bambi-uryu-candice",
       "group": "general",
       "path": "general/bambi-uryu-candice.json",
-      "name": "Bambi Uryu Candice",
+      "name": "Bambietta Uryu Candice",
       "rank": 1,
       "tier": "S",
       "difficulty": "Easy",
@@ -32,16 +32,14 @@
           "role": "Support",
           "damageType": "Finesse"
         }
-      ],
-      "p2w-video": "",
-      "f2p-video": ""
+      ]
     },
     {
       "id": "ts-mono",
       "group": "general",
       "path": "general/ts-mono.json",
       "name": "True Shikai Mono Thrust",
-      "rank": 2,
+      "rank": 3,
       "tier": "S",
       "difficulty": "Easy",
       "content": "Co-op / Guild Boss / Events",
@@ -76,7 +74,7 @@
       "group": "general",
       "path": "general/ulquiorra-mono.json",
       "name": "Ulquiorra Mono Spirit",
-      "rank": 3,
+      "rank": 4,
       "tier": "S",
       "difficulty": "Medium",
       "content": "Co-op / Guild Boss / Events",
@@ -115,7 +113,7 @@
       "group": "general",
       "path": "general/bambi-uryu.json",
       "name": "Bambietta Uryu",
-      "rank": 4,
+      "rank": 5,
       "tier": "S",
       "difficulty": "Medium",
       "content": "Co-op / Guild Boss / Events",
@@ -141,48 +139,7 @@
           "role": "Support",
           "damageType": "Slash"
         }
-      ],
-      "p2w-video": "",
-      "f2p-video": ""
-    },
-    {
-      "id": "base-ulquiorra",
-      "group": "general",
-      "path": "general/base-ulquiorra.json",
-      "name": "SR+ Ulquiorra",
-      "rank": 5,
-      "tier": "S",
-      "difficulty": "Easy",
-      "content": "Co-op / Guild Boss / Events",
-      "goals": [
-        "general"
-      ],
-      "members": [
-        {
-          "slug": "ulquiorra",
-          "name": "Ulquiorra Shifar (SR+)",
-          "role": "Assault",
-          "damageType": "Spirit"
-        },
-        {
-          "slug": "aizen",
-          "name": "Sosuke Aizen",
-          "role": "Tactician",
-          "damageType": "Spirit"
-        },
-        {
-          "slug": "szayelaporro",
-          "name": "Szayelaporro Granz",
-          "role": "Support",
-          "damageType": "Spirit",
-          "swappable": [
-            "momo",
-            "kisuke",
-            "orihime"
-          ]
-        }
-      ],
-      "p2w-video": ""
+      ]
     },
     {
       "id": "kenpachi-team",
@@ -253,11 +210,49 @@
       "p2w-video": "https://youtu.be/J9pJhQp0tCM"
     },
     {
+      "id": "base-ulquiorra",
+      "group": "general",
+      "path": "general/base-ulquiorra.json",
+      "name": "SR+ Ulquiorra",
+      "rank": 9,
+      "tier": "S",
+      "difficulty": "Easy",
+      "content": "Co-op / Guild Boss / Events",
+      "goals": [
+        "general"
+      ],
+      "members": [
+        {
+          "slug": "ulquiorra",
+          "name": "Ulquiorra Shifar (SR+)",
+          "role": "Assault",
+          "damageType": "Spirit"
+        },
+        {
+          "slug": "aizen",
+          "name": "Sosuke Aizen",
+          "role": "Tactician",
+          "damageType": "Spirit"
+        },
+        {
+          "slug": "szayelaporro",
+          "name": "Szayelaporro Granz",
+          "role": "Support",
+          "damageType": "Spirit",
+          "swappable": [
+            "momo",
+            "kisuke",
+            "orihime"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aizen-support",
       "group": "general",
       "path": "general/aizen-support.json",
       "name": "Aizen Double Support",
-      "rank": 8,
+      "rank": 10,
       "tier": "S",
       "difficulty": "Medium",
       "content": "Co-op / Guild Boss / Events / Frenzy Feast",
@@ -286,76 +281,6 @@
             "momo",
             "orihime"
           ]
-        }
-      ]
-    },
-    {
-      "id": "bichigo-mono",
-      "group": "general",
-      "path": "general/bichigo-mono.json",
-      "name": "Bankai Ichigo Mono Slash",
-      "rank": 9,
-      "tier": "S",
-      "difficulty": "Hard",
-      "content": "Co-op / Guild Boss / Events",
-      "goals": [
-        "general"
-      ],
-      "members": [
-        {
-          "slug": "ichigo-bankai",
-          "name": "Ichigo Kurosaki (Bankai)",
-          "role": "Assault",
-          "damageType": "Slash"
-        },
-        {
-          "slug": "ichigo-white",
-          "name": "Ichigo Kurosaki (Inner Hollow)",
-          "role": "Tactician",
-          "damageType": "Slash"
-        },
-        {
-          "slug": "kisuke",
-          "name": "Kisuke Urahara",
-          "role": "Support",
-          "damageType": "Slash"
-        }
-      ],
-      "p2w-video": "https://youtu.be/dGwU8hOlvTk"
-    },
-    {
-      "id": "toshiro-mono",
-      "group": "general",
-      "path": "general/toshiro-mono.json",
-      "name": "Toshiro Mono Spirit",
-      "rank": 10,
-      "tier": "S",
-      "difficulty": "Medium",
-      "content": "Co-op / Guild Boss / Events",
-      "goals": [
-        "general"
-      ],
-      "members": [
-        {
-          "slug": "szayelaporro",
-          "name": "Szayelaporro Granz",
-          "role": "Support",
-          "damageType": "Spirit",
-          "swappable": [
-            "momo"
-          ]
-        },
-        {
-          "slug": "toshiro",
-          "name": "Toshiro Hitsugaya",
-          "role": "Assault",
-          "damageType": "Spirit"
-        },
-        {
-          "slug": "aizen",
-          "name": "Sosuke Aizen",
-          "role": "Tactician",
-          "damageType": "Spirit"
         }
       ]
     },
@@ -397,11 +322,81 @@
       "p2w-video": "https://youtu.be/6Nx4qL64BV4"
     },
     {
+      "id": "bichigo-mono",
+      "group": "general",
+      "path": "general/bichigo-mono.json",
+      "name": "Bankai Ichigo Mono Slash",
+      "rank": 12,
+      "tier": "S",
+      "difficulty": "Hard",
+      "content": "Co-op / Guild Boss / Events",
+      "goals": [
+        "general"
+      ],
+      "members": [
+        {
+          "slug": "ichigo-bankai",
+          "name": "Ichigo Kurosaki (Bankai)",
+          "role": "Assault",
+          "damageType": "Slash"
+        },
+        {
+          "slug": "ichigo-white",
+          "name": "Ichigo Kurosaki (Inner Hollow)",
+          "role": "Tactician",
+          "damageType": "Slash"
+        },
+        {
+          "slug": "kisuke",
+          "name": "Kisuke Urahara",
+          "role": "Support",
+          "damageType": "Slash"
+        }
+      ],
+      "p2w-video": "https://youtu.be/dGwU8hOlvTk"
+    },
+    {
+      "id": "toshiro-mono",
+      "group": "general",
+      "path": "general/toshiro-mono.json",
+      "name": "Toshiro Mono Spirit",
+      "rank": 12,
+      "tier": "S",
+      "difficulty": "Medium",
+      "content": "Co-op / Guild Boss / Events",
+      "goals": [
+        "general"
+      ],
+      "members": [
+        {
+          "slug": "szayelaporro",
+          "name": "Szayelaporro Granz",
+          "role": "Support",
+          "damageType": "Spirit",
+          "swappable": [
+            "momo"
+          ]
+        },
+        {
+          "slug": "toshiro",
+          "name": "Toshiro Hitsugaya",
+          "role": "Assault",
+          "damageType": "Spirit"
+        },
+        {
+          "slug": "aizen",
+          "name": "Sosuke Aizen",
+          "role": "Tactician",
+          "damageType": "Spirit"
+        }
+      ]
+    },
+    {
       "id": "white-support",
       "group": "general",
       "path": "general/white-support.json",
       "name": "White Double Support",
-      "rank": 12,
+      "rank": 14,
       "tier": "S",
       "difficulty": "Easy",
       "content": "Co-op / Guild Boss / Events",
@@ -430,11 +425,47 @@
       ]
     },
     {
+      "id": "bambi-team",
+      "group": "general",
+      "path": "general/bambi-team.json",
+      "name": "Bambietta Team",
+      "rank": 15,
+      "tier": "A",
+      "difficulty": "Medium",
+      "content": "Co-op / Guild Boss / Events",
+      "goals": [
+        "general",
+        "coop-boss",
+        "events"
+      ],
+      "members": [
+        {
+          "slug": "bambietta-basterbine",
+          "name": "Bambietta Basterbine",
+          "role": "Assault",
+          "damageType": "Finesse"
+        },
+        {
+          "slug": "aizen",
+          "name": "Sosuke Aizen",
+          "role": "Tactician",
+          "damageType": "Spirit"
+        },
+        {
+          "slug": "kisuke",
+          "name": "Kisuke Urahara",
+          "role": "Support",
+          "damageType": "Slash"
+        }
+      ],
+      "p2w-video": "https://youtu.be/TgNrb6McUGQ"
+    },
+    {
       "id": "pantera-nel",
       "group": "general",
       "path": "general/pantera-nel.json",
       "name": "Pantera Nel Team",
-      "rank": 13,
+      "rank": 16,
       "tier": "A",
       "difficulty": "Easy",
       "content": "Co-op / Guild Boss / Events",
@@ -468,7 +499,7 @@
       "group": "general",
       "path": "general/nel-support.json",
       "name": "Nel Double Support",
-      "rank": 14,
+      "rank": 17,
       "tier": "A",
       "difficulty": "Easy",
       "content": "Co-op / Guild Boss / Events",
@@ -487,40 +518,6 @@
           "name": "Mayuri Kurotsuchi",
           "role": "Support",
           "damageType": "Thrust"
-        },
-        {
-          "slug": "kisuke",
-          "name": "Kisuke Urahara",
-          "role": "Support",
-          "damageType": "Slash"
-        }
-      ],
-      "p2w-video": "https://youtu.be/C0hAOv8AiME"
-    },
-    {
-      "id": "bambi-team",
-      "group": "general",
-      "path": "general/bambi-team.json",
-      "name": "Bambietta Team",
-      "rank": 15,
-      "tier": "A",
-      "difficulty": "Medium",
-      "content": "Co-op / Guild Boss / Events",
-      "goals": [
-        "general"
-      ],
-      "members": [
-        {
-          "slug": "bambietta-basterbine",
-          "name": "Bambietta Basterbine",
-          "role": "Assault",
-          "damageType": "Finesse"
-        },
-        {
-          "slug": "aizen",
-          "name": "Sosuke Aizen",
-          "role": "Tactician",
-          "damageType": "Spirit"
         },
         {
           "slug": "kisuke",

@@ -174,11 +174,25 @@
       "ascend1": [],
       "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Asauchi (Initial)",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/ichigo-initial/weapon-stamp.png",
+    "coreArt": "/Images/ichigo-initial/core-stamp.png"
   },
   "tier": "D",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ichigo-initial/portrait.png",
+    "nameplate": "/Images/ichigo-initial/nameplate.png",
+    "titlePlate": "/Images/ichigo-initial/title-plate.png",
+    "coreHero": "/Images/ichigo-initial/core-hero.png",
+    "boundarySplash": "/Images/ichigo-initial/boundary-splash.png",
+    "victorySplash": "/Images/ichigo-initial/victory-splash.png",
+    "weaponBanner": "/Images/ichigo-initial/weapon-banner.png",
+    "coreBanner": "/Images/ichigo-initial/core-banner.png"
+  }
 }

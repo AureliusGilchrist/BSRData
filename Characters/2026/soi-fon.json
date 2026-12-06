@@ -228,6 +228,26 @@
         "Each Deathmark consumed: 1 Insight stack (Technique DMG +5%, up to 10; at 10: Ultimate Crit DMG +300%)",
         "Ultimate Crit hit: extra Sting 1500% ATK",
         "After Ultimate hits: target takes +20% damage for 30 seconds"
+      ],
+      "ascend2": [
+        "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+        "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 937.5% of Soi Fon's ATK",
+        "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 12.5% for 30 seconds"
+      ],
+      "ascend3": [
+        "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+        "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 1125% of Soi Fon's ATK",
+        "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 15% for 30 seconds"
+      ],
+      "ascend4": [
+        "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+        "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 1312.5% of Soi Fon's ATK",
+        "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 17.5% for 30 seconds"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -263,7 +283,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Suzumebachi",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/soi-fon/weapon-stamp.png",
+    "coreArt": "/Images/soi-fon/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -281,5 +305,19 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/soi-fon/portrait.png",
+    "nameplate": "/Images/soi-fon/nameplate.png",
+    "titlePlate": "/Images/soi-fon/title-plate.png",
+    "coreHero": "/Images/soi-fon/core-hero.png",
+    "boundarySplash": "/Images/soi-fon/boundary-splash.png",
+    "victorySplash": "/Images/soi-fon/victory-splash.png",
+    "gachaBanner": "/Images/soi-fon/gacha-banner.png",
+    "weaponGachaBanner": "/Images/soi-fon/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/soi-fon/weapon-banner.png",
+    "coreBanner": "/Images/soi-fon/core-banner.png",
+    "foilCard": "/Images/soi-fon/foil-card.png",
+    "showcaseArt": "/Images/soi-fon/showcase-art.png"
+  }
 }

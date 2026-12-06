@@ -1,0 +1,9 @@
+{
+  "id": "hidden-wisdom",
+  "name": "Hidden Wisdom",
+  "ownerSlug": "kisuke",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Base HP by 16%. After releasing a Technique, increases the entire team's All-Type DMG by 10% for 25 seconds. Unstackable."
+  }
+}

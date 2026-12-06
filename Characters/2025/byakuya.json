@@ -167,15 +167,86 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 25%",
+        "Battlefield Skill DMG increases by 50%",
+        "Senka passive reduces enemy Slash Resistance by an extra 15%"
+      ],
+      "ascend5": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 50%",
+        "Battlefield Skill DMG increases by 100%",
+        "Senka passive reduces enemy Slash Resistance by an extra 30%"
+      ],
+      "ascend2": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 31.25%",
+        "Battlefield Skill DMG increases by 62.5%",
+        "Senka passive reduces enemy Slash Resistance by an extra 18.75%"
+      ],
+      "ascend3": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 37.5%",
+        "Battlefield Skill DMG increases by 75%",
+        "Senka passive reduces enemy Slash Resistance by an extra 22.5%"
+      ],
+      "ascend4": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 43.75%",
+        "Battlefield Skill DMG increases by 87.5%",
+        "Senka passive reduces enemy Slash Resistance by an extra 26.25%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +122% DMG"
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +280% DMG"
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +161.5% DMG"
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +201% DMG"
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +240.5% DMG"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Shukei Hakuteiken",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/byakuya/weapon-stamp.png",
+    "coreArt": "/Images/byakuya/core-stamp.png",
+    "coreName": "All Turn to Dust"
   },
   "stats": {
     "atk": "335",
@@ -194,5 +265,18 @@
   "rationale": [
     "As Byakuya's own stamp set does not provide any buffs for the team, White's stamp set is superior."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/byakuya/portrait.png",
+    "nameplate": "/Images/byakuya/nameplate.png",
+    "titlePlate": "/Images/byakuya/title-plate.png",
+    "coreHero": "/Images/byakuya/core-hero.png",
+    "boundarySplash": "/Images/byakuya/boundary-splash.png",
+    "victorySplash": "/Images/byakuya/victory-splash.png",
+    "gachaBanner": "/Images/byakuya/gacha-banner.png",
+    "weaponGachaBanner": "/Images/byakuya/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/byakuya/weapon-banner.png",
+    "coreBanner": "/Images/byakuya/core-banner.png",
+    "showcaseArt": "/Images/byakuya/showcase-art.png"
+  }
 }

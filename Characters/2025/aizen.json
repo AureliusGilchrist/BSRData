@@ -212,6 +212,26 @@
         "Illusion stacks: Spirit DMG +1% each (up to 10)",
         "Inherited cap up to 40; at max: Crit DMG +50%",
         "Under Spiritual Domination: +500% damage"
+      ],
+      "ascend2": [
+        "On Ultimate: on-field character gains 1 Illusion stack per hit (Spirit DMG +0.5% each, up to 10, until Kyokasuigetsu ends)",
+        "Passive counterattack trigger: new character inherits Illusion stacks, cap ×2 up to 40; at max: Crit DMG +25%",
+        "Under Spiritual Domination: Aizen Basic Attacks/Techniques/Counters deal 350% more damage"
+      ],
+      "ascend3": [
+        "On Ultimate: on-field character gains 1 Illusion stack per hit (Spirit DMG +0.5% each, up to 10, until Kyokasuigetsu ends)",
+        "Passive counterattack trigger: new character inherits Illusion stacks, cap ×2 up to 40; at max: Crit DMG +25%",
+        "Under Spiritual Domination: Aizen Basic Attacks/Techniques/Counters deal 400% more damage"
+      ],
+      "ascend4": [
+        "On Ultimate: on-field character gains 1 Illusion stack per hit (Spirit DMG +0.5% each, up to 10, until Kyokasuigetsu ends)",
+        "Passive counterattack trigger: new character inherits Illusion stacks, cap ×2 up to 40; at max: Crit DMG +25%",
+        "Under Spiritual Domination: Aizen Basic Attacks/Techniques/Counters deal 450% more damage"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "team",
@@ -260,7 +280,9 @@
     },
     "weaponName": "Kyokasuigetsu",
     "weaponRarity": "SSR",
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponArt": "/Images/aizen/weapon-stamp.png",
+    "coreArt": "/Images/aizen/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -280,5 +302,19 @@
     "Kenpachi's stamp set — Ready to Go — provides a very small advantage in the Aizen Double Support team in comparison to his own set, Immeasurable Gap.",
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/aizen/portrait.png",
+    "nameplate": "/Images/aizen/nameplate.png",
+    "titlePlate": "/Images/aizen/title-plate.png",
+    "coreHero": "/Images/aizen/core-hero.png",
+    "boundarySplash": "/Images/aizen/boundary-splash.png",
+    "victorySplash": "/Images/aizen/victory-splash.png",
+    "gachaBanner": "/Images/aizen/gacha-banner.png",
+    "weaponGachaBanner": "/Images/aizen/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/aizen/weapon-banner.png",
+    "coreBanner": "/Images/aizen/core-banner.png",
+    "foilCard": "/Images/aizen/foil-card.png",
+    "showcaseArt": "/Images/aizen/showcase-art.png"
+  }
 }

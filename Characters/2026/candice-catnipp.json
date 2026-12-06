@@ -113,9 +113,9 @@
     {
       "name": "33,000 HP / 193% Ult Charge",
       "steps": [
-      "Technique",
-      "Swap out",
-      "Entry into Ultimate"
+        "Technique",
+        "Swap out",
+        "Entry into Ultimate"
       ],
       "tags": [
         "Sustain",
@@ -204,16 +204,16 @@
         "The Crit Rate Boost granted by Passive Boost - High Voltage is increased by an additional 1.5%.",
         "Releasing the Ultimate - Quincy: Vollstandig grants 1 extra Charge Up."
       ],
-      "ascend2": [
-      ],
-      "ascend3": [
-      ],
-      "ascend4": [
-      ],
-      "ascend5": [
-      ]
+      "ascend2": [],
+      "ascend3": [],
+      "ascend4": [],
+      "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "The Thunderbolt",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/candice-catnipp/weapon-stamp.png",
+    "coreArt": "/Images/candice-catnipp/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -232,5 +232,19 @@
     "138.4% Ult charge should be enough to use her normally, 193% or more will let you skip some parts of her animation, allowing for faster rotation. 187% is not enough.",
     "33,000 HP is required to benefit fully from her buffs/passives at B6."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/candice-catnipp/portrait.png",
+    "nameplate": "/Images/candice-catnipp/nameplate.png",
+    "titlePlate": "/Images/candice-catnipp/title-plate.png",
+    "coreHero": "/Images/candice-catnipp/core-hero.png",
+    "boundarySplash": "/Images/candice-catnipp/boundary-splash.png",
+    "victorySplash": "/Images/candice-catnipp/victory-splash.png",
+    "gachaBanner": "/Images/candice-catnipp/gacha-banner.png",
+    "weaponGachaBanner": "/Images/candice-catnipp/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/candice-catnipp/weapon-banner.png",
+    "coreBanner": "/Images/candice-catnipp/core-banner.png",
+    "foilCard": "/Images/candice-catnipp/foil-card.png",
+    "showcaseArt": "/Images/candice-catnipp/showcase-art.png"
+  }
 }

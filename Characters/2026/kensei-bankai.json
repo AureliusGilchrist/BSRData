@@ -206,9 +206,36 @@
         "During battle, for every 1% Crit DMG Kensei possesses, his ATK increases by 0.1%, up to 40%.",
         "When a teammate triggers Wind Pressure Rupture through Kensei's Passive Boost - Crushing Gale, all teammates except Kensei gain 1 stack of Rupture Boost, increasing Strike Mastery by 1% and All-Skill Mastery by 1% for 25 seconds, up to 20 stacks.",
         "After releasing a Technique, if Kensei has sufficient Spiritual Pressure and is at the backline, he automatically releases Special Attacks until all his Spiritual Pressure is consumed."
+      ],
+      "ascend2": [
+        "Increases Crit rate by 25%.",
+        "During battle, for every 1% Crit DMG Kensei possesses, his ATK increases by 0.06%, up to 25%.",
+        "When a teammate triggers Wind Pressure Rupture through Kensei's Passive Boost - Crushing Gale, all teammates except Kensei gain 1 stack of Rupture Boost, increasing Strike Mastery by 0.63% and All-Skill Mastery by 0.63% for 25 seconds, up to 20 stacks.",
+        "After releasing a Technique, if Kensei has sufficient Spiritual Pressure and is at the backline, he automatically releases Special Attacks until all his Spiritual Pressure is consumed."
+      ],
+      "ascend3": [
+        "Increases Crit rate by 30%.",
+        "During battle, for every 1% Crit DMG Kensei possesses, his ATK increases by 0.08%, up to 30%.",
+        "When a teammate triggers Wind Pressure Rupture through Kensei's Passive Boost - Crushing Gale, all teammates except Kensei gain 1 stack of Rupture Boost, increasing Strike Mastery by 0.75% and All-Skill Mastery by 0.75% for 25 seconds, up to 20 stacks.",
+        "After releasing a Technique, if Kensei has sufficient Spiritual Pressure and is at the backline, he automatically releases Special Attacks until all his Spiritual Pressure is consumed."
+      ],
+      "ascend4": [
+        "Increases Crit rate by 35%.",
+        "During battle, for every 1% Crit DMG Kensei possesses, his ATK increases by 0.09%, up to 35%.",
+        "When a teammate triggers Wind Pressure Rupture through Kensei's Passive Boost - Crushing Gale, all teammates except Kensei gain 1 stack of Rupture Boost, increasing Strike Mastery by 0.88% and All-Skill Mastery by 0.88% for 25 seconds, up to 20 stacks.",
+        "After releasing a Technique, if Kensei has sufficient Spiritual Pressure and is at the backline, he automatically releases Special Attacks until all his Spiritual Pressure is consumed."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
-    "weaponScope": "team"
+    "weaponScope": "team",
+    "weaponName": "Tekken Tachikaze",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/kensei-bankai/weapon-stamp.png",
+    "coreArt": "/Images/kensei-bankai/core-stamp.png"
   },
   "stats": {
     "atk": "327",
@@ -227,5 +254,19 @@
     "Maxed core will give Kensei 320% Crit DMG. His B4 also provides him with an additional 50%. As with any characters, he also has a base of 50% Crit DMG. His weapon requirement of 400% Crit Dmg is automatically met at B4 and maxed Core stamp.",
     "His passive and stamp set provide all the Ult Charge he needs. No additional substats are required."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/kensei-bankai/portrait.png",
+    "nameplate": "/Images/kensei-bankai/nameplate.png",
+    "titlePlate": "/Images/kensei-bankai/title-plate.png",
+    "coreHero": "/Images/kensei-bankai/core-hero.png",
+    "boundarySplash": "/Images/kensei-bankai/boundary-splash.png",
+    "victorySplash": "/Images/kensei-bankai/victory-splash.png",
+    "gachaBanner": "/Images/kensei-bankai/gacha-banner.png",
+    "weaponGachaBanner": "/Images/kensei-bankai/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/kensei-bankai/weapon-banner.png",
+    "coreBanner": "/Images/kensei-bankai/core-banner.png",
+    "foilCard": "/Images/kensei-bankai/foil-card.png",
+    "showcaseArt": "/Images/kensei-bankai/showcase-art.png"
+  }
 }

@@ -207,6 +207,26 @@
         "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
         "Hainawa: pulls enemies for 6s, 1120% ATK, then 50% of DMG received (up to Base ATK x40,000%)",
         "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend2": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 700% ATK, then 31.25% of DMG received (up to Base ATK x25000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend3": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 840% ATK, then 37.5% of DMG received (up to Base ATK x30000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend4": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 980% ATK, then 43.75% of DMG received (up to Base ATK x35000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "team",
@@ -242,7 +262,11 @@
         4
       ]
     },
-    "weaponScope": "team"
+    "weaponScope": "team",
+    "weaponName": "Benihime",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/kisuke/weapon-stamp.png",
+    "coreArt": "/Images/kisuke/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -260,5 +284,17 @@
   "rationale": [
     "If Kisuke is the only support on your team, Kenpachi stamp set is better for him. If used in a double support team, then Kisuke's own set is superior. The differences are small though. Pick whichever set has the best substats and passives."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/kisuke/portrait.png",
+    "nameplate": "/Images/kisuke/nameplate.png",
+    "titlePlate": "/Images/kisuke/title-plate.png",
+    "coreHero": "/Images/kisuke/core-hero.png",
+    "boundarySplash": "/Images/kisuke/boundary-splash.png",
+    "victorySplash": "/Images/kisuke/victory-splash.png",
+    "gachaBanner": "/Images/kisuke/gacha-banner.png",
+    "weaponBanner": "/Images/kisuke/weapon-banner.png",
+    "coreBanner": "/Images/kisuke/core-banner.png",
+    "showcaseArt": "/Images/kisuke/showcase-art.png"
+  }
 }

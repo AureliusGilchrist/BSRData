@@ -11,7 +11,7 @@
     "mainStats": "1: HP%  •  2: Crit Rate  •  3: HP%",
     "notes": "",
     "setName": "Full Hollowfication (3)",
-    "subStatPriority": "HP% \u003e Crit Rate \u003e Crit DMG \u003e Flat HP \u003e ATK%"
+    "subStatPriority": "HP% > Crit Rate > Crit DMG > Flat HP > ATK%"
   },
   "bondPriority": [
     {
@@ -79,7 +79,7 @@
           "slot": 3
         }
       ],
-      "subStatPriority": "HP% \u003e Crit Rate \u003e Crit DMG \u003e Flat HP \u003e ATK%",
+      "subStatPriority": "HP% > Crit Rate > Crit DMG > Flat HP > ATK%",
       "targets": {
         "ultChargeRate": "None"
       }
@@ -273,5 +273,18 @@
     "atk": "201",
     "def": "119",
     "hp": "581"
+  },
+  "assets": {
+    "portrait": "/Images/ichigo-vasto-lorde/portrait.png",
+    "nameplate": "/Images/ichigo-vasto-lorde/nameplate.png",
+    "titlePlate": "/Images/ichigo-vasto-lorde/title-plate.png",
+    "coreHero": "/Images/ichigo-vasto-lorde/core-hero.png",
+    "boundarySplash": "/Images/ichigo-vasto-lorde/boundary-splash.png",
+    "victorySplash": "/Images/ichigo-vasto-lorde/victory-splash.png",
+    "gachaBanner": "/Images/ichigo-vasto-lorde/gacha-banner.png",
+    "weaponGachaBanner": "/Images/ichigo-vasto-lorde/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/ichigo-vasto-lorde/weapon-banner.png",
+    "coreBanner": "/Images/ichigo-vasto-lorde/core-banner.png",
+    "foilCard": "/Images/ichigo-vasto-lorde/foil-card.png"
   }
 }

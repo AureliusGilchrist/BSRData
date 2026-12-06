@@ -173,11 +173,25 @@
       "ascend1": [],
       "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Nemu Kurotsuchi",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/nemu/weapon-stamp.png",
+    "coreArt": "/Images/nemu/core-stamp.png"
   },
   "tier": "C",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/nemu/portrait.png",
+    "nameplate": "/Images/nemu/nameplate.png",
+    "titlePlate": "/Images/nemu/title-plate.png",
+    "coreHero": "/Images/nemu/core-hero.png",
+    "boundarySplash": "/Images/nemu/boundary-splash.png",
+    "victorySplash": "/Images/nemu/victory-splash.png",
+    "weaponBanner": "/Images/nemu/weapon-banner.png",
+    "coreBanner": "/Images/nemu/core-banner.png"
+  }
 }

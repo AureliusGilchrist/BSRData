@@ -1,0 +1,9 @@
+{
+  "id": "always-prepared",
+  "name": "Always Prepared",
+  "ownerSlug": "kisuke-bankai",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Base ATK by 20%. After releasing a Technique, increases the entire team's Slash DMG by 10% for 25 seconds. After releasing an Ultimate, grants the entire team 1 stack of an effect that increases Slash Mastery by 5% for 25 seconds, stacking up to 2 times."
+  }
+}

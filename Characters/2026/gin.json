@@ -172,6 +172,26 @@
         "Technique DMG +100%",
         "Ultimate DMG +150%",
         "Ailment Mastery +40%. If target has an ongoing debuff, Ailment DMG +60%"
+      ],
+      "ascend2": [
+        "Technique DMG +62.5%",
+        "Ultimate DMG +93.75%",
+        "Ailment Mastery +25%. If target has an ongoing debuff, Ailment DMG dealt by Gin +37.5%"
+      ],
+      "ascend3": [
+        "Technique DMG +75%",
+        "Ultimate DMG +112.5%",
+        "Ailment Mastery +30%. If target has an ongoing debuff, Ailment DMG dealt by Gin +45%"
+      ],
+      "ascend4": [
+        "Technique DMG +87.5%",
+        "Ultimate DMG +131.25%",
+        "Ailment Mastery +35%. If target has an ongoing debuff, Ailment DMG dealt by Gin +52.5%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -212,7 +232,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Shinso",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/gin/weapon-stamp.png",
+    "coreArt": "/Images/gin/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -230,5 +254,19 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/gin/portrait.png",
+    "nameplate": "/Images/gin/nameplate.png",
+    "titlePlate": "/Images/gin/title-plate.png",
+    "coreHero": "/Images/gin/core-hero.png",
+    "boundarySplash": "/Images/gin/boundary-splash.png",
+    "victorySplash": "/Images/gin/victory-splash.png",
+    "gachaBanner": "/Images/gin/gacha-banner.png",
+    "weaponGachaBanner": "/Images/gin/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/gin/weapon-banner.png",
+    "coreBanner": "/Images/gin/core-banner.png",
+    "foilCard": "/Images/gin/foil-card.png",
+    "showcaseArt": "/Images/gin/showcase-art.png"
+  }
 }

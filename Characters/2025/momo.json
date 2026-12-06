@@ -194,6 +194,23 @@
       "ascend5": [
         "Increases the damage dealt by Ultimate by 70%",
         "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 5% for 15s"
+      ],
+      "ascend2": [
+        "Increases the damage dealt by Ultimate by 43.75%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 3.13% for 15s"
+      ],
+      "ascend3": [
+        "Increases the damage dealt by Ultimate by 52.5%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 3.75% for 15s"
+      ],
+      "ascend4": [
+        "Increases the damage dealt by Ultimate by 61.25%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 4.38% for 15s"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "team",
@@ -224,7 +241,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Tobiume",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/momo/weapon-stamp.png",
+    "coreArt": "/Images/momo/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -243,5 +264,15 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/momo/portrait.png",
+    "nameplate": "/Images/momo/nameplate.png",
+    "titlePlate": "/Images/momo/title-plate.png",
+    "coreHero": "/Images/momo/core-hero.png",
+    "boundarySplash": "/Images/momo/boundary-splash.png",
+    "victorySplash": "/Images/momo/victory-splash.png",
+    "weaponBanner": "/Images/momo/weapon-banner.png",
+    "coreBanner": "/Images/momo/core-banner.png"
+  }
 }

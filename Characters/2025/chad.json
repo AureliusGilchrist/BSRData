@@ -169,11 +169,25 @@
       "ascend1": [],
       "ascend5": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Brazo Derecha de Gigante",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/chad/weapon-stamp.png",
+    "coreArt": "/Images/chad/core-stamp.png"
   },
   "tier": "D",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/chad/portrait.png",
+    "nameplate": "/Images/chad/nameplate.png",
+    "titlePlate": "/Images/chad/title-plate.png",
+    "coreHero": "/Images/chad/core-hero.png",
+    "boundarySplash": "/Images/chad/boundary-splash.png",
+    "victorySplash": "/Images/chad/victory-splash.png",
+    "weaponBanner": "/Images/chad/weapon-banner.png",
+    "coreBanner": "/Images/chad/core-banner.png"
+  }
 }

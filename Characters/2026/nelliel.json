@@ -193,6 +193,29 @@
         "Each Battle Will consumed +10% Lanzador Verde DMG (up to 9 stacks)",
         "Ailment Mastery +40%",
         "Lanzador Verde: Armor Shatter 30s, All-Type Resistance -30%"
+      ],
+      "ascend2": [
+        "Increases the direct damage of the Ultimate by 37.5%",
+        "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+        "Increases Ailment Mastery by 25% during battle",
+        "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 18.75%"
+      ],
+      "ascend3": [
+        "Increases the direct damage of the Ultimate by 45%",
+        "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+        "Increases Ailment Mastery by 30% during battle",
+        "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 22.5%"
+      ],
+      "ascend4": [
+        "Increases the direct damage of the Ultimate by 52.5%",
+        "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+        "Increases Ailment Mastery by 35% during battle",
+        "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 26.25%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -228,7 +251,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Gamuza",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/nelliel/weapon-stamp.png",
+    "coreArt": "/Images/nelliel/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -251,5 +278,19 @@
     "For B6 True Shikai teams, 168% Ult Charge is recommended to skip the followup explosion from her Special Attack in Resurrecion.",
     "At B4, 55% Crit Rate on stats page is enough to always guarantee crits."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/nelliel/portrait.png",
+    "nameplate": "/Images/nelliel/nameplate.png",
+    "titlePlate": "/Images/nelliel/title-plate.png",
+    "coreHero": "/Images/nelliel/core-hero.png",
+    "boundarySplash": "/Images/nelliel/boundary-splash.png",
+    "victorySplash": "/Images/nelliel/victory-splash.png",
+    "gachaBanner": "/Images/nelliel/gacha-banner.png",
+    "weaponGachaBanner": "/Images/nelliel/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/nelliel/weapon-banner.png",
+    "coreBanner": "/Images/nelliel/core-banner.png",
+    "foilCard": "/Images/nelliel/foil-card.png",
+    "showcaseArt": "/Images/nelliel/showcase-art.png"
+  }
 }

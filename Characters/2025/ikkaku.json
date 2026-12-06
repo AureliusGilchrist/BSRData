@@ -178,15 +178,71 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Increases Dragon Burst DMG by 22.5% for every Special Attack used during Bankai",
+        "Upon entering Bankai, All-Type DMG dealt increases by 15% for 15 seconds"
+      ],
+      "ascend5": [
+        "Increases Dragon Burst DMG by 45% for every Special Attack used during Bankai",
+        "Upon entering Bankai, All-Type DMG dealt increases by 30% for 15 seconds"
+      ],
+      "ascend2": [
+        "Increases Dragon Burst DMG by 28.13% for every Special Attack used during Bankai",
+        "Upon entering Bankai, All-Type DMG dealt increases by 18.75% for 15 seconds"
+      ],
+      "ascend3": [
+        "Increases Dragon Burst DMG by 33.75% for every Special Attack used during Bankai",
+        "Upon entering Bankai, All-Type DMG dealt increases by 22.5% for 15 seconds"
+      ],
+      "ascend4": [
+        "Increases Dragon Burst DMG by 39.38% for every Special Attack used during Bankai",
+        "Upon entering Bankai, All-Type DMG dealt increases by 26.25% for 15 seconds"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +50%",
+        "Instantly fills Spiritual Pressure upon entering Bankai",
+        "Increases Attack Speed and boosts Special Attack DMG by 35%"
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%",
+        "Instantly fills Spiritual Pressure upon entering Bankai",
+        "Increases Attack Speed and boosts Special Attack DMG by 70%"
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%",
+        "Instantly fills Spiritual Pressure upon entering Bankai",
+        "Increases Attack Speed and boosts Special Attack DMG by 43.75%"
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%",
+        "Instantly fills Spiritual Pressure upon entering Bankai",
+        "Increases Attack Speed and boosts Special Attack DMG by 52.5%"
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%",
+        "Instantly fills Spiritual Pressure upon entering Bankai",
+        "Increases Attack Speed and boosts Special Attack DMG by 61.25%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "When the Ryumon Turns Red",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/ikkaku/weapon-stamp.png",
+    "coreArt": "/Images/ikkaku/core-stamp.png",
+    "coreName": "Fight Till End"
   },
   "stats": {
     "atk": "335",
@@ -204,5 +260,17 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ikkaku/portrait.png",
+    "nameplate": "/Images/ikkaku/nameplate.png",
+    "titlePlate": "/Images/ikkaku/title-plate.png",
+    "coreHero": "/Images/ikkaku/core-hero.png",
+    "boundarySplash": "/Images/ikkaku/boundary-splash.png",
+    "victorySplash": "/Images/ikkaku/victory-splash.png",
+    "gachaBanner": "/Images/ikkaku/gacha-banner.png",
+    "weaponBanner": "/Images/ikkaku/weapon-banner.png",
+    "coreBanner": "/Images/ikkaku/core-banner.png",
+    "showcaseArt": "/Images/ikkaku/showcase-art.png"
+  }
 }

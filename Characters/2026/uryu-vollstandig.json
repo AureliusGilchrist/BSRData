@@ -110,10 +110,10 @@
     {
       "name": "20% Crit Rate on stats page",
       "steps": [
-      "Technique into basic attack",
-      "Swap out",
-      "Repeat",
-      "Ultimate"
+        "Technique into basic attack",
+        "Swap out",
+        "Repeat",
+        "Ultimate"
       ],
       "tags": [
         "Sustain",
@@ -228,7 +228,11 @@
         "While in the Sklave Rai state, each stage gained increases Crit DMG by 30%."
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Antithesis",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/uryu-vollstandig/weapon-stamp.png",
+    "coreArt": "/Images/uryu-vollstandig/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -247,5 +251,19 @@
     "No extra Ult Charge is needed at any boundary.",
     "Triple ATK% mainstats is only worth considering if you can get Battlefield II passives. Battlefield I isn't good enough."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/uryu-vollstandig/portrait.png",
+    "nameplate": "/Images/uryu-vollstandig/nameplate.png",
+    "titlePlate": "/Images/uryu-vollstandig/title-plate.png",
+    "coreHero": "/Images/uryu-vollstandig/core-hero.png",
+    "boundarySplash": "/Images/uryu-vollstandig/boundary-splash.png",
+    "victorySplash": "/Images/uryu-vollstandig/victory-splash.png",
+    "gachaBanner": "/Images/uryu-vollstandig/gacha-banner.png",
+    "weaponGachaBanner": "/Images/uryu-vollstandig/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/uryu-vollstandig/weapon-banner.png",
+    "coreBanner": "/Images/uryu-vollstandig/core-banner.png",
+    "foilCard": "/Images/uryu-vollstandig/foil-card.png",
+    "showcaseArt": "/Images/uryu-vollstandig/showcase-art.png"
+  }
 }

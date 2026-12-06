@@ -272,6 +272,32 @@
         "Counterattack DMG +120%",
         "Ultimate Energy Charge Rate +40%, full Ultimate Energy at battle start",
         "20s after Hollowfication ends: Technique cooldown -70%"
+      ],
+      "ascend2": [
+        "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+        "While Hollowfied, Ichigo's Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+        "Increases counterattack DMG by 60%",
+        "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+        "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+      ],
+      "ascend3": [
+        "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+        "While Hollowfied, Ichigo's Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+        "Increases counterattack DMG by 60%",
+        "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+        "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+      ],
+      "ascend4": [
+        "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+        "While Hollowfied, Ichigo's Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+        "Increases counterattack DMG by 60%",
+        "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+        "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -302,7 +328,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Tensa Zangetsu",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/ichigo-bankai/weapon-stamp.png",
+    "coreArt": "/Images/ichigo-bankai/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -321,5 +351,16 @@
   "rationale": [
     "Tests confirm Bichigo's own stamp set is superior to Kenpachi's. The Kenpachi set provides 20% ATK and 50% Crit DMG. The latter being somewhat obsolete as Bichigo is a Crit battery by himself. Bichigo's stamp set provides 18% ATK, 11% Slash DMG, and 28% Special Attack DMG. 70% of Bichigo's dmg comes from Special Attacks."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ichigo-bankai/portrait.png",
+    "nameplate": "/Images/ichigo-bankai/nameplate.png",
+    "titlePlate": "/Images/ichigo-bankai/title-plate.png",
+    "coreHero": "/Images/ichigo-bankai/core-hero.png",
+    "boundarySplash": "/Images/ichigo-bankai/boundary-splash.png",
+    "victorySplash": "/Images/ichigo-bankai/victory-splash.png",
+    "weaponBanner": "/Images/ichigo-bankai/weapon-banner.png",
+    "coreBanner": "/Images/ichigo-bankai/core-banner.png",
+    "foilCard": "/Images/ichigo-bankai/foil-card.png"
+  }
 }

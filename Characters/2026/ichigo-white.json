@@ -226,15 +226,71 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Slash DMG increases by 12% while Instinct Burst is active",
+        "Special Attacks and Counterattacks deal 20% more DMG to enemies affected by Instinct marks"
+      ],
+      "ascend5": [
+        "Slash DMG increases by 24% while Instinct Burst is active",
+        "Special Attacks and Counterattacks deal 40% more DMG to enemies affected by Instinct marks"
+      ],
+      "ascend2": [
+        "Slash DMG increases by 15% while Instinct Burst is active",
+        "Special Attacks and Counterattacks deal 25% more DMG to enemies affected by Instinct marks"
+      ],
+      "ascend3": [
+        "Slash DMG increases by 18% while Instinct Burst is active",
+        "Special Attacks and Counterattacks deal 30% more DMG to enemies affected by Instinct marks"
+      ],
+      "ascend4": [
+        "Slash DMG increases by 21% while Instinct Burst is active",
+        "Special Attacks and Counterattacks deal 35% more DMG to enemies affected by Instinct marks"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +50%",
+        "Immediately fills Spiritual Pressure to maximum at the start of battle",
+        "Activating Instinct Burst allows tapping Counterattack to immediately unleash Inner Hollow's counterattack (+20% Counterattack DMG)"
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%",
+        "Immediately fills Spiritual Pressure to maximum at the start of battle",
+        "Activating Instinct Burst allows tapping Counterattack to immediately unleash Inner Hollow's counterattack (+40% Counterattack DMG)"
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%",
+        "Immediately fills Spiritual Pressure to maximum at the start of battle",
+        "Activating Instinct Burst allows tapping Counterattack to immediately unleash Inner Hollow's counterattack (+25% Counterattack DMG)"
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%",
+        "Immediately fills Spiritual Pressure to maximum at the start of battle",
+        "Activating Instinct Burst allows tapping Counterattack to immediately unleash Inner Hollow's counterattack (+30% Counterattack DMG)"
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%",
+        "Immediately fills Spiritual Pressure to maximum at the start of battle",
+        "Activating Instinct Burst allows tapping Counterattack to immediately unleash Inner Hollow's counterattack (+35% Counterattack DMG)"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "The King Who Rules the Battle",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/ichigo-white/weapon-stamp.png",
+    "coreArt": "/Images/ichigo-white/core-stamp.png",
+    "coreName": "Instinct Unleashed"
   },
   "stats": {
     "atk": "335",
@@ -252,5 +308,19 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ichigo-white/portrait.png",
+    "nameplate": "/Images/ichigo-white/nameplate.png",
+    "titlePlate": "/Images/ichigo-white/title-plate.png",
+    "coreHero": "/Images/ichigo-white/core-hero.png",
+    "boundarySplash": "/Images/ichigo-white/boundary-splash.png",
+    "victorySplash": "/Images/ichigo-white/victory-splash.png",
+    "gachaBanner": "/Images/ichigo-white/gacha-banner.png",
+    "weaponGachaBanner": "/Images/ichigo-white/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/ichigo-white/weapon-banner.png",
+    "coreBanner": "/Images/ichigo-white/core-banner.png",
+    "foilCard": "/Images/ichigo-white/foil-card.png",
+    "showcaseArt": "/Images/ichigo-white/showcase-art.png"
+  }
 }

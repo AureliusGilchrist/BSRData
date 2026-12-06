@@ -220,6 +220,23 @@
       "ascend5": [
         "Increases Ultimate DMG by 200%",
         "Extends duration of Freeze applied by the Ultimate by 4s"
+      ],
+      "ascend2": [
+        "Increases Ultimate DMG by 95%",
+        "Extends duration of Freeze applied by the Ultimate by 4s"
+      ],
+      "ascend3": [
+        "Increases Ultimate DMG by 130%",
+        "Extends duration of Freeze applied by the Ultimate by 4s"
+      ],
+      "ascend4": [
+        "Increases Ultimate DMG by 165%",
+        "Extends duration of Freeze applied by the Ultimate by 4s"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -255,11 +272,25 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Sode no Shirayuki",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/rukia/weapon-stamp.png",
+    "coreArt": "/Images/rukia/core-stamp.png"
   },
   "tier": "C",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/rukia/portrait.png",
+    "nameplate": "/Images/rukia/nameplate.png",
+    "titlePlate": "/Images/rukia/title-plate.png",
+    "coreHero": "/Images/rukia/core-hero.png",
+    "boundarySplash": "/Images/rukia/boundary-splash.png",
+    "victorySplash": "/Images/rukia/victory-splash.png",
+    "weaponBanner": "/Images/rukia/weapon-banner.png",
+    "coreBanner": "/Images/rukia/core-banner.png"
+  }
 }

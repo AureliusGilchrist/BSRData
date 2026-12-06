@@ -170,6 +170,23 @@
       "ascend5": [
         "Upon entering battle, immediately gain full Ultimate Energy",
         "Shunko duration +5s, Spiritual Pressure Charge Rate +40%, Ultimate DMG +400%"
+      ],
+      "ascend2": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 250%"
+      ],
+      "ascend3": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 300%"
+      ],
+      "ascend4": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 350%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -210,7 +227,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Shunko",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/yoruichi/weapon-stamp.png",
+    "coreArt": "/Images/yoruichi/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -228,5 +249,17 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/yoruichi/portrait.png",
+    "nameplate": "/Images/yoruichi/nameplate.png",
+    "titlePlate": "/Images/yoruichi/title-plate.png",
+    "coreHero": "/Images/yoruichi/core-hero.png",
+    "boundarySplash": "/Images/yoruichi/boundary-splash.png",
+    "victorySplash": "/Images/yoruichi/victory-splash.png",
+    "gachaBanner": "/Images/yoruichi/gacha-banner.png",
+    "weaponBanner": "/Images/yoruichi/weapon-banner.png",
+    "coreBanner": "/Images/yoruichi/core-banner.png",
+    "showcaseArt": "/Images/yoruichi/showcase-art.png"
+  }
 }

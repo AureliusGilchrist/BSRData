@@ -3,7 +3,7 @@
   "bestStamp": {
     "mainStats": "1: ATK% > Strike DMG  •  2: Crit Rate  •  3: Ult Charge Rate > ATK%",
     "notes": "SR+ Grimmjow. In Ultimate, Basic Attacks count as Ult DMG.",
-    "setName": "Read to Go (3)",
+    "setName": "Ready to Go (3)",
     "subStatPriority": "Crit Rate > Ult Charge Rate > Crit DMG > ATK% > Flat ATK"
   },
   "bondPriority": [
@@ -170,6 +170,26 @@
         "Increases Ultimate Charge Rate by 30%",
         "Damage dealt by Ultimate, Gran Rey Cero, and Enhanced Basic Attack, Form of Destruction, increases by 75%",
         "Each point of Spiritual Pressure Reserve increases Grimmjow's Crit Rate by 8% and Crit DMG by 16%"
+      ],
+      "ascend2": [
+        "Increases Ultimate Charge Rate by 18.75%",
+        "Damage dealt by Ultimate, Gran Rey Cero, and Enhanced Basic Attack, Form of Destruction, increases by 46.88%",
+        "Each point of Spiritual Pressure Reserve increases Grimmjow's Crit Rate by 5% and Crit DMG by 10%"
+      ],
+      "ascend3": [
+        "Increases Ultimate Charge Rate by 22.5%",
+        "Damage dealt by Ultimate, Gran Rey Cero, and Enhanced Basic Attack, Form of Destruction, increases by 56.25%",
+        "Each point of Spiritual Pressure Reserve increases Grimmjow's Crit Rate by 6% and Crit DMG by 12%"
+      ],
+      "ascend4": [
+        "Increases Ultimate Charge Rate by 26.25%",
+        "Damage dealt by Ultimate, Gran Rey Cero, and Enhanced Basic Attack, Form of Destruction, increases by 65.63%",
+        "Each point of Spiritual Pressure Reserve increases Grimmjow's Crit Rate by 7% and Crit DMG by 14%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -205,7 +225,11 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Grimmjow's Zanpakuto",
+    "weaponRarity": "SR+",
+    "weaponArt": "/Images/grimmjow/weapon-stamp.png",
+    "coreArt": "/Images/grimmjow/core-stamp.png"
   },
   "stats": {
     "atk": "335",
@@ -223,5 +247,16 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/grimmjow/portrait.png",
+    "nameplate": "/Images/grimmjow/nameplate.png",
+    "titlePlate": "/Images/grimmjow/title-plate.png",
+    "coreHero": "/Images/grimmjow/core-hero.png",
+    "boundarySplash": "/Images/grimmjow/boundary-splash.png",
+    "victorySplash": "/Images/grimmjow/victory-splash.png",
+    "weaponBanner": "/Images/grimmjow/weapon-banner.png",
+    "coreBanner": "/Images/grimmjow/core-banner.png",
+    "foilCard": "/Images/grimmjow/foil-card.png"
+  }
 }
