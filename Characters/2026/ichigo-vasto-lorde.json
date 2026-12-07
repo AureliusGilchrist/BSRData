@@ -259,7 +259,13 @@
         "If the downward slash performed by tapping the Counter button hits an enemy, it counts as a successful counter. This effect can trigger once every 25 second(s)."
       ]
     },
-    "weaponScope": "team"
+    "weaponScope": "team",
+    "weaponName": "Who Are You",
+    "coreName": "Heartless Instinct",
+    "weaponDescription": "Exclusive SSR Weapon Stamp for Ichigo Kurosaki (Full Hollowfication) — surges Crit Rate and empowers Ferocity & Obsession states.",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/ichigo-vasto-lorde/weapon-stamp.png",
+    "coreArt": "/Images/ichigo-vasto-lorde/core-stamp.png"
   },
   "stats": {
     "atk": "335",

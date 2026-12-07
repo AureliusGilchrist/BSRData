@@ -226,10 +226,11 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Grimmjow's Zanpakuto",
+    "weaponName": "Feral Claws",
     "weaponRarity": "SR+",
     "weaponArt": "/Images/grimmjow/weapon-stamp.png",
-    "coreArt": "/Images/grimmjow/core-stamp.png"
+    "coreArt": "/Images/grimmjow/core-stamp.png",
+    "coreName": "Sixth Espada's Pride"
   },
   "stats": {
     "atk": "335",

@@ -226,10 +226,11 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Haineko",
+    "weaponName": "Ashen Mist",
     "weaponRarity": "SR",
     "weaponArt": "/Images/rangiku/weapon-stamp.png",
-    "coreArt": "/Images/rangiku/core-stamp.png"
+    "coreArt": "/Images/rangiku/core-stamp.png",
+    "coreName": "Growl, Haineko"
   },
   "tier": "B",
   "rationale": [

@@ -273,10 +273,11 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Sode no Shirayuki",
+    "weaponName": "Blade of Pure White",
     "weaponRarity": "SR",
     "weaponArt": "/Images/rukia/weapon-stamp.png",
-    "coreArt": "/Images/rukia/core-stamp.png"
+    "coreArt": "/Images/rukia/core-stamp.png",
+    "coreName": "First Dance, Tsukishiro"
   },
   "tier": "C",
   "rationale": [

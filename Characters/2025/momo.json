@@ -242,10 +242,11 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Tobiume",
+    "weaponName": "Blazing Blossoms",
     "weaponRarity": "SR",
     "weaponArt": "/Images/momo/weapon-stamp.png",
-    "coreArt": "/Images/momo/core-stamp.png"
+    "coreArt": "/Images/momo/core-stamp.png",
+    "coreName": "Snap, Tobiume"
   },
   "stats": {
     "atk": "335",

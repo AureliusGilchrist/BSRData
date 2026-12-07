@@ -216,10 +216,11 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Sanpo Kenju",
+    "weaponName": "Playtime's Over",
     "weaponRarity": "SR",
     "weaponArt": "/Images/yachiru/weapon-stamp.png",
-    "coreArt": "/Images/yachiru/core-stamp.png"
+    "coreArt": "/Images/yachiru/core-stamp.png",
+    "coreName": "Sanpo Kenjū"
   },
   "tier": "B",
   "rationale": [
