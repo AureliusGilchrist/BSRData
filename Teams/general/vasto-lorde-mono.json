@@ -1,0 +1,57 @@
+{
+  "group": "general",
+  "id": "vasto-lorde-mono",
+  "name": "Full Hollowfication Mono Slash",
+  "rank": 1,
+  "tier": "S",
+  "difficulty": "Medium",
+  "content": "Co-op / Guild Boss / Events",
+  "p2w-video": "",
+  "f2p-video": "",
+  "members": [
+    {
+      "slug": "ichigo-vasto-lorde",
+      "name": "Ichigo Kurosaki (Full Hollowfication)",
+      "role": "Assault",
+      "damageType": "Slash",
+      "notes": [
+        "Anniversary Slash hypercarry — builds Hollowfication and triggers Destruction & Enhanced Cero."
+      ],
+      "swappable": []
+    },
+    {
+      "slug": "ichigo-white",
+      "name": "Ichigo Kurosaki (Inner Hollow)",
+      "role": "Tactician",
+      "damageType": "Slash",
+      "notes": [
+        "Strong Slash sub-DPS & buffer."
+      ],
+      "swappable": [
+        {
+          "slug": "byakuya",
+          "name": "Byakuya Kuchiki"
+        }
+      ]
+    },
+    {
+      "slug": "kisuke-bankai",
+      "name": "Kisuke Urahara (Bankai)",
+      "role": "Support",
+      "damageType": "Slash",
+      "notes": [
+        "Premier Slash Support."
+      ],
+      "swappable": [
+        {
+          "slug": "kisuke",
+          "name": "Kisuke Urahara"
+        }
+      ]
+    }
+  ],
+  "rotationP2W": "",
+  "p2w-rotations": [],
+  "rotationF2P": "",
+  "f2p-rotations": []
+}
