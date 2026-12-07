@@ -145,6 +145,12 @@
   },
   {
     "slug": "ichigo-vasto-lorde",
+    "path": "unknown/ichigo-vasto-lorde.json",
+    "name": "Ichigo Kurosaki (Vasto Lorde)",
+    "art": "/Images/ichigo-vasto-lorde/art.png"
+  },
+  {
+    "slug": "ichigo-vasto-lorde",
     "path": "2026/ichigo-vasto-lorde.json",
     "year": 2026,
     "name": "Ichigo Kurosaki (Full Hollowfication)",
