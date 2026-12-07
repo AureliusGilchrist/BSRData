@@ -348,6 +348,16 @@
     "releaseDate": "3 Apr 2026"
   },
   {
+    "slug": "stark",
+    "path": "2026/stark.json",
+    "year": 2026,
+    "name": "Stark",
+    "role": "Full Assault",
+    "damageType": "Finesse",
+    "rarity": "SR+",
+    "art": "/Images/stark/art.png"
+  },
+  {
     "slug": "szayelaporro",
     "path": "2026/szayelaporro.json",
     "year": 2026,
