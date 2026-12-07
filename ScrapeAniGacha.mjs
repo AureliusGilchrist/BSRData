@@ -1,0 +1,290 @@
+// Auto-discovers and scrapes Bleach: Soul Resonance Set Stamps, Characters,
+// Skills, Weapon Stamps, Core Stamps, and Artwork from anigacha.com.
+// Runs automatically inside Build.ps1 whenever -SkipScrape is NOT set.
+// Strictly additive for characters: existing curated character JSONs are never overwritten.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const BASE_URL = 'https://anigacha.com/bleach-soul-resonance';
+const CHARS_DIR = path.join(__dirname, 'Characters');
+const SETS_DIR = path.join(__dirname, 'StampSets');
+const IMAGES_DIR = path.join(__dirname, 'Images');
+const HEADERS = { 'User-Agent': 'Mozilla/5.0 (compatible; BSRDataScraper/2.0)' };
+
+function decodeHtml(s) {
+  return String(s || '')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ');
+}
+
+function stripTags(html) {
+  return decodeHtml(String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+}
+
+function normName(s) {
+  return String(s || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '');
+}
+
+async function fetchText(url) {
+  const res = await fetch(url, { headers: HEADERS });
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+  return res.text();
+}
+
+async function downloadIfChanged(url, outPath) {
+  if (!url) return false;
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  try {
+    const res = await fetch(url, { headers: HEADERS });
+    if (!res.ok) return false;
+    const buf = Buffer.from(await res.arrayBuffer());
+    const existingSize = fs.existsSync(outPath) ? fs.statSync(outPath).size : -1;
+    if (existingSize === buf.length) return false;
+    fs.writeFileSync(outPath, buf);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function collectExistingCharacters() {
+  const bySlug = new Map();
+  const byNormName = new Map();
+  if (!fs.existsSync(CHARS_DIR)) return { bySlug, byNormName };
+  for (const entry of fs.readdirSync(CHARS_DIR, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const sub = path.join(CHARS_DIR, entry.name);
+    for (const file of fs.readdirSync(sub)) {
+      if (!file.endsWith('.json')) continue;
+      try {
+        const j = JSON.parse(fs.readFileSync(path.join(sub, file), 'utf8').replace(/^\uFEFF/, ''));
+        if (j.slug) {
+          bySlug.set(j.slug, j);
+          if (j.name) byNormName.set(normName(j.name), j.slug);
+        }
+      } catch {
+        // ignore invalid JSON
+      }
+    }
+  }
+  return { bySlug, byNormName };
+}
+
+async function scrapeSetStamps() {
+  const setsOutDir = path.join(IMAGES_DIR, 'sets');
+  fs.mkdirSync(setsOutDir, { recursive: true });
+  fs.mkdirSync(SETS_DIR, { recursive: true });
+
+  const html = await fetchText(`${BASE_URL}/set-stamps/`);
+  const imgMatches = html.match(/https:\/\/img\.anigacha\.com\/bleach-soul-resonance\/set\/[^"'\s>]+\.webp/g) ?? [];
+  const imgUrls = [...new Set(imgMatches)].sort();
+
+  let imgUpdated = 0;
+  for (const url of imgUrls) {
+    const filename = path.basename(url);
+    if (await downloadIfChanged(url, path.join(setsOutDir, filename))) imgUpdated++;
+  }
+
+  // Parse set blocks to auto-create any brand-new StampSets/*.json
+  const setCards = html.split(/<article\b/i).slice(1);
+  let setsCreated = 0;
+  for (const block of setCards) {
+    const idMatch = block.match(/\/set\/([a-z0-9-]+)-1\.webp/i);
+    if (!idMatch) continue;
+    const id = idMatch[1];
+    const jsonPath = path.join(SETS_DIR, `${id}.json`);
+    if (fs.existsSync(jsonPath)) continue;
+
+    const nameMatch = block.match(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/i);
+    const name = nameMatch ? stripTags(nameMatch[1]) : id;
+    const twoMatch = block.match(/2-Piece Effect([\s\S]*?)(?:3-Piece Effect|<\/article>)/i);
+    const threeMatch = block.match(/3-Piece Effect([\s\S]*?)(?:<\/article>|<div[^>]+class="[^"]*set-pieces)/i);
+    const twoText = twoMatch ? stripTags(twoMatch[1]) : '';
+    const threeText = threeMatch ? stripTags(threeMatch[1]) : '';
+    const combined = [twoText, threeText].filter(Boolean).join(' ').trim();
+    if (!combined) continue;
+
+    fs.writeFileSync(
+      jsonPath,
+      JSON.stringify({ id, name, ownerSlug: '', placeholder: false, threePiece: { text: combined } }, null, 2) + '\n',
+      'utf8',
+    );
+    setsCreated++;
+  }
+
+  console.log(`ScrapeAniGacha [Sets]: ${imgUrls.length} icon(s) checked (${imgUpdated} updated), ${setsCreated} new set(s) created`);
+}
+
+function parseCharacterPage(html, aniSlug, fallbackMeta) {
+  const titleMatch = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
+  const name = (titleMatch ? stripTags(titleMatch[1]) : '') || fallbackMeta.name || aniSlug;
+
+  // Map role & damageType from metadata or page text
+  const roleMap = { assault: 'Full Assault', tactic: 'Tactic', support: 'Support' };
+  const role = roleMap[(fallbackMeta.cls || '').toLowerCase()] || 'Full Assault';
+  const dtRaw = (fallbackMeta.type || 'slash').toLowerCase();
+  const damageType = dtRaw.charAt(0).toUpperCase() + dtRaw.slice(1);
+  const rarity = fallbackMeta.rarity || 'SSR';
+
+  // Extract main art URL
+  const artMatch = html.match(new RegExp(`https://img\\.anigacha\\.com/bleach-soul-resonance/characters/${aniSlug}[^"'\\s>]*\\.webp`, 'i'));
+
+  // Extract weapon & core stamp blocks if present
+  const weaponBlock = html.match(/Weapon Stamp([\s\S]*?)(?:Core Stamp|<h2[^>]*>\s*(?:Skills|Boundaries|Recommended))/i)?.[1] || '';
+  const coreBlock = html.match(/Core Stamp([\s\S]*?)(?:<h2[^>]*>\s*(?:Skills|Boundaries|Recommended|Set Stamps))/i)?.[1] || '';
+
+  const weaponNameMatch = weaponBlock.match(/<h[34][^>]*>([\s\S]*?)<\/h[34]>/i);
+  const coreNameMatch = coreBlock.match(/<h[34][^>]*>([\s\S]*?)<\/h[34]>/i);
+  const weaponImgMatch = weaponBlock.match(/https:\/\/img\.anigacha\.com\/bleach-soul-resonance\/[^"'\s>]+\.webp/i);
+  const coreImgMatch = coreBlock.match(/https:\/\/img\.anigacha\.com\/bleach-soul-resonance\/[^"'\s>]+\.webp/i);
+
+  const extractBullets = (block) => {
+    const items = [...block.matchAll(/<li[^>]*>([\s\S]*?)<\/li>|<p[^>]*>([\s\S]*?)<\/p>/gi)]
+      .map((m) => stripTags(m[1] || m[2]))
+      .filter((t) => t.length > 8 && !/^Ascension\s*\d/i.test(t));
+    return items.slice(0, 6);
+  };
+
+  const wLines = extractBullets(weaponBlock);
+  const cLines = extractBullets(coreBlock);
+
+  // Extract skills
+  const skillsSection = html.match(/<h2[^>]*>\s*Skills[\s\S]*?(?=<h2[^>]*>|$)/i)?.[0] || '';
+  const skillCards = skillsSection.split(/<article\b|<div[^>]+class="[^"]*skill-card/i).slice(1);
+  const skills = [];
+  for (const sc of skillCards) {
+    const sName = stripTags(sc.match(/<h[34][^>]*>([\s\S]*?)<\/h[34]>/i)?.[1] || '');
+    if (!sName) continue;
+    const sKind = stripTags(sc.match(/class="[^"]*(?:badge|tag|kind)[^"]*"[^>]*>([\s\S]*?)<\//i)?.[1] || '') || 'Skill';
+    const sDesc = stripTags(sc.replace(/<h[34][^>]*>[\s\S]*?<\/h[34]>/i, ''));
+    skills.push({ name: sName, kind: sKind, description: sDesc });
+  }
+
+  return {
+    name,
+    rarity,
+    role,
+    damageType,
+    artUrl: artMatch?.[0],
+    weaponImgUrl: weaponImgMatch?.[0],
+    coreImgUrl: coreImgMatch?.[0],
+    record: {
+      slug: aniSlug,
+      name,
+      rarity,
+      role,
+      damageType,
+      art: artMatch ? `/Images/${aniSlug}/art.png` : '',
+      stats: {
+        hp: rarity === 'SR' ? '1426' : '1623',
+        atk: rarity === 'SR' ? '284' : '335',
+        def: rarity === 'SR' ? '296' : '327',
+        critRate: '5%',
+        critDamage: '50%',
+      },
+      skills,
+      corePassives: [],
+      boundaries: [],
+      stamps: {
+        weaponName: weaponNameMatch ? stripTags(weaponNameMatch[1]) : `${name} Weapon`,
+        coreName: coreNameMatch ? stripTags(coreNameMatch[1]) : `${name} Core`,
+        weaponArt: weaponImgMatch ? `/Images/${aniSlug}/weapon-stamp.png` : undefined,
+        coreArt: coreImgMatch ? `/Images/${aniSlug}/core-stamp.png` : undefined,
+        weapon: {
+          ascend1: wLines,
+          ascend2: wLines,
+          ascend3: wLines,
+          ascend4: wLines,
+          ascend5: wLines,
+        },
+        core: {
+          ascend1: cLines,
+          ascend2: cLines,
+          ascend3: cLines,
+          ascend4: cLines,
+          ascend5: cLines,
+        },
+      },
+    },
+  };
+}
+
+const ANI_SLUG_ALIASES = new Map([
+  ['grimmjow-resurreccion', 'grimmjow-pantera'],
+  ['mayuri-kurotsuchi', 'mayuri'],
+  ['stark', 'starrk'],
+  ['ichigo-kurosaki-full-hollowfication', 'ichigo-vasto-lorde'],
+  ['ichigo-kurosaki-dual-zangetsu', 'ichigo-ts'],
+  ['kisuke-urahara-bankai', 'kisuke-bankai'],
+  ['kensei-muguruma', 'kensei-bankai'],
+  ['uryu-ishida-vollstandig', 'uryu-vollstandig'],
+]);
+
+async function scrapeNewCharacters() {
+  const { bySlug, byNormName } = collectExistingCharacters();
+  const listHtml = await fetchText(`${BASE_URL}/characters/`);
+  const cards = listHtml.split(/<article\b/i).slice(1);
+
+  let found = 0;
+  let created = 0;
+  const year = String(new Date().getFullYear());
+  const yearDir = path.join(CHARS_DIR, year);
+
+  for (const card of cards) {
+    const hrefMatch = card.match(/href="\/bleach-soul-resonance\/characters\/([a-z0-9-]+)"/i);
+    if (!hrefMatch) continue;
+    found++;
+    const aniSlug = hrefMatch[1];
+    const mappedSlug = ANI_SLUG_ALIASES.get(aniSlug) || aniSlug;
+    const meta = {
+      rarity: card.match(/data-rarity="([^"]+)"/i)?.[1] || 'SSR',
+      name: card.match(/data-name="([^"]+)"/i)?.[1] || aniSlug,
+      cls: card.match(/data-class="([^"]+)"/i)?.[1] || 'assault',
+      type: card.match(/data-type="([^"]+)"/i)?.[1] || 'slash',
+    };
+
+    const nn = normName(meta.name);
+    if (bySlug.has(aniSlug) || bySlug.has(mappedSlug) || byNormName.has(nn)) {
+      continue;
+    }
+
+    try {
+      const charHtml = await fetchText(`${BASE_URL}/characters/${aniSlug}`);
+      const parsed = parseCharacterPage(charHtml, aniSlug, meta);
+      if (byNormName.has(normName(parsed.name))) continue;
+
+      const imgDir = path.join(IMAGES_DIR, aniSlug);
+      if (parsed.artUrl) await downloadIfChanged(parsed.artUrl, path.join(imgDir, 'art.png'));
+      if (parsed.weaponImgUrl) await downloadIfChanged(parsed.weaponImgUrl, path.join(imgDir, 'weapon-stamp.png'));
+      if (parsed.coreImgUrl) await downloadIfChanged(parsed.coreImgUrl, path.join(imgDir, 'core-stamp.png'));
+
+      fs.mkdirSync(yearDir, { recursive: true });
+      fs.writeFileSync(path.join(yearDir, `${aniSlug}.json`), JSON.stringify(parsed.record, null, 2) + '\n', 'utf8');
+      created++;
+      console.log(`ScrapeAniGacha [Characters]: added new character ${parsed.name} (${aniSlug})`);
+    } catch (err) {
+      console.warn(`ScrapeAniGacha [Characters]: failed ${aniSlug}: ${err.message}`);
+    }
+  }
+
+  console.log(`ScrapeAniGacha [Characters]: ${found} listed on anigacha (${created} new character(s) added)`);
+}
+
+async function main() {
+  await scrapeSetStamps();
+  await scrapeNewCharacters();
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

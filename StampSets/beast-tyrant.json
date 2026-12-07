@@ -1,0 +1,9 @@
+{
+  "id": "beast-tyrant",
+  "name": "Beast Tyrant",
+  "ownerSlug": "ichigo-shikai",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Base ATK by 16%. When dealing damage, grants 1 of the following buffs for 10s: ATK +34%, Crit Rate +36%, or All DMG +23%. Triggers once every 15s."
+  }
+}

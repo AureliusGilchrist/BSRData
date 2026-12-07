@@ -1,0 +1,9 @@
+{
+  "id": "blastwave-gust",
+  "name": "Blastwave Gust",
+  "ownerSlug": "kensei-bankai",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Ultimate Charge Rate by 22%. When Special Attack deals damage, the team gains a stack increasing Strike DMG by 0.5%, stacking up to 20 times. When Ultimate deals damage, the team gains a stack increasing Strike Mastery by 2% for 25 seconds."
+  }
+}

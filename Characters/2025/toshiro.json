@@ -206,6 +206,23 @@
       "ascend5": [
         "Ice Blossom cap to 12; each +6% DMG and +15% Crit DMG. At 12: extra bonus = 50% of Ultimate Mastery",
         "Basic attacks deal 80% more DMG to frozen targets, and hitting targets charges Ice Blossom"
+      ],
+      "ascend2": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 3% and 7.5%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 27.5% of Ultimate Mastery",
+        "Basic attacks deal 35% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "ascend3": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 4% and 10%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 35% of Ultimate Mastery",
+        "Basic attacks deal 50% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "ascend4": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 5% and 12.5%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 42.5% of Ultimate Mastery",
+        "Basic attacks deal 65% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -236,7 +253,13 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Crimson Ice Dragon",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/toshiro/weapon-stamp.png",
+    "coreArt": "/Images/toshiro/core-stamp.png",
+    "coreName": "Daiguren Hyōrinmaru",
+    "weaponDescription": "Hyōrinmaru — freezes the battlefield in glacial Spirit energy, empowering Ultimate and Technique loops."
   },
   "stats": {
     "atk": "335",
@@ -255,5 +278,22 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/toshiro/portrait.png",
+    "nameplate": "/Images/toshiro/nameplate.png",
+    "titlePlate": "/Images/toshiro/title-plate.png",
+    "coreHero": "/Images/toshiro/core-hero.png",
+    "boundarySplash": "/Images/toshiro/boundary-splash.png",
+    "victorySplash": "/Images/toshiro/victory-splash.png",
+    "gachaBanner": "/Images/toshiro/gacha-banner.png",
+    "weaponGachaBanner": "/Images/toshiro/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/toshiro/weapon-banner.png",
+    "coreBanner": "/Images/toshiro/core-banner.png",
+    "foilCard": "/Images/toshiro/foil-card.png",
+    "showcaseArt": "/Images/toshiro/showcase-art.png",
+    "combatBust": "/Images/toshiro/combat-bust.png",
+    "awakening": "/Images/toshiro/awakening.png",
+    "avatar": "/Images/toshiro/avatar.png"
+  }
 }

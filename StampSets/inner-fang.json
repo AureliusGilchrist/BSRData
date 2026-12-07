@@ -1,0 +1,9 @@
+{
+  "id": "inner-fang",
+  "name": "Inner Fang",
+  "ownerSlug": "komamura",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Base ATK by 16%. Each time a Battlefield Skill deals DMG, increases the next Battlefield Skill DMG by 12% for 10s. Stacks up to 5 times."
+  }
+}

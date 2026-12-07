@@ -36,6 +36,18 @@
     "releaseDate": "21 Nov 2025"
   },
   {
+    "slug": "candice-catnipp",
+    "path": "2026/candice-catnipp.json",
+    "year": 2026,
+    "name": "Candice Catnipp (Vollstandig)",
+    "role": "Support",
+    "tier": "S",
+    "damageType": "Finesse",
+    "rarity": "SSR",
+    "art": "/Images/candice-catnipp/art.png",
+    "releaseDate": "23 Sep 2026"
+  },
+  {
     "slug": "chad",
     "path": "2025/chad.json",
     "year": 2025,
@@ -132,6 +144,18 @@
     "releaseDate": "15 Jul 2026"
   },
   {
+    "slug": "ichigo-vasto-lorde",
+    "path": "2026/ichigo-vasto-lorde.json",
+    "year": 2026,
+    "name": "Ichigo Kurosaki (Full Hollowfication)",
+    "role": "Assault",
+    "tier": "S",
+    "damageType": "Slash",
+    "rarity": "SSR",
+    "art": "/Images/ichigo-vasto-lorde/art.png",
+    "releaseDate": "25 Nov 2026"
+  },
+  {
     "slug": "ichigo-white",
     "path": "2026/ichigo-white.json",
     "year": 2026,
@@ -168,6 +192,18 @@
     "releaseDate": "30 Jan 2026"
   },
   {
+    "slug": "kensei-bankai",
+    "path": "2026/kensei-bankai.json",
+    "year": 2026,
+    "name": "Kensei Muguruma (Bankai)",
+    "role": "Support",
+    "tier": "S",
+    "damageType": "Strike",
+    "rarity": "SSR",
+    "art": "/Images/kensei-bankai/art.png",
+    "releaseDate": "16 Oct 2026"
+  },
+  {
     "slug": "kisuke",
     "path": "2025/kisuke.json",
     "year": 2025,
@@ -178,6 +214,18 @@
     "rarity": "SSR",
     "art": "/Images/kisuke/art.png",
     "releaseDate": "21 Nov 2025"
+  },
+  {
+    "slug": "kisuke-bankai",
+    "path": "2026/kisuke-bankai.json",
+    "year": 2026,
+    "name": "Kisuke Urahara (Bankai)",
+    "role": "Support",
+    "tier": "S",
+    "damageType": "Slash",
+    "rarity": "SSR",
+    "art": "/Images/kisuke-bankai/art.png",
+    "releaseDate": "06 Nov 2026"
   },
   {
     "slug": "komamura",
@@ -341,7 +389,7 @@
     "year": 2026,
     "name": "Ulquiorra Shifar (SR+)",
     "role": "Assault",
-    "tier": "B",
+    "tier": "A",
     "damageType": "Spirit",
     "rarity": "SR+",
     "art": "/Images/ulquiorra/art.png",
@@ -382,6 +430,18 @@
     "rarity": "SR",
     "art": "/Images/uryu/art.png",
     "releaseDate": "21 Nov 2025"
+  },
+  {
+    "slug": "uryu-vollstandig",
+    "path": "2026/uryu-vollstandig.json",
+    "year": 2026,
+    "name": "Uryu Ishida (Vollstandig)",
+    "role": "Tactician",
+    "tier": "S",
+    "damageType": "Finesse",
+    "rarity": "SSR",
+    "art": "/Images/uryu-vollstandig/art.png",
+    "releaseDate": "2 Sep 2026"
   },
   {
     "slug": "yachiru",

@@ -1,285 +1,332 @@
 {
-  "art": "/Images/soi-fon/art.png",
-  "bestStamp": {
-    "mainStats": "1: Strike DMG > ATK%  •  2: Crit DMG > ATK%  •  3: Ailment% > ATK%",
-    "notes": "Two-rotation Tactician — the second leads into Ultimate.",
-    "setName": "Stealth Force (3)",
-    "subStatPriority": "Ailment% > Crit DMG > Crit Rate (25%) > ATK% > Flat ATK"
-  },
-  "bondPriority": [
-    {
-      "description": "Increases Strike DMG by 18% during battle and Ultimate DMG by 10%. When equipped by a Tactic character, increases the above effects by an extra 100%.",
-      "name": "Soi Fon Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "Reduces the cooldown of Ultimate by 10 seconds and increases Ultimate Energy Charge Rate by 100%. Increases Soi Fon's Crit Rate by 15%.",
-      "icon": "/Images/soi-fon/boundary-1.png",
-      "level": 1,
-      "name": "Beyond Admiration"
-    },
-    {
-      "description": "Increases All-Skill Mastery by 40%.",
-      "icon": "/Images/soi-fon/boundary-2.png",
-      "level": 2,
-      "name": "Unforgivable Betrayal"
-    },
-    {
-      "description": "",
-      "icon": "/Images/soi-fon/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "Reduces the Strike Resistance of enemies inflicted with Execution Target by an extra 20% and increases all damage they receive by 15%.",
-      "icon": "/Images/soi-fon/boundary-4.png",
-      "level": 4,
-      "name": "Don't Slow Me Down"
-    },
-    {
-      "description": "",
-      "icon": "/Images/soi-fon/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "When any character in the team lands a critical hit, an extra Sting is triggered, dealing damage equal to 500% of Soi Fon's ATK. Cooldown: 4 seconds.",
-      "icon": "/Images/soi-fon/boundary-6.png",
-      "level": 6,
-      "name": "Flashy Ambush"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Whale",
-      "passiveSkills": [
-        "Enhanced DMG OR Overdrive"
-      ],
-      "range": "B6W5C5",
-      "setName": "Stealth Force",
-      "setPieces": [
-        {
-          "mainStat": "Strike DMG > ATK%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit DMG > ATK%",
-          "slot": 2
-        },
-        {
-          "mainStat": "Ailment%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Ailment% > Crit Rate (25%) > ATK% > Crit DMG > Flat ATK",
-      "targets": {
-        "ultChargeRate": "None"
-      }
-    },
-    {
-      "label": "Low investment",
-      "passiveSkills": [
-        "Ult DMG > Enhanced DMG or Overdrive"
-      ],
-      "range": "B1W1C1 - B5W1C1",
-      "setName": "Stealth Force",
-      "setPieces": [
-        {
-          "mainStat": "Strike DMG > ATK%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit Rate > Crit DMG",
-          "slot": 2
-        },
-        {
-          "mainStat": "ATK% > Ailment DMG Bonus",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate > Crit DMG > ATK% > Ailment% > Flat ATK",
-      "targets": {
-        "ultChargeRate": "None"
-      }
-    },
-    {
-      "label": "No investment",
-      "passiveSkills": [
-        "Invigorate or Restrain > Ult DMG > Enhanced DMG or Overdrive"
-      ],
-      "range": "B0W1C1",
-      "setName": "Stealth Force",
-      "setPieces": [
-        {
-          "mainStat": "Strike DMG > ATK%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit Rate > Crit DMG",
-          "slot": 2
-        },
-        {
-          "mainStat": "Ult Charge > ATK% > Ailment DMG Bonus",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate > Ult Charge > Crit DMG > ATK% > Ailment% > Flat ATK",
-      "targets": {
-        "ultChargeRate": "140%+"
-      }
-    }
-  ],
-  "corePassives": [
-    {
-      "description": "When Soi Fon releases the Special Attack - Time's Up or Battlefield Skill - Twin-Strike Execution, she inflicts the enemy with Execution Target for 15 seconds. During this time, whenever the enemy is attacked by any character, an extra Sting equal to 55% of Soi Fon's ATK is triggered. Cooldown: 2 seconds. \n \n  Tapping Basic Attack after Soi Fon's Perfect Dodge, or her icon after a teammate's Perfect Dodge, triggers Windmill. Cooldown: 14 seconds.",
-      "icon": "/Images/soi-fon/passive-1.png",
-      "name": "Execution Begins"
-    },
-    {
-      "description": "Reduces the Strike Resistance of enemies inflicted with Execution Target by 20%.",
-      "icon": "/Images/soi-fon/passive-2.png",
-      "name": "Nowhere to Escape"
-    },
-    {
-      "description": "When any character in the team triggers a Perfect Dodge, the entire team gains 15% ATK for 25 seconds. Unstackable. This bonus is 30% for Yoruichi.",
-      "icon": "/Images/soi-fon/passive-3.png",
-      "name": "Blink"
-    },
-    {
-      "description": "Each time 1 point of Deathmark is consumed, the entire team gains 4% Crit DMG for 15 seconds, stacking up to 10 times. This bonus is 8% for Yoruichi.",
-      "icon": "/Images/soi-fon/passive-4.png",
-      "name": "Force Tactic"
-    }
-  ],
-  "damageType": "Strike",
-  "name": "Soi Fon",
-  "rarity": "SSR",
-  "recommendedStopBoundary": 6,
-  "recommendedStopBoundaryF2P": 1,
-  "recommendedStopBoundaryP2W": 6,
-  "releaseDate": "3 Apr 2026",
-  "role": "Tactician",
-  "rotations": [
-    {
-      "name": "Nigeki Kessatsu",
-      "notes": "Soi Fon swaps must be done at intervals of 10 Battlefield Skill Energy.",
-      "steps": [
-        "Battlefield → Manual Counter → Technique",
-        "Use Strike Full Assault to trigger Perfect Dodge",
-        "Swap back using Windmill → Ultimate"
-      ],
-      "tags": [
-        "Burst",
-        "Boss"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Soi Fon releases Hakuda in quick succession, striking 5 times for a total damage equal to 945% of ATK while building her Spiritual Pressure. When releasing the 3rd and 4th hits, Soi Fon gains 1 point of Deathmark. ~~Time's Up~~ At max Spiritual Pressure, release the 2nd hit or later of Basic Attack \n Soi Fon cuts into the enemy with Suzumebachi, dealing total damage equal to 465% of ATK and inflicting Homonka. If the enemy is already marked with Homonka, the attack deals 232.5% of ATK as damage, consumes the mark and deals an extra 275% of ATK as Sting DMG. The first teammate switched in within 8 seconds after releasing the attack will automatically perform their counterattack. The counterattack's damage and Spiritual Pressure Reduction Rate are reduced by 50%. ~~Windmill~~ Release Basic Attack after a Perfect Dodge, or by tapping Soi Fon's icon after a teammate's Perfect Dodge \n Soi Fon teleports in front of the enemy and delivers a series of kicks, dealing damage equal to 157.5% of ATK and gaining 4 points of Deathmark. ~~Back Strike~~ Tap Basic Attack after releasing Windmill \n Soi Fon teleports behind the enemy and releases a rapid combo, dealing damage equal to 157.5% of ATK and gaining 4 points of Deathmark. \n After releasing Back Strike, tap Basic Attack to immediately release the 5th hit of the Basic Attack.",
-      "icon": "/Images/soi-fon/skill-basic.png",
-      "kind": "Basic Attack",
-      "name": "Real Assassination",
-      "variant": null
-    },
-    {
-      "description": "Soi Fon charges at the enemy and releases a dazzling barrage of attacks, dealing damage equal to 1772.5% of ATK and gaining 4 points of Deathmark. \n After releasing a technique, tap Basic Attack to immediately release the 5th hit of the Basic Attack.",
-      "icon": "/Images/soi-fon/skill-technique.png",
-      "kind": "Technique",
-      "name": "Execution Battle"
-    },
-    {
-      "description": "Soi Fon releases her Bankai and fires the devastating Jakuho Raikoben at the enemy, dealing damage equal to 6010% of ATK.",
-      "icon": "/Images/soi-fon/skill-ultimate.png",
-      "kind": "Ultimate",
-      "name": "Bankai - Jakuho Raikoben",
-      "variant": null
-    },
-    {
-      "description": "After releasing Bakudo Number 30: Shitotsusansen to restrain the enemy, Soi Fon teleports in front of them and delivers a rapid combo, dealing damage equal to 1510% of ATK and gaining 4 points of Deathmark.",
-      "icon": "/Images/soi-fon/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter",
-      "variant": null
-    },
-    {
-      "description": "~~While the Battlefield Skill is active, all characters in the team gain 40% increased Strike DMG.~~ \n \n Soi Fon's Battlefield Skill uses two types of energy: Deathmark and Battlefield Skill Energy, which correspond to the two different Battlefield Skills, Combo Attack and Twin-Strike Execution. Soi Fon gain Battlefield Skill Energy by consuming Deathmark. \n Soi Fon enters the battlefield with full Battlefield Skill Energy. ~~Combo Attack~~ When Deathmark is available \n When another teammate lands a hit, if Battlefield Skill Energy is not full, 1 point of Deathmark is automatically consumed to trigger Soi Fon's combo attack, dealing damage equal to 95% of Soi Fon's ATK and granting 1 Battlefield Skill Energy. ~~Twin-Strike Execution~~ When Battlefield Skill Energy is at maximum \n Soi Fon teleports to the enemy and pierces them with Suzumebachi. If the enemy is not affected by Homonka, it deals damage equal to 1887.5% of ATK and inflicts Homonka. If the enemy is already affected by Homonka, it deals damage equal to 1655% of ATK and triggers one instance of Sting equal to 275% of ATK instead, while consuming Homonka. \n After releasing the Battlefield Skill, Soi Fon can manually release her counterattack.",
-      "icon": "/Images/soi-fon/skill-bfs.png",
-      "kind": "Battlefield Skill",
-      "name": "Stealth Force's Battle",
-      "variant": null
-    },
-    {
-      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Soi Fon gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Flash Step"
-    }
-  ],
-  "slug": "soi-fon",
-  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/soi-fon",
-  "stamps": {
-    "core": {
-      "ascend1": [
-        "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
-        "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 750% of Soi Fon's ATK",
-        "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 10% for 30 seconds"
-      ],
-      "ascend5": [
-        "Each Deathmark consumed: 1 Insight stack (Technique DMG +5%, up to 10; at 10: Ultimate Crit DMG +300%)",
-        "Ultimate Crit hit: extra Sting 1500% ATK",
-        "After Ultimate hits: target takes +20% damage for 30 seconds"
-      ]
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [
-        "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
-        "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 10% for 25 seconds, stacking up to 3 times",
-        "Increases the damage dealt by Sting by 25%"
-      ],
-      "ascend5": [
-        "SP and Deathmark from technique/counter/Back Strike/Windmill +50%",
-        "Each switch-in: 1 Conviction stack (Crit Rate +20% for 15 seconds, stacking up to 3 times)",
-        "Increases the damage dealt by Sting by 50%"
-      ],
-      "ascend2": [
-        "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
-        "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 12.5% for 22.5 seconds, stacking up to 3 times",
-        "Increases the damage dealt by Sting by 31.25%"
-      ],
-      "ascend3": [
-        "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
-        "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 15% for 20 seconds, stacking up to 3 times",
-        "Increases the damage dealt by Sting by 37.5%"
-      ],
-      "ascend4": [
-        "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
-        "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 17.5% for 17.5 seconds, stacking up to 3 times",
-        "Increases the damage dealt by Sting by 43.75%"
-      ],
-      "estimated": [
-        2,
-        3,
-        4
-      ]
-    },
-    "weaponScope": "self"
-  },
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "327",
-    "hp": "1623"
-  },
-  "tier": "S",
-  "weaponStats": {
-    "atk": "201",
-    "def": "119",
-    "hp": "581"
-  },
-  "rationale": [
-    "TBD."
-  ],
-  "perfectStamps": []
+    "art":  "/Images/soi-fon/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: Strike DMG \u003e ATK%  â€¢  2: Crit DMG \u003e ATK%  â€¢  3: Ailment% \u003e ATK%",
+                      "notes":  "Two-rotation Tactician â€” the second leads into Ultimate.",
+                      "setName":  "Stealth Force (3)",
+                      "subStatPriority":  "Ailment% \u003e Crit DMG \u003e Crit Rate (25%) \u003e ATK% \u003e Flat ATK"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "Increases Strike DMG by 18% during battle and Ultimate DMG by 10%. When equipped by a Tactic character, increases the above effects by an extra 100%.",
+                             "name":  "Soi Fon Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "Reduces the cooldown of Ultimate by 10 seconds and increases Ultimate Energy Charge Rate by 100%. Increases Soi Fon\u0027s Crit Rate by 15%.",
+                           "icon":  "/Images/soi-fon/boundary-1.png",
+                           "level":  1,
+                           "name":  "Beyond Admiration"
+                       },
+                       {
+                           "description":  "Increases All-Skill Mastery by 40%.",
+                           "icon":  "/Images/soi-fon/boundary-2.png",
+                           "level":  2,
+                           "name":  "Unforgivable Betrayal"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/soi-fon/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "Reduces the Strike Resistance of enemies inflicted with Execution Target by an extra 20% and increases all damage they receive by 15%.",
+                           "icon":  "/Images/soi-fon/boundary-4.png",
+                           "level":  4,
+                           "name":  "Don\u0027t Slow Me Down"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/soi-fon/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "When any character in the team lands a critical hit, an extra Sting is triggered, dealing damage equal to 500% of Soi Fon\u0027s ATK. Cooldown: 4 seconds.",
+                           "icon":  "/Images/soi-fon/boundary-6.png",
+                           "level":  6,
+                           "name":  "Flashy Ambush"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Whale",
+                       "passiveSkills":  [
+                                             "Enhanced DMG OR Overdrive"
+                                         ],
+                       "range":  "B6W5C5",
+                       "setName":  "Stealth Force",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Strike DMG \u003e ATK%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit DMG \u003e ATK%",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "Ailment%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Ailment% \u003e Crit Rate (25%) \u003e ATK% \u003e Crit DMG \u003e Flat ATK",
+                       "targets":  {
+                                       "ultChargeRate":  "None"
+                                   }
+                   },
+                   {
+                       "label":  "Low investment",
+                       "passiveSkills":  [
+                                             "Ult DMG \u003e Enhanced DMG or Overdrive"
+                                         ],
+                       "range":  "B1W1C1 - B5W1C1",
+                       "setName":  "Stealth Force",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Strike DMG \u003e ATK%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit Rate \u003e Crit DMG",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "ATK% \u003e Ailment DMG Bonus",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate \u003e Crit DMG \u003e ATK% \u003e Ailment% \u003e Flat ATK",
+                       "targets":  {
+                                       "ultChargeRate":  "None"
+                                   }
+                   },
+                   {
+                       "label":  "No investment",
+                       "passiveSkills":  [
+                                             "Invigorate or Restrain \u003e Ult DMG \u003e Enhanced DMG or Overdrive"
+                                         ],
+                       "range":  "B0W1C1",
+                       "setName":  "Stealth Force",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Strike DMG \u003e ATK%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit Rate \u003e Crit DMG",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "Ult Charge \u003e ATK% \u003e Ailment DMG Bonus",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate \u003e Ult Charge \u003e Crit DMG \u003e ATK% \u003e Ailment% \u003e Flat ATK",
+                       "targets":  {
+                                       "ultChargeRate":  "140%+"
+                                   }
+                   }
+               ],
+    "corePassives":  [
+                         {
+                             "description":  "When Soi Fon releases the Special Attack - Time\u0027s Up or Battlefield Skill - Twin-Strike Execution, she inflicts the enemy with Execution Target for 15 seconds. During this time, whenever the enemy is attacked by any character, an extra Sting equal to 55% of Soi Fon\u0027s ATK is triggered. Cooldown: 2 seconds. \n \n  Tapping Basic Attack after Soi Fon\u0027s Perfect Dodge, or her icon after a teammate\u0027s Perfect Dodge, triggers Windmill. Cooldown: 14 seconds.",
+                             "icon":  "/Images/soi-fon/passive-1.png",
+                             "name":  "Execution Begins"
+                         },
+                         {
+                             "description":  "Reduces the Strike Resistance of enemies inflicted with Execution Target by 20%.",
+                             "icon":  "/Images/soi-fon/passive-2.png",
+                             "name":  "Nowhere to Escape"
+                         },
+                         {
+                             "description":  "When any character in the team triggers a Perfect Dodge, the entire team gains 15% ATK for 25 seconds. Unstackable. This bonus is 30% for Yoruichi.",
+                             "icon":  "/Images/soi-fon/passive-3.png",
+                             "name":  "Blink"
+                         },
+                         {
+                             "description":  "Each time 1 point of Deathmark is consumed, the entire team gains 4% Crit DMG for 15 seconds, stacking up to 10 times. This bonus is 8% for Yoruichi.",
+                             "icon":  "/Images/soi-fon/passive-4.png",
+                             "name":  "Force Tactic"
+                         }
+                     ],
+    "damageType":  "Strike",
+    "name":  "Soi Fon",
+    "rarity":  "SSR",
+    "recommendedStopBoundary":  6,
+    "recommendedStopBoundaryF2P":  1,
+    "recommendedStopBoundaryP2W":  6,
+    "releaseDate":  "3 Apr 2026",
+    "role":  "Tactician",
+    "rotations":  [
+                      {
+                          "name":  "Nigeki Kessatsu",
+                          "notes":  "Soi Fon swaps must be done at intervals of 10 Battlefield Skill Energy.",
+                          "steps":  [
+                                        "Battlefield â†’ Manual Counter â†’ Technique",
+                                        "Use Strike Full Assault to trigger Perfect Dodge",
+                                        "Swap back using Windmill â†’ Ultimate"
+                                    ],
+                          "tags":  [
+                                       "Burst",
+                                       "Boss"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Soi Fon releases Hakuda in quick succession, striking 5 times for a total damage equal to 945% of ATK while building her Spiritual Pressure. When releasing the 3rd and 4th hits, Soi Fon gains 1 point of Deathmark. ~~Time\u0027s Up~~ At max Spiritual Pressure, release the 2nd hit or later of Basic Attack \n Soi Fon cuts into the enemy with Suzumebachi, dealing total damage equal to 465% of ATK and inflicting Homonka. If the enemy is already marked with Homonka, the attack deals 232.5% of ATK as damage, consumes the mark and deals an extra 275% of ATK as Sting DMG. The first teammate switched in within 8 seconds after releasing the attack will automatically perform their counterattack. The counterattack\u0027s damage and Spiritual Pressure Reduction Rate are reduced by 50%. ~~Windmill~~ Release Basic Attack after a Perfect Dodge, or by tapping Soi Fon\u0027s icon after a teammate\u0027s Perfect Dodge \n Soi Fon teleports in front of the enemy and delivers a series of kicks, dealing damage equal to 157.5% of ATK and gaining 4 points of Deathmark. ~~Back Strike~~ Tap Basic Attack after releasing Windmill \n Soi Fon teleports behind the enemy and releases a rapid combo, dealing damage equal to 157.5% of ATK and gaining 4 points of Deathmark. \n After releasing Back Strike, tap Basic Attack to immediately release the 5th hit of the Basic Attack.",
+                       "icon":  "/Images/soi-fon/skill-basic.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Real Assassination",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "Soi Fon charges at the enemy and releases a dazzling barrage of attacks, dealing damage equal to 1772.5% of ATK and gaining 4 points of Deathmark. \n After releasing a technique, tap Basic Attack to immediately release the 5th hit of the Basic Attack.",
+                       "icon":  "/Images/soi-fon/skill-technique.png",
+                       "kind":  "Technique",
+                       "name":  "Execution Battle"
+                   },
+                   {
+                       "description":  "Soi Fon releases her Bankai and fires the devastating Jakuho Raikoben at the enemy, dealing damage equal to 6010% of ATK.",
+                       "icon":  "/Images/soi-fon/skill-ultimate.png",
+                       "kind":  "Ultimate",
+                       "name":  "Bankai - Jakuho Raikoben",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "After releasing Bakudo Number 30: Shitotsusansen to restrain the enemy, Soi Fon teleports in front of them and delivers a rapid combo, dealing damage equal to 1510% of ATK and gaining 4 points of Deathmark.",
+                       "icon":  "/Images/soi-fon/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "~~While the Battlefield Skill is active, all characters in the team gain 40% increased Strike DMG.~~ \n \n Soi Fon\u0027s Battlefield Skill uses two types of energy: Deathmark and Battlefield Skill Energy, which correspond to the two different Battlefield Skills, Combo Attack and Twin-Strike Execution. Soi Fon gain Battlefield Skill Energy by consuming Deathmark. \n Soi Fon enters the battlefield with full Battlefield Skill Energy. ~~Combo Attack~~ When Deathmark is available \n When another teammate lands a hit, if Battlefield Skill Energy is not full, 1 point of Deathmark is automatically consumed to trigger Soi Fon\u0027s combo attack, dealing damage equal to 95% of Soi Fon\u0027s ATK and granting 1 Battlefield Skill Energy. ~~Twin-Strike Execution~~ When Battlefield Skill Energy is at maximum \n Soi Fon teleports to the enemy and pierces them with Suzumebachi. If the enemy is not affected by Homonka, it deals damage equal to 1887.5% of ATK and inflicts Homonka. If the enemy is already affected by Homonka, it deals damage equal to 1655% of ATK and triggers one instance of Sting equal to 275% of ATK instead, while consuming Homonka. \n After releasing the Battlefield Skill, Soi Fon can manually release her counterattack.",
+                       "icon":  "/Images/soi-fon/skill-bfs.png",
+                       "kind":  "Battlefield Skill",
+                       "name":  "Stealth Force\u0027s Battle",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Soi Fon gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Flash Step"
+                   }
+               ],
+    "slug":  "soi-fon",
+    "source":  "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/soi-fon",
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+                                                "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 750% of Soi Fon\u0027s ATK",
+                                                "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 10% for 30 seconds"
+                                            ],
+                                "ascend5":  [
+                                                "Each Deathmark consumed: 1 Insight stack (Technique DMG +5%, up to 10; at 10: Ultimate Crit DMG +300%)",
+                                                "Ultimate Crit hit: extra Sting 1500% ATK",
+                                                "After Ultimate hits: target takes +20% damage for 30 seconds"
+                                            ],
+                                "ascend2":  [
+                                                "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+                                                "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 937.5% of Soi Fon\u0027s ATK",
+                                                "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 12.5% for 30 seconds"
+                                            ],
+                                "ascend3":  [
+                                                "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+                                                "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 1125% of Soi Fon\u0027s ATK",
+                                                "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 15% for 30 seconds"
+                                            ],
+                                "ascend4":  [
+                                                "Each time 1 point of Deathmark is consumed, Soi Fon gains 1 stack of Insight, increasing her Technique DMG by 2.5%. This effect stacks up to 10 times, and upon reaching 10 stacks, her Ultimate also gains a 150% Crit DMG bonus",
+                                                "When her Ultimate lands a critical hit, it immediately triggers an extra Sting equal to 1312.5% of Soi Fon\u0027s ATK",
+                                                "After her Ultimate hits an enemy, all damage the target takes afterward is increased by 17.5% for 30 seconds"
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
+                                                  "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 10% for 25 seconds, stacking up to 3 times",
+                                                  "Increases the damage dealt by Sting by 25%"
+                                              ],
+                                  "ascend5":  [
+                                                  "SP and Deathmark from technique/counter/Back Strike/Windmill +50%",
+                                                  "Each switch-in: 1 Conviction stack (Crit Rate +20% for 15 seconds, stacking up to 3 times)",
+                                                  "Increases the damage dealt by Sting by 50%"
+                                              ],
+                                  "ascend2":  [
+                                                  "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
+                                                  "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 12.5% for 22.5 seconds, stacking up to 3 times",
+                                                  "Increases the damage dealt by Sting by 31.25%"
+                                              ],
+                                  "ascend3":  [
+                                                  "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
+                                                  "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 15% for 20 seconds, stacking up to 3 times",
+                                                  "Increases the damage dealt by Sting by 37.5%"
+                                              ],
+                                  "ascend4":  [
+                                                  "The Spiritual Pressure and Deathmark Soi Fon gains from technique, counter, Special Attack - Back Strike, and Special Attack - Windmill are increased by an extra 50%",
+                                                  "Each time Soi Fon is switched in, she gains 1 stack of Conviction, with each stack increasing her Crit Rate by 17.5% for 17.5 seconds, stacking up to 3 times",
+                                                  "Increases the damage dealt by Sting by 43.75%"
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "Against the Restraint",
+                   "weaponRarity":  "SSR",
+                   "weaponArt":  "/Images/soi-fon/weapon-stamp.png",
+                   "coreArt":  "/Images/soi-fon/core-stamp.png",
+                   "coreName":  "Two-Hit Certain Kill",
+                   "weaponDescription":  "Suzumebachi â€” rewards high-tempo backstrikes, counters, and Detonate stacks with lethal Strike precision."
+               },
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "327",
+                  "hp":  "1623"
+              },
+    "tier":  "S",
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "119",
+                        "hp":  "581"
+                    },
+    "rationale":  [
+                      "TBD."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "portrait":  "/Images/soi-fon/portrait.png",
+                   "nameplate":  "/Images/soi-fon/nameplate.png",
+                   "titlePlate":  "/Images/soi-fon/title-plate.png",
+                   "coreHero":  "/Images/soi-fon/core-hero.png",
+                   "boundarySplash":  "/Images/soi-fon/boundary-splash.png",
+                   "victorySplash":  "/Images/soi-fon/victory-splash.png",
+                   "gachaBanner":  "/Images/soi-fon/gacha-banner.png",
+                   "weaponGachaBanner":  "/Images/soi-fon/weapon-gacha-banner.png",
+                   "weaponBanner":  "/Images/soi-fon/weapon-banner.png",
+                   "coreBanner":  "/Images/soi-fon/core-banner.png",
+                   "foilCard":  "/Images/soi-fon/foil-card.png",
+                   "showcaseArt":  "/Images/soi-fon/showcase-art.png",
+                   "combatBust":  "/Images/soi-fon/combat-bust.png",
+                   "avatar":  "/Images/soi-fon/avatar.png",
+                   "skins":  [
+                                 "/Images/soi-fon/skin-2.png"
+                             ]
+               }
 }

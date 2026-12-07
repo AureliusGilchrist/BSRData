@@ -203,6 +203,29 @@
         "For each 1 stack(s) of Breach Mark applied, the damage dealt by every Ultimate increases by 6%, up to 150%.",
         "For each 1 stack(s) of Breach Mark consumed, the damage dealt by Ultimate, Getsuga Jujisho - Transcendence, increases by 4%, up to 100%.",
         "Increases the character's Ailment build-up rate by 50%."
+      ],
+      "ascend2": [
+        "Increases the damage of Breach by 31.25%.",
+        "For each 1 stack(s) of Breach Mark applied, the damage dealt by every Ultimate increases by 3.75%, up to 93.75%.",
+        "For each 1 stack(s) of Breach Mark consumed, the damage dealt by Ultimate, Getsuga Jujisho - Transcendence, increases by 2.5%, up to 62.5%.",
+        "Increases the character's Ailment build-up rate by 31.25%."
+      ],
+      "ascend3": [
+        "Increases the damage of Breach by 37.5%.",
+        "For each 1 stack(s) of Breach Mark applied, the damage dealt by every Ultimate increases by 4.5%, up to 112.5%.",
+        "For each 1 stack(s) of Breach Mark consumed, the damage dealt by Ultimate, Getsuga Jujisho - Transcendence, increases by 3%, up to 75%.",
+        "Increases the character's Ailment build-up rate by 37.5%."
+      ],
+      "ascend4": [
+        "Increases the damage of Breach by 43.75%.",
+        "For each 1 stack(s) of Breach Mark applied, the damage dealt by every Ultimate increases by 5.25%, up to 131.25%.",
+        "For each 1 stack(s) of Breach Mark consumed, the damage dealt by Ultimate, Getsuga Jujisho - Transcendence, increases by 3.5%, up to 87.5%.",
+        "Increases the character's Ailment build-up rate by 43.75%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -244,7 +267,13 @@
       ],
       "estimated": []
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Vessel of the King's Power",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/ichigo-ts/weapon-stamp.png",
+    "coreArt": "/Images/ichigo-ts/core-stamp.png",
+    "coreName": "Beat You to Protect Everything",
+    "weaponDescription": "The true twin blades of Zangetsu — harmonizes Shinigami and Hollow reiatsu for overwhelming Getsuga Jūjishō Thrust combos."
   },
   "tier": "S",
   "rationale": [
@@ -269,5 +298,20 @@
     "def": "119",
     "hp": "581"
   },
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ichigo-ts/portrait.png",
+    "nameplate": "/Images/ichigo-ts/nameplate.png",
+    "titlePlate": "/Images/ichigo-ts/title-plate.png",
+    "coreHero": "/Images/ichigo-ts/core-hero.png",
+    "boundarySplash": "/Images/ichigo-ts/boundary-splash.png",
+    "victorySplash": "/Images/ichigo-ts/victory-splash.png",
+    "gachaBanner": "/Images/ichigo-ts/gacha-banner.png",
+    "weaponGachaBanner": "/Images/ichigo-ts/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/ichigo-ts/weapon-banner.png",
+    "coreBanner": "/Images/ichigo-ts/core-banner.png",
+    "foilCard": "/Images/ichigo-ts/foil-card.png",
+    "showcaseArt": "/Images/ichigo-ts/showcase-art.png",
+    "bloodwarBanner": "/Images/ichigo-ts/bloodwar-banner.png"
+  }
 }

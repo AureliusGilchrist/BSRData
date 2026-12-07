@@ -321,11 +321,47 @@
       ]
     },
     {
+      "id": "bambi-team",
+      "group": "general",
+      "path": "general/bambi-team.json",
+      "name": "Bambietta Team",
+      "rank": 10,
+      "tier": "A",
+      "difficulty": "Medium",
+      "content": "Co-op / Guild Boss / Events",
+      "goals": [
+        "general",
+        "coop-boss",
+        "events"
+      ],
+      "members": [
+        {
+          "slug": "bambietta-basterbine",
+          "name": "Bambietta Basterbine",
+          "role": "Assault",
+          "damageType": "Finesse"
+        },
+        {
+          "slug": "aizen",
+          "name": "Sosuke Aizen",
+          "role": "Tactician",
+          "damageType": "Spirit"
+        },
+        {
+          "slug": "kisuke",
+          "name": "Kisuke Urahara",
+          "role": "Support",
+          "damageType": "Slash"
+        }
+      ],
+      "p2w-video": "https://youtu.be/TgNrb6McUGQ"
+    },
+    {
       "id": "pantera-nel",
       "group": "general",
       "path": "general/pantera-nel.json",
       "name": "Pantera Nel Team",
-      "rank": 10,
+      "rank": 11,
       "tier": "A",
       "difficulty": "Easy",
       "content": "Co-op / Guild Boss / Events",
@@ -359,7 +395,7 @@
       "group": "general",
       "path": "general/nel-support.json",
       "name": "Nel Double Support",
-      "rank": 11,
+      "rank": 12,
       "tier": "A",
       "difficulty": "Easy",
       "content": "Co-op / Guild Boss / Events",
@@ -378,40 +414,6 @@
           "name": "Mayuri Kurotsuchi",
           "role": "Support",
           "damageType": "Thrust"
-        },
-        {
-          "slug": "kisuke",
-          "name": "Kisuke Urahara",
-          "role": "Support",
-          "damageType": "Slash"
-        }
-      ],
-      "p2w-video": "https://youtu.be/C0hAOv8AiME"
-    },
-    {
-      "id": "bambi-team",
-      "group": "general",
-      "path": "general/bambi-team.json",
-      "name": "Bambietta Team",
-      "rank": 12,
-      "tier": "A",
-      "difficulty": "Medium",
-      "content": "Co-op / Guild Boss / Events",
-      "goals": [
-        "general"
-      ],
-      "members": [
-        {
-          "slug": "bambietta-basterbine",
-          "name": "Bambietta Basterbine",
-          "role": "Assault",
-          "damageType": "Finesse"
-        },
-        {
-          "slug": "aizen",
-          "name": "Sosuke Aizen",
-          "role": "Tactician",
-          "damageType": "Spirit"
         },
         {
           "slug": "kisuke",

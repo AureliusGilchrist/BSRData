@@ -1,9 +1,8 @@
-// Fill missing WEAPON stamp ascend2-4 tiers in every character JSON by
+// Fill missing WEAPON and CORE stamp ascend2-4 tiers in every character JSON by
 // linearly interpolating the numbers between ascend1 and ascend5, keeping the
 // A1 wording ("mimic the text"). Only runs when BOTH A1 and A5 are filled.
-// Core stamps are deliberately left at A1+A5 only (site owner's call —
-// 2026-07-17). Generated tiers are recorded in an `estimated` array on the
-// stamp set so the UI can flag them "(est.)".
+// Generated tiers are recorded in an `estimated` array on the stamp set so the
+// UI can flag them "(est.)".
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -38,7 +37,7 @@ const report = [];
 for (const { rel: file, file: p } of listCharacterFiles(...(DIR ? [DIR] : []))) {
   const c = JSON.parse(fs.readFileSync(p, 'utf8'));
   let touched = false;
-  for (const kind of ['weapon']) {
+  for (const kind of ['weapon', 'core']) {
     const s = c.stamps?.[kind];
     const a1 = s?.ascend1;
     const a5 = s?.ascend5;

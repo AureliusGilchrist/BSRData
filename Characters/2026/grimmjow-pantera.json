@@ -186,6 +186,26 @@
         "Increases Ailment DMG Bonus by 50%",
         "When releasing a technique, Special Attack, or Ultimate, Crit DMG increased by 100%",
         "Death Grip consumes 1 less Hunting Point and converts all remaining Hunting Points into damage. Each Hunting Point increases this skill's damage by 100%"
+      ],
+      "ascend2": [
+        "Increases Ailment DMG Bonus by 31.25%",
+        "When releasing a technique, Special Attack, or Ultimate, Crit DMG increased by 62.5%",
+        "Death Grip consumes 1 less Hunting Point and converts all remaining Hunting Points into damage. Each Hunting Point increases this skill's damage by 62.5%"
+      ],
+      "ascend3": [
+        "Increases Ailment DMG Bonus by 37.5%",
+        "When releasing a technique, Special Attack, or Ultimate, Crit DMG increased by 75%",
+        "Death Grip consumes 1 less Hunting Point and converts all remaining Hunting Points into damage. Each Hunting Point increases this skill's damage by 75%"
+      ],
+      "ascend4": [
+        "Increases Ailment DMG Bonus by 43.75%",
+        "When releasing a technique, Special Attack, or Ultimate, Crit DMG increased by 87.5%",
+        "Death Grip consumes 1 less Hunting Point and converts all remaining Hunting Points into damage. Each Hunting Point increases this skill's damage by 87.5%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -226,7 +246,13 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "At Long Last",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/grimmjow-pantera/weapon-stamp.png",
+    "coreArt": "/Images/grimmjow-pantera/core-stamp.png",
+    "coreName": "King of Hueco Mundo",
+    "weaponDescription": "Pantera — feral Strike ferocity that shreds defenses with Lacerate triggers and explosive ATK spikes."
   },
   "stats": {
     "atk": "335",
@@ -244,5 +270,19 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/grimmjow-pantera/portrait.png",
+    "nameplate": "/Images/grimmjow-pantera/nameplate.png",
+    "titlePlate": "/Images/grimmjow-pantera/title-plate.png",
+    "coreHero": "/Images/grimmjow-pantera/core-hero.png",
+    "boundarySplash": "/Images/grimmjow-pantera/boundary-splash.png",
+    "victorySplash": "/Images/grimmjow-pantera/victory-splash.png",
+    "gachaBanner": "/Images/grimmjow-pantera/gacha-banner.png",
+    "weaponGachaBanner": "/Images/grimmjow-pantera/weapon-gacha-banner.png",
+    "foilCard": "/Images/grimmjow-pantera/foil-card.png",
+    "showcaseArt": "/Images/grimmjow-pantera/showcase-art.png",
+    "combatBust": "/Images/grimmjow-pantera/combat-bust.png",
+    "avatar": "/Images/grimmjow-pantera/avatar.png"
+  }
 }

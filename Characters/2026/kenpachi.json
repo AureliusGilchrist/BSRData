@@ -224,6 +224,29 @@
         "During War Wraith: each basic attack hit increases Kendo DMG by 20%, up to 10 stacks",
         "Spiritual Pressure Burst grants Technique DMG +50% for 5s (up to 2 stacks)",
         "Rampage Raid: Crit Rate +10% for 30s (up to 2 stacks)"
+      ],
+      "ascend2": [
+        "Casting Ultimate inflicts Cleave on all enemies (extends by 8s if already Cleaved)",
+        "During War Wraith: each basic attack hit increases Kendo DMG by 12.5%, up to 10 stacks",
+        "Spiritual Pressure Burst grants Technique DMG +31.25% for 5s (up to 2 stacks)",
+        "Rampage Raid: Crit Rate +10% for 30s (up to 2 stacks)"
+      ],
+      "ascend3": [
+        "Casting Ultimate inflicts Cleave on all enemies (extends by 8s if already Cleaved)",
+        "During War Wraith: each basic attack hit increases Kendo DMG by 15%, up to 10 stacks",
+        "Spiritual Pressure Burst grants Technique DMG +37.5% for 5s (up to 2 stacks)",
+        "Rampage Raid: Crit Rate +10% for 30s (up to 2 stacks)"
+      ],
+      "ascend4": [
+        "Casting Ultimate inflicts Cleave on all enemies (extends by 8s if already Cleaved)",
+        "During War Wraith: each basic attack hit increases Kendo DMG by 17.5%, up to 10 stacks",
+        "Spiritual Pressure Burst grants Technique DMG +43.75% for 5s (up to 2 stacks)",
+        "Rampage Raid: Crit Rate +10% for 30s (up to 2 stacks)"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -259,7 +282,13 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Blade of Lament",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/kenpachi/weapon-stamp.png",
+    "coreArt": "/Images/kenpachi/core-stamp.png",
+    "coreName": "Frenzied Beast",
+    "weaponDescription": "Nozarashi — raw, unrestrained Slash dominance amplifying Sever attacks, Crit DMG, and Cleave pressure."
   },
   "stats": {
     "atk": "335",
@@ -277,5 +306,23 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/kenpachi/portrait.png",
+    "nameplate": "/Images/kenpachi/nameplate.png",
+    "titlePlate": "/Images/kenpachi/title-plate.png",
+    "coreHero": "/Images/kenpachi/core-hero.png",
+    "boundarySplash": "/Images/kenpachi/boundary-splash.png",
+    "victorySplash": "/Images/kenpachi/victory-splash.png",
+    "gachaBanner": "/Images/kenpachi/gacha-banner.png",
+    "weaponGachaBanner": "/Images/kenpachi/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/kenpachi/weapon-banner.png",
+    "coreBanner": "/Images/kenpachi/core-banner.png",
+    "foilCard": "/Images/kenpachi/foil-card.png",
+    "showcaseArt": "/Images/kenpachi/showcase-art.png",
+    "bossBanner": "/Images/kenpachi/boss-banner.png",
+    "combatBust": "/Images/kenpachi/combat-bust.png",
+    "awakening": "/Images/kenpachi/awakening.png",
+    "avatar": "/Images/kenpachi/avatar.png"
+  }
 }

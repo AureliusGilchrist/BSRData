@@ -1,0 +1,18 @@
+{
+  "slug": "kabser",
+  "displayName": "Kabser",
+  "role": "Damage Formula & Stat Math Architect",
+  "bio": "Provided the Bleach: Soul Resonance stat growth curves, weapon breakthrough math, stamp calculations, and calibrated damage formulas powering the calculator.",
+  "pfp": "",
+  "banner": "",
+  "links": {
+    "youtube": "",
+    "twitter": "",
+    "discord": "akbir"
+  },
+  "contributions": [
+    "Character & Weapon Stat Growth Formulas",
+    "Calibrated Damage Equation & Dissipation Math",
+    "Stamp & Boundary Scaling Models"
+  ]
+}

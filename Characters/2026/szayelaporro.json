@@ -202,6 +202,26 @@
         "At the start of battle, the entire team gains 3 stacks of Intel Control",
         "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
         "Within 20 seconds after using a Special Attack, all Spirit characters gain 80% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend2": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 50% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend3": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 60% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend4": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 70% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "team",
@@ -237,7 +257,13 @@
         4
       ]
     },
-    "weaponScope": "team"
+    "weaponScope": "team",
+    "weaponName": "Where the Wreck Next",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/szayelaporro/weapon-stamp.png",
+    "coreArt": "/Images/szayelaporro/core-stamp.png",
+    "coreName": "Gabriel Rebirth",
+    "weaponDescription": "Fornicarás — manipulates Spirit vulnerability and team buffs through calculated counterattacks."
   },
   "stats": {
     "atk": "335",
@@ -257,5 +283,20 @@
     "The Crit DMG bonus from his Weapon Stamp is included on the stats page. In reality, only 80% more Crit DMG is needed to benefit fully from Szayelaporro's third passive, Corridor Modification. Stats page will need to display 175% Crit DMG for maximum buffs.",
     "Szayelaporro's passives, Miserable End and Corridor Modification provide 45% Crit DMG (only to himself) when there are no other Spirit units in the team. This gets doubled to 90% with 1 other Spirit unit, then doubled again to 180% with another. At C5, Spirit characters will gain an additional 80% Crit DMG, for a total of 260% (which is the exact same amount as Mayuri's). The Mayuri Bond is recommended for an extra 40% Crit DMG."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/szayelaporro/portrait.png",
+    "nameplate": "/Images/szayelaporro/nameplate.png",
+    "titlePlate": "/Images/szayelaporro/title-plate.png",
+    "coreHero": "/Images/szayelaporro/core-hero.png",
+    "boundarySplash": "/Images/szayelaporro/boundary-splash.png",
+    "victorySplash": "/Images/szayelaporro/victory-splash.png",
+    "gachaBanner": "/Images/szayelaporro/gacha-banner.png",
+    "weaponGachaBanner": "/Images/szayelaporro/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/szayelaporro/weapon-banner.png",
+    "coreBanner": "/Images/szayelaporro/core-banner.png",
+    "foilCard": "/Images/szayelaporro/foil-card.png",
+    "showcaseArt": "/Images/szayelaporro/showcase-art.png",
+    "combatBust": "/Images/szayelaporro/combat-bust.png"
+  }
 }

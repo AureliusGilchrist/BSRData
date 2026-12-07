@@ -1,0 +1,9 @@
+{
+  "id": "crushing-force",
+  "name": "Crushing Force",
+  "ownerSlug": "bambietta-basterbine",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Finesse DMG by 15%. When dealing Finesse DMG, Basic Attack Mastery is increased by 2% for 15 seconds, stacking up to 10 times. Upon reaching 10 stacks, Ultimate Mastery is increased by 30%."
+  }
+}

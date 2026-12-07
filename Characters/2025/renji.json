@@ -1,183 +1,259 @@
 {
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "325",
-    "hp": "1628"
-  },
-  "weaponStats": {
-    "atk": "201",
-    "def": "118",
-    "hp": "583"
-  },
-  "art": "/Images/renji/art.png",
-  "bestStamp": {
-    "mainStats": "1: ATK% > Thrust DMG  •  2: Crit Rate  •  3: Ailment% > ATK%",
-    "notes": "SR Thrust",
-    "setName": "Becoming the King (3)",
-    "subStatPriority": "Crit Rate > ATK% > Ailment% > Crit DMG > Ult Charge Rate"
-  },
-  "bondPriority": [
-    {
-      "description": "Increases Technique DMG by 32% during battle. When Ailment DMG Bonus is equal or higher than 80%, Ailment DMG Bonus is increased by extra 80%.",
-      "name": "Gin Bond"
-    },
-    {
-      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
-      "name": "Toshiro Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "When Renji releases his special attack, Crit Rate increases by 40%. If the target is under Spiritual Pressure Dissipation, Crit Rate increases by 60% instead.",
-      "icon": "/Images/renji/boundary-1.png",
-      "level": 1,
-      "name": "Roar at the Stars"
-    },
-    {
-      "description": "Inflicting Zabi Mark on enemies already affected by Zabi Mark inflicts Lacerate on them immediately, dealing DMG equal to 300% of Renji's ATK. This effect triggers once every 5s.",
-      "icon": "/Images/renji/boundary-2.png",
-      "level": 2,
-      "name": "Stars Part Ways"
-    },
-    {
-      "description": "",
-      "icon": "/Images/renji/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "Increases Renji's Ailment DMG by 100%",
-      "icon": "/Images/renji/boundary-4.png",
-      "level": 4,
-      "name": "Fangs"
-    },
-    {
-      "description": "",
-      "icon": "/Images/renji/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "Each time Lacerate triggers, deal extra DMG based on the enemy's Max HP: 3% to enemies with Spiritual Pressure bar and 20% to other enemies. DMG is capped at 300% of Renji's ATK.",
-      "icon": "/Images/renji/boundary-6.png",
-      "level": 6,
-      "name": "Under the Stars"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Main",
-      "passiveSkills": [
-        "All DMG"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Becoming the King (3)",
-      "setPieces": [
-        {
-          "mainStat": "ATK% > Thrust DMG",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit Rate",
-          "slot": 2
-        },
-        {
-          "mainStat": "Ailment% > ATK%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate > ATK% > Ailment% > Crit DMG > Ult Charge Rate"
-    }
-  ],
-  "corePassives": [
-    {
-      "description": "Renji continuously inflicts Lacerate Points during his special attacks. Reaching 100 Lacerate Points trigger Lacerate once, dealing DMG equal to 300% of ATK.",
-      "icon": "/Images/renji/passive-1.png",
-      "name": "Lacerate"
-    },
-    {
-      "description": "Increases Lacerate DMG by 75%.",
-      "icon": "/Images/renji/passive-2.png",
-      "name": "Severe Wound"
-    },
-    {
-      "description": "Increases Renji's Lacerate Point infliction rate by 100%.",
-      "icon": "/Images/renji/passive-3.png",
-      "name": "Sharp Fang"
-    }
-  ],
-  "damageType": "Thrust",
-  "name": "Renji Abarai",
-  "note": "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
-  "rarity": "SR",
-  "recommendedStopBoundary": 0,
-  "recommendedStopBoundaryF2P": 2,
-  "recommendedStopBoundaryP2W": 6,
-  "releaseDate": "21 Nov 2025",
-  "role": "Assault",
-  "rotations": [
-    {
-      "name": "Standard",
-      "steps": [
-        "Technique on cooldown",
-        "Basic Attack",
-        "Special Attack when available",
-        "Ultimate on cooldown"
-      ],
-      "tags": [
-        "Standard"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Renji slashes the enemy with Zabimaru 5 times, dealing damage equal to 312% of ATK and accumulating Spiritual Pressure. Upon hitting enemies inflicted with Zabi Mark, he accumulates double Spiritual Pressure. ~~Frenzied Dance~~ Press and hold basic attack when Spiritual Pressure is above 20% \n Renji continuously consumes Spiritual Pressure to rapidly whip an enemy with Zabimaru multiple times, dealing DMG up to 465% of ATK. When the button is released early or Spiritual Pressure runs out, Renji will deal extra DMG equal to 81% of ATK once. \n \n Releasing special attacks will continuously inflict Lacerate Points on enemies, triggering Lacerate once when they reach 100 and dealing DMG equal to 300% of ATK.",
-      "icon": "/Images/renji/skill-basic.png",
-      "kind": "Basic Attack",
-      "name": "Roar, Zabimaru!"
-    },
-    {
-      "description": "Renji plants Zabimaru deep into the ground, and the blade emerges to strike the enemy, dealing damage equal to 199.5% of ATK and pulling them toward him. \n \n This skill inflicts Zabi Mark that lasts 10s on hit.",
-      "icon": "/Images/renji/skill-technique.png",
-      "kind": "Technique",
-      "name": "Thrust"
-    },
-    {
-      "description": "Renji splits Zabimaru into rapidly flying blades that slash through the air with eerie wails, slicing the enemy multiple times and dealing damage equal to 1482% of ATK.",
-      "icon": "/Images/renji/skill-ultimate.png",
-      "kind": "Ultimate",
-      "name": "Higazekko"
-    },
-    {
-      "description": "After blocking an enemy attack, Renji swings Zabimaru, dealing DMG equal to 871% of ATK and pulling the attacker toward him. \n 100 Lacerate Points are inflicted when counterattacks hit.",
-      "icon": "/Images/renji/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter"
-    },
-    {
-      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Renji gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Flash Step"
-    }
-  ],
-  "slug": "renji",
-  "source": null,
-  "stamps": {
-    "core": {
-      "ascend1": [],
-      "ascend5": []
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [],
-      "ascend5": []
-    },
-    "weaponScope": "self"
-  },
-  "tier": "D",
-  "rationale": [
-    "TBD."
-  ],
-  "perfectStamps": []
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "325",
+                  "hp":  "1628"
+              },
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "118",
+                        "hp":  "583"
+                    },
+    "art":  "/Images/renji/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: ATK% \u003e Thrust DMG  â€¢  2: Crit Rate  â€¢  3: Ailment% \u003e ATK%",
+                      "notes":  "SR Thrust",
+                      "setName":  "Becoming the King (3)",
+                      "subStatPriority":  "Crit Rate \u003e ATK% \u003e Ailment% \u003e Crit DMG \u003e Ult Charge Rate"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "Increases Technique DMG by 32% during battle. When Ailment DMG Bonus is equal or higher than 80%, Ailment DMG Bonus is increased by extra 80%.",
+                             "name":  "Gin Bond"
+                         },
+                         {
+                             "description":  "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+                             "name":  "Toshiro Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "When Renji releases his special attack, Crit Rate increases by 40%. If the target is under Spiritual Pressure Dissipation, Crit Rate increases by 60% instead.",
+                           "icon":  "/Images/renji/boundary-1.png",
+                           "level":  1,
+                           "name":  "Roar at the Stars"
+                       },
+                       {
+                           "description":  "Inflicting Zabi Mark on enemies already affected by Zabi Mark inflicts Lacerate on them immediately, dealing DMG equal to 300% of Renji\u0027s ATK. This effect triggers once every 5s.",
+                           "icon":  "/Images/renji/boundary-2.png",
+                           "level":  2,
+                           "name":  "Stars Part Ways"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/renji/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "Increases Renji\u0027s Ailment DMG by 100%",
+                           "icon":  "/Images/renji/boundary-4.png",
+                           "level":  4,
+                           "name":  "Fangs"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/renji/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "Each time Lacerate triggers, deal extra DMG based on the enemy\u0027s Max HP: 3% to enemies with Spiritual Pressure bar and 20% to other enemies. DMG is capped at 300% of Renji\u0027s ATK.",
+                           "icon":  "/Images/renji/boundary-6.png",
+                           "level":  6,
+                           "name":  "Under the Stars"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Main",
+                       "passiveSkills":  [
+                                             "All DMG"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Becoming the King (3)",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "ATK% \u003e Thrust DMG",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit Rate",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "Ailment% \u003e ATK%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate \u003e ATK% \u003e Ailment% \u003e Crit DMG \u003e Ult Charge Rate"
+                   }
+               ],
+    "corePassives":  [
+                         {
+                             "description":  "Renji continuously inflicts Lacerate Points during his special attacks. Reaching 100 Lacerate Points trigger Lacerate once, dealing DMG equal to 300% of ATK.",
+                             "icon":  "/Images/renji/passive-1.png",
+                             "name":  "Lacerate"
+                         },
+                         {
+                             "description":  "Increases Lacerate DMG by 75%.",
+                             "icon":  "/Images/renji/passive-2.png",
+                             "name":  "Severe Wound"
+                         },
+                         {
+                             "description":  "Increases Renji\u0027s Lacerate Point infliction rate by 100%.",
+                             "icon":  "/Images/renji/passive-3.png",
+                             "name":  "Sharp Fang"
+                         }
+                     ],
+    "damageType":  "Thrust",
+    "name":  "Renji Abarai",
+    "note":  "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
+    "rarity":  "SR",
+    "recommendedStopBoundary":  0,
+    "recommendedStopBoundaryF2P":  2,
+    "recommendedStopBoundaryP2W":  6,
+    "releaseDate":  "21 Nov 2025",
+    "role":  "Assault",
+    "rotations":  [
+                      {
+                          "name":  "Standard",
+                          "steps":  [
+                                        "Technique on cooldown",
+                                        "Basic Attack",
+                                        "Special Attack when available",
+                                        "Ultimate on cooldown"
+                                    ],
+                          "tags":  [
+                                       "Standard"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Renji slashes the enemy with Zabimaru 5 times, dealing damage equal to 312% of ATK and accumulating Spiritual Pressure. Upon hitting enemies inflicted with Zabi Mark, he accumulates double Spiritual Pressure. ~~Frenzied Dance~~ Press and hold basic attack when Spiritual Pressure is above 20% \n Renji continuously consumes Spiritual Pressure to rapidly whip an enemy with Zabimaru multiple times, dealing DMG up to 465% of ATK. When the button is released early or Spiritual Pressure runs out, Renji will deal extra DMG equal to 81% of ATK once. \n \n Releasing special attacks will continuously inflict Lacerate Points on enemies, triggering Lacerate once when they reach 100 and dealing DMG equal to 300% of ATK.",
+                       "icon":  "/Images/renji/skill-basic.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Roar, Zabimaru!"
+                   },
+                   {
+                       "description":  "Renji plants Zabimaru deep into the ground, and the blade emerges to strike the enemy, dealing damage equal to 199.5% of ATK and pulling them toward him. \n \n This skill inflicts Zabi Mark that lasts 10s on hit.",
+                       "icon":  "/Images/renji/skill-technique.png",
+                       "kind":  "Technique",
+                       "name":  "Thrust"
+                   },
+                   {
+                       "description":  "Renji splits Zabimaru into rapidly flying blades that slash through the air with eerie wails, slicing the enemy multiple times and dealing damage equal to 1482% of ATK.",
+                       "icon":  "/Images/renji/skill-ultimate.png",
+                       "kind":  "Ultimate",
+                       "name":  "Higazekko"
+                   },
+                   {
+                       "description":  "After blocking an enemy attack, Renji swings Zabimaru, dealing DMG equal to 871% of ATK and pulling the attacker toward him. \n 100 Lacerate Points are inflicted when counterattacks hit.",
+                       "icon":  "/Images/renji/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter"
+                   },
+                   {
+                       "description":  "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Renji gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Flash Step"
+                   }
+               ],
+    "slug":  "renji",
+    "source":  null,
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "Increases Ultimate DMG by 20%.",
+                                                "Ultimate continuously pulls nearby enemies inward, inflicts Zabi Mark on conclusion, and instantly refills Spiritual Pressure."
+                                            ],
+                                "ascend5":  [
+                                                "Increases Ultimate DMG by 40%.",
+                                                "Ultimate continuously pulls nearby enemies inward, inflicts Zabi Mark on conclusion, and instantly refills Spiritual Pressure."
+                                            ],
+                                "ascend2":  [
+                                                "Increases Ultimate DMG by 25%.",
+                                                "Ultimate continuously pulls nearby enemies inward, inflicts Zabi Mark on conclusion, and instantly refills Spiritual Pressure."
+                                            ],
+                                "ascend3":  [
+                                                "Increases Ultimate DMG by 30%.",
+                                                "Ultimate continuously pulls nearby enemies inward, inflicts Zabi Mark on conclusion, and instantly refills Spiritual Pressure."
+                                            ],
+                                "ascend4":  [
+                                                "Increases Ultimate DMG by 35%.",
+                                                "Ultimate continuously pulls nearby enemies inward, inflicts Zabi Mark on conclusion, and instantly refills Spiritual Pressure."
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Releasing Special Attacks increases Attack Speed and Special Attack DMG by 12.5% (stacks up to 4 times).",
+                                                  "Final strike of Special Attack inflicts Zabi Mark; hitting marked enemies refills Spiritual Pressure to maximum."
+                                              ],
+                                  "ascend5":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Releasing Special Attacks increases Attack Speed and Special Attack DMG by 25% (stacks up to 4 times).",
+                                                  "Final strike of Special Attack inflicts Zabi Mark; hitting marked enemies refills Spiritual Pressure to maximum."
+                                              ],
+                                  "ascend2":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Releasing Special Attacks increases Attack Speed and Special Attack DMG by 15.63% (stacks up to 4 times).",
+                                                  "Final strike of Special Attack inflicts Zabi Mark; hitting marked enemies refills Spiritual Pressure to maximum."
+                                              ],
+                                  "ascend3":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Releasing Special Attacks increases Attack Speed and Special Attack DMG by 18.75% (stacks up to 4 times).",
+                                                  "Final strike of Special Attack inflicts Zabi Mark; hitting marked enemies refills Spiritual Pressure to maximum."
+                                              ],
+                                  "ascend4":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Releasing Special Attacks increases Attack Speed and Special Attack DMG by 21.88% (stacks up to 4 times).",
+                                                  "Final strike of Special Attack inflicts Zabi Mark; hitting marked enemies refills Spiritual Pressure to maximum."
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "Vice-Like Bite",
+                   "weaponRarity":  "SR",
+                   "weaponArt":  "/Images/renji/weapon-stamp.png",
+                   "coreArt":  "/Images/renji/core-stamp.png",
+                   "coreName":  "Roar of the Baboon King",
+                   "weaponDescription":  "Zabimaru\u0027s segmented whip-blade â€” accelerates Renji\u0027s Special Attacks and inflicts Zabi Mark to refill Spiritual Pressure."
+               },
+    "tier":  "D",
+    "rationale":  [
+                      "TBD."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "portrait":  "/Images/renji/portrait.png",
+                   "nameplate":  "/Images/renji/nameplate.png",
+                   "titlePlate":  "/Images/renji/title-plate.png",
+                   "coreHero":  "/Images/renji/core-hero.png",
+                   "boundarySplash":  "/Images/renji/boundary-splash.png",
+                   "victorySplash":  "/Images/renji/victory-splash.png",
+                   "weaponBanner":  "/Images/renji/weapon-banner.png",
+                   "coreBanner":  "/Images/renji/core-banner.png",
+                   "bossBanner":  "/Images/renji/boss-banner.png",
+                   "combatBust":  "/Images/renji/combat-bust.png",
+                   "awakening":  "/Images/renji/awakening.png",
+                   "avatar":  "/Images/renji/avatar.png",
+                   "skins":  [
+                                 "/Images/renji/skin-2.png"
+                             ]
+               }
 }

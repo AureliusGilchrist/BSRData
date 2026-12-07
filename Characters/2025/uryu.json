@@ -1,226 +1,296 @@
 {
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "325",
-    "hp": "1628"
-  },
-  "weaponStats": {
-    "atk": "201",
-    "def": "118",
-    "hp": "583"
-  },
-  "art": "/Images/uryu/art.png",
-  "bestStamp": {
-    "mainStats": "1: Thrust DMG > ATK%  •  2: Crit DMG  •  3: ATK%",
-    "notes": "SR Thrust Tactician who does not benefit from Ailment",
-    "setName": "Knight's Anthem (3)",
-    "subStatPriority": "Crit Rate (35%) > Crit DMG > ATK% > Flat ATK > Ult Charge Rate"
-  },
-  "bondPriority": [
-    {
-      "description": "Increases all damage by 10% during battle. When equipped by a Tactic character, increases an extra 25% Battlefield Skill DMG.",
-      "name": "Aizen Bond"
-    },
-    {
-      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
-      "name": "Toshiro Bond"
-    },
-    {
-      "description": "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
-      "name": "Mayuri Bond"
-    },
-    {
-      "description": "Increases ATK of all team characters during battle by 6%.",
-      "name": "ATK Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "Each combo attack hit reduces the target's Thrust Resistance by an extra 6% for 15s. Stacks up to 3 times.",
-      "icon": "/Images/uryu/boundary-1.png",
-      "level": 1,
-      "name": "Extinct Clan"
-    },
-    {
-      "description": "When Uryu triggers 2 or more combo attacks in a row, he deals 10% more DMG for 5s. Stacks up to 3 times.",
-      "icon": "/Images/uryu/boundary-2.png",
-      "level": 2,
-      "name": "Hatred and Confusion"
-    },
-    {
-      "description": "",
-      "icon": "/Images/uryu/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "Increases Uryu's Crit DMG by 25%.",
-      "icon": "/Images/uryu/boundary-4.png",
-      "level": 4,
-      "name": "Divine Arrow"
-    },
-    {
-      "description": "",
-      "icon": "/Images/uryu/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "Increases Battlefield Skill's Crit Rate by 20%. Landing a hit reduces the target's Thrust Resistance by an extra 15% for 5s.",
-      "icon": "/Images/uryu/boundary-6.png",
-      "level": 6,
-      "name": "The Last Quincy"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Main",
-      "passiveSkills": [
-        "Battlefield II",
-        "Overdrive Tactic"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Knight's Anthem",
-      "setPieces": [
-        {
-          "mainStat": "Thrust DMG > ATK%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit DMG",
-          "slot": 2
-        },
-        {
-          "mainStat": "ATK%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate (35%) > Crit DMG > ATK% > Flat ATK > Ult Charge Rate"
-    },
-    {
-      "label": "Support",
-      "passiveSkills": [
-        "Invigorate",
-        "Restrain"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Hidden Wisdom (3)",
-      "setPieces": [
-        {
-          "mainStat": "Thrust DMG > ATK%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit DMG",
-          "slot": 2
-        },
-        {
-          "mainStat": "ATK%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate (35%) > Crit DMG > ATK% > Flat ATK > Ult Charge Rate"
-    }
-  ],
-  "corePassives": [
-    {
-      "description": "When Uryu's Battlefield Skill is active, whenever an on-field character releases a Technique or special attack, Uryu enters the field and performs a combo attack. This can be triggered up to 3 times consecutively. Combo attacks triggered by Techniques consume 1 stack of Quincy Mark each.",
-      "icon": "/Images/uryu/passive-1.png",
-      "name": "Combo Attack"
-    },
-    {
-      "description": "Each time Uryu releases a combo attack, increases his Crit Rate by 15% for 15s. Stacks up to 3 times.",
-      "icon": "/Images/uryu/passive-2.png",
-      "name": "Spirit Weapon"
-    },
-    {
-      "description": "Increases Battlefield Skill Crit DMG by 112.5%.",
-      "icon": "/Images/uryu/passive-3.png",
-      "name": "Seeleschneider"
-    }
-  ],
-  "damageType": "Thrust",
-  "name": "Uryu Ishida",
-  "note": "SR Thrust Tactician who does not benefit from Ailment.",
-  "rarity": "SR",
-  "recommendedStopBoundary": 0,
-  "recommendedStopBoundaryF2P": 1,
-  "recommendedStopBoundaryP2W": 6,
-  "releaseDate": "21 Nov 2025",
-  "role": "Tactician",
-  "tips": [
-    "Barely contributes to the team.",
-    "Another tactic is recommended as soon as possible."
-  ],
-  "rotations": [
-    {
-      "name": "Battlefield Spam",
-      "steps": [
-        "Build Battlefield off-field using Special Attacks and Techniques",
-        "Battlefield when available",
-        "Technique on cooldown",
-        "Ultimate on cooldown"
-      ],
-      "tags": [
-        "Standard"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Uryu fires glowing arrows forward, striking 4 times and dealing 264% damage. \n Each strike of the basic attack grants 1/1/2/6 Battlefield Skill Energy on hit, respectively. While releasing the 4th strike, Uryu gains 1 stack of Quincy Mark.",
-      "icon": "/Images/uryu/skill-basic.png",
-      "kind": "Basic Attack",
-      "name": "Blitz"
-    },
-    {
-      "description": "After aiming briefly, Uryu fires Reishi Convergence forward multiple times, dealing damage equal to 270% of ATK and gaining 1 stack of Quincy Mark. \n This technique grants up to 6 Battlefield Skill Energy on hit.",
-      "icon": "/Images/uryu/skill-technique.png",
-      "kind": "Technique",
-      "name": "Volley"
-    },
-    {
-      "description": "Uryu unleashes a barrage of Reishi Convergence on the area ahead, dealing AoE damage equal to 756% of ATK and gaining 1 stack of Quincy Mark.",
-      "icon": "/Images/uryu/skill-ultimate.png",
-      "kind": "Ultimate",
-      "name": "Licht Regen"
-    },
-    {
-      "description": "Uryu stomps on an enemy and launches himself backward, attacking up to 8 times in mid-air to deal total DMG equal to 540% ATK. \n While Uryu's Battlefield Skill is active, he accumulates 6 Battlefield Skill Energy when attacks hit.",
-      "icon": "/Images/uryu/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter"
-    },
-    {
-      "description": "~~While Uryu's Battlefield Skill is active, all characters in the team have 15% increased type-based DMG.~~ \n \n Uryu's combo attack deals DMG equal to 270% of ATK. When combo attacks are triggered at least twice in a row, the Battlefield Skill button will activate. Releasing the Battlefield Skill at this time does not consume Battlefield Skill Energy. ~~Support Shot~~ When the Battlefield Skill button is activated \n Instantly switches Uryu in and fires rapidly at the target, dealing damage equal to 189% of ATK. This technique doesn't consume the accumulated Battlefield Skill Energy. ~~Quincy Arrow~~ Requires max Battlefield Skill Energy \n Immediately switch in Uryu and shoot a powerful Reishi Deluge Arrow. This consumes all Battlefield Skill Energy to deal DMG equal to 597% of ATK.",
-      "icon": "/Images/uryu/skill-bfs.png",
-      "kind": "Battlefield Skill",
-      "name": "Reishi Convergence"
-    },
-    {
-      "description": "Use Hirenkyaku to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5s and instantly restores 150 Ultimate Energy to Uryu. Cooldown: 15s.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Hirenkyaku"
-    }
-  ],
-  "slug": "uryu",
-  "source": null,
-  "stamps": {
-    "core": {
-      "ascend1": [],
-      "ascend5": []
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [],
-      "ascend5": []
-    },
-    "weaponScope": "self"
-  },
-  "tier": "D",
-  "rationale": [
-    "TBD."
-  ],
-  "perfectStamps": []
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "325",
+                  "hp":  "1628"
+              },
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "118",
+                        "hp":  "583"
+                    },
+    "art":  "/Images/uryu/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: Thrust DMG \u003e ATK%  â€¢  2: Crit DMG  â€¢  3: ATK%",
+                      "notes":  "SR Thrust Tactician who does not benefit from Ailment",
+                      "setName":  "Knight\u0027s Anthem (3)",
+                      "subStatPriority":  "Crit Rate (35%) \u003e Crit DMG \u003e ATK% \u003e Flat ATK \u003e Ult Charge Rate"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "Increases all damage by 10% during battle. When equipped by a Tactic character, increases an extra 25% Battlefield Skill DMG.",
+                             "name":  "Aizen Bond"
+                         },
+                         {
+                             "description":  "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+                             "name":  "Toshiro Bond"
+                         },
+                         {
+                             "description":  "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
+                             "name":  "Mayuri Bond"
+                         },
+                         {
+                             "description":  "Increases ATK of all team characters during battle by 6%.",
+                             "name":  "ATK Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "Each combo attack hit reduces the target\u0027s Thrust Resistance by an extra 6% for 15s. Stacks up to 3 times.",
+                           "icon":  "/Images/uryu/boundary-1.png",
+                           "level":  1,
+                           "name":  "Extinct Clan"
+                       },
+                       {
+                           "description":  "When Uryu triggers 2 or more combo attacks in a row, he deals 10% more DMG for 5s. Stacks up to 3 times.",
+                           "icon":  "/Images/uryu/boundary-2.png",
+                           "level":  2,
+                           "name":  "Hatred and Confusion"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/uryu/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "Increases Uryu\u0027s Crit DMG by 25%.",
+                           "icon":  "/Images/uryu/boundary-4.png",
+                           "level":  4,
+                           "name":  "Divine Arrow"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/uryu/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "Increases Battlefield Skill\u0027s Crit Rate by 20%. Landing a hit reduces the target\u0027s Thrust Resistance by an extra 15% for 5s.",
+                           "icon":  "/Images/uryu/boundary-6.png",
+                           "level":  6,
+                           "name":  "The Last Quincy"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Main",
+                       "passiveSkills":  [
+                                             "Battlefield II",
+                                             "Overdrive Tactic"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Knight\u0027s Anthem",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Thrust DMG \u003e ATK%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit DMG",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "ATK%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate (35%) \u003e Crit DMG \u003e ATK% \u003e Flat ATK \u003e Ult Charge Rate"
+                   },
+                   {
+                       "label":  "Support",
+                       "passiveSkills":  [
+                                             "Invigorate",
+                                             "Restrain"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Hidden Wisdom (3)",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Thrust DMG \u003e ATK%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit DMG",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "ATK%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate (35%) \u003e Crit DMG \u003e ATK% \u003e Flat ATK \u003e Ult Charge Rate"
+                   }
+               ],
+    "corePassives":  [
+                         {
+                             "description":  "When Uryu\u0027s Battlefield Skill is active, whenever an on-field character releases a Technique or special attack, Uryu enters the field and performs a combo attack. This can be triggered up to 3 times consecutively. Combo attacks triggered by Techniques consume 1 stack of Quincy Mark each.",
+                             "icon":  "/Images/uryu/passive-1.png",
+                             "name":  "Combo Attack"
+                         },
+                         {
+                             "description":  "Each time Uryu releases a combo attack, increases his Crit Rate by 15% for 15s. Stacks up to 3 times.",
+                             "icon":  "/Images/uryu/passive-2.png",
+                             "name":  "Spirit Weapon"
+                         },
+                         {
+                             "description":  "Increases Battlefield Skill Crit DMG by 112.5%.",
+                             "icon":  "/Images/uryu/passive-3.png",
+                             "name":  "Seeleschneider"
+                         }
+                     ],
+    "damageType":  "Thrust",
+    "name":  "Uryu Ishida",
+    "note":  "SR Thrust Tactician who does not benefit from Ailment.",
+    "rarity":  "SR",
+    "recommendedStopBoundary":  0,
+    "recommendedStopBoundaryF2P":  1,
+    "recommendedStopBoundaryP2W":  6,
+    "releaseDate":  "21 Nov 2025",
+    "role":  "Tactician",
+    "tips":  [
+                 "Barely contributes to the team.",
+                 "Another tactic is recommended as soon as possible."
+             ],
+    "rotations":  [
+                      {
+                          "name":  "Battlefield Spam",
+                          "steps":  [
+                                        "Build Battlefield off-field using Special Attacks and Techniques",
+                                        "Battlefield when available",
+                                        "Technique on cooldown",
+                                        "Ultimate on cooldown"
+                                    ],
+                          "tags":  [
+                                       "Standard"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Uryu fires glowing arrows forward, striking 4 times and dealing 264% damage. \n Each strike of the basic attack grants 1/1/2/6 Battlefield Skill Energy on hit, respectively. While releasing the 4th strike, Uryu gains 1 stack of Quincy Mark.",
+                       "icon":  "/Images/uryu/skill-basic.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Blitz"
+                   },
+                   {
+                       "description":  "After aiming briefly, Uryu fires Reishi Convergence forward multiple times, dealing damage equal to 270% of ATK and gaining 1 stack of Quincy Mark. \n This technique grants up to 6 Battlefield Skill Energy on hit.",
+                       "icon":  "/Images/uryu/skill-technique.png",
+                       "kind":  "Technique",
+                       "name":  "Volley"
+                   },
+                   {
+                       "description":  "Uryu unleashes a barrage of Reishi Convergence on the area ahead, dealing AoE damage equal to 756% of ATK and gaining 1 stack of Quincy Mark.",
+                       "icon":  "/Images/uryu/skill-ultimate.png",
+                       "kind":  "Ultimate",
+                       "name":  "Licht Regen"
+                   },
+                   {
+                       "description":  "Uryu stomps on an enemy and launches himself backward, attacking up to 8 times in mid-air to deal total DMG equal to 540% ATK. \n While Uryu\u0027s Battlefield Skill is active, he accumulates 6 Battlefield Skill Energy when attacks hit.",
+                       "icon":  "/Images/uryu/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter"
+                   },
+                   {
+                       "description":  "~~While Uryu\u0027s Battlefield Skill is active, all characters in the team have 15% increased type-based DMG.~~ \n \n Uryu\u0027s combo attack deals DMG equal to 270% of ATK. When combo attacks are triggered at least twice in a row, the Battlefield Skill button will activate. Releasing the Battlefield Skill at this time does not consume Battlefield Skill Energy. ~~Support Shot~~ When the Battlefield Skill button is activated \n Instantly switches Uryu in and fires rapidly at the target, dealing damage equal to 189% of ATK. This technique doesn\u0027t consume the accumulated Battlefield Skill Energy. ~~Quincy Arrow~~ Requires max Battlefield Skill Energy \n Immediately switch in Uryu and shoot a powerful Reishi Deluge Arrow. This consumes all Battlefield Skill Energy to deal DMG equal to 597% of ATK.",
+                       "icon":  "/Images/uryu/skill-bfs.png",
+                       "kind":  "Battlefield Skill",
+                       "name":  "Reishi Convergence"
+                   },
+                   {
+                       "description":  "Use Hirenkyaku to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5s and instantly restores 150 Ultimate Energy to Uryu. Cooldown: 15s.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Hirenkyaku"
+                   }
+               ],
+    "slug":  "uryu",
+    "source":  null,
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "Increases Battlefield Skill DMG by 20% and Ultimate Charge Rate by 12%."
+                                            ],
+                                "ascend5":  [
+                                                "Increases Battlefield Skill DMG by 40% and Ultimate Charge Rate by 24%."
+                                            ],
+                                "ascend2":  [
+                                                "Increases Battlefield Skill DMG by 25% and Ultimate Charge Rate by 15%."
+                                            ],
+                                "ascend3":  [
+                                                "Increases Battlefield Skill DMG by 30% and Ultimate Charge Rate by 18%."
+                                            ],
+                                "ascend4":  [
+                                                "Increases Battlefield Skill DMG by 35% and Ultimate Charge Rate by 21%."
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Thrust DMG by 12% and Crit Rate by 8%.",
+                                                  "Battlefield Skill arrows deal 15% additional damage to distant enemies."
+                                              ],
+                                  "ascend5":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Thrust DMG by 24% and Crit Rate by 16%.",
+                                                  "Battlefield Skill arrows deal 30% additional damage to distant enemies."
+                                              ],
+                                  "ascend2":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Thrust DMG by 15% and Crit Rate by 10%.",
+                                                  "Battlefield Skill arrows deal 18.75% additional damage to distant enemies."
+                                              ],
+                                  "ascend3":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Thrust DMG by 18% and Crit Rate by 12%.",
+                                                  "Battlefield Skill arrows deal 22.5% additional damage to distant enemies."
+                                              ],
+                                  "ascend4":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Thrust DMG by 21% and Crit Rate by 14%.",
+                                                  "Battlefield Skill arrows deal 26.25% additional damage to distant enemies."
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "Rain of Light",
+                   "weaponRarity":  "SR",
+                   "weaponArt":  "/Images/uryu/weapon-stamp.png",
+                   "coreArt":  "/Images/uryu/core-stamp.png",
+                   "coreName":  "Pride of the Quincy",
+                   "weaponDescription":  "Uryu\u0027s spirit bow â€” empowers high-cadence Heilig Pfeil volleys and Thrust critical precision.",
+                   "unverifiedText":  true
+               },
+    "tier":  "D",
+    "rationale":  [
+                      "TBD."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "nameplate":  "/Images/uryu/nameplate.png",
+                   "titlePlate":  "/Images/uryu/title-plate.png",
+                   "coreHero":  "/Images/uryu/core-hero.png",
+                   "boundarySplash":  "/Images/uryu/boundary-splash.png",
+                   "victorySplash":  "/Images/uryu/victory-splash.png",
+                   "weaponBanner":  "/Images/uryu/weapon-banner.png",
+                   "coreBanner":  "/Images/uryu/core-banner.png",
+                   "combatBust":  "/Images/uryu/combat-bust.png",
+                   "awakening":  "/Images/uryu/awakening.png",
+                   "avatar":  "/Images/uryu/avatar.png",
+                   "skins":  [
+                                 "/Images/uryu/skin-2.png"
+                             ]
+               }
 }

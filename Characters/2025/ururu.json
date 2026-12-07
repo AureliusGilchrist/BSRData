@@ -166,19 +166,85 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 8% for 15 seconds.",
+        "Increases Ultimate DMG by 20%."
+      ],
+      "ascend5": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 16% for 15 seconds.",
+        "Increases Ultimate DMG by 40%."
+      ],
+      "ascend2": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 10% for 15 seconds.",
+        "Increases Ultimate DMG by 25%."
+      ],
+      "ascend3": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 12% for 15 seconds.",
+        "Increases Ultimate DMG by 30%."
+      ],
+      "ascend4": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 14% for 15 seconds.",
+        "Increases Ultimate DMG by 35%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 12% and Technique AoE DMG by 18%."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 24% and Technique AoE DMG by 36%."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 15% and Technique AoE DMG by 22.5%."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 18% and Technique AoE DMG by 27%."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 21% and Technique AoE DMG by 31.5%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Anti-Hollow Cannon",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/ururu/weapon-stamp.png",
+    "coreArt": "/Images/ururu/core-stamp.png",
+    "coreName": "Hidden Combat Mode",
+    "weaponDescription": "Ururu's heavy artillery launcher — boosts Spirit barrage output and supportive team bursts.",
+    "unverifiedText": true
   },
   "tier": "D",
   "rationale": [
     "TBD"
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/ururu/portrait.png",
+    "nameplate": "/Images/ururu/nameplate.png",
+    "titlePlate": "/Images/ururu/title-plate.png",
+    "coreHero": "/Images/ururu/core-hero.png",
+    "boundarySplash": "/Images/ururu/boundary-splash.png",
+    "victorySplash": "/Images/ururu/victory-splash.png",
+    "weaponBanner": "/Images/ururu/weapon-banner.png",
+    "coreBanner": "/Images/ururu/core-banner.png",
+    "combatBust": "/Images/ururu/combat-bust.png",
+    "awakening": "/Images/ururu/awakening.png",
+    "avatar": "/Images/ururu/avatar.png"
+  }
 }

@@ -167,15 +167,71 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Increases Ultimate DMG by 15%",
+        "Enemies caught in Tosen's zone take an additional 10% Thrust DMG after Ultimate is released"
+      ],
+      "ascend5": [
+        "Increases Ultimate DMG by 30%",
+        "Enemies caught in Tosen's zone take an additional 20% Thrust DMG after Ultimate is released"
+      ],
+      "ascend2": [
+        "Increases Ultimate DMG by 18.75%",
+        "Enemies caught in Tosen's zone take an additional 12.5% Thrust DMG after Ultimate is released"
+      ],
+      "ascend3": [
+        "Increases Ultimate DMG by 22.5%",
+        "Enemies caught in Tosen's zone take an additional 15% Thrust DMG after Ultimate is released"
+      ],
+      "ascend4": [
+        "Increases Ultimate DMG by 26.25%",
+        "Enemies caught in Tosen's zone take an additional 17.5% Thrust DMG after Ultimate is released"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +50%",
+        "Increases the maximum stacks of Wound inflicted on enemies",
+        "Releasing Ultimate triggers an additional Ultimate strike (+20% Thrust DMG)"
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%",
+        "Increases the maximum stacks of Wound inflicted on enemies",
+        "Releasing Ultimate triggers an additional Ultimate strike (+40% Thrust DMG)"
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%",
+        "Increases the maximum stacks of Wound inflicted on enemies",
+        "Releasing Ultimate triggers an additional Ultimate strike (+25% Thrust DMG)"
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%",
+        "Increases the maximum stacks of Wound inflicted on enemies",
+        "Releasing Ultimate triggers an additional Ultimate strike (+30% Thrust DMG)"
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%",
+        "Increases the maximum stacks of Wound inflicted on enemies",
+        "Releasing Ultimate triggers an additional Ultimate strike (+35% Thrust DMG)"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Unforgivable",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/tosen/weapon-stamp.png",
+    "coreArt": "/Images/tosen/core-stamp.png",
+    "coreName": "Way of Justice"
   },
   "stats": {
     "atk": "335",
@@ -193,5 +249,21 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/tosen/portrait.png",
+    "nameplate": "/Images/tosen/nameplate.png",
+    "titlePlate": "/Images/tosen/title-plate.png",
+    "coreHero": "/Images/tosen/core-hero.png",
+    "boundarySplash": "/Images/tosen/boundary-splash.png",
+    "victorySplash": "/Images/tosen/victory-splash.png",
+    "gachaBanner": "/Images/tosen/gacha-banner.png",
+    "weaponBanner": "/Images/tosen/weapon-banner.png",
+    "coreBanner": "/Images/tosen/core-banner.png",
+    "showcaseArt": "/Images/tosen/showcase-art.png",
+    "bossBanner": "/Images/tosen/boss-banner.png",
+    "combatBust": "/Images/tosen/combat-bust.png",
+    "awakening": "/Images/tosen/awakening.png",
+    "avatar": "/Images/tosen/avatar.png"
+  }
 }

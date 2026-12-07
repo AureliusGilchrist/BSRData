@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <pattern id="s" width="60" height="60" patternUnits="userSpaceOnUse">
+      <polygon points="30,4 52,17 52,43 30,56 8,43 8,17" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="0.7"/>
+      <polygon points="30,11 46,20.5 46,39.5 30,49 14,39.5 14,20.5" fill="none" stroke="rgba(255,215,130,0.38)" stroke-width="0.55"/>
+      <circle cx="30" cy="30" r="9" fill="none" stroke="rgba(170,225,255,0.4)" stroke-width="0.6" stroke-dasharray="2 2"/>
+      <path d="M30 4 L30 56 M8 17 L52 43 M52 17 L8 43" stroke="rgba(255,255,255,0.18)" stroke-width="0.45"/>
+      <circle cx="30" cy="30" r="2" fill="rgba(255,245,210,0.6)"/>
+    </pattern>
+  </defs>
+  <rect width="120" height="120" fill="url(#s)"/>
+</svg>

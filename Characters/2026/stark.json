@@ -1,0 +1,73 @@
+{
+  "slug": "stark",
+  "name": "Stark",
+  "rarity": "SR+",
+  "role": "Full Assault",
+  "damageType": "Finesse",
+  "art": "/Images/stark/art.png",
+  "stats": {
+    "hp": "1623",
+    "atk": "335",
+    "def": "327",
+    "critRate": "5%",
+    "critDamage": "50%"
+  },
+  "skills": [],
+  "corePassives": [],
+  "boundaries": [],
+  "stamps": {
+    "weaponName": "Stark Weapon",
+    "coreName": "Stark Core",
+    "coreArt": "/Images/stark/core-stamp.png",
+    "weapon": {
+      "ascend1": [],
+      "ascend2": [],
+      "ascend3": [],
+      "ascend4": [],
+      "ascend5": []
+    },
+    "core": {
+      "ascend1": [
+        "Set Stamps",
+        "Tier List Maker",
+        "Team Builder",
+        "New Player",
+        "Gacha System",
+        "Bleach SR /"
+      ],
+      "ascend2": [
+        "Set Stamps",
+        "Tier List Maker",
+        "Team Builder",
+        "New Player",
+        "Gacha System",
+        "Bleach SR /"
+      ],
+      "ascend3": [
+        "Set Stamps",
+        "Tier List Maker",
+        "Team Builder",
+        "New Player",
+        "Gacha System",
+        "Bleach SR /"
+      ],
+      "ascend4": [
+        "Set Stamps",
+        "Tier List Maker",
+        "Team Builder",
+        "New Player",
+        "Gacha System",
+        "Bleach SR /"
+      ],
+      "ascend5": [
+        "Set Stamps",
+        "Tier List Maker",
+        "Team Builder",
+        "New Player",
+        "Gacha System",
+        "Bleach SR /"
+      ]
+    }
+  },
+  "perfectStamps": []
+}

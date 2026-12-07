@@ -1,234 +1,283 @@
 {
-  "art": "/Images/gin/art.png",
-  "bestStamp": {
-    "mainStats": "1: ATK% > Thrust DMG •  2: Crit Rate  •  3: Ailment%",
-    "notes": "Weapon ascension has massive impact, aim for Crit Rate ~70%.",
-    "setName": "Mocking Visage (3)",
-    "subStatPriority": "Crit Rate (70%) > Ailment% > ATK% > Crit DMG > Flat Atk > Ult Charge Rate"
-  },
-  "bondPriority": [
-    {
-      "description": "Increases Technique DMG by 32% during battle. When Ailment DMG Bonus is equal or higher than 80%, Ailment DMG Bonus is increased by extra 80%.",
-      "name": "Gin Bond"
-    },
-    {
-      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
-      "name": "Toshiro Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "Gains 3 Technique Points immediately when entering battle. Fully restores Technique Points after releasing the Ultimate.",
-      "icon": "/Images/gin/boundary-1.png",
-      "level": 1,
-      "name": "Devouring Mouth"
-    },
-    {
-      "description": "For every 1 Technique Point consumed, the Crit DMG of the next Ultimate is increased by 35%, stacking up to 6 times. Hitting the enemy with the final strike of the Basic Attack reduces Technique Points recovery time by 2 seconds.",
-      "icon": "/Images/gin/boundary-2.png",
-      "level": 2,
-      "name": "Manhunt"
-    },
-    {
-      "description": "",
-      "icon": "/Images/gin/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "Impale DMG increases by 100%.",
-      "icon": "/Images/gin/boundary-4.png",
-      "level": 4,
-      "name": "Icy Demeanor"
-    },
-    {
-      "description": "",
-      "icon": "/Images/gin/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "The Ultimate inflicts Snake Venom on the enemy, dealing DMG equal to 50% of ATK every second. Snake Venom explodes after 12 seconds, dealing further DMG equal to 40% of the total DMG dealt by Gin during this 12-second period, up to 2,500 of Gin's current ATK. While charging a technique, an additional wide-area Thrust attack is released without interrupting the charge (up to 600% of ATK based on charge time).",
-      "icon": "/Images/gin/boundary-6.png",
-      "level": 6,
-      "name": "Cell Dissolution"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Main",
-      "passiveSkills": [
-        "All DMG"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Mocking Visage (3)",
-      "setPieces": [
-        {
-          "mainStat": "ATK% > Thrust DMG",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit Rate",
-          "slot": 2
-        },
-        {
-          "mainStat": "Ailment%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate > Ailment% > ATK% > Flat ATK > Crit DMG",
-      "targets": {
-        "ultChargeRate": "Any%"
-      }
-    }
-  ],
-  "corePassives": [
-    {
-      "description": "Gin's attacks inflict Impale Scale on the enemy. Upon reaching 100, triggers Impale once, dealing damage equal to 500% of Gin's ATK to the target. \n Except for Gin's attacks, his teammates' special attacks, techniques, Battlefield Skills, Ultimates, and counterattacks also inflict 35 Impale Scale on the enemy. Cooldown: 1 second. Impale triggered by teammates' attacks is counted as if triggered by Gin's attacks.",
-      "icon": "/Images/gin/passive-1.png",
-      "name": "Hundred Blades"
-    },
-    {
-      "description": "Increases the Spiritual Pressure Charge Rate by 100% when landing a basic attack.",
-      "icon": "/Images/gin/passive-2.png",
-      "name": "Disguise"
-    },
-    {
-      "description": "Each time Impale damage is triggered, Technique Points recovery time is reduced by 5 seconds. Cooldown: 4 seconds.",
-      "icon": "/Images/gin/passive-3.png",
-      "name": "Lurking"
-    },
-    {
-      "description": "Increases Technique DMG by an extra 60% when attacking enemies affected by debuffs.",
-      "icon": "/Images/gin/passive-4.png",
-      "name": "Into the Abyss"
-    }
-  ],
-  "damageType": "Thrust",
-  "name": "Gin Ichimaru",
-  "rarity": "SSR",
-  "recommendedStopBoundary": 4,
-  "recommendedStopBoundaryF2P": 2,
-  "recommendedStopBoundaryP2W": 4,
-  "releaseDate": "9 Jan 2026",
-  "role": "Assault",
-  "rotations": [
-    {
-      "name": "Shinso Shinso Shinso",
-      "notes": "Gin's Weapon Ascension 3 is crucial to the unit's overall damage. Prioritize upgrading the weapon over boundaries after B2.",
-      "steps": [
-        "Tactician opener",
-        "Gin Technique (1x) → Manual Counter → Technique (2x) → Technique (1x)",
-        "Ultimate to trigger Impale whenever it's available"
-      ],
-      "tags": [
-        "Standard"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Gin swiftly strikes the enemy in front of him 5 times with Shinso, dealing damage equal to 820% of ATK and inflicting 40 Impale Scale. \n Gin also accumulates Spiritual Pressure if his attack hits the enemy. ~~Serpent Tail Penetration~~ Tap basic attack after triggering a Perfect Dodge, releasing Spear Rain or Blade-Sundering Spear \n Gin rapidly impales the enemy with Shinso, dealing DMG equal to 675% of ATK and inflicting 30 Impale Scale. \n Upon a successful hit, Gin's Spiritual Pressure is increased. ~~Lightning Thrust~~  ~~Spear Thrust~~ Press and hold basic attack with 50 or more Spiritual Pressure \n Gin thrusts forward with Shinso, dealing damage equal to 550% of ATK and inflicting 15 Impale Scale. \n Upon a successful hit, the recovery time of Technique Points is reduced by 1 second(s). ~~Spear Rain~~ Quickly tap or tap and hold the basic attack when Spiritual Pressure is no less than 50 after performing a Spear Thrust \n Gin leaps over the enemy and extends Shinso to attack mid-air, dealing damage equal to 825% of ATK and inflicting 25 Impale Scale. \n Upon a successful hit, the recovery time of Technique Points is reduced by 2 second(s).",
-      "icon": "/Images/gin/skill-basic.png",
-      "kind": "Basic Attack",
-      "name": "Impale Him, Shinso",
-      "variant": null
-    },
-    {
-      "description": "Gin enters the charging state, consuming 1 Technique Point per charge to boost the Technique power. Releasing the Skill button or upon depleting all Technique Points triggers an attack corresponding to the total points consumed during the charge state. \n Gin is invincible during charging. \n Recovers 1 Technique Point automatically every 10 seconds. ~~Thrusting Spear~~ Consumes 1 Technique Point \n Gin instantly extends Shinso to attack the enemy, dealing damage equal to 575% of ATK and inflicting 12 Impale Scale. ~~Serpent Shadow Spear~~ Consumes 2 Technique Points \n Gin extends Shinso to attack all enemies within a fan-shaped area, dealing damage equal to 1150% of ATK and inflicting 24 Impale Scale. ~~Blade-Sundering Spear~~ Consumes 3 Technique Points \n Gin quickly slashes the enemy multiple times, then dashes behind the enemy and launches them into the air, dealing damage equal to 2300% of ATK and inflicting 36 Impale Scale.",
-      "icon": "/Images/gin/skill-technique.png",
-      "kind": "Technique",
-      "name": "Shinso Unsheathed",
-      "variant": "3 Points"
-    },
-    {
-      "description": "Gin fast approaches the enemy and performs multiple slashes. He then releases his Bankai and launches a fatal strike much faster than the speed under the Shikai state, dealing damage equal to 4050% of ATK and inflicting 60 Impale Scale.",
-      "icon": "/Images/gin/skill-ultimate.png",
-      "kind": "Ultimate",
-      "name": "Bankai - Kamishini no Yari"
-    },
-    {
-      "description": "Gin seizes the enemy's opening and counterattacks with Shinso, dealing damage equal to 1600% of ATK and inflicting 50 Impale Scale. \n Gin gains 1 Technique Point(s) if he counters successfully.",
-      "icon": "/Images/gin/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter",
-      "variant": null
-    },
-    {
-      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Gin Ichimaru gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds. \n Gin gains 1 Technique Point on triggering Perfect Dodge.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Flash Step"
-    }
-  ],
-  "slug": "gin",
-  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/gin",
-  "stamps": {
-    "core": {
-      "ascend1": [
-        "Technique DMG +50%",
-        "Ultimate DMG +75%",
-        "Ailment Mastery +20%. If target has an ongoing debuff, Ailment DMG dealt by Gin +30%"
-      ],
-      "ascend5": [
-        "Technique DMG +100%",
-        "Ultimate DMG +150%",
-        "Ailment Mastery +40%. If target has an ongoing debuff, Ailment DMG +60%"
-      ]
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [
-        "Triggered 1 time: Technique DMG +12.5% for 15s (up to 5 stacks)",
-        "Triggered 2 times: Crit Rate +15% for 20s",
-        "Triggered 3 times: Special counterattack 800% ATK + 50 Impale Scale + 1 Tech Point",
-        "Team inflicts Impale Scale at 30% higher rate"
-      ],
-      "ascend5": [
-        "Triggered 1 time: Technique DMG +25% for 15s (up to 5 stacks)",
-        "Triggered 2 times: Crit Rate +30% for 20s",
-        "Triggered 3 times: Special counterattack 1600% ATK + 50 Impale Scale + 1 Tech Point",
-        "Team inflicts Impale Scale at 60% higher rate"
-      ],
-      "ascend2": [
-        "Triggered 1 time: Technique DMG +15.63% for 15s (up to 5 stacks)",
-        "Triggered 2 times: Crit Rate +18.75% for 20s",
-        "Triggered 3 times: Special counterattack 1000% ATK + 50 Impale Scale + 1 Tech Point",
-        "Team inflicts Impale Scale at 37.5% higher rate"
-      ],
-      "ascend3": [
-        "Triggered 1 time: Technique DMG +18.75% for 15s (up to 5 stacks)",
-        "Triggered 2 times: Crit Rate +22.5% for 20s",
-        "Triggered 3 times: Special counterattack 1200% ATK + 50 Impale Scale + 1 Tech Point",
-        "Team inflicts Impale Scale at 45% higher rate"
-      ],
-      "ascend4": [
-        "Triggered 1 time: Technique DMG +21.88% for 15s (up to 5 stacks)",
-        "Triggered 2 times: Crit Rate +26.25% for 20s",
-        "Triggered 3 times: Special counterattack 1400% ATK + 50 Impale Scale + 1 Tech Point",
-        "Team inflicts Impale Scale at 52.5% higher rate"
-      ],
-      "estimated": [
-        2,
-        3,
-        4
-      ]
-    },
-    "weaponScope": "self"
-  },
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "325",
-    "hp": "1628"
-  },
-  "tier": "A",
-  "weaponStats": {
-    "atk": "201",
-    "def": "118",
-    "hp": "583"
-  },
-  "rationale": [
-    "TBD."
-  ],
-  "perfectStamps": []
+    "art":  "/Images/gin/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: ATK% \u003e Thrust DMG â€¢  2: Crit Rate  â€¢  3: Ailment%",
+                      "notes":  "Weapon ascension has massive impact, aim for Crit Rate ~70%.",
+                      "setName":  "Mocking Visage (3)",
+                      "subStatPriority":  "Crit Rate (70%) \u003e Ailment% \u003e ATK% \u003e Crit DMG \u003e Flat Atk \u003e Ult Charge Rate"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "Increases Technique DMG by 32% during battle. When Ailment DMG Bonus is equal or higher than 80%, Ailment DMG Bonus is increased by extra 80%.",
+                             "name":  "Gin Bond"
+                         },
+                         {
+                             "description":  "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+                             "name":  "Toshiro Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "Gains 3 Technique Points immediately when entering battle. Fully restores Technique Points after releasing the Ultimate.",
+                           "icon":  "/Images/gin/boundary-1.png",
+                           "level":  1,
+                           "name":  "Devouring Mouth"
+                       },
+                       {
+                           "description":  "For every 1 Technique Point consumed, the Crit DMG of the next Ultimate is increased by 35%, stacking up to 6 times. Hitting the enemy with the final strike of the Basic Attack reduces Technique Points recovery time by 2 seconds.",
+                           "icon":  "/Images/gin/boundary-2.png",
+                           "level":  2,
+                           "name":  "Manhunt"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/gin/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "Impale DMG increases by 100%.",
+                           "icon":  "/Images/gin/boundary-4.png",
+                           "level":  4,
+                           "name":  "Icy Demeanor"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/gin/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "The Ultimate inflicts Snake Venom on the enemy, dealing DMG equal to 50% of ATK every second. Snake Venom explodes after 12 seconds, dealing further DMG equal to 40% of the total DMG dealt by Gin during this 12-second period, up to 2,500 of Gin\u0027s current ATK. While charging a technique, an additional wide-area Thrust attack is released without interrupting the charge (up to 600% of ATK based on charge time).",
+                           "icon":  "/Images/gin/boundary-6.png",
+                           "level":  6,
+                           "name":  "Cell Dissolution"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Main",
+                       "passiveSkills":  [
+                                             "All DMG"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Mocking Visage (3)",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "ATK% \u003e Thrust DMG",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit Rate",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "Ailment%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate \u003e Ailment% \u003e ATK% \u003e Flat ATK \u003e Crit DMG",
+                       "targets":  {
+                                       "ultChargeRate":  "Any%"
+                                   }
+                   }
+               ],
+    "corePassives":  [
+                         {
+                             "description":  "Gin\u0027s attacks inflict Impale Scale on the enemy. Upon reaching 100, triggers Impale once, dealing damage equal to 500% of Gin\u0027s ATK to the target. \n Except for Gin\u0027s attacks, his teammates\u0027 special attacks, techniques, Battlefield Skills, Ultimates, and counterattacks also inflict 35 Impale Scale on the enemy. Cooldown: 1 second. Impale triggered by teammates\u0027 attacks is counted as if triggered by Gin\u0027s attacks.",
+                             "icon":  "/Images/gin/passive-1.png",
+                             "name":  "Hundred Blades"
+                         },
+                         {
+                             "description":  "Increases the Spiritual Pressure Charge Rate by 100% when landing a basic attack.",
+                             "icon":  "/Images/gin/passive-2.png",
+                             "name":  "Disguise"
+                         },
+                         {
+                             "description":  "Each time Impale damage is triggered, Technique Points recovery time is reduced by 5 seconds. Cooldown: 4 seconds.",
+                             "icon":  "/Images/gin/passive-3.png",
+                             "name":  "Lurking"
+                         },
+                         {
+                             "description":  "Increases Technique DMG by an extra 60% when attacking enemies affected by debuffs.",
+                             "icon":  "/Images/gin/passive-4.png",
+                             "name":  "Into the Abyss"
+                         }
+                     ],
+    "damageType":  "Thrust",
+    "name":  "Gin Ichimaru",
+    "rarity":  "SSR",
+    "recommendedStopBoundary":  4,
+    "recommendedStopBoundaryF2P":  2,
+    "recommendedStopBoundaryP2W":  4,
+    "releaseDate":  "9 Jan 2026",
+    "role":  "Assault",
+    "rotations":  [
+                      {
+                          "name":  "Shinso Shinso Shinso",
+                          "notes":  "Gin\u0027s Weapon Ascension 3 is crucial to the unit\u0027s overall damage. Prioritize upgrading the weapon over boundaries after B2.",
+                          "steps":  [
+                                        "Tactician opener",
+                                        "Gin Technique (1x) â†’ Manual Counter â†’ Technique (2x) â†’ Technique (1x)",
+                                        "Ultimate to trigger Impale whenever it\u0027s available"
+                                    ],
+                          "tags":  [
+                                       "Standard"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Gin swiftly strikes the enemy in front of him 5 times with Shinso, dealing damage equal to 820% of ATK and inflicting 40 Impale Scale. \n Gin also accumulates Spiritual Pressure if his attack hits the enemy. ~~Serpent Tail Penetration~~ Tap basic attack after triggering a Perfect Dodge, releasing Spear Rain or Blade-Sundering Spear \n Gin rapidly impales the enemy with Shinso, dealing DMG equal to 675% of ATK and inflicting 30 Impale Scale. \n Upon a successful hit, Gin\u0027s Spiritual Pressure is increased. ~~Lightning Thrust~~  ~~Spear Thrust~~ Press and hold basic attack with 50 or more Spiritual Pressure \n Gin thrusts forward with Shinso, dealing damage equal to 550% of ATK and inflicting 15 Impale Scale. \n Upon a successful hit, the recovery time of Technique Points is reduced by 1 second(s). ~~Spear Rain~~ Quickly tap or tap and hold the basic attack when Spiritual Pressure is no less than 50 after performing a Spear Thrust \n Gin leaps over the enemy and extends Shinso to attack mid-air, dealing damage equal to 825% of ATK and inflicting 25 Impale Scale. \n Upon a successful hit, the recovery time of Technique Points is reduced by 2 second(s).",
+                       "icon":  "/Images/gin/skill-basic.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Impale Him, Shinso",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "Gin enters the charging state, consuming 1 Technique Point per charge to boost the Technique power. Releasing the Skill button or upon depleting all Technique Points triggers an attack corresponding to the total points consumed during the charge state. \n Gin is invincible during charging. \n Recovers 1 Technique Point automatically every 10 seconds. ~~Thrusting Spear~~ Consumes 1 Technique Point \n Gin instantly extends Shinso to attack the enemy, dealing damage equal to 575% of ATK and inflicting 12 Impale Scale. ~~Serpent Shadow Spear~~ Consumes 2 Technique Points \n Gin extends Shinso to attack all enemies within a fan-shaped area, dealing damage equal to 1150% of ATK and inflicting 24 Impale Scale. ~~Blade-Sundering Spear~~ Consumes 3 Technique Points \n Gin quickly slashes the enemy multiple times, then dashes behind the enemy and launches them into the air, dealing damage equal to 2300% of ATK and inflicting 36 Impale Scale.",
+                       "icon":  "/Images/gin/skill-technique.png",
+                       "kind":  "Technique",
+                       "name":  "Shinso Unsheathed",
+                       "variant":  "3 Points"
+                   },
+                   {
+                       "description":  "Gin fast approaches the enemy and performs multiple slashes. He then releases his Bankai and launches a fatal strike much faster than the speed under the Shikai state, dealing damage equal to 4050% of ATK and inflicting 60 Impale Scale.",
+                       "icon":  "/Images/gin/skill-ultimate.png",
+                       "kind":  "Ultimate",
+                       "name":  "Bankai - Kamishini no Yari"
+                   },
+                   {
+                       "description":  "Gin seizes the enemy\u0027s opening and counterattacks with Shinso, dealing damage equal to 1600% of ATK and inflicting 50 Impale Scale. \n Gin gains 1 Technique Point(s) if he counters successfully.",
+                       "icon":  "/Images/gin/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Gin Ichimaru gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds. \n Gin gains 1 Technique Point on triggering Perfect Dodge.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Flash Step"
+                   }
+               ],
+    "slug":  "gin",
+    "source":  "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/gin",
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "Technique DMG +50%",
+                                                "Ultimate DMG +75%",
+                                                "Ailment Mastery +20%. If target has an ongoing debuff, Ailment DMG dealt by Gin +30%"
+                                            ],
+                                "ascend5":  [
+                                                "Technique DMG +100%",
+                                                "Ultimate DMG +150%",
+                                                "Ailment Mastery +40%. If target has an ongoing debuff, Ailment DMG +60%"
+                                            ],
+                                "ascend2":  [
+                                                "Technique DMG +62.5%",
+                                                "Ultimate DMG +93.75%",
+                                                "Ailment Mastery +25%. If target has an ongoing debuff, Ailment DMG dealt by Gin +37.5%"
+                                            ],
+                                "ascend3":  [
+                                                "Technique DMG +75%",
+                                                "Ultimate DMG +112.5%",
+                                                "Ailment Mastery +30%. If target has an ongoing debuff, Ailment DMG dealt by Gin +45%"
+                                            ],
+                                "ascend4":  [
+                                                "Technique DMG +87.5%",
+                                                "Ultimate DMG +131.25%",
+                                                "Ailment Mastery +35%. If target has an ongoing debuff, Ailment DMG dealt by Gin +52.5%"
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "Triggered 1 time: Technique DMG +12.5% for 15s (up to 5 stacks)",
+                                                  "Triggered 2 times: Crit Rate +15% for 20s",
+                                                  "Triggered 3 times: Special counterattack 800% ATK + 50 Impale Scale + 1 Tech Point",
+                                                  "Team inflicts Impale Scale at 30% higher rate"
+                                              ],
+                                  "ascend5":  [
+                                                  "Triggered 1 time: Technique DMG +25% for 15s (up to 5 stacks)",
+                                                  "Triggered 2 times: Crit Rate +30% for 20s",
+                                                  "Triggered 3 times: Special counterattack 1600% ATK + 50 Impale Scale + 1 Tech Point",
+                                                  "Team inflicts Impale Scale at 60% higher rate"
+                                              ],
+                                  "ascend2":  [
+                                                  "Triggered 1 time: Technique DMG +15.63% for 15s (up to 5 stacks)",
+                                                  "Triggered 2 times: Crit Rate +18.75% for 20s",
+                                                  "Triggered 3 times: Special counterattack 1000% ATK + 50 Impale Scale + 1 Tech Point",
+                                                  "Team inflicts Impale Scale at 37.5% higher rate"
+                                              ],
+                                  "ascend3":  [
+                                                  "Triggered 1 time: Technique DMG +18.75% for 15s (up to 5 stacks)",
+                                                  "Triggered 2 times: Crit Rate +22.5% for 20s",
+                                                  "Triggered 3 times: Special counterattack 1200% ATK + 50 Impale Scale + 1 Tech Point",
+                                                  "Team inflicts Impale Scale at 45% higher rate"
+                                              ],
+                                  "ascend4":  [
+                                                  "Triggered 1 time: Technique DMG +21.88% for 15s (up to 5 stacks)",
+                                                  "Triggered 2 times: Crit Rate +26.25% for 20s",
+                                                  "Triggered 3 times: Special counterattack 1400% ATK + 50 Impale Scale + 1 Tech Point",
+                                                  "Team inflicts Impale Scale at 52.5% higher rate"
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "The Fastest Zanpakuto",
+                   "weaponRarity":  "SSR",
+                   "weaponArt":  "/Images/gin/weapon-stamp.png",
+                   "coreArt":  "/Images/gin/core-stamp.png",
+                   "coreName":  "Kamishini no Yari",
+                   "weaponDescription":  "ShinsÅ â€” extends at blinding speed to stack lethal Thrust debuffs and burst down weakened foes."
+               },
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "325",
+                  "hp":  "1628"
+              },
+    "tier":  "A",
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "118",
+                        "hp":  "583"
+                    },
+    "rationale":  [
+                      "TBD."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "portrait":  "/Images/gin/portrait.png",
+                   "nameplate":  "/Images/gin/nameplate.png",
+                   "titlePlate":  "/Images/gin/title-plate.png",
+                   "coreHero":  "/Images/gin/core-hero.png",
+                   "boundarySplash":  "/Images/gin/boundary-splash.png",
+                   "victorySplash":  "/Images/gin/victory-splash.png",
+                   "gachaBanner":  "/Images/gin/gacha-banner.png",
+                   "weaponGachaBanner":  "/Images/gin/weapon-gacha-banner.png",
+                   "weaponBanner":  "/Images/gin/weapon-banner.png",
+                   "coreBanner":  "/Images/gin/core-banner.png",
+                   "foilCard":  "/Images/gin/foil-card.png",
+                   "showcaseArt":  "/Images/gin/showcase-art.png",
+                   "bossBanner":  "/Images/gin/boss-banner.png",
+                   "combatBust":  "/Images/gin/combat-bust.png",
+                   "awakening":  "/Images/gin/awakening.png",
+                   "avatar":  "/Images/gin/avatar.png",
+                   "skins":  [
+                                 "/Images/gin/skin-2.png"
+                             ]
+               }
 }

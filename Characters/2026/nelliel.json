@@ -1,255 +1,305 @@
 {
-  "art": "/Images/nelliel/art.png",
-  "bestStamp": {
-    "mainStats": "1: ATK% > Thrust DMG  •  2: Crit Rate  •  3: Ult Charge Rate",
-    "notes": "S-tier Tactician — applies vulnerability that amplifies the on-field DPS.",
-    "setName": "Knight's Anthem (3)",
-    "subStatPriority": "Crit Rate (55%) > Ult Charge Rate > ATK% > Crit DMG > Ailment%"
-  },
-  "bondPriority": [
-    {
-      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
-      "name": "Toshiro Bond"
-    },
-    {
-      "description": "Increases Ailment DMG Bonus by 60% during battle. When equipped by a Tactic character, increases an extra 60% Crit DMG.",
-      "name": "Nelliel Bond"
-    },
-    {
-      "description": "Increase ATK of all team characters during battle by 6%.",
-      "name": "ATK Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "When releasing the Ultimate, Praise, Gamuza, immediately gains 3 points of Battle Will. Each time any Battlefield Skill is released, Nelliel gains Reckoning for 8 seconds, during which all Battlefield Skills deal 50% increased damage. All characters in the team deal 20% more Thrust DMG.",
-      "icon": "/Images/nelliel/boundary-1.png",
-      "level": 1,
-      "name": "Reckoning Time"
-    },
-    {
-      "description": "During Resurreccion, releasing the Technique: Verde Whirl, Special Attacks: Lance Execution, or landing the final hit of counterattack: Heroic Stomp grants 1 stack of Harass, increasing the entire team's Crit DMG by 20% for 30 seconds, stacking up to 4 times.",
-      "icon": "/Images/nelliel/boundary-2.png",
-      "level": 2,
-      "name": "Rebirth Amid Calamity"
-    },
-    {
-      "description": "",
-      "icon": "/Images/nelliel/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "When any teammate triggers a counterattack, Nelliel's Crit Rate and Critical DMG are increased by 20% and 40%, respectively, for 30 seconds. Unstackable.",
-      "icon": "/Images/nelliel/boundary-4.png",
-      "level": 4,
-      "name": "You've Got This"
-    },
-    {
-      "description": "",
-      "icon": "/Images/nelliel/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "Releasing Cero Sincretico enables an immediate counterattack. During Resurreccion, the first hit of Lanzador Verde costs 0 Ultimate Energy and does not end the Resurreccion state. It also refreshes Heroic Stomp and maxes out Battle Will.",
-      "icon": "/Images/nelliel/boundary-6.png",
-      "level": 6,
-      "name": "The Return of Gamuza"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Main",
-      "passiveSkills": [
-        "All DMG +9%",
-        "Ult DMG"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Knight's Anthem",
-      "setPieces": [
-        {
-          "mainStat": "Thrust DMG Bonus > Atk%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit Rate",
-          "slot": 2
-        },
-        {
-          "mainStat": "Ult Charge Rate",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate > Crit DMG > ATK% > Ailment% > Flat ATK",
-      "targets": {
-        "ultChargeRate": "124% OR 154% OR 172%"
-      }
-    }
-  ],
-  "corePassives": [
-    {
-      "description": "Most of Nelliel's attacks trigger Verde Rush, dealing Ailment DMG equal to 50% of ATK and applying 1 stack of Verde Rush Mark. Each stack reduces the enemy's Ailment Resistance by 2.5% for 20 second(s), stacking up to 10 times.",
-      "icon": "/Images/nelliel/passive-1.png",
-      "name": "Verde Rush"
-    },
-    {
-      "description": "The direct damage of Verde Rush is increased by 40%.",
-      "icon": "/Images/nelliel/passive-2.png",
-      "name": "Triumph"
-    },
-    {
-      "description": "While in Resurreccion, Nelliel's ATK is increased by 25% as long as the shield is active.",
-      "icon": "/Images/nelliel/passive-3.png",
-      "name": "Crushing Pressure"
-    },
-    {
-      "description": "Increases Nelliel's Crit Rate by 25% in battle.",
-      "icon": "/Images/nelliel/passive-4.png",
-      "name": "Dead Aim"
-    }
-  ],
-  "damageType": "Thrust",
-  "name": "Nelliel Tu Odelschwanck",
-  "rarity": "SSR",
-  "recommendedStopBoundary": 6,
-  "recommendedStopBoundaryF2P": 2,
-  "recommendedStopBoundaryP2W": 6,
-  "releaseDate": "20 Feb 2026",
-  "role": "Tactician",
-  "tips": [
-    "If paired with True Shikai, there is a visual bug where her Battlefield Skill Energy gauge displays incorrectly.",
-    "In her Resurreccion, Nelliel can dodge Konjiki Ashisogijizo's One Hit KO Grab with a manual counter."
-  ],
-  "rotations": [
-    {
-      "name": "55% Crit Rate / 168% Ult Charge",
-      "notes": "Her ultimate applies a typing shred — burst after using it.",
-      "steps": [
-        "Open: Battlefield",
-        "Technique",
-        "Swap to support (Mayuri Ultimate then technique)",
-        "Swap to DPS for the setup phase"
-      ],
-      "tags": [
-        "Burst",
-        "Boss"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Nelliel swings her Zanpakuto, dealing 5 hits for a total damage equal to 870% of ATK and triggering 1 instance(s) of Verde Rush, while generating Spiritual Pressure and Battlefield Skill Energy. Landing the 5th hit grants 1 point(s) of Battle Will and 1 point(s) of Friendship. ~~Instant Conclusion~~ At maximum Spiritual Pressure, releasing a counterattack, Rapid Slash, or the final hit of Basic Attack will automatically trigger an additional Basic Attack \n Nelliel leaps above the enemy and cleaves downward, dealing damage equal to 1110% of ATK and triggering 1 instance(s) of Verde Rush. She also gains 1 point(s) of Battle Will and 1 point(s) of Friendship, and restore HP to all teammates equal to 50% + 1000 of her ATK. \n If this attack is release while Nelliel is in the Build Up state, switching to a teammate within 8 seconds of the final hit will automatically trigger their counterattack upon their first switch-in. The damage and Spiritual Pressure Reduction Rate of this counterattack are reduced by 50%. ~~Piercing Charge~~ Resurreccion \n Nelliel swings her lance, dealing 5 hits for a total damage equal to 1300% of ATK and triggering 1 instance(s) of Verde Rush. Landing the 5th hit grants 1 point(s) of Battle Will. ~~Lance Execution~~ During Resurreccion, tap and hold Basic Attack with at least 2 points of Battle Will \n Nelliel swings her lance to strike the enemy, then leaps up and pins them to the ground before detonating the impact, dealing damage equal to 1665% of ATK and triggering 1 instance(s) of Verde Rush. \n  Releasing this skill consumes 2 point(s) of Battle Will and can directly chain into the 4th hit of her basic attack.",
-      "icon": "/Images/nelliel/skill-basic.png",
-      "kind": "Basic Attack",
-      "name": "Rational Blade",
-      "variant": "Resurreccion"
-    },
-    {
-      "description": "Nelliel slashes the enemy twice before delivering a powerful kick, dealing damage equal to 1797.5% of ATK and triggering 1 instance(s) of Verde Rush, while generating Spiritual Pressure and Battlefield Skill Energy. \n Upon release, she gains 2 point(s) of Battle Will and 2 point(s) of Friendship. ~~Cleaving Throw~ Resurreccion \n Nelliel throws her lance at the enemy, dealing damage equal to 270% of ATK and inflicting 10 Verde Rush Point(s). ~~Verde Whirl~~ After releasing Cleaving Throw, tap technique again with at least 2 points of Battle Will \n Nelliel teleports next to the enemy, pulls out her lance and thrusts again, dealing damage equal to 2417.5% of ATK and triggering 1 instance(s) of Verde Rush, pulling in nearby enemies during the release. \n This skill consumes 2 points of Battle Will, increases the cooldown of regular Techniques by 10 second(s), and can directly chain into the 4th hit of her basic attack.",
-      "icon": "/Images/nelliel/skill-technique.png",
-      "kind": "Technique",
-      "name": "Rapid Slash",
-      "variant": "Resurreccion"
-    },
-    {
-      "description": "Nelliel Ascends her Zanpakuto and releases the power sealed within to enter Resurreccion, transforming into Gamuza and charging the target, dealing damage equal to 3322.5% of ATK and triggering 1 instance(s) of Verde Rush. \n During Resurreccion, all of Nelliel's attacks are enhanced, and she gains Iron Body and a shield equal to 100% + 2000 of her ATK and grants protection to the next teammate upon switching out. While in Resurreccion, the Battlefield Skills, Combo Attack, cannot be triggered, and the Battlefield Skill, Cero Sincretico, cannot be actively released. ~~Lanzador Verde~~ During Resurreccion, release ultimate again at Max Ultimate Energy \n Nelliel condenses Spirit Charge and hurls her lance at the enemy, dealing damage equal to 5547.5% of ATK and triggering 1 times of Verde Rush. After releasing, Resurreccion ends, and refreshes the shield. \n While Nelliel's Battlefield Skill is active, switching to a teammate within 8 seconds of the final hit will automatically trigger their counterattack upon their first switch-in. The damage and Spiritual Pressure Reduction Rate of this counterattack are reduced by 50%.",
-      "icon": "/Images/nelliel/skill-ultimate.png",
-      "kind": "Ultimate",
-      "name": "Praise, Gamuza",
-      "variant": "Resurreccion, Max Energy"
-    },
-    {
-      "description": "Nelliel seizes the opening created by countering the enemy to slash them multiple times, dealing damage equal to 1395% of ATK and triggering 1 instance(s) of Verde Rush. On hit, she generates Spiritual Pressure and Battlefield Skill Energy, and can directly chain into the 4th of her basic attack. \n Upon a successful counter, she gains 1 point(s) of Battle Will and 1 point(s) of Friendship. ~~Heroic Stomp~~ Resurreccion \n Nelliel stomps the enemy and pins them with her lance, then dives down from the air, dealing total damage equal to 2080% of ATK and triggering 1 instance(s) of Verde Rush. After landing, she can directly chain into the 4th hit of her basic attack. This skill can also be manually released once by holding Counter, consuming 3 point(s) of Battle Will.",
-      "icon": "/Images/nelliel/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter",
-      "variant": "Resurreccion"
-    },
-    {
-      "description": "~~While Nelliel's Battlefield Skill is active, all allies gain 60% Ailment Mastery.~~ \n \n Nelliel's Battlefield Skills consume two types of energy, Battlefield Skill Energy and Friendship, corresponding to Combo Attack and Cero Sincretico, respectively. Both types of energy are generated through Nelliel's attacks and have a 1.2 second cooldown. ~~Combo Attack~~ \n When another teammate's attacks hit an enemy, 10 Battlefield Skill Energy is automatically consumed to trigger Nelliel's Combo Attack, dealing damage equal to 240% of her ATK and applying 20 Verde Rush Point(s). If the target takes another instance of Ailment DMG within 2 seconds, Combo Attack is triggered once more without consuming Battlefield Skill Energy. This effect has a 1 second cooldown. \n Each Combo Attack triggered by consuming Battlefield Skill Energy grants 1 point(s) of Friendship. ~~Cero Sincretico~~ Reach 15 points of Friendship \n Pesche and Dondochakka will come to Nelliel and release Cero Sincretico on enemies, dealing damage equal to 2997.5% of ATK and granting Nelliel the Build Up state.",
-      "icon": "/Images/nelliel/skill-bfs.png",
-      "kind": "Battlefield Skill",
-      "name": "For My Friend",
-      "variant": null
-    },
-    {
-      "description": "Use Sonido to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Nelliel gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Sonido"
-    }
-  ],
-  "slug": "nelliel",
-  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/nelliel",
-  "stamps": {
-    "core": {
-      "ascend1": [
-        "Increases the direct damage of the Ultimate by 30%",
-        "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
-        "Increases Ailment Mastery by 20% during battle",
-        "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 15%"
-      ],
-      "ascend5": [
-        "Ultimate direct DMG +60%",
-        "Each Battle Will consumed +10% Lanzador Verde DMG (up to 9 stacks)",
-        "Ailment Mastery +40%",
-        "Lanzador Verde: Armor Shatter 30s, All-Type Resistance -30%"
-      ]
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [
-        "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 25%. The maximum stacks of Verde Rush Mark are increased to 20",
-        "Damage dealt by all Techniques and Battlefield Skills is increased by 100%",
-        "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 200% of Nelliel's ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
-      ],
-      "ascend5": [
-        "Verde Rush count and efficiency +50%. Max Verde Rush Mark stacks to 20",
-        "Techniques and Battlefield Skills DMG +200%",
-        "Cero Sincretico additional Verde Rush: Base DMG = 400% ATK, doubled per debuff up to 8 times"
-      ],
-      "ascend2": [
-        "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 31.25%. The maximum stacks of Verde Rush Mark are increased to 20",
-        "Damage dealt by all Techniques and Battlefield Skills is increased by 125%",
-        "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 250% of Nelliel's ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
-      ],
-      "ascend3": [
-        "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 37.5%. The maximum stacks of Verde Rush Mark are increased to 20",
-        "Damage dealt by all Techniques and Battlefield Skills is increased by 150%",
-        "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 300% of Nelliel's ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
-      ],
-      "ascend4": [
-        "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 43.75%. The maximum stacks of Verde Rush Mark are increased to 20",
-        "Damage dealt by all Techniques and Battlefield Skills is increased by 175%",
-        "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 350% of Nelliel's ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
-      ],
-      "estimated": [
-        2,
-        3,
-        4
-      ]
-    },
-    "weaponScope": "self"
-  },
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "325",
-    "hp": "1628"
-  },
-  "weaponStats": {
-    "atk": "201",
-    "def": "118",
-    "hp": "583"
-  },
-  "tier": "S",
-  "rationale": [
-    "Nelliel is in Tier S as no other units provides as many benefits as she does. Her Verde Rush passive doubles Gin's Ailment DMG (Enemy has 50% Ailment resistance reduction) and similarly increases True Shikai Ichigo's ailment weighing. It's likely Ichigo will do less Ailment DMG with a new Thrust Tactic unless they also have a 50% Ailment resistance shred.",
-    "The majority of Nel's damage comes from Ailment and Ultimates. Her own stamp set is too good to miss out on, though there have been cases where Kenpachi stamps could be used for Nel Double Support teams. Recommended passives are All DMG and Ult DMG for standard builds. With True Shikai's release, it is recommended to build Nel as a full support and give her Invigorate - Tactic.",
-    "Unfortunately, Nelliel is a unit whose playstyle/convenience changes drastically with B6. As of July 2026, it is recommended to wait for a new Thrust Tactic if you currently have no intentions of pulling for B6 Nel.",
-    "Nel should perform better with Toshiro Bond instead of her own, though tests suggest the ATK Bond is also useable for True Shikai teams.",
-    "For B6 True Shikai teams, 168% Ult Charge is recommended to skip the followup explosion from her Special Attack in Resurrecion.",
-    "At B4, 55% Crit Rate on stats page is enough to always guarantee crits."
-  ],
-  "perfectStamps": []
+    "art":  "/Images/nelliel/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: ATK% \u003e Thrust DMG  â€¢  2: Crit Rate  â€¢  3: Ult Charge Rate",
+                      "notes":  "S-tier Tactician â€” applies vulnerability that amplifies the on-field DPS.",
+                      "setName":  "Knight\u0027s Anthem (3)",
+                      "subStatPriority":  "Crit Rate (55%) \u003e Ult Charge Rate \u003e ATK% \u003e Crit DMG \u003e Ailment%"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+                             "name":  "Toshiro Bond"
+                         },
+                         {
+                             "description":  "Increases Ailment DMG Bonus by 60% during battle. When equipped by a Tactic character, increases an extra 60% Crit DMG.",
+                             "name":  "Nelliel Bond"
+                         },
+                         {
+                             "description":  "Increase ATK of all team characters during battle by 6%.",
+                             "name":  "ATK Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "When releasing the Ultimate, Praise, Gamuza, immediately gains 3 points of Battle Will. Each time any Battlefield Skill is released, Nelliel gains Reckoning for 8 seconds, during which all Battlefield Skills deal 50% increased damage. All characters in the team deal 20% more Thrust DMG.",
+                           "icon":  "/Images/nelliel/boundary-1.png",
+                           "level":  1,
+                           "name":  "Reckoning Time"
+                       },
+                       {
+                           "description":  "During Resurreccion, releasing the Technique: Verde Whirl, Special Attacks: Lance Execution, or landing the final hit of counterattack: Heroic Stomp grants 1 stack of Harass, increasing the entire team\u0027s Crit DMG by 20% for 30 seconds, stacking up to 4 times.",
+                           "icon":  "/Images/nelliel/boundary-2.png",
+                           "level":  2,
+                           "name":  "Rebirth Amid Calamity"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/nelliel/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "When any teammate triggers a counterattack, Nelliel\u0027s Crit Rate and Critical DMG are increased by 20% and 40%, respectively, for 30 seconds. Unstackable.",
+                           "icon":  "/Images/nelliel/boundary-4.png",
+                           "level":  4,
+                           "name":  "You\u0027ve Got This"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/nelliel/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "Releasing Cero Sincretico enables an immediate counterattack. During Resurreccion, the first hit of Lanzador Verde costs 0 Ultimate Energy and does not end the Resurreccion state. It also refreshes Heroic Stomp and maxes out Battle Will.",
+                           "icon":  "/Images/nelliel/boundary-6.png",
+                           "level":  6,
+                           "name":  "The Return of Gamuza"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Main",
+                       "passiveSkills":  [
+                                             "All DMG +9%",
+                                             "Ult DMG"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Knight\u0027s Anthem",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Thrust DMG Bonus \u003e Atk%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit Rate",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "Ult Charge Rate",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate \u003e Crit DMG \u003e ATK% \u003e Ailment% \u003e Flat ATK",
+                       "targets":  {
+                                       "ultChargeRate":  "124% OR 154% OR 172%"
+                                   }
+                   }
+               ],
+    "corePassives":  [
+                         {
+                             "description":  "Most of Nelliel\u0027s attacks trigger Verde Rush, dealing Ailment DMG equal to 50% of ATK and applying 1 stack of Verde Rush Mark. Each stack reduces the enemy\u0027s Ailment Resistance by 2.5% for 20 second(s), stacking up to 10 times.",
+                             "icon":  "/Images/nelliel/passive-1.png",
+                             "name":  "Verde Rush"
+                         },
+                         {
+                             "description":  "The direct damage of Verde Rush is increased by 40%.",
+                             "icon":  "/Images/nelliel/passive-2.png",
+                             "name":  "Triumph"
+                         },
+                         {
+                             "description":  "While in Resurreccion, Nelliel\u0027s ATK is increased by 25% as long as the shield is active.",
+                             "icon":  "/Images/nelliel/passive-3.png",
+                             "name":  "Crushing Pressure"
+                         },
+                         {
+                             "description":  "Increases Nelliel\u0027s Crit Rate by 25% in battle.",
+                             "icon":  "/Images/nelliel/passive-4.png",
+                             "name":  "Dead Aim"
+                         }
+                     ],
+    "damageType":  "Thrust",
+    "name":  "Nelliel Tu Odelschwanck",
+    "rarity":  "SSR",
+    "recommendedStopBoundary":  6,
+    "recommendedStopBoundaryF2P":  2,
+    "recommendedStopBoundaryP2W":  6,
+    "releaseDate":  "20 Feb 2026",
+    "role":  "Tactician",
+    "tips":  [
+                 "If paired with True Shikai, there is a visual bug where her Battlefield Skill Energy gauge displays incorrectly.",
+                 "In her Resurreccion, Nelliel can dodge Konjiki Ashisogijizo\u0027s One Hit KO Grab with a manual counter."
+             ],
+    "rotations":  [
+                      {
+                          "name":  "55% Crit Rate / 168% Ult Charge",
+                          "notes":  "Her ultimate applies a typing shred â€” burst after using it.",
+                          "steps":  [
+                                        "Open: Battlefield",
+                                        "Technique",
+                                        "Swap to support (Mayuri Ultimate then technique)",
+                                        "Swap to DPS for the setup phase"
+                                    ],
+                          "tags":  [
+                                       "Burst",
+                                       "Boss"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Nelliel swings her Zanpakuto, dealing 5 hits for a total damage equal to 870% of ATK and triggering 1 instance(s) of Verde Rush, while generating Spiritual Pressure and Battlefield Skill Energy. Landing the 5th hit grants 1 point(s) of Battle Will and 1 point(s) of Friendship. ~~Instant Conclusion~~ At maximum Spiritual Pressure, releasing a counterattack, Rapid Slash, or the final hit of Basic Attack will automatically trigger an additional Basic Attack \n Nelliel leaps above the enemy and cleaves downward, dealing damage equal to 1110% of ATK and triggering 1 instance(s) of Verde Rush. She also gains 1 point(s) of Battle Will and 1 point(s) of Friendship, and restore HP to all teammates equal to 50% + 1000 of her ATK. \n If this attack is release while Nelliel is in the Build Up state, switching to a teammate within 8 seconds of the final hit will automatically trigger their counterattack upon their first switch-in. The damage and Spiritual Pressure Reduction Rate of this counterattack are reduced by 50%. ~~Piercing Charge~~ Resurreccion \n Nelliel swings her lance, dealing 5 hits for a total damage equal to 1300% of ATK and triggering 1 instance(s) of Verde Rush. Landing the 5th hit grants 1 point(s) of Battle Will. ~~Lance Execution~~ During Resurreccion, tap and hold Basic Attack with at least 2 points of Battle Will \n Nelliel swings her lance to strike the enemy, then leaps up and pins them to the ground before detonating the impact, dealing damage equal to 1665% of ATK and triggering 1 instance(s) of Verde Rush. \n  Releasing this skill consumes 2 point(s) of Battle Will and can directly chain into the 4th hit of her basic attack.",
+                       "icon":  "/Images/nelliel/skill-basic.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Rational Blade",
+                       "variant":  "Resurreccion"
+                   },
+                   {
+                       "description":  "Nelliel slashes the enemy twice before delivering a powerful kick, dealing damage equal to 1797.5% of ATK and triggering 1 instance(s) of Verde Rush, while generating Spiritual Pressure and Battlefield Skill Energy. \n Upon release, she gains 2 point(s) of Battle Will and 2 point(s) of Friendship. ~~Cleaving Throw~ Resurreccion \n Nelliel throws her lance at the enemy, dealing damage equal to 270% of ATK and inflicting 10 Verde Rush Point(s). ~~Verde Whirl~~ After releasing Cleaving Throw, tap technique again with at least 2 points of Battle Will \n Nelliel teleports next to the enemy, pulls out her lance and thrusts again, dealing damage equal to 2417.5% of ATK and triggering 1 instance(s) of Verde Rush, pulling in nearby enemies during the release. \n This skill consumes 2 points of Battle Will, increases the cooldown of regular Techniques by 10 second(s), and can directly chain into the 4th hit of her basic attack.",
+                       "icon":  "/Images/nelliel/skill-technique.png",
+                       "kind":  "Technique",
+                       "name":  "Rapid Slash",
+                       "variant":  "Resurreccion"
+                   },
+                   {
+                       "description":  "Nelliel Ascends her Zanpakuto and releases the power sealed within to enter Resurreccion, transforming into Gamuza and charging the target, dealing damage equal to 3322.5% of ATK and triggering 1 instance(s) of Verde Rush. \n During Resurreccion, all of Nelliel\u0027s attacks are enhanced, and she gains Iron Body and a shield equal to 100% + 2000 of her ATK and grants protection to the next teammate upon switching out. While in Resurreccion, the Battlefield Skills, Combo Attack, cannot be triggered, and the Battlefield Skill, Cero Sincretico, cannot be actively released. ~~Lanzador Verde~~ During Resurreccion, release ultimate again at Max Ultimate Energy \n Nelliel condenses Spirit Charge and hurls her lance at the enemy, dealing damage equal to 5547.5% of ATK and triggering 1 times of Verde Rush. After releasing, Resurreccion ends, and refreshes the shield. \n While Nelliel\u0027s Battlefield Skill is active, switching to a teammate within 8 seconds of the final hit will automatically trigger their counterattack upon their first switch-in. The damage and Spiritual Pressure Reduction Rate of this counterattack are reduced by 50%.",
+                       "icon":  "/Images/nelliel/skill-ultimate.png",
+                       "kind":  "Ultimate",
+                       "name":  "Praise, Gamuza",
+                       "variant":  "Resurreccion, Max Energy"
+                   },
+                   {
+                       "description":  "Nelliel seizes the opening created by countering the enemy to slash them multiple times, dealing damage equal to 1395% of ATK and triggering 1 instance(s) of Verde Rush. On hit, she generates Spiritual Pressure and Battlefield Skill Energy, and can directly chain into the 4th of her basic attack. \n Upon a successful counter, she gains 1 point(s) of Battle Will and 1 point(s) of Friendship. ~~Heroic Stomp~~ Resurreccion \n Nelliel stomps the enemy and pins them with her lance, then dives down from the air, dealing total damage equal to 2080% of ATK and triggering 1 instance(s) of Verde Rush. After landing, she can directly chain into the 4th hit of her basic attack. This skill can also be manually released once by holding Counter, consuming 3 point(s) of Battle Will.",
+                       "icon":  "/Images/nelliel/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter",
+                       "variant":  "Resurreccion"
+                   },
+                   {
+                       "description":  "~~While Nelliel\u0027s Battlefield Skill is active, all allies gain 60% Ailment Mastery.~~ \n \n Nelliel\u0027s Battlefield Skills consume two types of energy, Battlefield Skill Energy and Friendship, corresponding to Combo Attack and Cero Sincretico, respectively. Both types of energy are generated through Nelliel\u0027s attacks and have a 1.2 second cooldown. ~~Combo Attack~~ \n When another teammate\u0027s attacks hit an enemy, 10 Battlefield Skill Energy is automatically consumed to trigger Nelliel\u0027s Combo Attack, dealing damage equal to 240% of her ATK and applying 20 Verde Rush Point(s). If the target takes another instance of Ailment DMG within 2 seconds, Combo Attack is triggered once more without consuming Battlefield Skill Energy. This effect has a 1 second cooldown. \n Each Combo Attack triggered by consuming Battlefield Skill Energy grants 1 point(s) of Friendship. ~~Cero Sincretico~~ Reach 15 points of Friendship \n Pesche and Dondochakka will come to Nelliel and release Cero Sincretico on enemies, dealing damage equal to 2997.5% of ATK and granting Nelliel the Build Up state.",
+                       "icon":  "/Images/nelliel/skill-bfs.png",
+                       "kind":  "Battlefield Skill",
+                       "name":  "For My Friend",
+                       "variant":  null
+                   },
+                   {
+                       "description":  "Use Sonido to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Nelliel gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Sonido"
+                   }
+               ],
+    "slug":  "nelliel",
+    "source":  "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/nelliel",
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "Increases the direct damage of the Ultimate by 30%",
+                                                "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+                                                "Increases Ailment Mastery by 20% during battle",
+                                                "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 15%"
+                                            ],
+                                "ascend5":  [
+                                                "Ultimate direct DMG +60%",
+                                                "Each Battle Will consumed +10% Lanzador Verde DMG (up to 9 stacks)",
+                                                "Ailment Mastery +40%",
+                                                "Lanzador Verde: Armor Shatter 30s, All-Type Resistance -30%"
+                                            ],
+                                "ascend2":  [
+                                                "Increases the direct damage of the Ultimate by 37.5%",
+                                                "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+                                                "Increases Ailment Mastery by 25% during battle",
+                                                "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 18.75%"
+                                            ],
+                                "ascend3":  [
+                                                "Increases the direct damage of the Ultimate by 45%",
+                                                "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+                                                "Increases Ailment Mastery by 30% during battle",
+                                                "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 22.5%"
+                                            ],
+                                "ascend4":  [
+                                                "Increases the direct damage of the Ultimate by 52.5%",
+                                                "During Resurreccion, every 1 point of Battle Will consumed increases the damage of the Ultimate, Lanzador Verde, by 5%, stacking up to 9 times (lasts until Resurreccion ends)",
+                                                "Increases Ailment Mastery by 35% during battle",
+                                                "Enemies hit by the Ultimate, Lanzador Verde, are inflicted with Armor Shatter for 30 seconds, reducing their All-Type Resistance by 26.25%"
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 25%. The maximum stacks of Verde Rush Mark are increased to 20",
+                                                  "Damage dealt by all Techniques and Battlefield Skills is increased by 100%",
+                                                  "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 200% of Nelliel\u0027s ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
+                                              ],
+                                  "ascend5":  [
+                                                  "Verde Rush count and efficiency +50%. Max Verde Rush Mark stacks to 20",
+                                                  "Techniques and Battlefield Skills DMG +200%",
+                                                  "Cero Sincretico additional Verde Rush: Base DMG = 400% ATK, doubled per debuff up to 8 times"
+                                              ],
+                                  "ascend2":  [
+                                                  "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 31.25%. The maximum stacks of Verde Rush Mark are increased to 20",
+                                                  "Damage dealt by all Techniques and Battlefield Skills is increased by 125%",
+                                                  "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 250% of Nelliel\u0027s ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
+                                              ],
+                                  "ascend3":  [
+                                                  "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 37.5%. The maximum stacks of Verde Rush Mark are increased to 20",
+                                                  "Damage dealt by all Techniques and Battlefield Skills is increased by 150%",
+                                                  "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 300% of Nelliel\u0027s ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
+                                              ],
+                                  "ascend4":  [
+                                                  "The number of Verde Rush applied and the efficiency of Verde Rush Points are increased by 43.75%. The maximum stacks of Verde Rush Mark are increased to 20",
+                                                  "Damage dealt by all Techniques and Battlefield Skills is increased by 175%",
+                                                  "When the Battlefield Skill, Cero Sincretico, hits, it triggers an additional Verde Rush. The Base DMG of this Verde Rush equals to 350% of Nelliel\u0027s ATK. For each different debuff previously triggered on the enemy, this damage is doubled, up to a maximum of 8 times"
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "Reason To Fight",
+                   "weaponRarity":  "SSR",
+                   "weaponArt":  "/Images/nelliel/weapon-stamp.png",
+                   "coreArt":  "/Images/nelliel/core-stamp.png",
+                   "coreName":  "Former Espada Tres",
+                   "weaponDescription":  "Gamuza â€” channels Nelliel\u0027s lance thrusts into fluid Ultimate cycles and high-crit Thrust devastation."
+               },
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "325",
+                  "hp":  "1628"
+              },
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "118",
+                        "hp":  "583"
+                    },
+    "tier":  "S",
+    "rationale":  [
+                      "Nelliel is in Tier S as no other units provides as many benefits as she does. Her Verde Rush passive doubles Gin\u0027s Ailment DMG (Enemy has 50% Ailment resistance reduction) and similarly increases True Shikai Ichigo\u0027s ailment weighing. It\u0027s likely Ichigo will do less Ailment DMG with a new Thrust Tactic unless they also have a 50% Ailment resistance shred.",
+                      "The majority of Nel\u0027s damage comes from Ailment and Ultimates. Her own stamp set is too good to miss out on, though there have been cases where Kenpachi stamps could be used for Nel Double Support teams. Recommended passives are All DMG and Ult DMG for standard builds. With True Shikai\u0027s release, it is recommended to build Nel as a full support and give her Invigorate - Tactic.",
+                      "Unfortunately, Nelliel is a unit whose playstyle/convenience changes drastically with B6. As of July 2026, it is recommended to wait for a new Thrust Tactic if you currently have no intentions of pulling for B6 Nel.",
+                      "Nel should perform better with Toshiro Bond instead of her own, though tests suggest the ATK Bond is also useable for True Shikai teams.",
+                      "For B6 True Shikai teams, 168% Ult Charge is recommended to skip the followup explosion from her Special Attack in Resurrecion.",
+                      "At B4, 55% Crit Rate on stats page is enough to always guarantee crits."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "portrait":  "/Images/nelliel/portrait.png",
+                   "nameplate":  "/Images/nelliel/nameplate.png",
+                   "titlePlate":  "/Images/nelliel/title-plate.png",
+                   "coreHero":  "/Images/nelliel/core-hero.png",
+                   "boundarySplash":  "/Images/nelliel/boundary-splash.png",
+                   "victorySplash":  "/Images/nelliel/victory-splash.png",
+                   "gachaBanner":  "/Images/nelliel/gacha-banner.png",
+                   "weaponGachaBanner":  "/Images/nelliel/weapon-gacha-banner.png",
+                   "weaponBanner":  "/Images/nelliel/weapon-banner.png",
+                   "coreBanner":  "/Images/nelliel/core-banner.png",
+                   "foilCard":  "/Images/nelliel/foil-card.png",
+                   "showcaseArt":  "/Images/nelliel/showcase-art.png",
+                   "combatBust":  "/Images/nelliel/combat-bust.png",
+                   "avatar":  "/Images/nelliel/avatar.png",
+                   "skins":  [
+                                 "/Images/nelliel/skin-2.png"
+                             ]
+               }
 }

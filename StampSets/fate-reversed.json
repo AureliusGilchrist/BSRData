@@ -1,0 +1,9 @@
+{
+  "id": "fate-reversed",
+  "name": "Fate Reversed",
+  "ownerSlug": "uryu-vollstandig",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Finesse DMG by 15%. Increases Battlefield Skill DMG by 25%. Releasing a Battlefield Skill increases the entire team's Finesse Mastery by 5%. Whenever any teammate releases an Entry Skill, the character gains 25% Crit DMG for 30 seconds."
+  }
+}

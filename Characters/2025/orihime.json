@@ -1,183 +1,257 @@
 {
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "325",
-    "hp": "1628"
-  },
-  "weaponStats": {
-    "atk": "201",
-    "def": "118",
-    "hp": "583"
-  },
-  "art": "/Images/orihime/art.png",
-  "bestStamp": {
-    "mainStats": "1: HP%  •  2: HP%  •  3: HP%",
-    "notes": "Decent shield",
-    "setName": "Hidden Wisdom (3)",
-    "subStatPriority": "HP% > Flat HP > DEF% > Flat DEF"
-  },
-  "bondPriority": [
-    {
-      "description": "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
-      "name": "Mayuri Bond"
-    },
-    {
-      "description": "Increases ATK of all team characters during battle by 6%.",
-      "name": "ATK Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "Increases the duration of Tsubaki's Support to 20s.",
-      "icon": "/Images/orihime/boundary-1.png",
-      "level": 1,
-      "name": "Strength of Blossoms"
-    },
-    {
-      "description": "After releasing the technique Santenkesshun, instantly heals all characters in the team for 10% of Orihime's Max HP.",
-      "icon": "/Images/orihime/boundary-2.png",
-      "level": 2,
-      "name": "All Things Denied"
-    },
-    {
-      "description": "",
-      "icon": "/Images/orihime/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "Increases Healing Effects provided by Orihime by 20%.",
-      "icon": "/Images/orihime/boundary-4.png",
-      "level": 4,
-      "name": "Splendor"
-    },
-    {
-      "description": "",
-      "icon": "/Images/orihime/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "When an on-field character takes fatal DMG, Inoue instantly provides aid, restoring their HP to 50% of Max HP and granting them Invincibility for 3s. Triggers only once per stage.",
-      "icon": "/Images/orihime/boundary-6.png",
-      "level": 6,
-      "name": "The Final Gift"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Main",
-      "passiveSkills": [
-        "Invigorate",
-        "Restrain"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Hidden Wisdom",
-      "setPieces": [
-        {
-          "mainStat": "HP%",
-          "slot": 1
-        },
-        {
-          "mainStat": "HP%",
-          "slot": 2
-        },
-        {
-          "mainStat": "HP%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "HP% > Flat HP > DEF% > Flat DEF"
-    }
-  ],
-  "corePassives": [
-    {
-      "description": "The first character you switch in after Orihime releases a technique gains Tsubaki's Support for 10s. Tsubaki's Support: Increases All-Type DMG by 25%.",
-      "icon": "/Images/orihime/passive-1.png",
-      "name": "Tsubaki's Support"
-    },
-    {
-      "description": "Increases Orihime's Max HP by 25%.",
-      "icon": "/Images/orihime/passive-2.png",
-      "name": "Rikka's Protection"
-    },
-    {
-      "description": "Tsubaki's Support additionally increases the current character's ATK by an extra 25%.",
-      "icon": "/Images/orihime/passive-3.png",
-      "name": "Power of Rejection"
-    }
-  ],
-  "damageType": "Spirit",
-  "name": "Orihime Inoue",
-  "note": "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
-  "rarity": "SR",
-  "recommendedStopBoundary": 0,
-  "recommendedStopBoundaryF2P": 0,
-  "recommendedStopBoundaryP2W": 1,
-  "releaseDate": "21 Nov 2025",
-  "role": "Support",
-  "rotations": [
-    {
-      "name": "Shield Loop",
-      "steps": [
-        "Technique on cooldown",
-        "Swap out",
-        "Ultimate to heal as needed"
-      ],
-      "tags": [
-        "Sustain"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Orihime transforms Tsubaki into a sharp blade that performs ranged attacks, striking 4 times and dealing damage equal to 130.5% of ATK.",
-      "icon": "/Images/orihime/skill-basic.png",
-      "kind": "Basic Attack",
-      "name": "Kotenzanshun"
-    },
-    {
-      "description": "Orihime transforms Hinagiku, Baigon, and Lily into a shield that can absorb damage up to 9.75% of her Max HP + 1170 and last for 20s. \n While the shield is activate, she gains Super Armor, and this effect persists when switching characters.",
-      "icon": "/Images/orihime/skill-technique.png",
-      "kind": "Technique",
-      "name": "Santenkesshun"
-    },
-    {
-      "description": "Orihime has Shuno and Ayame form a shield that blocks debuffs, immediately restoring all teammates' HP for 12% of her Max Hp + 1350.",
-      "icon": "/Images/orihime/skill-ultimate.png",
-      "kind": "Ultimate",
-      "name": "Sotenkishun"
-    },
-    {
-      "description": "Orihime retreats a short distance and commands Tsubaki to attack the target, dealing damage equal to 288% of ATK and immediately restoring all teammates' HP for 6% of her Max HP + 675.",
-      "icon": "/Images/orihime/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter"
-    },
-    {
-      "description": "Dodge to avoid attacks right before they hit. When Perfect Dodge is triggered, inflicts True Time Freeze for 1.5s. This effect can be triggered once every 15s.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Dodge"
-    }
-  ],
-  "slug": "orihime",
-  "source": null,
-  "stamps": {
-    "core": {
-      "ascend1": [],
-      "ascend5": []
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [],
-      "ascend5": []
-    },
-    "weaponScope": "self"
-  },
-  "tier": "D",
-  "rationale": [
-    "TBD."
-  ],
-  "perfectStamps": []
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "325",
+                  "hp":  "1628"
+              },
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "118",
+                        "hp":  "583"
+                    },
+    "art":  "/Images/orihime/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: HP%  â€¢  2: HP%  â€¢  3: HP%",
+                      "notes":  "Decent shield",
+                      "setName":  "Hidden Wisdom (3)",
+                      "subStatPriority":  "HP% \u003e Flat HP \u003e DEF% \u003e Flat DEF"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
+                             "name":  "Mayuri Bond"
+                         },
+                         {
+                             "description":  "Increases ATK of all team characters during battle by 6%.",
+                             "name":  "ATK Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "Increases the duration of Tsubaki\u0027s Support to 20s.",
+                           "icon":  "/Images/orihime/boundary-1.png",
+                           "level":  1,
+                           "name":  "Strength of Blossoms"
+                       },
+                       {
+                           "description":  "After releasing the technique Santenkesshun, instantly heals all characters in the team for 10% of Orihime\u0027s Max HP.",
+                           "icon":  "/Images/orihime/boundary-2.png",
+                           "level":  2,
+                           "name":  "All Things Denied"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/orihime/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "Increases Healing Effects provided by Orihime by 20%.",
+                           "icon":  "/Images/orihime/boundary-4.png",
+                           "level":  4,
+                           "name":  "Splendor"
+                       },
+                       {
+                           "description":  "",
+                           "icon":  "/Images/orihime/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "When an on-field character takes fatal DMG, Inoue instantly provides aid, restoring their HP to 50% of Max HP and granting them Invincibility for 3s. Triggers only once per stage.",
+                           "icon":  "/Images/orihime/boundary-6.png",
+                           "level":  6,
+                           "name":  "The Final Gift"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Main",
+                       "passiveSkills":  [
+                                             "Invigorate",
+                                             "Restrain"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Hidden Wisdom",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "HP%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "HP%",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "HP%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "HP% \u003e Flat HP \u003e DEF% \u003e Flat DEF"
+                   }
+               ],
+    "corePassives":  [
+                         {
+                             "description":  "The first character you switch in after Orihime releases a technique gains Tsubaki\u0027s Support for 10s. Tsubaki\u0027s Support: Increases All-Type DMG by 25%.",
+                             "icon":  "/Images/orihime/passive-1.png",
+                             "name":  "Tsubaki\u0027s Support"
+                         },
+                         {
+                             "description":  "Increases Orihime\u0027s Max HP by 25%.",
+                             "icon":  "/Images/orihime/passive-2.png",
+                             "name":  "Rikka\u0027s Protection"
+                         },
+                         {
+                             "description":  "Tsubaki\u0027s Support additionally increases the current character\u0027s ATK by an extra 25%.",
+                             "icon":  "/Images/orihime/passive-3.png",
+                             "name":  "Power of Rejection"
+                         }
+                     ],
+    "damageType":  "Spirit",
+    "name":  "Orihime Inoue",
+    "note":  "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
+    "rarity":  "SR",
+    "recommendedStopBoundary":  0,
+    "recommendedStopBoundaryF2P":  0,
+    "recommendedStopBoundaryP2W":  1,
+    "releaseDate":  "21 Nov 2025",
+    "role":  "Support",
+    "rotations":  [
+                      {
+                          "name":  "Shield Loop",
+                          "steps":  [
+                                        "Technique on cooldown",
+                                        "Swap out",
+                                        "Ultimate to heal as needed"
+                                    ],
+                          "tags":  [
+                                       "Sustain"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Orihime transforms Tsubaki into a sharp blade that performs ranged attacks, striking 4 times and dealing damage equal to 130.5% of ATK.",
+                       "icon":  "/Images/orihime/skill-basic.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Kotenzanshun"
+                   },
+                   {
+                       "description":  "Orihime transforms Hinagiku, Baigon, and Lily into a shield that can absorb damage up to 9.75% of her Max HP + 1170 and last for 20s. \n While the shield is activate, she gains Super Armor, and this effect persists when switching characters.",
+                       "icon":  "/Images/orihime/skill-technique.png",
+                       "kind":  "Technique",
+                       "name":  "Santenkesshun"
+                   },
+                   {
+                       "description":  "Orihime has Shuno and Ayame form a shield that blocks debuffs, immediately restoring all teammates\u0027 HP for 12% of her Max Hp + 1350.",
+                       "icon":  "/Images/orihime/skill-ultimate.png",
+                       "kind":  "Ultimate",
+                       "name":  "Sotenkishun"
+                   },
+                   {
+                       "description":  "Orihime retreats a short distance and commands Tsubaki to attack the target, dealing damage equal to 288% of ATK and immediately restoring all teammates\u0027 HP for 6% of her Max HP + 675.",
+                       "icon":  "/Images/orihime/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter"
+                   },
+                   {
+                       "description":  "Dodge to avoid attacks right before they hit. When Perfect Dodge is triggered, inflicts True Time Freeze for 1.5s. This effect can be triggered once every 15s.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Dodge"
+                   }
+               ],
+    "slug":  "orihime",
+    "source":  null,
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 1.25% of Orihime\u0027s Max HP per second.",
+                                                "Increases healing effectiveness by 5% and restores 0.75% Ultimate Energy per second."
+                                            ],
+                                "ascend5":  [
+                                                "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 2.5% of Orihime\u0027s Max HP per second.",
+                                                "Increases healing effectiveness by 10% and restores 1.5% Ultimate Energy per second."
+                                            ],
+                                "ascend2":  [
+                                                "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 1.56% of Orihime\u0027s Max HP per second.",
+                                                "Increases healing effectiveness by 6.25% and restores 0.94% Ultimate Energy per second."
+                                            ],
+                                "ascend3":  [
+                                                "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 1.88% of Orihime\u0027s Max HP per second.",
+                                                "Increases healing effectiveness by 7.5% and restores 1.13% Ultimate Energy per second."
+                                            ],
+                                "ascend4":  [
+                                                "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 2.19% of Orihime\u0027s Max HP per second.",
+                                                "Increases healing effectiveness by 8.75% and restores 1.31% Ultimate Energy per second."
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Shield value granted by Technique by 12.5%.",
+                                                  "When Technique shields absorb damage, retaliates against the attacker for 125% of the absorbed DMG."
+                                              ],
+                                  "ascend5":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Shield value granted by Technique by 25%.",
+                                                  "When Technique shields absorb damage, retaliates against the attacker for 250% of the absorbed DMG."
+                                              ],
+                                  "ascend2":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Shield value granted by Technique by 15.63%.",
+                                                  "When Technique shields absorb damage, retaliates against the attacker for 156.25% of the absorbed DMG."
+                                              ],
+                                  "ascend3":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Shield value granted by Technique by 18.75%.",
+                                                  "When Technique shields absorb damage, retaliates against the attacker for 187.5% of the absorbed DMG."
+                                              ],
+                                  "ascend4":  [
+                                                  "Weapon Stats Boost +25%.",
+                                                  "Increases Shield value granted by Technique by 21.88%.",
+                                                  "When Technique shields absorb damage, retaliates against the attacker for 218.75% of the absorbed DMG."
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "Rikka\u0027s Defense",
+                   "weaponRarity":  "SR",
+                   "weaponArt":  "/Images/orihime/weapon-stamp.png",
+                   "coreArt":  "/Images/orihime/core-stamp.png",
+                   "coreName":  "Santen Kesshun",
+                   "weaponDescription":  "Shun Shun Rikka\u0027s protective barrier â€” bolsters shield strength and reflects absorbed blows back at attackers."
+               },
+    "tier":  "D",
+    "rationale":  [
+                      "TBD."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "nameplate":  "/Images/orihime/nameplate.png",
+                   "titlePlate":  "/Images/orihime/title-plate.png",
+                   "coreHero":  "/Images/orihime/core-hero.png",
+                   "boundarySplash":  "/Images/orihime/boundary-splash.png",
+                   "victorySplash":  "/Images/orihime/victory-splash.png",
+                   "weaponBanner":  "/Images/orihime/weapon-banner.png",
+                   "coreBanner":  "/Images/orihime/core-banner.png",
+                   "combatBust":  "/Images/orihime/combat-bust.png",
+                   "awakening":  "/Images/orihime/awakening.png",
+                   "avatar":  "/Images/orihime/avatar.png",
+                   "skins":  [
+                                 "/Images/orihime/skin-2.png"
+                             ]
+               }
 }

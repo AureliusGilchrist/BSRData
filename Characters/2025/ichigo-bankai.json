@@ -1,325 +1,376 @@
 {
-  "affiliation": "Shinigami",
-  "art": "/Images/ichigo-bankai/art.png",
-  "bestStamp": {
-    "mainStats": "1: Slash DMG Bonus > ATK%  •  2: Crit Rate  •  3: ATK%",
-    "notes": "First limited SSR banner character",
-    "setName": "Rising Black Moon (3)",
-    "subStatPriority": "Crit Rate > Crit DMG > Atk% > Flat ATK"
-  },
-  "bondPriority": [
-    {
-      "description": "Increases Slash DMG by 12% and All-Skill Mastery by 5% during battle. When Crit Rate is equal or higher than 60%, these effects are further increased by 100%.",
-      "name": "White Bond"
-    },
-    {
-      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
-      "name": "Toshiro Bond"
-    }
-  ],
-  "boundaries": [
-    {
-      "description": "After using a technique or counterattack, the critical rate of the special attack increases by 30% for 6 seconds, and can be stacked up to 2 times. Each time a special attack lands a critical hit, the cooldown of the technique is reduced by 0.5 seconds. This activates once every 0.5 seconds.",
-      "icon": "/Images/ichigo-bankai/boundary-1.png",
-      "level": 1,
-      "name": "Sun That Seals the Sky"
-    },
-    {
-      "description": "Increases Getsuga Mark duration by 3 seconds. Each time Ichigo hits an enemy affected by Getsuga Mark, all damage dealt by him increases by 3% for 5 seconds, stacking up to 5 times. When Ichigo is in the Hollowfied state, can be stacked up to 10 times.",
-      "icon": "/Images/ichigo-bankai/boundary-2.png",
-      "level": 2,
-      "name": "Rising Black Moon"
-    },
-    {
-      "description": "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
-      "icon": "/Images/ichigo-bankai/boundary-3.png",
-      "level": 3
-    },
-    {
-      "description": "Ichigo's counterattack deals 100% more damage.",
-      "icon": "/Images/ichigo-bankai/boundary-4.png",
-      "level": 4,
-      "name": "Soul Convergence"
-    },
-    {
-      "description": "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
-      "icon": "/Images/ichigo-bankai/boundary-5.png",
-      "level": 5
-    },
-    {
-      "description": "When Ichigo launches a special attack, it will grant a quick charge if one is not already present. Otherwise, it will be consumed instantly, increasing the damage of the special attack by an additional 100%.",
-      "icon": "/Images/ichigo-bankai/boundary-6.png",
-      "level": 6,
-      "name": "Edge of Black & White"
-    }
-  ],
-  "builds": [
-    {
-      "label": "Main",
-      "passiveSkills": [
-        "Special Attack",
-        "All DMG"
-      ],
-      "range": "B0W1C1 - B6W5C5",
-      "setName": "Rising Black Moon (3)",
-      "setPieces": [
-        {
-          "mainStat": "Slash DMG Bonus > ATK%",
-          "slot": 1
-        },
-        {
-          "mainStat": "Crit Rate > Crit DMG",
-          "slot": 2
-        },
-        {
-          "mainStat": "ATK%",
-          "slot": 3
-        }
-      ],
-      "subStatPriority": "Crit Rate > Crit DMG > ATK% > Flat ATK",
-      "targets": {
-        "ultChargeRate": "140%+"
-      }
-    }
-  ],
-  "color": "Red",
-  "corePassives": [
-    {
-      "description": "Special attacks will prioritize enemies inflicted with Getsuga Mark.",
-      "icon": "/Images/ichigo-bankai/passive-1.png",
-      "name": "Getsuga"
-    },
-    {
-      "description": "Ichigo deals 25% more damage against enemies inflicted with Getsuga Mark.",
-      "icon": "/Images/ichigo-bankai/passive-2.png",
-      "name": "Follow-up Attack"
-    },
-    {
-      "description": "While in the Hollowfied state, releasing special attacks increases the damage of the next Ultimate Deathblow by 20%. Stacks up to 4 times.",
-      "icon": "/Images/ichigo-bankai/passive-3.png",
-      "name": "Mask of Hollow"
-    },
-    {
-      "description": "When Ichigo's critical rate exceeds 100%, each 1% over will convert into 2% additional critical damage.",
-      "icon": "/Images/ichigo-bankai/passive-4.png",
-      "name": "Spirit Surge"
-    }
-  ],
-  "damageType": "Slash",
-  "limited": "Limited",
-  "name": "Ichigo Kurosaki (Bankai)",
-  "rarity": "SSR",
-  "recommendedStopBoundary": 6,
-  "recommendedStopBoundaryF2P": 1,
-  "recommendedStopBoundaryP2W": 6,
-  "releaseDate": "21 Nov 2025",
-  "role": "Assault",
-  "rotations": [
-    {
-      "iconSteps": [
-        {
-          "actions": [
-            {
-              "kind": "Technique",
-              "label": "Buffs"
-            }
-          ],
-          "slug": "kisuke"
-        },
-        {
-          "actions": [
-            {
-              "label": "Swap In",
-              "slug": "ichigo-bankai"
-            }
-          ],
-          "slug": "kisuke"
-        },
-        {
-          "actions": [
-            {
-              "kind": "Technique"
-            },
-            {
-              "kind": "Basic Attack",
-              "label": "×3"
-            },
-            {
-              "kind": "Special Attack"
-            }
-          ],
-          "slug": "ichigo-bankai"
-        },
-        {
-          "actions": [
-            {
-              "kind": "Ultimate"
-            }
-          ],
-          "slug": "ichigo-bankai"
-        },
-        {
-          "actions": [
-            {
-              "kind": "Battlefield Skill"
-            }
-          ],
-          "slug": "kisuke"
-        }
-      ],
-      "name": "Getsuga Opener",
-      "notes": "This character will require a lot of quickswaps",
-      "steps": [
-        "Ichigo Technique → Special Attack",
-        "Kisuke Technique → White Special Attack → Technique",
-        "Ichigo Counter → Special Attack → Kisuke Special Attack (2x) → White Basic Attacks (1-2)",
-        "Ichigo Technique → Special Attack → Kisuke Ultimate → White Basic Attacks (1-2) → Battlefield",
-        "Finish Battlefield combo → Kisuke Technique → Ichigo Ultimate"
-      ],
-      "tags": [
-        "Opener"
-      ]
-    },
-    {
-      "iconSteps": [
-        {
-          "actions": [
-            {
-              "kind": "Counter"
-            }
-          ],
-          "slug": "ichigo-bankai"
-        },
-        {
-          "actions": [
-            {
-              "kind": "Basic Attack",
-              "label": "×3"
-            },
-            {
-              "kind": "Technique"
-            }
-          ],
-          "slug": "ichigo-bankai"
-        },
-        {
-          "actions": [
-            {
-              "kind": "Repeat",
-              "label": "Step 1"
-            }
-          ],
-          "slug": "ichigo-bankai"
-        }
-      ],
-      "name": "Burst in Ultimate",
-      "steps": [
-        "After activating Ultimate → Special Attack (cancel it immediately) → Manual Counter → Special Attack",
-        "White Special Attack → Manual Counter → Technique → Ichigo Counter → Special Attack",
-        "Battlefield → White Ultimate → Kisuke Special Attack (1-2)",
-        "Ichigo Technique → Special Attack → Technique → Special Attack → Ultimate → Basic Attack (x3) → Special Attack → Kisuke Ultimate → White Ultimate"
-      ],
-      "tags": [
-        "Burst"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "description": "Ichigo strikes 5 times with Tensa Zangetsu, dealing damage equal to 617.5% of ATK and gaining Spiritual Pressure. \n Stop attacking after the 3rd strike, and Ichigo will charge briefly. When a glow appears, tap the Basic Attack button to release a special attack. ~~Tenbu Renjin~~ Ichigo slashes 6 times in rapid succession, dealing damage equal to 447.5% of ATK. ~~Hollowfication - Super High-speed Slash~~ Hollowfied \n Increases the total DMG of the 5 basic attacks to 917.5%. Increase the total DMG of the special attack Tenbu Renjin to 665%.",
-      "icon": "/Images/ichigo-bankai/skill-1.png",
-      "kind": "Basic Attack",
-      "name": "Super High-speed Slash"
-    },
-    {
-      "description": "Ichigo release a dark sword wave that strikes the target from afar, dealing DMG equal to 580% of ATK and inflicting 1 stack of Getsuga Mark for 5s. \n Tap the basic attack button when the technique hits the enemy, and Ichigo will dash to them and release a special attack. ~~Hollowfication - Getsuga Tensho~~ Hollowfied \n After Hollowfication, Ichigo releases a Getsuga Tensho twice in a row, dealing DMG equal to 870% of ATK with the first attack and 870% of ATK with the second.",
-      "icon": "/Images/ichigo-bankai/skill-2.png",
-      "kind": "Technique",
-      "name": "Getsuga Tensho"
-    },
-    {
-      "description": "Ichigo releases his Hollow powers to immediately release a counterattack, reset his technique cooldown, and get Hollowfied for 10s. \n During this time, Ichigo gains the following effects: he is harder to interrupt, has greatly increased DMG, is able to release techniques twice in a row, his HP won't drop below 1, and his Ultimate is replaced with Deathblow. ~~Deathblow~~ Release again while Hollowfied \n Ichigo releases dark Getsuga Tensho infused with the Force of Hollow, dealing 1242.5% damage to the target. Getsuga Tensho then explodes, dealing 3750% damage to all enemies in range. This skill can only be released once while under the Hollowfied state. If not manually released during the Hollowfied state, it will automatically trigger when the Hollowfied state ends.",
-      "icon": "/Images/ichigo-bankai/skill-3.png",
-      "kind": "Ultimate",
-      "name": "Hollowfication"
-    },
-    {
-      "description": "After dodging an enemy attack, Ichigo performs a rapid counterattack with Tensa Zangetsu, dealing 1262.5% damage and launching the attacker. \n The final strike of the counterattack inflicts 1 stack of Getsuga Mark on the target. Tap the Basic Attack button to instantly follow up with a special attack. \n While releasing the skill, Ichigo gains Invincibility. ~~Hollowfication - Counter~~ Hollowfied \n After dodging an enemy attack, Ichigo performs a rapid counterattack with Tensa Zangetsu, dealing 1262.5% damage and launching the attacker. \n The final strike of the counterattack inflicts 1 stack of Getsuga Mark on the target. Tap the Basic Attack button to instantly follow up with a special attack. \n While releasing the skill, Ichigo gains Invincibility.",
-      "icon": "/Images/ichigo-bankai/skill-counter.png",
-      "kind": "Counter",
-      "name": "Counter"
-    },
-    {
-      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Ichigo gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
-      "icon": "/Images/_shared/skill-dodge.svg",
-      "kind": "Dodge",
-      "name": "Flash Step"
-    }
-  ],
-  "slug": "ichigo-bankai",
-  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/ichigo-bankai",
-  "stamps": {
-    "core": {
-      "ascend1": [
-        "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
-        "While Hollowfied, Ichigo's Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
-        "Increases counterattack DMG by 60%",
-        "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
-        "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
-      ],
-      "ascend5": [
-        "While Hollowfied, manual counterattacks enabled. Crit Rate +30%; manually releasing counterattacks: +50%",
-        "Counterattack DMG +120%",
-        "Ultimate Energy Charge Rate +40%, full Ultimate Energy at battle start",
-        "20s after Hollowfication ends: Technique cooldown -70%"
-      ]
-    },
-    "coreScope": "self",
-    "weapon": {
-      "ascend1": [
-        "Increases Crit Rate by 15%",
-        "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 100% of the special attack ATK. This also counts as a special attack"
-      ],
-      "ascend5": [
-        "Increases Crit Rate by 30%",
-        "When releasing special attacks, Ichigo summons two afterimages dealing total DMG equal to 200% of the special attack ATK. This also counts as a special attack"
-      ],
-      "ascend2": [
-        "Increases Crit Rate by 18.75%",
-        "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 125% of the special attack ATK. This also counts as a special attack"
-      ],
-      "ascend3": [
-        "Increases Crit Rate by 22.5%",
-        "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 150% of the special attack ATK. This also counts as a special attack"
-      ],
-      "ascend4": [
-        "Increases Crit Rate by 26.25%",
-        "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 175% of the special attack ATK. This also counts as a special attack"
-      ],
-      "estimated": [
-        2,
-        3,
-        4
-      ]
-    },
-    "weaponScope": "self"
-  },
-  "stats": {
-    "atk": "335",
-    "critDamage": "+50%",
-    "critRate": "5%",
-    "def": "327",
-    "hp": "1626"
-  },
-  "tier": "A",
-  "weaponStats": {
-    "atk": "201",
-    "def": "119",
-    "hp": "582"
-  },
-  "wikiSource": "https://bleachsoulresonance.wiki.gg/wiki/Ichigo_Kurosaki_(Bankai)",
-  "rationale": [
-    "Tests confirm Bichigo's own stamp set is superior to Kenpachi's. The Kenpachi set provides 20% ATK and 50% Crit DMG. The latter being somewhat obsolete as Bichigo is a Crit battery by himself. Bichigo's stamp set provides 18% ATK, 11% Slash DMG, and 28% Special Attack DMG. 70% of Bichigo's dmg comes from Special Attacks."
-  ],
-  "perfectStamps": []
+    "affiliation":  "Shinigami",
+    "art":  "/Images/ichigo-bankai/art.png",
+    "bestStamp":  {
+                      "mainStats":  "1: Slash DMG Bonus \u003e ATK%  â€¢  2: Crit Rate  â€¢  3: ATK%",
+                      "notes":  "First limited SSR banner character",
+                      "setName":  "Rising Black Moon (3)",
+                      "subStatPriority":  "Crit Rate \u003e Crit DMG \u003e Atk% \u003e Flat ATK"
+                  },
+    "bondPriority":  [
+                         {
+                             "description":  "Increases Slash DMG by 12% and All-Skill Mastery by 5% during battle. When Crit Rate is equal or higher than 60%, these effects are further increased by 100%.",
+                             "name":  "White Bond"
+                         },
+                         {
+                             "description":  "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+                             "name":  "Toshiro Bond"
+                         }
+                     ],
+    "boundaries":  [
+                       {
+                           "description":  "After using a technique or counterattack, the critical rate of the special attack increases by 30% for 6 seconds, and can be stacked up to 2 times. Each time a special attack lands a critical hit, the cooldown of the technique is reduced by 0.5 seconds. This activates once every 0.5 seconds.",
+                           "icon":  "/Images/ichigo-bankai/boundary-1.png",
+                           "level":  1,
+                           "name":  "Sun That Seals the Sky"
+                       },
+                       {
+                           "description":  "Increases Getsuga Mark duration by 3 seconds. Each time Ichigo hits an enemy affected by Getsuga Mark, all damage dealt by him increases by 3% for 5 seconds, stacking up to 5 times. When Ichigo is in the Hollowfied state, can be stacked up to 10 times.",
+                           "icon":  "/Images/ichigo-bankai/boundary-2.png",
+                           "level":  2,
+                           "name":  "Rising Black Moon"
+                       },
+                       {
+                           "description":  "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
+                           "icon":  "/Images/ichigo-bankai/boundary-3.png",
+                           "level":  3
+                       },
+                       {
+                           "description":  "Ichigo\u0027s counterattack deals 100% more damage.",
+                           "icon":  "/Images/ichigo-bankai/boundary-4.png",
+                           "level":  4,
+                           "name":  "Soul Convergence"
+                       },
+                       {
+                           "description":  "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
+                           "icon":  "/Images/ichigo-bankai/boundary-5.png",
+                           "level":  5
+                       },
+                       {
+                           "description":  "When Ichigo launches a special attack, it will grant a quick charge if one is not already present. Otherwise, it will be consumed instantly, increasing the damage of the special attack by an additional 100%.",
+                           "icon":  "/Images/ichigo-bankai/boundary-6.png",
+                           "level":  6,
+                           "name":  "Edge of Black \u0026 White"
+                       }
+                   ],
+    "builds":  [
+                   {
+                       "label":  "Main",
+                       "passiveSkills":  [
+                                             "Special Attack",
+                                             "All DMG"
+                                         ],
+                       "range":  "B0W1C1 - B6W5C5",
+                       "setName":  "Rising Black Moon (3)",
+                       "setPieces":  [
+                                         {
+                                             "mainStat":  "Slash DMG Bonus \u003e ATK%",
+                                             "slot":  1
+                                         },
+                                         {
+                                             "mainStat":  "Crit Rate \u003e Crit DMG",
+                                             "slot":  2
+                                         },
+                                         {
+                                             "mainStat":  "ATK%",
+                                             "slot":  3
+                                         }
+                                     ],
+                       "subStatPriority":  "Crit Rate \u003e Crit DMG \u003e ATK% \u003e Flat ATK",
+                       "targets":  {
+                                       "ultChargeRate":  "140%+"
+                                   }
+                   }
+               ],
+    "color":  "Red",
+    "corePassives":  [
+                         {
+                             "description":  "Special attacks will prioritize enemies inflicted with Getsuga Mark.",
+                             "icon":  "/Images/ichigo-bankai/passive-1.png",
+                             "name":  "Getsuga"
+                         },
+                         {
+                             "description":  "Ichigo deals 25% more damage against enemies inflicted with Getsuga Mark.",
+                             "icon":  "/Images/ichigo-bankai/passive-2.png",
+                             "name":  "Follow-up Attack"
+                         },
+                         {
+                             "description":  "While in the Hollowfied state, releasing special attacks increases the damage of the next Ultimate Deathblow by 20%. Stacks up to 4 times.",
+                             "icon":  "/Images/ichigo-bankai/passive-3.png",
+                             "name":  "Mask of Hollow"
+                         },
+                         {
+                             "description":  "When Ichigo\u0027s critical rate exceeds 100%, each 1% over will convert into 2% additional critical damage.",
+                             "icon":  "/Images/ichigo-bankai/passive-4.png",
+                             "name":  "Spirit Surge"
+                         }
+                     ],
+    "damageType":  "Slash",
+    "limited":  "Limited",
+    "name":  "Ichigo Kurosaki (Bankai)",
+    "rarity":  "SSR",
+    "recommendedStopBoundary":  6,
+    "recommendedStopBoundaryF2P":  1,
+    "recommendedStopBoundaryP2W":  6,
+    "releaseDate":  "21 Nov 2025",
+    "role":  "Assault",
+    "rotations":  [
+                      {
+                          "iconSteps":  [
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Technique",
+                                                                    "label":  "Buffs"
+                                                                }
+                                                            ],
+                                                "slug":  "kisuke"
+                                            },
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "label":  "Swap In",
+                                                                    "slug":  "ichigo-bankai"
+                                                                }
+                                                            ],
+                                                "slug":  "kisuke"
+                                            },
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Technique"
+                                                                },
+                                                                {
+                                                                    "kind":  "Basic Attack",
+                                                                    "label":  "Ã—3"
+                                                                },
+                                                                {
+                                                                    "kind":  "Special Attack"
+                                                                }
+                                                            ],
+                                                "slug":  "ichigo-bankai"
+                                            },
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Ultimate"
+                                                                }
+                                                            ],
+                                                "slug":  "ichigo-bankai"
+                                            },
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Battlefield Skill"
+                                                                }
+                                                            ],
+                                                "slug":  "kisuke"
+                                            }
+                                        ],
+                          "name":  "Getsuga Opener",
+                          "notes":  "This character will require a lot of quickswaps",
+                          "steps":  [
+                                        "Ichigo Technique â†’ Special Attack",
+                                        "Kisuke Technique â†’ White Special Attack â†’ Technique",
+                                        "Ichigo Counter â†’ Special Attack â†’ Kisuke Special Attack (2x) â†’ White Basic Attacks (1-2)",
+                                        "Ichigo Technique â†’ Special Attack â†’ Kisuke Ultimate â†’ White Basic Attacks (1-2) â†’ Battlefield",
+                                        "Finish Battlefield combo â†’ Kisuke Technique â†’ Ichigo Ultimate"
+                                    ],
+                          "tags":  [
+                                       "Opener"
+                                   ]
+                      },
+                      {
+                          "iconSteps":  [
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Counter"
+                                                                }
+                                                            ],
+                                                "slug":  "ichigo-bankai"
+                                            },
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Basic Attack",
+                                                                    "label":  "Ã—3"
+                                                                },
+                                                                {
+                                                                    "kind":  "Technique"
+                                                                }
+                                                            ],
+                                                "slug":  "ichigo-bankai"
+                                            },
+                                            {
+                                                "actions":  [
+                                                                {
+                                                                    "kind":  "Repeat",
+                                                                    "label":  "Step 1"
+                                                                }
+                                                            ],
+                                                "slug":  "ichigo-bankai"
+                                            }
+                                        ],
+                          "name":  "Burst in Ultimate",
+                          "steps":  [
+                                        "After activating Ultimate â†’ Special Attack (cancel it immediately) â†’ Manual Counter â†’ Special Attack",
+                                        "White Special Attack â†’ Manual Counter â†’ Technique â†’ Ichigo Counter â†’ Special Attack",
+                                        "Battlefield â†’ White Ultimate â†’ Kisuke Special Attack (1-2)",
+                                        "Ichigo Technique â†’ Special Attack â†’ Technique â†’ Special Attack â†’ Ultimate â†’ Basic Attack (x3) â†’ Special Attack â†’ Kisuke Ultimate â†’ White Ultimate"
+                                    ],
+                          "tags":  [
+                                       "Burst"
+                                   ]
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "description":  "Ichigo strikes 5 times with Tensa Zangetsu, dealing damage equal to 617.5% of ATK and gaining Spiritual Pressure. \n Stop attacking after the 3rd strike, and Ichigo will charge briefly. When a glow appears, tap the Basic Attack button to release a special attack. ~~Tenbu Renjin~~ Ichigo slashes 6 times in rapid succession, dealing damage equal to 447.5% of ATK. ~~Hollowfication - Super High-speed Slash~~ Hollowfied \n Increases the total DMG of the 5 basic attacks to 917.5%. Increase the total DMG of the special attack Tenbu Renjin to 665%.",
+                       "icon":  "/Images/ichigo-bankai/skill-1.png",
+                       "kind":  "Basic Attack",
+                       "name":  "Super High-speed Slash"
+                   },
+                   {
+                       "description":  "Ichigo release a dark sword wave that strikes the target from afar, dealing DMG equal to 580% of ATK and inflicting 1 stack of Getsuga Mark for 5s. \n Tap the basic attack button when the technique hits the enemy, and Ichigo will dash to them and release a special attack. ~~Hollowfication - Getsuga Tensho~~ Hollowfied \n After Hollowfication, Ichigo releases a Getsuga Tensho twice in a row, dealing DMG equal to 870% of ATK with the first attack and 870% of ATK with the second.",
+                       "icon":  "/Images/ichigo-bankai/skill-2.png",
+                       "kind":  "Technique",
+                       "name":  "Getsuga Tensho"
+                   },
+                   {
+                       "description":  "Ichigo releases his Hollow powers to immediately release a counterattack, reset his technique cooldown, and get Hollowfied for 10s. \n During this time, Ichigo gains the following effects: he is harder to interrupt, has greatly increased DMG, is able to release techniques twice in a row, his HP won\u0027t drop below 1, and his Ultimate is replaced with Deathblow. ~~Deathblow~~ Release again while Hollowfied \n Ichigo releases dark Getsuga Tensho infused with the Force of Hollow, dealing 1242.5% damage to the target. Getsuga Tensho then explodes, dealing 3750% damage to all enemies in range. This skill can only be released once while under the Hollowfied state. If not manually released during the Hollowfied state, it will automatically trigger when the Hollowfied state ends.",
+                       "icon":  "/Images/ichigo-bankai/skill-3.png",
+                       "kind":  "Ultimate",
+                       "name":  "Hollowfication"
+                   },
+                   {
+                       "description":  "After dodging an enemy attack, Ichigo performs a rapid counterattack with Tensa Zangetsu, dealing 1262.5% damage and launching the attacker. \n The final strike of the counterattack inflicts 1 stack of Getsuga Mark on the target. Tap the Basic Attack button to instantly follow up with a special attack. \n While releasing the skill, Ichigo gains Invincibility. ~~Hollowfication - Counter~~ Hollowfied \n After dodging an enemy attack, Ichigo performs a rapid counterattack with Tensa Zangetsu, dealing 1262.5% damage and launching the attacker. \n The final strike of the counterattack inflicts 1 stack of Getsuga Mark on the target. Tap the Basic Attack button to instantly follow up with a special attack. \n While releasing the skill, Ichigo gains Invincibility.",
+                       "icon":  "/Images/ichigo-bankai/skill-counter.png",
+                       "kind":  "Counter",
+                       "name":  "Counter"
+                   },
+                   {
+                       "description":  "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Ichigo gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
+                       "icon":  "/Images/_shared/skill-dodge.svg",
+                       "kind":  "Dodge",
+                       "name":  "Flash Step"
+                   }
+               ],
+    "slug":  "ichigo-bankai",
+    "source":  "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/ichigo-bankai",
+    "stamps":  {
+                   "core":  {
+                                "ascend1":  [
+                                                "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+                                                "While Hollowfied, Ichigo\u0027s Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+                                                "Increases counterattack DMG by 60%",
+                                                "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+                                                "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+                                            ],
+                                "ascend5":  [
+                                                "While Hollowfied, manual counterattacks enabled. Crit Rate +30%; manually releasing counterattacks: +50%",
+                                                "Counterattack DMG +120%",
+                                                "Ultimate Energy Charge Rate +40%, full Ultimate Energy at battle start",
+                                                "20s after Hollowfication ends: Technique cooldown -70%"
+                                            ],
+                                "ascend2":  [
+                                                "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+                                                "While Hollowfied, Ichigo\u0027s Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+                                                "Increases counterattack DMG by 60%",
+                                                "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+                                                "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+                                            ],
+                                "ascend3":  [
+                                                "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+                                                "While Hollowfied, Ichigo\u0027s Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+                                                "Increases counterattack DMG by 60%",
+                                                "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+                                                "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+                                            ],
+                                "ascend4":  [
+                                                "While Hollowfied, the counter button can be manually tapped to launch counterattacks",
+                                                "While Hollowfied, Ichigo\u0027s Crit Rate increases by 15%. Manually releasing counterattacks increases the Crit Rate Bonus to 25%",
+                                                "Increases counterattack DMG by 60%",
+                                                "Increases Ultimate Energy Charge Rate by 20% and gains full Ultimate Energy upon the battle begins",
+                                                "For 20 seconds after Hollowfied state ends, Technique cooldown is reduced by 70%"
+                                            ],
+                                "estimated":  [
+                                                  2,
+                                                  3,
+                                                  4
+                                              ]
+                            },
+                   "coreScope":  "self",
+                   "weapon":  {
+                                  "ascend1":  [
+                                                  "Increases Crit Rate by 15%",
+                                                  "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 100% of the special attack ATK. This also counts as a special attack"
+                                              ],
+                                  "ascend5":  [
+                                                  "Increases Crit Rate by 30%",
+                                                  "When releasing special attacks, Ichigo summons two afterimages dealing total DMG equal to 200% of the special attack ATK. This also counts as a special attack"
+                                              ],
+                                  "ascend2":  [
+                                                  "Increases Crit Rate by 18.75%",
+                                                  "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 125% of the special attack ATK. This also counts as a special attack"
+                                              ],
+                                  "ascend3":  [
+                                                  "Increases Crit Rate by 22.5%",
+                                                  "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 150% of the special attack ATK. This also counts as a special attack"
+                                              ],
+                                  "ascend4":  [
+                                                  "Increases Crit Rate by 26.25%",
+                                                  "When releasing special attacks, Ichigo summons two afterimages to attack the target, dealing total DMG equal to 175% of the special attack ATK. This also counts as a special attack"
+                                              ],
+                                  "estimated":  [
+                                                    2,
+                                                    3,
+                                                    4
+                                                ]
+                              },
+                   "weaponScope":  "self",
+                   "weaponName":  "Power of Hollowfication",
+                   "weaponRarity":  "SSR",
+                   "weaponArt":  "/Images/ichigo-bankai/weapon-stamp.png",
+                   "coreArt":  "/Images/ichigo-bankai/core-stamp.png",
+                   "coreName":  "Black Moon Rising",
+                   "weaponDescription":  "Tensa Zangetsu â€” compresses Ichigo\u0027s immense spiritual pressure into blistering Bankai speed and relentless Slash bursts."
+               },
+    "stats":  {
+                  "atk":  "335",
+                  "critDamage":  "+50%",
+                  "critRate":  "5%",
+                  "def":  "327",
+                  "hp":  "1626"
+              },
+    "tier":  "A",
+    "weaponStats":  {
+                        "atk":  "201",
+                        "def":  "119",
+                        "hp":  "582"
+                    },
+    "wikiSource":  "https://bleachsoulresonance.wiki.gg/wiki/Ichigo_Kurosaki_(Bankai)",
+    "rationale":  [
+                      "Tests confirm Bichigo\u0027s own stamp set is superior to Kenpachi\u0027s. The Kenpachi set provides 20% ATK and 50% Crit DMG. The latter being somewhat obsolete as Bichigo is a Crit battery by himself. Bichigo\u0027s stamp set provides 18% ATK, 11% Slash DMG, and 28% Special Attack DMG. 70% of Bichigo\u0027s dmg comes from Special Attacks."
+                  ],
+    "perfectStamps":  [
+
+                      ],
+    "assets":  {
+                   "portrait":  "/Images/ichigo-bankai/portrait.png",
+                   "nameplate":  "/Images/ichigo-bankai/nameplate.png",
+                   "titlePlate":  "/Images/ichigo-bankai/title-plate.png",
+                   "coreHero":  "/Images/ichigo-bankai/core-hero.png",
+                   "boundarySplash":  "/Images/ichigo-bankai/boundary-splash.png",
+                   "victorySplash":  "/Images/ichigo-bankai/victory-splash.png",
+                   "weaponBanner":  "/Images/ichigo-bankai/weapon-banner.png",
+                   "coreBanner":  "/Images/ichigo-bankai/core-banner.png",
+                   "foilCard":  "/Images/ichigo-bankai/foil-card.png",
+                   "combatBust":  "/Images/ichigo-bankai/combat-bust.png",
+                   "awakening":  "/Images/ichigo-bankai/awakening.png",
+                   "avatar":  "/Images/ichigo-bankai/avatar.png",
+                   "skins":  [
+                                 "/Images/ichigo-bankai/skin-2.png"
+                             ]
+               }
 }

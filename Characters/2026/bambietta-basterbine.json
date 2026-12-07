@@ -11,7 +11,7 @@
     "mainStats": "1: Finesse DMG > ATK%  •  2: Crit Rate > Crit DMG  •  3: ATK%",
     "notes": "W5 provides 50% Crit Rate.",
     "setName": "Crushing Force (3)",
-    "subStatPriority": "Crit Rate (100% on stats page) > Crit DMG > ATK% > Ult Charge Rate (124% at B6) > Flat ATK"
+    "subStatPriority": "Crit Rate (100% on stats page) > Crit DMG > ATK% > Ult Charge Rate (133% at B6) > Flat ATK"
   },
   "bondPriority": [
     {
@@ -72,7 +72,7 @@
           "slot": 2
         },
         {
-          "mainStat": "Ult Charge Rate > ATK%",
+          "mainStat": "ATK%",
           "slot": 3
         }
       ],
@@ -102,9 +102,9 @@
           "slot": 3
         }
       ],
-      "subStatPriority": "Crit Rate (100% stats page) > Crit DMG > ATK% > Ult Charge Rate (124%) > Flat ATK",
+      "subStatPriority": "Crit Rate (100% stats page) > Crit DMG > ATK% > Ult Charge Rate (133%) > Flat ATK",
       "targets": {
-        "ultChargeRate": "~124%"
+        "ultChargeRate": "~133%"
       }
     }
   ],
@@ -115,7 +115,7 @@
       "name": "Shrift E"
     },
     {
-      "description": "If a character other than Bambietta uses an Entry Skill, Bambietta gains Spiritual Pressure. When another character uses counterattack, Bambiatta gains 15~20 Spiritual Pressure.",
+      "description": "If a character other than Bambietta uses an Entry Skill, Bambietta gains Spiritual Pressure. When another character uses counterattack, Bambietta gains 15~20 Spiritual Pressure.",
       "icon": "/Images/bambietta-basterbine/passive-2.png",
       "name": "Bambi Squad Captain"
     },
@@ -136,8 +136,7 @@
   "rarity": "SSR",
   "rationale": [
     "Her weapon stamp provides 50% Crit Rate at W5. Adjust stats as necessary based on your weapon ascension.",
-    "Tests reveal that 119% Ult Charge is not enough at B6 (you will still need a few extra basic attacks to have Ultimate ready). 124% is the minimum required.",
-    "Bambietta's current highest recorded damage against Runuganga is 18,208,427,382 in NA. Her team is currently stronger than B6 Gin thrust team in coop."
+    "Tests reveal that 119% Ult Charge is not enough at B6 (you will still need a few extra basic attacks to have Ultimate ready). 124% is the minimum required for Aizen teams. For Uryu team, 133% Ult Charge on Bambi will be required. With the release of Candice, a rotation using 0% Ult Charge for Bambi is possible."
   ],
   "recommendedStopBoundary": 6,
   "recommendedStopBoundaryF2P": 1,
@@ -146,10 +145,14 @@
   "role": "Assault",
   "rotations": [
     {
-      "name": "100% Crit Rate on stats page / 124% Ult Charge",
+      "name": "100% Crit Rate on stats page / 0% Ult Charge",
       "notes": "",
       "steps": [
-        "TBD"
+        "Followup",
+        "Swap to support setup and battlefield",
+        "Entry skill",
+        "Basic Attack x10",
+        "Ultimate"
       ],
       "tags": [
         "Opener",
@@ -172,7 +175,7 @@
     },
     {
       "description": "Bambietta enters the field from backline in Vollstanding and bombards enemies with Reishi Bombs, dealing damage equal to 920%~2300% of ATK.",
-      "icon": "/Images/bambietta-basterbine/passive-1.png",
+      "icon": "/Images/bambietta-basterbine/skill-ultimate-3.png",
       "kind": "Entry Skill",
       "name": "Gliding Bombardment"
     },
@@ -239,9 +242,41 @@
         "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 1%.",
         "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 5%, and the Explosion stacks are no longer cleared.",
         "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "ascend2": [
+        "Increases Crit Rate by 31.25%.",
+        "Increases Spiritual Pressure gained through the passive skill Bambi Squad Captain to 1.5 times the original amount.",
+        "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 0.63%.",
+        "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 3.13%, and the Explosion stacks are no longer cleared.",
+        "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "ascend3": [
+        "Increases Crit Rate by 37.5%.",
+        "Increases Spiritual Pressure gained through the passive skill Bambi Squad Captain to 1.5 times the original amount.",
+        "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 0.75%.",
+        "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 3.75%, and the Explosion stacks are no longer cleared.",
+        "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "ascend4": [
+        "Increases Crit Rate by 43.75%.",
+        "Increases Spiritual Pressure gained through the passive skill Bambi Squad Captain to 1.5 times the original amount.",
+        "While in the Vollstandig state, for each stack of Explosion on the target, increases the damage dealt by 0.88%.",
+        "When releasing Finishing Bombardment via the final hit of Basic Attack Chain Bombardment, DEF ignored through Explosion increases by 4.38%, and the Explosion stacks are no longer cleared.",
+        "When exiting the Vollstandig state and converting stored excess Spiritual Pressure, the conversion ratio increases to 1:1."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Total Ruin",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/bambietta-basterbine/weapon-stamp.png",
+    "coreArt": "/Images/bambietta-basterbine/core-stamp.png",
+    "coreName": "Zofiel Detonation",
+    "weaponDescription": "Schrift E — The Explode. Turns every reishi strike into an unstoppable Finesse detonation."
   },
   "stats": {
     "atk": "335",
@@ -258,5 +293,20 @@
     "atk": "201",
     "def": "119",
     "hp": "581"
+  },
+  "assets": {
+    "portrait": "/Images/bambietta-basterbine/portrait.png",
+    "nameplate": "/Images/bambietta-basterbine/nameplate.png",
+    "titlePlate": "/Images/bambietta-basterbine/title-plate.png",
+    "coreHero": "/Images/bambietta-basterbine/core-hero.png",
+    "boundarySplash": "/Images/bambietta-basterbine/boundary-splash.png",
+    "victorySplash": "/Images/bambietta-basterbine/victory-splash.png",
+    "gachaBanner": "/Images/bambietta-basterbine/gacha-banner.png",
+    "weaponGachaBanner": "/Images/bambietta-basterbine/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/bambietta-basterbine/weapon-banner.png",
+    "coreBanner": "/Images/bambietta-basterbine/core-banner.png",
+    "foilCard": "/Images/bambietta-basterbine/foil-card.png",
+    "showcaseArt": "/Images/bambietta-basterbine/showcase-art.png",
+    "bloodwarBanner": "/Images/bambietta-basterbine/bloodwar-banner.png"
   }
 }

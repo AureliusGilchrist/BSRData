@@ -178,6 +178,23 @@
       "ascend5": [
         "Increases Rangiku's Ultimate Energy Charge Rate by 50%",
         "Increases Ultimate DMG by 200% and inflicts 4 extra stacks of Haineko Mark on the enemy"
+      ],
+      "ascend2": [
+        "Increases Rangiku's Ultimate Energy Charge Rate by 31.25%",
+        "Increases Ultimate DMG by 125% and inflicts 4 extra stacks of Haineko Mark on the enemy"
+      ],
+      "ascend3": [
+        "Increases Rangiku's Ultimate Energy Charge Rate by 37.5%",
+        "Increases Ultimate DMG by 150% and inflicts 4 extra stacks of Haineko Mark on the enemy"
+      ],
+      "ascend4": [
+        "Increases Rangiku's Ultimate Energy Charge Rate by 43.75%",
+        "Increases Ultimate DMG by 175% and inflicts 4 extra stacks of Haineko Mark on the enemy"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
@@ -208,11 +225,28 @@
         4
       ]
     },
-    "weaponScope": "self"
+    "weaponScope": "self",
+    "weaponName": "Ashen Mist",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/rangiku/weapon-stamp.png",
+    "coreArt": "/Images/rangiku/core-stamp.png",
+    "coreName": "Growl, Haineko"
   },
   "tier": "B",
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/rangiku/portrait.png",
+    "nameplate": "/Images/rangiku/nameplate.png",
+    "titlePlate": "/Images/rangiku/title-plate.png",
+    "coreHero": "/Images/rangiku/core-hero.png",
+    "boundarySplash": "/Images/rangiku/boundary-splash.png",
+    "victorySplash": "/Images/rangiku/victory-splash.png",
+    "weaponBanner": "/Images/rangiku/weapon-banner.png",
+    "coreBanner": "/Images/rangiku/core-banner.png",
+    "combatBust": "/Images/rangiku/combat-bust.png",
+    "avatar": "/Images/rangiku/avatar.png"
+  }
 }

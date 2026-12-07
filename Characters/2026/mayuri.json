@@ -173,6 +173,29 @@
         "Each stack of Excitement grants an extra 10% ATK to the entire team",
         "The Crit DMG granted by Terror is additionally increased by 160%",
         "When receiving fatal damage, transforms into a puddle and revives with full SP and Ultimate Energy. Cooldown: 120 seconds"
+      ],
+      "ascend2": [
+        "Increases Ultimate DMG by 93.75%",
+        "Each stack of Excitement grants an extra 6.25% ATK to the entire team",
+        "The Crit DMG granted by Terror is additionally increased by 100%",
+        "When receiving fatal damage, transforms into a puddle of green liquid and revives after a short while with full Spiritual Pressure and Ultimate Energy. Cooldown: 120 seconds"
+      ],
+      "ascend3": [
+        "Increases Ultimate DMG by 112.5%",
+        "Each stack of Excitement grants an extra 7.5% ATK to the entire team",
+        "The Crit DMG granted by Terror is additionally increased by 120%",
+        "When receiving fatal damage, transforms into a puddle of green liquid and revives after a short while with full Spiritual Pressure and Ultimate Energy. Cooldown: 120 seconds"
+      ],
+      "ascend4": [
+        "Increases Ultimate DMG by 131.25%",
+        "Each stack of Excitement grants an extra 8.75% ATK to the entire team",
+        "The Crit DMG granted by Terror is additionally increased by 140%",
+        "When receiving fatal damage, transforms into a puddle of green liquid and revives after a short while with full Spiritual Pressure and Ultimate Energy. Cooldown: 120 seconds"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "team",
@@ -208,7 +231,13 @@
         4
       ]
     },
-    "weaponScope": "team"
+    "weaponScope": "team",
+    "weaponName": "Wipe Out",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/mayuri/weapon-stamp.png",
+    "coreArt": "/Images/mayuri/core-stamp.png",
+    "coreName": "Konjiki Ashisogi Jizō",
+    "weaponDescription": "Ashisogi Jizō — coats the arena in neurotoxin to multiply team Ailment DMG and debuff uptime."
   },
   "stats": {
     "atk": "335",
@@ -226,5 +255,22 @@
   "rationale": [
     "TBD."
   ],
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/mayuri/portrait.png",
+    "nameplate": "/Images/mayuri/nameplate.png",
+    "titlePlate": "/Images/mayuri/title-plate.png",
+    "coreHero": "/Images/mayuri/core-hero.png",
+    "boundarySplash": "/Images/mayuri/boundary-splash.png",
+    "victorySplash": "/Images/mayuri/victory-splash.png",
+    "gachaBanner": "/Images/mayuri/gacha-banner.png",
+    "weaponGachaBanner": "/Images/mayuri/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/mayuri/weapon-banner.png",
+    "coreBanner": "/Images/mayuri/core-banner.png",
+    "foilCard": "/Images/mayuri/foil-card.png",
+    "showcaseArt": "/Images/mayuri/showcase-art.png",
+    "bossBanner": "/Images/mayuri/boss-banner.png",
+    "combatBust": "/Images/mayuri/combat-bust.png",
+    "avatar": "/Images/mayuri/avatar.png"
+  }
 }
