@@ -229,10 +229,12 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Antithesis",
+    "weaponName": "Stardust Facing the Moon",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/uryu-vollstandig/weapon-stamp.png",
-    "coreArt": "/Images/uryu-vollstandig/core-stamp.png"
+    "coreArt": "/Images/uryu-vollstandig/core-stamp.png",
+    "coreName": "Antithesis Vollständig",
+    "weaponDescription": "Uryu's Vollständig armament — strips enemy Finesse Resistance on Counterattack and surges Crit Rate through Feather Surge."
   },
   "stats": {
     "atk": "335",
@@ -264,6 +266,7 @@
     "weaponBanner": "/Images/uryu-vollstandig/weapon-banner.png",
     "coreBanner": "/Images/uryu-vollstandig/core-banner.png",
     "foilCard": "/Images/uryu-vollstandig/foil-card.png",
-    "showcaseArt": "/Images/uryu-vollstandig/showcase-art.png"
+    "showcaseArt": "/Images/uryu-vollstandig/showcase-art.png",
+    "bloodwarBanner": "/Images/uryu-vollstandig/bloodwar-banner.png"
   }
 }

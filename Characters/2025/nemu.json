@@ -165,19 +165,73 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "After releasing Ultimate, grants the active teammate +10% ATK for 15 seconds.",
+        "Increases Battlefield Skill DMG by 20%."
+      ],
+      "ascend5": [
+        "After releasing Ultimate, grants the active teammate +20% ATK for 15 seconds.",
+        "Increases Battlefield Skill DMG by 40%."
+      ],
+      "ascend2": [
+        "After releasing Ultimate, grants the active teammate +12.5% ATK for 15 seconds.",
+        "Increases Battlefield Skill DMG by 25%."
+      ],
+      "ascend3": [
+        "After releasing Ultimate, grants the active teammate +15% ATK for 15 seconds.",
+        "Increases Battlefield Skill DMG by 30%."
+      ],
+      "ascend4": [
+        "After releasing Ultimate, grants the active teammate +17.5% ATK for 15 seconds.",
+        "Increases Battlefield Skill DMG by 35%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Releasing Technique increases the entire team's Strike DMG by 8% for 15 seconds.",
+        "Increases Nemu's Ultimate Charge Rate by 10%."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Releasing Technique increases the entire team's Strike DMG by 16% for 15 seconds.",
+        "Increases Nemu's Ultimate Charge Rate by 20%."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Releasing Technique increases the entire team's Strike DMG by 10% for 15 seconds.",
+        "Increases Nemu's Ultimate Charge Rate by 12.5%."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Releasing Technique increases the entire team's Strike DMG by 12% for 15 seconds.",
+        "Increases Nemu's Ultimate Charge Rate by 15%."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Releasing Technique increases the entire team's Strike DMG by 14% for 15 seconds.",
+        "Increases Nemu's Ultimate Charge Rate by 17.5%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
-    "weaponName": "Nemu Kurotsuchi",
+    "weaponName": "Kurotsuchi Tactical Gear",
     "weaponRarity": "SR",
     "weaponArt": "/Images/nemu/weapon-stamp.png",
-    "coreArt": "/Images/nemu/core-stamp.png"
+    "coreArt": "/Images/nemu/core-stamp.png",
+    "coreName": "Unwavering Obedience",
+    "weaponDescription": "Squad 12's precision support kit — boosts team Strike pressure and rapid Technique cycling.",
+    "unverifiedText": true
   },
   "tier": "C",
   "rationale": [
@@ -192,6 +246,9 @@
     "boundarySplash": "/Images/nemu/boundary-splash.png",
     "victorySplash": "/Images/nemu/victory-splash.png",
     "weaponBanner": "/Images/nemu/weapon-banner.png",
-    "coreBanner": "/Images/nemu/core-banner.png"
+    "coreBanner": "/Images/nemu/core-banner.png",
+    "combatBust": "/Images/nemu/combat-bust.png",
+    "awakening": "/Images/nemu/awakening.png",
+    "avatar": "/Images/nemu/avatar.png"
   }
 }

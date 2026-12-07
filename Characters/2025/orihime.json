@@ -165,19 +165,72 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 1.25% of Orihime's Max HP per second.",
+        "Increases healing effectiveness by 5% and restores 0.75% Ultimate Energy per second."
+      ],
+      "ascend5": [
+        "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 2.5% of Orihime's Max HP per second.",
+        "Increases healing effectiveness by 10% and restores 1.5% Ultimate Energy per second."
+      ],
+      "ascend2": [
+        "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 1.56% of Orihime's Max HP per second.",
+        "Increases healing effectiveness by 6.25% and restores 0.94% Ultimate Energy per second."
+      ],
+      "ascend3": [
+        "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 1.88% of Orihime's Max HP per second.",
+        "Increases healing effectiveness by 7.5% and restores 1.13% Ultimate Energy per second."
+      ],
+      "ascend4": [
+        "Releasing Ultimate grants a Technique-strength shield and deploys an 8-second restoration zone healing allies for 2.19% of Orihime's Max HP per second.",
+        "Increases healing effectiveness by 8.75% and restores 1.31% Ultimate Energy per second."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Shield value granted by Technique by 12.5%.",
+        "When Technique shields absorb damage, retaliates against the attacker for 125% of the absorbed DMG."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Shield value granted by Technique by 25%.",
+        "When Technique shields absorb damage, retaliates against the attacker for 250% of the absorbed DMG."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Shield value granted by Technique by 15.63%.",
+        "When Technique shields absorb damage, retaliates against the attacker for 156.25% of the absorbed DMG."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Shield value granted by Technique by 18.75%.",
+        "When Technique shields absorb damage, retaliates against the attacker for 187.5% of the absorbed DMG."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Shield value granted by Technique by 21.88%.",
+        "When Technique shields absorb damage, retaliates against the attacker for 218.75% of the absorbed DMG."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
-    "weaponName": "Shun Shun Rikka",
+    "weaponName": "Rikka's Defense",
     "weaponRarity": "SR",
     "weaponArt": "/Images/orihime/weapon-stamp.png",
-    "coreArt": "/Images/orihime/core-stamp.png"
+    "coreArt": "/Images/orihime/core-stamp.png",
+    "coreName": "Santen Kesshun",
+    "weaponDescription": "Shun Shun Rikka's protective barrier — bolsters shield strength and reflects absorbed blows back at attackers."
   },
   "tier": "D",
   "rationale": [
@@ -191,6 +244,13 @@
     "boundarySplash": "/Images/orihime/boundary-splash.png",
     "victorySplash": "/Images/orihime/victory-splash.png",
     "weaponBanner": "/Images/orihime/weapon-banner.png",
-    "coreBanner": "/Images/orihime/core-banner.png"
+    "coreBanner": "/Images/orihime/core-banner.png",
+    "combatBust": "/Images/orihime/combat-bust.png",
+    "awakening": "/Images/orihime/awakening.png",
+    "avatar": "/Images/orihime/avatar.png",
+    "skins": [
+      "/Images/orihime/skin-1.png",
+      "/Images/orihime/skin-2.png"
+    ]
   }
 }

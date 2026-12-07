@@ -284,10 +284,12 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Suzumebachi",
+    "weaponName": "Against the Restraint (Suzumebachi)",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/soi-fon/weapon-stamp.png",
-    "coreArt": "/Images/soi-fon/core-stamp.png"
+    "coreArt": "/Images/soi-fon/core-stamp.png",
+    "coreName": "Two-Hit Certain Kill",
+    "weaponDescription": "Suzumebachi — rewards high-tempo backstrikes, counters, and Detonate stacks with lethal Strike precision."
   },
   "stats": {
     "atk": "335",
@@ -318,6 +320,12 @@
     "weaponBanner": "/Images/soi-fon/weapon-banner.png",
     "coreBanner": "/Images/soi-fon/core-banner.png",
     "foilCard": "/Images/soi-fon/foil-card.png",
-    "showcaseArt": "/Images/soi-fon/showcase-art.png"
+    "showcaseArt": "/Images/soi-fon/showcase-art.png",
+    "combatBust": "/Images/soi-fon/combat-bust.png",
+    "avatar": "/Images/soi-fon/avatar.png",
+    "skins": [
+      "/Images/soi-fon/skin-1.png",
+      "/Images/soi-fon/skin-2.png"
+    ]
   }
 }

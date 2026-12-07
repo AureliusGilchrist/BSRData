@@ -261,7 +261,9 @@
     "weaponName": "Fornicaras",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/szayelaporro/weapon-stamp.png",
-    "coreArt": "/Images/szayelaporro/core-stamp.png"
+    "coreArt": "/Images/szayelaporro/core-stamp.png",
+    "coreName": "Gabriel Rebirth",
+    "weaponDescription": "Fornicarás — manipulates Spirit vulnerability and team buffs through calculated counterattacks."
   },
   "stats": {
     "atk": "335",
@@ -294,6 +296,7 @@
     "weaponBanner": "/Images/szayelaporro/weapon-banner.png",
     "coreBanner": "/Images/szayelaporro/core-banner.png",
     "foilCard": "/Images/szayelaporro/foil-card.png",
-    "showcaseArt": "/Images/szayelaporro/showcase-art.png"
+    "showcaseArt": "/Images/szayelaporro/showcase-art.png",
+    "combatBust": "/Images/szayelaporro/combat-bust.png"
   }
 }

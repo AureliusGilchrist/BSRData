@@ -332,7 +332,9 @@
     "weaponName": "Tensa Zangetsu",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/ichigo-bankai/weapon-stamp.png",
-    "coreArt": "/Images/ichigo-bankai/core-stamp.png"
+    "coreArt": "/Images/ichigo-bankai/core-stamp.png",
+    "coreName": "Black Moon Rising",
+    "weaponDescription": "Tensa Zangetsu — compresses Ichigo's immense spiritual pressure into blistering Bankai speed and relentless Slash bursts."
   },
   "stats": {
     "atk": "335",
@@ -361,6 +363,13 @@
     "victorySplash": "/Images/ichigo-bankai/victory-splash.png",
     "weaponBanner": "/Images/ichigo-bankai/weapon-banner.png",
     "coreBanner": "/Images/ichigo-bankai/core-banner.png",
-    "foilCard": "/Images/ichigo-bankai/foil-card.png"
+    "foilCard": "/Images/ichigo-bankai/foil-card.png",
+    "combatBust": "/Images/ichigo-bankai/combat-bust.png",
+    "awakening": "/Images/ichigo-bankai/awakening.png",
+    "avatar": "/Images/ichigo-bankai/avatar.png",
+    "skins": [
+      "/Images/ichigo-bankai/skin-1.png",
+      "/Images/ichigo-bankai/skin-2.png"
+    ]
   }
 }

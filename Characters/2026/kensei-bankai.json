@@ -235,7 +235,9 @@
     "weaponName": "Tekken Tachikaze",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/kensei-bankai/weapon-stamp.png",
-    "coreArt": "/Images/kensei-bankai/core-stamp.png"
+    "coreArt": "/Images/kensei-bankai/core-stamp.png",
+    "coreName": "Iron Fist Blastwave",
+    "weaponDescription": "Tekken Tachikaze — channels relentless shockwave punches to empower Strike team damage and Ultimate uptime."
   },
   "stats": {
     "atk": "327",

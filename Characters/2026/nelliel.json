@@ -252,10 +252,12 @@
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Gamuza",
+    "weaponName": "Knight's Anthem (Gamuza)",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/nelliel/weapon-stamp.png",
-    "coreArt": "/Images/nelliel/core-stamp.png"
+    "coreArt": "/Images/nelliel/core-stamp.png",
+    "coreName": "Former Espada Tres",
+    "weaponDescription": "Gamuza — channels Nelliel's lance thrusts into fluid Ultimate cycles and high-crit Thrust devastation."
   },
   "stats": {
     "atk": "335",
@@ -291,6 +293,12 @@
     "weaponBanner": "/Images/nelliel/weapon-banner.png",
     "coreBanner": "/Images/nelliel/core-banner.png",
     "foilCard": "/Images/nelliel/foil-card.png",
-    "showcaseArt": "/Images/nelliel/showcase-art.png"
+    "showcaseArt": "/Images/nelliel/showcase-art.png",
+    "combatBust": "/Images/nelliel/combat-bust.png",
+    "avatar": "/Images/nelliel/avatar.png",
+    "skins": [
+      "/Images/nelliel/skin-1.png",
+      "/Images/nelliel/skin-2.png"
+    ]
   }
 }

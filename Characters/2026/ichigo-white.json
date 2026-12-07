@@ -321,6 +321,7 @@
     "weaponBanner": "/Images/ichigo-white/weapon-banner.png",
     "coreBanner": "/Images/ichigo-white/core-banner.png",
     "foilCard": "/Images/ichigo-white/foil-card.png",
-    "showcaseArt": "/Images/ichigo-white/showcase-art.png"
+    "showcaseArt": "/Images/ichigo-white/showcase-art.png",
+    "combatBust": "/Images/ichigo-white/combat-bust.png"
   }
 }

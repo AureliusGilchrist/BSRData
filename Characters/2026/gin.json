@@ -236,7 +236,9 @@
     "weaponName": "Shinso",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/gin/weapon-stamp.png",
-    "coreArt": "/Images/gin/core-stamp.png"
+    "coreArt": "/Images/gin/core-stamp.png",
+    "coreName": "Kamishini no Yari",
+    "weaponDescription": "Shinsō — extends at blinding speed to stack lethal Thrust debuffs and burst down weakened foes."
   },
   "stats": {
     "atk": "335",
@@ -267,6 +269,14 @@
     "weaponBanner": "/Images/gin/weapon-banner.png",
     "coreBanner": "/Images/gin/core-banner.png",
     "foilCard": "/Images/gin/foil-card.png",
-    "showcaseArt": "/Images/gin/showcase-art.png"
+    "showcaseArt": "/Images/gin/showcase-art.png",
+    "bossBanner": "/Images/gin/boss-banner.png",
+    "combatBust": "/Images/gin/combat-bust.png",
+    "awakening": "/Images/gin/awakening.png",
+    "avatar": "/Images/gin/avatar.png",
+    "skins": [
+      "/Images/gin/skin-1.png",
+      "/Images/gin/skin-2.png"
+    ]
   }
 }

@@ -257,6 +257,7 @@
     "victorySplash": "/Images/grimmjow/victory-splash.png",
     "weaponBanner": "/Images/grimmjow/weapon-banner.png",
     "coreBanner": "/Images/grimmjow/core-banner.png",
-    "foilCard": "/Images/grimmjow/foil-card.png"
+    "foilCard": "/Images/grimmjow/foil-card.png",
+    "combatBust": "/Images/grimmjow/combat-bust.png"
   }
 }

@@ -268,10 +268,12 @@
       "estimated": []
     },
     "weaponScope": "self",
-    "weaponName": "Dual Zangetsu",
+    "weaponName": "Vessel of the King's Power (Dual Zangetsu)",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/ichigo-ts/weapon-stamp.png",
-    "coreArt": "/Images/ichigo-ts/core-stamp.png"
+    "coreArt": "/Images/ichigo-ts/core-stamp.png",
+    "coreName": "Beat You to Protect Everything",
+    "weaponDescription": "The true twin blades of Zangetsu — harmonizes Shinigami and Hollow reiatsu for overwhelming Getsuga Jūjishō Thrust combos."
   },
   "tier": "S",
   "rationale": [
@@ -309,6 +311,7 @@
     "weaponBanner": "/Images/ichigo-ts/weapon-banner.png",
     "coreBanner": "/Images/ichigo-ts/core-banner.png",
     "foilCard": "/Images/ichigo-ts/foil-card.png",
-    "showcaseArt": "/Images/ichigo-ts/showcase-art.png"
+    "showcaseArt": "/Images/ichigo-ts/showcase-art.png",
+    "bloodwarBanner": "/Images/ichigo-ts/bloodwar-banner.png"
   }
 }

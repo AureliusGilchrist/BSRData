@@ -291,6 +291,13 @@
     "boundarySplash": "/Images/rukia/boundary-splash.png",
     "victorySplash": "/Images/rukia/victory-splash.png",
     "weaponBanner": "/Images/rukia/weapon-banner.png",
-    "coreBanner": "/Images/rukia/core-banner.png"
+    "coreBanner": "/Images/rukia/core-banner.png",
+    "combatBust": "/Images/rukia/combat-bust.png",
+    "awakening": "/Images/rukia/awakening.png",
+    "avatar": "/Images/rukia/avatar.png",
+    "skins": [
+      "/Images/rukia/skin-1.png",
+      "/Images/rukia/skin-2.png"
+    ]
   }
 }

@@ -274,7 +274,9 @@
     "weaponName": "The Explode",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/bambietta-basterbine/weapon-stamp.png",
-    "coreArt": "/Images/bambietta-basterbine/core-stamp.png"
+    "coreArt": "/Images/bambietta-basterbine/core-stamp.png",
+    "coreName": "Zofiel Detonation",
+    "weaponDescription": "Schrift E — The Explode. Turns every reishi strike into an unstoppable Finesse detonation."
   },
   "stats": {
     "atk": "335",
@@ -304,6 +306,7 @@
     "weaponBanner": "/Images/bambietta-basterbine/weapon-banner.png",
     "coreBanner": "/Images/bambietta-basterbine/core-banner.png",
     "foilCard": "/Images/bambietta-basterbine/foil-card.png",
-    "showcaseArt": "/Images/bambietta-basterbine/showcase-art.png"
+    "showcaseArt": "/Images/bambietta-basterbine/showcase-art.png",
+    "bloodwarBanner": "/Images/bambietta-basterbine/bloodwar-banner.png"
   }
 }

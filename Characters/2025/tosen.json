@@ -260,6 +260,10 @@
     "gachaBanner": "/Images/tosen/gacha-banner.png",
     "weaponBanner": "/Images/tosen/weapon-banner.png",
     "coreBanner": "/Images/tosen/core-banner.png",
-    "showcaseArt": "/Images/tosen/showcase-art.png"
+    "showcaseArt": "/Images/tosen/showcase-art.png",
+    "bossBanner": "/Images/tosen/boss-banner.png",
+    "combatBust": "/Images/tosen/combat-bust.png",
+    "awakening": "/Images/tosen/awakening.png",
+    "avatar": "/Images/tosen/avatar.png"
   }
 }

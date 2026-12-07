@@ -244,6 +244,8 @@
     "boundarySplash": "/Images/rangiku/boundary-splash.png",
     "victorySplash": "/Images/rangiku/victory-splash.png",
     "weaponBanner": "/Images/rangiku/weapon-banner.png",
-    "coreBanner": "/Images/rangiku/core-banner.png"
+    "coreBanner": "/Images/rangiku/core-banner.png",
+    "combatBust": "/Images/rangiku/combat-bust.png",
+    "avatar": "/Images/rangiku/avatar.png"
   }
 }

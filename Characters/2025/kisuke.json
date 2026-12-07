@@ -266,7 +266,9 @@
     "weaponName": "Benihime",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/kisuke/weapon-stamp.png",
-    "coreArt": "/Images/kisuke/core-stamp.png"
+    "coreArt": "/Images/kisuke/core-stamp.png",
+    "coreName": "Awake, Benihime",
+    "weaponDescription": "Benihime — versatile tactical Slash support amplifying team damage and seamless counter-weaving."
   },
   "stats": {
     "atk": "335",
@@ -295,6 +297,10 @@
     "gachaBanner": "/Images/kisuke/gacha-banner.png",
     "weaponBanner": "/Images/kisuke/weapon-banner.png",
     "coreBanner": "/Images/kisuke/core-banner.png",
-    "showcaseArt": "/Images/kisuke/showcase-art.png"
+    "showcaseArt": "/Images/kisuke/showcase-art.png",
+    "bossBanner": "/Images/kisuke/boss-banner.png",
+    "combatBust": "/Images/kisuke/combat-bust.png",
+    "awakening": "/Images/kisuke/awakening.png",
+    "avatar": "/Images/kisuke/avatar.png"
   }
 }

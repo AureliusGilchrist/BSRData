@@ -282,7 +282,9 @@
     "weaponRarity": "SSR",
     "weaponScope": "self",
     "weaponArt": "/Images/aizen/weapon-stamp.png",
-    "coreArt": "/Images/aizen/core-stamp.png"
+    "coreArt": "/Images/aizen/core-stamp.png",
+    "coreName": "Absolute Hypnosis",
+    "weaponDescription": "Kyōka Suigetsu — \"Before We Knew It.\" Shatters perception to elevate Crit Rate, Enhanced Pressure stacks, and team Spirit suppression."
   },
   "stats": {
     "atk": "335",
@@ -315,6 +317,9 @@
     "weaponBanner": "/Images/aizen/weapon-banner.png",
     "coreBanner": "/Images/aizen/core-banner.png",
     "foilCard": "/Images/aizen/foil-card.png",
-    "showcaseArt": "/Images/aizen/showcase-art.png"
+    "showcaseArt": "/Images/aizen/showcase-art.png",
+    "bossBanner": "/Images/aizen/boss-banner.png",
+    "combatBust": "/Images/aizen/combat-bust.png",
+    "avatar": "/Images/aizen/avatar.png"
   }
 }

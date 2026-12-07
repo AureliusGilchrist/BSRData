@@ -161,19 +161,73 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Increases Ultimate DMG by 18% and Spiritual Pressure Break efficiency by 15%.",
+        "After triggering a Counterattack, Chad gains 15% Strike DMG for 10 seconds."
+      ],
+      "ascend5": [
+        "Increases Ultimate DMG by 36% and Spiritual Pressure Break efficiency by 30%.",
+        "After triggering a Counterattack, Chad gains 30% Strike DMG for 10 seconds."
+      ],
+      "ascend2": [
+        "Increases Ultimate DMG by 22.5% and Spiritual Pressure Break efficiency by 18.75%.",
+        "After triggering a Counterattack, Chad gains 18.75% Strike DMG for 10 seconds."
+      ],
+      "ascend3": [
+        "Increases Ultimate DMG by 27% and Spiritual Pressure Break efficiency by 22.5%.",
+        "After triggering a Counterattack, Chad gains 22.5% Strike DMG for 10 seconds."
+      ],
+      "ascend4": [
+        "Increases Ultimate DMG by 31.5% and Spiritual Pressure Break efficiency by 26.25%.",
+        "After triggering a Counterattack, Chad gains 26.25% Strike DMG for 10 seconds."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Strike DMG by 12% and boosts charged Technique impact DMG by 20%.",
+        "Landing a full Basic Attack combo grants a defensive shield equal to 8% of Max HP."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Strike DMG by 24% and boosts charged Technique impact DMG by 40%.",
+        "Landing a full Basic Attack combo grants a defensive shield equal to 16% of Max HP."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Strike DMG by 15% and boosts charged Technique impact DMG by 25%.",
+        "Landing a full Basic Attack combo grants a defensive shield equal to 10% of Max HP."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Strike DMG by 18% and boosts charged Technique impact DMG by 30%.",
+        "Landing a full Basic Attack combo grants a defensive shield equal to 12% of Max HP."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Strike DMG by 21% and boosts charged Technique impact DMG by 35%.",
+        "Landing a full Basic Attack combo grants a defensive shield equal to 14% of Max HP."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
     "weaponName": "Brazo Derecha de Gigante",
     "weaponRarity": "SR",
     "weaponArt": "/Images/chad/weapon-stamp.png",
-    "coreArt": "/Images/chad/core-stamp.png"
+    "coreArt": "/Images/chad/core-stamp.png",
+    "coreName": "Right Arm of the Giant",
+    "weaponDescription": "Chad's armored Fullbring right arm — amplifies heavy Strike impacts and charged guard-breaking blows.",
+    "unverifiedText": true
   },
   "tier": "D",
   "rationale": [
@@ -188,6 +242,13 @@
     "boundarySplash": "/Images/chad/boundary-splash.png",
     "victorySplash": "/Images/chad/victory-splash.png",
     "weaponBanner": "/Images/chad/weapon-banner.png",
-    "coreBanner": "/Images/chad/core-banner.png"
+    "coreBanner": "/Images/chad/core-banner.png",
+    "combatBust": "/Images/chad/combat-bust.png",
+    "awakening": "/Images/chad/awakening.png",
+    "avatar": "/Images/chad/avatar.png",
+    "skins": [
+      "/Images/chad/skin-1.png",
+      "/Images/chad/skin-2.png"
+    ]
   }
 }

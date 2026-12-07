@@ -273,6 +273,9 @@
     "boundarySplash": "/Images/momo/boundary-splash.png",
     "victorySplash": "/Images/momo/victory-splash.png",
     "weaponBanner": "/Images/momo/weapon-banner.png",
-    "coreBanner": "/Images/momo/core-banner.png"
+    "coreBanner": "/Images/momo/core-banner.png",
+    "combatBust": "/Images/momo/combat-bust.png",
+    "awakening": "/Images/momo/awakening.png",
+    "avatar": "/Images/momo/avatar.png"
   }
 }

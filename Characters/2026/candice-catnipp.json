@@ -204,16 +204,43 @@
         "The Crit Rate Boost granted by Passive Boost - High Voltage is increased by an additional 1.5%.",
         "Releasing the Ultimate - Quincy: Vollstandig grants 1 extra Charge Up."
       ],
-      "ascend2": [],
-      "ascend3": [],
-      "ascend4": [],
-      "ascend5": []
+      "ascend5": [
+        "The Core Passive - Schrift T is enhanced to: Increase the entire team's Fixed ATK based on (Candice's Max HP x 5.8% x the number of Finesse teammates), up to 1400 x the number of Finesse teammates.",
+        "The ATK Boost granted by Electrofield Boost (via Passive Boost - Electrofield) is increased by an additional 2%.",
+        "The Crit Rate Boost granted by Passive Boost - High Voltage is increased by an additional 3%.",
+        "Releasing the Ultimate - Quincy: Vollstandig grants 2 extra Charge Up."
+      ],
+      "ascend2": [
+        "The Core Passive - Schrift T is enhanced to: Increase the entire team's Fixed ATK based on (Candice's Max HP x 3.63% x the number of Finesse teammates), up to 875 x the number of Finesse teammates.",
+        "The ATK Boost granted by Electrofield Boost (via Passive Boost - Electrofield) is increased by an additional 1.25%.",
+        "The Crit Rate Boost granted by Passive Boost - High Voltage is increased by an additional 1.88%.",
+        "Releasing the Ultimate - Quincy: Vollstandig grants 1.25 extra Charge Up."
+      ],
+      "ascend3": [
+        "The Core Passive - Schrift T is enhanced to: Increase the entire team's Fixed ATK based on (Candice's Max HP x 4.35% x the number of Finesse teammates), up to 1050 x the number of Finesse teammates.",
+        "The ATK Boost granted by Electrofield Boost (via Passive Boost - Electrofield) is increased by an additional 1.5%.",
+        "The Crit Rate Boost granted by Passive Boost - High Voltage is increased by an additional 2.25%.",
+        "Releasing the Ultimate - Quincy: Vollstandig grants 1.5 extra Charge Up."
+      ],
+      "ascend4": [
+        "The Core Passive - Schrift T is enhanced to: Increase the entire team's Fixed ATK based on (Candice's Max HP x 5.07% x the number of Finesse teammates), up to 1225 x the number of Finesse teammates.",
+        "The ATK Boost granted by Electrofield Boost (via Passive Boost - Electrofield) is increased by an additional 1.75%.",
+        "The Crit Rate Boost granted by Passive Boost - High Voltage is increased by an additional 2.63%.",
+        "Releasing the Ultimate - Quincy: Vollstandig grants 1.75 extra Charge Up."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
     "weaponName": "The Thunderbolt",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/candice-catnipp/weapon-stamp.png",
-    "coreArt": "/Images/candice-catnipp/core-stamp.png"
+    "coreArt": "/Images/candice-catnipp/core-stamp.png",
+    "coreName": "High Voltage Vollständig",
+    "weaponDescription": "Schrift T — The Thunderbolt. Amplifies team Fixed ATK scaling off Candice's Max HP and charges Electrofield buffs."
   },
   "stats": {
     "atk": "335",
@@ -245,6 +272,7 @@
     "weaponBanner": "/Images/candice-catnipp/weapon-banner.png",
     "coreBanner": "/Images/candice-catnipp/core-banner.png",
     "foilCard": "/Images/candice-catnipp/foil-card.png",
-    "showcaseArt": "/Images/candice-catnipp/showcase-art.png"
+    "showcaseArt": "/Images/candice-catnipp/showcase-art.png",
+    "bloodwarBanner": "/Images/candice-catnipp/bloodwar-banner.png"
   }
 }

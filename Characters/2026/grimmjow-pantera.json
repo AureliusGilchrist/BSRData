@@ -250,7 +250,9 @@
     "weaponName": "Pantera",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/grimmjow-pantera/weapon-stamp.png",
-    "coreArt": "/Images/grimmjow-pantera/core-stamp.png"
+    "coreArt": "/Images/grimmjow-pantera/core-stamp.png",
+    "coreName": "King of Hueco Mundo",
+    "weaponDescription": "Pantera — feral Strike ferocity that shreds defenses with Lacerate triggers and explosive ATK spikes."
   },
   "stats": {
     "atk": "335",
@@ -279,6 +281,8 @@
     "gachaBanner": "/Images/grimmjow-pantera/gacha-banner.png",
     "weaponGachaBanner": "/Images/grimmjow-pantera/weapon-gacha-banner.png",
     "foilCard": "/Images/grimmjow-pantera/foil-card.png",
-    "showcaseArt": "/Images/grimmjow-pantera/showcase-art.png"
+    "showcaseArt": "/Images/grimmjow-pantera/showcase-art.png",
+    "combatBust": "/Images/grimmjow-pantera/combat-bust.png",
+    "avatar": "/Images/grimmjow-pantera/avatar.png"
   }
 }

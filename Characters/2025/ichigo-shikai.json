@@ -166,19 +166,73 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 15% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 12% for 8 seconds."
+      ],
+      "ascend5": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 30% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 24% for 8 seconds."
+      ],
+      "ascend2": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 18.75% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 15% for 8 seconds."
+      ],
+      "ascend3": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 22.5% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 18% for 8 seconds."
+      ],
+      "ascend4": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 26.25% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 21% for 8 seconds."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 12% and boosts Getsuga Tenshō Special Attack DMG by 20%.",
+        "Releasing Technique restores 15% Spiritual Pressure immediately."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 24% and boosts Getsuga Tenshō Special Attack DMG by 40%.",
+        "Releasing Technique restores 30% Spiritual Pressure immediately."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 15% and boosts Getsuga Tenshō Special Attack DMG by 25%.",
+        "Releasing Technique restores 18.75% Spiritual Pressure immediately."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 18% and boosts Getsuga Tenshō Special Attack DMG by 30%.",
+        "Releasing Technique restores 22.5% Spiritual Pressure immediately."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 21% and boosts Getsuga Tenshō Special Attack DMG by 35%.",
+        "Releasing Technique restores 26.25% Spiritual Pressure immediately."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
     "weaponName": "Zangetsu",
     "weaponRarity": "SR",
     "weaponArt": "/Images/ichigo-shikai/weapon-stamp.png",
-    "coreArt": "/Images/ichigo-shikai/core-stamp.png"
+    "coreArt": "/Images/ichigo-shikai/core-stamp.png",
+    "coreName": "To Reach Higher Places",
+    "weaponDescription": "Ichigo's awakened Shikai cleaver — amplifies Getsuga Tenshō wave scaling and rapid Slash pressure.",
+    "unverifiedText": true
   },
   "tier": "C",
   "rationale": [
@@ -196,6 +250,9 @@
     "weaponGachaBanner": "/Images/ichigo-shikai/weapon-gacha-banner.png",
     "weaponBanner": "/Images/ichigo-shikai/weapon-banner.png",
     "coreBanner": "/Images/ichigo-shikai/core-banner.png",
-    "showcaseArt": "/Images/ichigo-shikai/showcase-art.png"
+    "showcaseArt": "/Images/ichigo-shikai/showcase-art.png",
+    "combatBust": "/Images/ichigo-shikai/combat-bust.png",
+    "awakening": "/Images/ichigo-shikai/awakening.png",
+    "avatar": "/Images/ichigo-shikai/avatar.png"
   }
 }

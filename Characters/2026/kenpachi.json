@@ -286,7 +286,9 @@
     "weaponName": "Nozarashi",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/kenpachi/weapon-stamp.png",
-    "coreArt": "/Images/kenpachi/core-stamp.png"
+    "coreArt": "/Images/kenpachi/core-stamp.png",
+    "coreName": "Frenzied Beast",
+    "weaponDescription": "Nozarashi — raw, unrestrained Slash dominance amplifying Sever attacks, Crit DMG, and Cleave pressure."
   },
   "stats": {
     "atk": "335",
@@ -317,6 +319,10 @@
     "weaponBanner": "/Images/kenpachi/weapon-banner.png",
     "coreBanner": "/Images/kenpachi/core-banner.png",
     "foilCard": "/Images/kenpachi/foil-card.png",
-    "showcaseArt": "/Images/kenpachi/showcase-art.png"
+    "showcaseArt": "/Images/kenpachi/showcase-art.png",
+    "bossBanner": "/Images/kenpachi/boss-banner.png",
+    "combatBust": "/Images/kenpachi/combat-bust.png",
+    "awakening": "/Images/kenpachi/awakening.png",
+    "avatar": "/Images/kenpachi/avatar.png"
   }
 }

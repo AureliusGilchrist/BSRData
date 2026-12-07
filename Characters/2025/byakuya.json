@@ -277,6 +277,10 @@
     "weaponGachaBanner": "/Images/byakuya/weapon-gacha-banner.png",
     "weaponBanner": "/Images/byakuya/weapon-banner.png",
     "coreBanner": "/Images/byakuya/core-banner.png",
-    "showcaseArt": "/Images/byakuya/showcase-art.png"
+    "showcaseArt": "/Images/byakuya/showcase-art.png",
+    "bossBanner": "/Images/byakuya/boss-banner.png",
+    "combatBust": "/Images/byakuya/combat-bust.png",
+    "awakening": "/Images/byakuya/awakening.png",
+    "avatar": "/Images/byakuya/avatar.png"
   }
 }

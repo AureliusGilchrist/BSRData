@@ -166,19 +166,63 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Increases Technique DMG by 15% and Ultimate Charge Rate by 10%."
+      ],
+      "ascend5": [
+        "Increases Technique DMG by 30% and Ultimate Charge Rate by 20%."
+      ],
+      "ascend2": [
+        "Increases Technique DMG by 18.75% and Ultimate Charge Rate by 12.5%."
+      ],
+      "ascend3": [
+        "Increases Technique DMG by 22.5% and Ultimate Charge Rate by 15%."
+      ],
+      "ascend4": [
+        "Increases Technique DMG by 26.25% and Ultimate Charge Rate by 17.5%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Basic Attack DMG by 15% and ATK by 8%."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Basic Attack DMG by 30% and ATK by 16%."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Basic Attack DMG by 18.75% and ATK by 10%."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Basic Attack DMG by 22.5% and ATK by 12%."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Basic Attack DMG by 26.25% and ATK by 14%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
-    "weaponName": "Asauchi (Initial)",
+    "weaponName": "Asauchi (Substitute Shinigami)",
     "weaponRarity": "SR",
     "weaponArt": "/Images/ichigo-initial/weapon-stamp.png",
-    "coreArt": "/Images/ichigo-initial/core-stamp.png"
+    "coreArt": "/Images/ichigo-initial/core-stamp.png",
+    "coreName": "Awakened Resolve",
+    "weaponDescription": "Ichigo's initial oversized Shinigami blade — straightforward Slash and Basic Attack enhancements for early progression.",
+    "unverifiedText": true
   },
   "tier": "D",
   "rationale": [
@@ -193,6 +237,9 @@
     "boundarySplash": "/Images/ichigo-initial/boundary-splash.png",
     "victorySplash": "/Images/ichigo-initial/victory-splash.png",
     "weaponBanner": "/Images/ichigo-initial/weapon-banner.png",
-    "coreBanner": "/Images/ichigo-initial/core-banner.png"
+    "coreBanner": "/Images/ichigo-initial/core-banner.png",
+    "combatBust": "/Images/ichigo-initial/combat-bust.png",
+    "awakening": "/Images/ichigo-initial/awakening.png",
+    "avatar": "/Images/ichigo-initial/avatar.png"
   }
 }

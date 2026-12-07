@@ -288,6 +288,9 @@
     "gachaBanner": "/Images/komamura/gacha-banner.png",
     "weaponBanner": "/Images/komamura/weapon-banner.png",
     "coreBanner": "/Images/komamura/core-banner.png",
-    "showcaseArt": "/Images/komamura/showcase-art.png"
+    "showcaseArt": "/Images/komamura/showcase-art.png",
+    "combatBust": "/Images/komamura/combat-bust.png",
+    "awakening": "/Images/komamura/awakening.png",
+    "avatar": "/Images/komamura/avatar.png"
   }
 }

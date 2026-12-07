@@ -1,0 +1,9 @@
+{
+  "id": "full-hollowfication",
+  "name": "Full Hollowfication",
+  "ownerSlug": "ichigo-vasto-lorde",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Slash DMG by 15%. Increases Max HP by 20%. When triggering Destruction or Enhanced Cero, Ultimate DMG and Special Attack DMG increase by 25% for 20 seconds."
+  }
+}

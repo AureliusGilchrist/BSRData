@@ -231,7 +231,9 @@
     "weaponName": "Shunko",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/yoruichi/weapon-stamp.png",
-    "coreArt": "/Images/yoruichi/core-stamp.png"
+    "coreArt": "/Images/yoruichi/core-stamp.png",
+    "coreName": "Flash Goddess",
+    "weaponDescription": "Shunkō — lightning-fast hand-to-hand Strike combos that surge Special Attack and Ultimate output."
   },
   "stats": {
     "atk": "335",
@@ -260,6 +262,9 @@
     "gachaBanner": "/Images/yoruichi/gacha-banner.png",
     "weaponBanner": "/Images/yoruichi/weapon-banner.png",
     "coreBanner": "/Images/yoruichi/core-banner.png",
-    "showcaseArt": "/Images/yoruichi/showcase-art.png"
+    "showcaseArt": "/Images/yoruichi/showcase-art.png",
+    "combatBust": "/Images/yoruichi/combat-bust.png",
+    "awakening": "/Images/yoruichi/awakening.png",
+    "avatar": "/Images/yoruichi/avatar.png"
   }
 }

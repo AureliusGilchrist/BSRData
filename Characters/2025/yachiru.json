@@ -234,6 +234,9 @@
     "boundarySplash": "/Images/yachiru/boundary-splash.png",
     "victorySplash": "/Images/yachiru/victory-splash.png",
     "weaponBanner": "/Images/yachiru/weapon-banner.png",
-    "coreBanner": "/Images/yachiru/core-banner.png"
+    "coreBanner": "/Images/yachiru/core-banner.png",
+    "combatBust": "/Images/yachiru/combat-bust.png",
+    "awakening": "/Images/yachiru/awakening.png",
+    "avatar": "/Images/yachiru/avatar.png"
   }
 }

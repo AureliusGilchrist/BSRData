@@ -212,28 +212,82 @@
   "slug": "ulquiorra-resurreccion",
   "stamps": {
     "core": {
-      "ascend1": [],
+      "ascend1": [
+        "Increases ATK by 25%, and Crit Rate is further increased by 7.5% while in Resurreccion: Segunda Etapa.",
+        "Each time the character releases any technique, Technique DMG increases by 5% for 20 seconds, stacking up to 8 times. At 8 stacks, Ultimate DMG is also increased by 25%.",
+        "The Enhanced Technique, Lanza del Relampago II, applies a Weakness Mark to the enemy, increasing all subsequent Lanza del Relampago DMG they take by 30% for 15 seconds."
+      ],
       "ascend5": [
         "Increases ATK by 50%, and Crit Rate is further increased by 15% while in Resurreccion: Segunda Etapa.",
         "Each time the character releases any technique, Technique DMG increases by 10% for 20 seconds, stacking up to 8 times. At 8 stacks, Ultimate DMG is also increased by 50%.",
-        "The Enhanced Technique, Lanza del Relampago II, applies a Weakness Mark to the enemy, increasing all subsequent Lanza del Relampago DMG they take by 60% fo 15 seconds."
+        "The Enhanced Technique, Lanza del Relampago II, applies a Weakness Mark to the enemy, increasing all subsequent Lanza del Relampago DMG they take by 60% for 15 seconds."
+      ],
+      "ascend2": [
+        "Increases ATK by 31.25%, and Crit Rate is further increased by 9.38% while in Resurreccion: Segunda Etapa.",
+        "Each time the character releases any technique, Technique DMG increases by 6.25% for 20 seconds, stacking up to 8 times. At 8 stacks, Ultimate DMG is also increased by 31.25%.",
+        "The Enhanced Technique, Lanza del Relampago II, applies a Weakness Mark to the enemy, increasing all subsequent Lanza del Relampago DMG they take by 37.5% for 15 seconds."
+      ],
+      "ascend3": [
+        "Increases ATK by 37.5%, and Crit Rate is further increased by 11.25% while in Resurreccion: Segunda Etapa.",
+        "Each time the character releases any technique, Technique DMG increases by 7.5% for 20 seconds, stacking up to 8 times. At 8 stacks, Ultimate DMG is also increased by 37.5%.",
+        "The Enhanced Technique, Lanza del Relampago II, applies a Weakness Mark to the enemy, increasing all subsequent Lanza del Relampago DMG they take by 45% for 15 seconds."
+      ],
+      "ascend4": [
+        "Increases ATK by 43.75%, and Crit Rate is further increased by 13.13% while in Resurreccion: Segunda Etapa.",
+        "Each time the character releases any technique, Technique DMG increases by 8.75% for 20 seconds, stacking up to 8 times. At 8 stacks, Ultimate DMG is also increased by 43.75%.",
+        "The Enhanced Technique, Lanza del Relampago II, applies a Weakness Mark to the enemy, increasing all subsequent Lanza del Relampago DMG they take by 52.5% for 15 seconds."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
+      "ascend1": [
+        "When any attack triggers a critical hit, an additional attack is triggered immediately, dealing damage equal to 12.5% of the attack's damage.",
+        "After Ulquiorra releases any Ultimate, his Crit DMG increases by 50% for 20 seconds.",
+        "Increases Ultimate Charge Rate by 20%.",
+        "At the start of battle, every extra 1% Ultimate Charge Rate increases his Crit Rate by 0.4%, up to a maximum of 27.5%."
+      ],
       "ascend5": [
         "When any attack triggers a critical hit, an additional attack is triggered immediately, dealing damage equal to 25% of the attack's damage.",
         "After Ulquiorra releases any Ultimate, his Crit DMG increases by 100% for 20 seconds.",
         "Increases Ultimate Charge Rate by 40%.",
         "At the start of battle, every extra 1% Ultimate Charge Rate increases his Crit Rate by 0.8%, up to a maximum of 55%."
+      ],
+      "ascend2": [
+        "When any attack triggers a critical hit, an additional attack is triggered immediately, dealing damage equal to 15.63% of the attack's damage.",
+        "After Ulquiorra releases any Ultimate, his Crit DMG increases by 62.5% for 20 seconds.",
+        "Increases Ultimate Charge Rate by 25%.",
+        "At the start of battle, every extra 1% Ultimate Charge Rate increases his Crit Rate by 0.5%, up to a maximum of 34.38%."
+      ],
+      "ascend3": [
+        "When any attack triggers a critical hit, an additional attack is triggered immediately, dealing damage equal to 18.75% of the attack's damage.",
+        "After Ulquiorra releases any Ultimate, his Crit DMG increases by 75% for 20 seconds.",
+        "Increases Ultimate Charge Rate by 30%.",
+        "At the start of battle, every extra 1% Ultimate Charge Rate increases his Crit Rate by 0.6%, up to a maximum of 41.25%."
+      ],
+      "ascend4": [
+        "When any attack triggers a critical hit, an additional attack is triggered immediately, dealing damage equal to 21.88% of the attack's damage.",
+        "After Ulquiorra releases any Ultimate, his Crit DMG increases by 87.5% for 20 seconds.",
+        "Increases Ultimate Charge Rate by 35%.",
+        "At the start of battle, every extra 1% Ultimate Charge Rate increases his Crit Rate by 0.7%, up to a maximum of 48.13%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
     },
     "weaponScope": "self",
-    "weaponName": "Murcielago",
+    "weaponName": "Murciélago",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/ulquiorra-resurreccion/weapon-stamp.png",
-    "coreArt": "/Images/ulquiorra-resurreccion/core-stamp.png"
+    "coreArt": "/Images/ulquiorra-resurreccion/core-stamp.png",
+    "coreName": "Despair of the Fourth",
+    "weaponDescription": "The fourth Espada's Resurrección blade — channeling black Cero Oscuras and Lanza del Relámpago into relentless Spirit devastation."
   },
   "stats": {
     "atk": "335",
@@ -266,6 +320,7 @@
     "weaponBanner": "/Images/ulquiorra-resurreccion/weapon-banner.png",
     "coreBanner": "/Images/ulquiorra-resurreccion/core-banner.png",
     "foilCard": "/Images/ulquiorra-resurreccion/foil-card.png",
-    "showcaseArt": "/Images/ulquiorra-resurreccion/showcase-art.png"
+    "showcaseArt": "/Images/ulquiorra-resurreccion/showcase-art.png",
+    "combatBust": "/Images/ulquiorra-resurreccion/combat-bust.png"
   }
 }

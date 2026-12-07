@@ -271,6 +271,10 @@
     "gachaBanner": "/Images/ikkaku/gacha-banner.png",
     "weaponBanner": "/Images/ikkaku/weapon-banner.png",
     "coreBanner": "/Images/ikkaku/core-banner.png",
-    "showcaseArt": "/Images/ikkaku/showcase-art.png"
+    "showcaseArt": "/Images/ikkaku/showcase-art.png",
+    "bossBanner": "/Images/ikkaku/boss-banner.png",
+    "combatBust": "/Images/ikkaku/combat-bust.png",
+    "awakening": "/Images/ikkaku/awakening.png",
+    "avatar": "/Images/ikkaku/avatar.png"
   }
 }

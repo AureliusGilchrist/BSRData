@@ -257,7 +257,9 @@
     "weaponName": "Hyorinmaru",
     "weaponRarity": "SSR",
     "weaponArt": "/Images/toshiro/weapon-stamp.png",
-    "coreArt": "/Images/toshiro/core-stamp.png"
+    "coreArt": "/Images/toshiro/core-stamp.png",
+    "coreName": "Daiguren Hyōrinmaru",
+    "weaponDescription": "Hyōrinmaru — freezes the battlefield in glacial Spirit energy, empowering Ultimate and Technique loops."
   },
   "stats": {
     "atk": "335",
@@ -289,6 +291,9 @@
     "weaponBanner": "/Images/toshiro/weapon-banner.png",
     "coreBanner": "/Images/toshiro/core-banner.png",
     "foilCard": "/Images/toshiro/foil-card.png",
-    "showcaseArt": "/Images/toshiro/showcase-art.png"
+    "showcaseArt": "/Images/toshiro/showcase-art.png",
+    "combatBust": "/Images/toshiro/combat-bust.png",
+    "awakening": "/Images/toshiro/awakening.png",
+    "avatar": "/Images/toshiro/avatar.png"
   }
 }

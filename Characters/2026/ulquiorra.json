@@ -121,19 +121,72 @@
   "source": null,
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Increases Spirit DMG by 12% when attacking targets afflicted with Void Flash Mark.",
+        "Detonating Void Flash Marks restores 8% Ultimate Energy and boosts Special Attack DMG by 20% for 12 seconds."
+      ],
+      "ascend5": [
+        "Increases Spirit DMG by 24% when attacking targets afflicted with Void Flash Mark.",
+        "Detonating Void Flash Marks restores 16% Ultimate Energy and boosts Special Attack DMG by 40% for 12 seconds."
+      ],
+      "ascend2": [
+        "Increases Spirit DMG by 15% when attacking targets afflicted with Void Flash Mark.",
+        "Detonating Void Flash Marks restores 10% Ultimate Energy and boosts Special Attack DMG by 25% for 12 seconds."
+      ],
+      "ascend3": [
+        "Increases Spirit DMG by 18% when attacking targets afflicted with Void Flash Mark.",
+        "Detonating Void Flash Marks restores 12% Ultimate Energy and boosts Special Attack DMG by 30% for 12 seconds."
+      ],
+      "ascend4": [
+        "Increases Spirit DMG by 21% when attacking targets afflicted with Void Flash Mark.",
+        "Detonating Void Flash Marks restores 14% Ultimate Energy and boosts Special Attack DMG by 35% for 12 seconds."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "coreScope": "self",
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "Weapon Stats Boost +50%.",
+        "Increases Crit Rate by 15% and Technique DMG by 25%.",
+        "Virtual Flash Combo·Special can actively trigger counterattacks and immediately detonate Void Flash Marks."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%.",
+        "Increases Crit Rate by 30% and Technique DMG by 50%.",
+        "Virtual Flash Combo·Special can actively trigger counterattacks and immediately detonate Void Flash Marks."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%.",
+        "Increases Crit Rate by 18.75% and Technique DMG by 31.25%.",
+        "Virtual Flash Combo·Special can actively trigger counterattacks and immediately detonate Void Flash Marks."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%.",
+        "Increases Crit Rate by 22.5% and Technique DMG by 37.5%.",
+        "Virtual Flash Combo·Special can actively trigger counterattacks and immediately detonate Void Flash Marks."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%.",
+        "Increases Crit Rate by 26.25% and Technique DMG by 43.75%.",
+        "Virtual Flash Combo·Special can actively trigger counterattacks and immediately detonate Void Flash Marks."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weaponScope": "self",
-    "weaponName": "Murcielago (Sealed)",
+    "weaponName": "Void Flash",
     "weaponRarity": "SR+",
     "weaponArt": "/Images/ulquiorra/weapon-stamp.png",
-    "coreArt": "/Images/ulquiorra/core-stamp.png"
+    "coreArt": "/Images/ulquiorra/core-stamp.png",
+    "coreName": "An Unseen Form",
+    "weaponDescription": "Ulquiorra's sealed Zanpakutō — focused on precise Void Flash combos and Spirit Cero detonations."
   },
   "stats": {
     "atk": "335",
@@ -161,6 +214,7 @@
     "victorySplash": "/Images/ulquiorra/victory-splash.png",
     "weaponBanner": "/Images/ulquiorra/weapon-banner.png",
     "coreBanner": "/Images/ulquiorra/core-banner.png",
-    "foilCard": "/Images/ulquiorra/foil-card.png"
+    "foilCard": "/Images/ulquiorra/foil-card.png",
+    "combatBust": "/Images/ulquiorra/combat-bust.png"
   }
 }
