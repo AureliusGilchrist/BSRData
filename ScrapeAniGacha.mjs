@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const BASE_URL = 'https://anigacha.com/bleach-soul-resonance';
 const CHARS_DIR = path.join(__dirname, 'Characters');
+const BANNERS_DIR = path.join(__dirname, 'Banners');
 const SETS_DIR = path.join(__dirname, 'StampSets');
 const IMAGES_DIR = path.join(__dirname, 'Images');
 const HEADERS = { 'User-Agent': 'Mozilla/5.0 (compatible; BSRDataScraper/2.0)' };
@@ -269,6 +270,25 @@ async function scrapeNewCharacters() {
 
       fs.mkdirSync(yearDir, { recursive: true });
       fs.writeFileSync(path.join(yearDir, `${aniSlug}.json`), JSON.stringify(parsed.record, null, 2) + '\n', 'utf8');
+
+      // Automatically create an upcoming banner entry for newly scraped units
+      const bannerYearDir = path.join(BANNERS_DIR, String(year));
+      const bannerSlug = `${aniSlug}-rate-up`;
+      const bannerPath = path.join(bannerYearDir, `${bannerSlug}.json`);
+      if (!fs.existsSync(bannerPath)) {
+        fs.mkdirSync(bannerYearDir, { recursive: true });
+        const bannerRecord = {
+          slug: bannerSlug,
+          year: Number(year),
+          name: `${parsed.name} Rate-Up`,
+          slugs: [aniSlug],
+          note: 'Auto-discovered from anigacha',
+          image: `/Images/${aniSlug}/art.png`,
+        };
+        fs.writeFileSync(bannerPath, JSON.stringify(bannerRecord, null, 2) + '\n', 'utf8');
+        console.log(`ScrapeAniGacha [Banners]: added ${bannerSlug}.json`);
+      }
+
       created++;
       console.log(`ScrapeAniGacha [Characters]: added new character ${parsed.name} (${aniSlug})`);
     } catch (err) {
