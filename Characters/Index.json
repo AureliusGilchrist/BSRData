@@ -323,10 +323,11 @@
     "path": "2026/stark.json",
     "year": 2026,
     "name": "Stark",
-    "role": "Full Assault",
+    "role": "Assault",
     "damageType": "Finesse",
     "rarity": "SR+",
-    "art": "/Images/stark/art.png"
+    "art": "/Images/stark/art.png",
+    "releaseDate": "9 Dec 2026"
   },
   {
     "slug": "szayelaporro",

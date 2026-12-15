@@ -2,7 +2,7 @@
   "slug": "stark",
   "name": "Stark",
   "rarity": "SR+",
-  "role": "Full Assault",
+  "role": "Assault",
   "damageType": "Finesse",
   "art": "/Images/stark/art.png",
   "stats": {
@@ -10,66 +10,184 @@
     "atk": "335",
     "def": "327",
     "critRate": "5%",
-    "critDamage": "50%"
+    "critDamage": "+50%"
   },
-  "skills": [],
-  "corePassives": [],
-  "boundaries": [],
+  "skills": [
+    {
+      "name": "Blade Swing",
+      "kind": "Basic Attack",
+      "description": "Stark slashes enemies with Los Lobos, dealing a total damage equal to 196%~490% of ATK across 4 hits and gaining Spiritual Pressure. \n The final hit of his Basic Attack grants 1 Technique Point upon hitting an enemy. ~~Swift Assault~~ Special Attack \n Stark takes a stance, closes in on enemies at imperceptible speed, and unleashes a series of slashes, dealing damage equal to 208%~520% of ATK. He then gains Cero Charge. \n This skill counts as a Special Attack. ~~Cero~~ Enhanced Special Attack \n Stark fires a powerful Cero from the void, dealing damage equal to 560%~1400% of ATK, then gains 1 Technique Point. \n If both this skill and the Special Attack - Swift Assault are available, Cero takes priority. \n This skill counts as a Special Attack.",
+      "icon": "/Images/stark/skill-basic.png"
+    },
+    {
+      "name": "Charged Pierce",
+      "kind": "Technique",
+      "description": "After briefly charging, Stark thrusts at enemies, dealing damage equal to 236%~590% of ATK and building Spiritual Pressure. He then gains 1 Technique Point. ~~Flash Assault~~ Enhanced Technique \n Stark swiftly closes in on enemies and unleashes a series of thrusts, dealing damage equal to 894%~2235% of ATK.",
+      "icon": ""
+    },
+    {
+      "name": "Assault Rotation",
+      "kind": "Entry Skill",
+      "description": "While in the backline, Stark launches a swift assault on enemies before entering the field, dealing damage equal to 680%~1700% of ATK. Afterward, he gains 1 Technique Point.",
+      "icon": ""
+    },
+    {
+      "name": "Sorry, I'm No. 1",
+      "kind": "Ultimate",
+      "description": "Stark reveals his No. 1 tattoo, displaying power worthy of the Primera Espada, then fires a powerful Cero from his hand, dealing damage equal to 2180%~5450% of ATK.",
+      "icon": ""
+    },
+    {
+      "name": "Counter",
+      "kind": "Counter",
+      "description": "Upon blocking the enemy's attack, Stark delivers a powerful strike, dealing damage equal to 538%~1345% of ATK.",
+      "icon": "/Images/_shared/skill-counter.png"
+    },
+    {
+      "name": "Sonido",
+      "kind": "Dodge",
+      "description": "Use Sonido to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Stark gains 15% ASPD for 4 seconds. Cooldown: 15 seconds.",
+      "icon": "/Images/_shared/skill-dodge.svg"
+    }
+  ],
+  "corePassives": [
+    {
+      "name": "Intellectual",
+      "description": "When Stark's Enhanced Special Attack - Cero, Entry Skill - Assault Rotation, or Ultimate - Sorry, I'm No. 1 hits an enemy, applies 1 stack of Exposed Weakness: Each stack increases the damage the target takes from Stark by 6% for 25 seconds. Stacks up to 3 times.",
+      "icon": "/Images/stark/passive-1.png"
+    },
+    {
+      "name": "Enthusiasm",
+      "description": "Each Technique Point consumed grants 1 stack of Piqued Interest, increasing ATK by 4.5%~6% for 25 seconds. Stacks up to 3 times.",
+      "icon": ""
+    },
+    {
+      "name": "Companion",
+      "description": "Stark gains 37.5~50 Spiritual Pressure whenever another teammate releases an Entry Skill.",
+      "icon": ""
+    },
+    {
+      "name": "Apathy",
+      "description": "Releasing the Entry Skill - Assault Rotation grants Form of Solitude, increasing Crit Rate by 15%~20% for 30 seconds.",
+      "icon": ""
+    }
+  ],
+  "boundaries": [
+    {
+      "level": 1,
+      "description": "Increases Crit Rate by 20%. \n Increases Special Attack DMG by 100%.",
+      "icon": "/Images/stark/boundary-1.png"
+    },
+    {
+      "level": 2,
+      "description": "The Technique - Charged Pierce and Enhanced Technique - Flash Assault ignore 75% of the target's DEF when dealing damage.",
+      "icon": "/Images/stark/boundary-2.png"
+    },
+    {
+      "level": 3,
+      "description": "",
+      "icon": "/Images/stark/boundary-3.png"
+    },
+    {
+      "level": 4,
+      "description": "Enhances the Core Passive - Intellectual: Increases the maximum stacks of Exposed Weakness applied to enemies to 6. \n Increases the Entry Skill - Cero Swap's damage by 50%, and applies 1 extra stack of Exposed Weakness on hit.",
+      "icon": "/Images/stark/boundary-4.png"
+    },
+    {
+      "level": 5,
+      "description": "",
+      "icon": "/Images/stark/boundary-5.png"
+    },
+    {
+      "level": 6,
+      "description": "While on-field, gains 1 stack of United as One every second: Each stack increases Finesse DMG by 10%, up to 8 stacks. The effect resets upon leaving the field. This bonus doubles if no other teammates can fight.",
+      "icon": "/Images/stark/boundary-6.png"
+    }
+  ],
   "bondPriority": [],
   "stamps": {
-    "weaponName": "Stark Weapon",
-    "coreName": "Stark Core",
+    "weaponName": "Time to Get Serious",
+    "weaponRarity": "SSR",
+    "weaponDescription": "Stark's exclusive Weapon Stamp: raises Technique and Ultimate damage and makes Exposed Weakness hit harder.",
+    "weaponScope": "self",
+    "coreName": "Testing Each Other",
+    "coreScope": "self",
+    "weaponArt": "/Images/stark/weapon-stamp.png",
     "coreArt": "/Images/stark/core-stamp.png",
     "weapon": {
-      "ascend1": [],
-      "ascend2": [],
-      "ascend3": [],
-      "ascend4": [],
-      "ascend5": []
+      "ascend1": [
+        "Increases damage dealt by all Techniques by 35%.",
+        "Releasing any Ultimate grants 1 stack of Ultimate Enhancement: Each stack increases the damage of the next Ultimate by 20%, up to 5 stacks.",
+        "Each stack of Exposed Weakness on an enemy increases the damage they take from Stark by an extra 3%.",
+        "Releasing the Enhanced Special Attack - Cero grants 1 extra Technique Point."
+      ],
+      "ascend2": [
+        "Increases damage dealt by all Techniques by 43.75%.",
+        "Releasing any Ultimate grants 1 stack of Ultimate Enhancement: Each stack increases the damage of the next Ultimate by 25%, up to 5 stacks.",
+        "Each stack of Exposed Weakness on an enemy increases the damage they take from Stark by an extra 3.75%.",
+        "Releasing the Enhanced Special Attack - Cero grants 1 extra Technique Point."
+      ],
+      "ascend3": [
+        "Increases damage dealt by all Techniques by 52.5%.",
+        "Releasing any Ultimate grants 1 stack of Ultimate Enhancement: Each stack increases the damage of the next Ultimate by 30%, up to 5 stacks.",
+        "Each stack of Exposed Weakness on an enemy increases the damage they take from Stark by an extra 4.5%.",
+        "Releasing the Enhanced Special Attack - Cero grants 1 extra Technique Point."
+      ],
+      "ascend4": [
+        "Increases damage dealt by all Techniques by 61.25%.",
+        "Releasing any Ultimate grants 1 stack of Ultimate Enhancement: Each stack increases the damage of the next Ultimate by 35%, up to 5 stacks.",
+        "Each stack of Exposed Weakness on an enemy increases the damage they take from Stark by an extra 5.25%.",
+        "Releasing the Enhanced Special Attack - Cero grants 1 extra Technique Point."
+      ],
+      "ascend5": [
+        "Increases damage dealt by all Techniques by 70%.",
+        "Releasing any Ultimate grants 1 stack of Ultimate Enhancement: Each stack increases the damage of the next Ultimate by 40%, up to 5 stacks.",
+        "Each stack of Exposed Weakness on an enemy increases the damage they take from Stark by an extra 6%.",
+        "Releasing the Enhanced Special Attack - Cero grants 1 extra Technique Point."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "core": {
       "ascend1": [
-        "Set Stamps",
-        "Tier List Maker",
-        "Team Builder",
-        "New Player",
-        "Gacha System",
-        "Bleach SR /"
+        "Increases Crit Rate by 17.5%.",
+        "During battle, Crit Rate above 100% converts into Finesse Mastery at a 1:1 ratio, up to 20%.",
+        "Enhances the Passive Boost - Enthusiasm: Each stack of Piqued Interest grants an extra 3% ATK.",
+        "Increases Spiritual Pressure Charge Rate from Basic Attacks by 100%."
       ],
       "ascend2": [
-        "Set Stamps",
-        "Tier List Maker",
-        "Team Builder",
-        "New Player",
-        "Gacha System",
-        "Bleach SR /"
+        "Increases Crit Rate by 21.875%.",
+        "During battle, Crit Rate above 100% converts into Finesse Mastery at a 1:1 ratio, up to 25%.",
+        "Enhances the Passive Boost - Enthusiasm: Each stack of Piqued Interest grants an extra 3.75% ATK.",
+        "Increases Spiritual Pressure Charge Rate from Basic Attacks by 100%."
       ],
       "ascend3": [
-        "Set Stamps",
-        "Tier List Maker",
-        "Team Builder",
-        "New Player",
-        "Gacha System",
-        "Bleach SR /"
+        "Increases Crit Rate by 26.25%.",
+        "During battle, Crit Rate above 100% converts into Finesse Mastery at a 1:1 ratio, up to 30%.",
+        "Enhances the Passive Boost - Enthusiasm: Each stack of Piqued Interest grants an extra 4.5% ATK.",
+        "Increases Spiritual Pressure Charge Rate from Basic Attacks by 100%."
       ],
       "ascend4": [
-        "Set Stamps",
-        "Tier List Maker",
-        "Team Builder",
-        "New Player",
-        "Gacha System",
-        "Bleach SR /"
+        "Increases Crit Rate by 30.625%.",
+        "During battle, Crit Rate above 100% converts into Finesse Mastery at a 1:1 ratio, up to 35%.",
+        "Enhances the Passive Boost - Enthusiasm: Each stack of Piqued Interest grants an extra 5.25% ATK.",
+        "Increases Spiritual Pressure Charge Rate from Basic Attacks by 100%."
       ],
       "ascend5": [
-        "Set Stamps",
-        "Tier List Maker",
-        "Team Builder",
-        "New Player",
-        "Gacha System",
-        "Bleach SR /"
+        "Increases Crit Rate by 35%.",
+        "During battle, Crit Rate above 100% converts into Finesse Mastery at a 1:1 ratio, up to 40%.",
+        "Enhances the Passive Boost - Enthusiasm: Each stack of Piqued Interest grants an extra 6% ATK.",
+        "Increases Spiritual Pressure Charge Rate from Basic Attacks by 100%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
       ]
-    },
-    "weaponArt": "/Images/stark/weapon-stamp.png"
+    }
   },
   "perfectStamps": [],
   "assets": {
@@ -82,5 +200,11 @@
     "weaponBanner": "/Images/stark/weapon-banner.png",
     "coreBanner": "/Images/stark/core-banner.png",
     "foilCard": "/Images/stark/foil-card.png"
+  },
+  "releaseDate": "9 Dec 2026",
+  "weaponStats": {
+    "hp": "581",
+    "atk": "201",
+    "def": "119"
   }
 }
