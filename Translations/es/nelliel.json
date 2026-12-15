@@ -64,5 +64,83 @@
       "name": "Precision",
       "description": "Aumenta la probabilidad crítica de Nelliel un 25% mientras este en batalla."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Hoja racional",
+        "description": "Nelliel blande su Zanpakuto, con 5 golpes y un daño total igual al 870% del ATK, activando 1 instancia(s) de Ímpetu Verde y generando Presión espiritual y energía de habilidad de campo. Acertar el 5.º golpe otorga 1 punto(s) de Voluntad de batalla y 1 punto(s) de Amistad. ~~Conclusión instantánea~~ Con la Presión espiritual al máximo, usar un contraataque, Corte rápido o el último golpe del ataque básico activa automáticamente un ataque básico adicional \n Nelliel salta por encima del enemigo y corta hacia abajo, infligiendo daño igual al 1110% del ATK y activando 1 instancia(s) de Ímpetu Verde. También gana 1 punto(s) de Voluntad de batalla y 1 punto(s) de Amistad, y restaura a todos los compañeros PV iguales al 50% + 1000 de su ATK. \n Si se usa este ataque con Nelliel en estado Refuerzo, cambiar a un compañero en los 8 segundos siguientes al último golpe activa automáticamente su contraataque en su primera entrada. El daño y la tasa de reducción de Presión espiritual de este contraataque se reducen un 50%. ~~Embestida perforante~~ Resurrección \n Nelliel blande su lanza, con 5 golpes y un daño total igual al 1300% del ATK, activando 1 instancia(s) de Ímpetu Verde. Acertar el 5.º golpe otorga 1 punto(s) de Voluntad de batalla. ~~Ejecución de lanza~~ Durante la Resurrección, mantén pulsado Ataque básico con al menos 2 puntos de Voluntad de batalla \n Nelliel blande su lanza para golpear al enemigo, luego salta y lo clava al suelo antes de detonar el impacto, infligiendo daño igual al 1665% del ATK y activando 1 instancia(s) de Ímpetu Verde. \n  Usar esta habilidad consume 2 punto(s) de Voluntad de batalla y puede encadenar directamente el 4.º golpe de su ataque básico.",
+        "en": "7b451c6f"
+      },
+      "Technique": {
+        "name": "Corte veloz",
+        "description": "Nelliel corta al enemigo dos veces antes de lanzar una potente patada, infligiendo daño igual al 1797.5% del ATK y activando 1 instancia(s) de Ímpetu Verde, mientras genera Presión espiritual y energía de habilidad de campo. \n Al usarla, gana 2 punto(s) de Voluntad de batalla y 2 punto(s) de Amistad. ~~Lanzamiento cortante~ Resurrección \n Nelliel arroja su lanza al enemigo, infligiendo daño igual al 270% del ATK y aplicando 10 punto(s) de Ímpetu Verde. ~~Remolino Verde~~ Tras usar Lanzamiento cortante, pulsa técnica de nuevo con al menos 2 puntos de Voluntad de batalla \n Nelliel se teletransporta junto al enemigo, arranca su lanza y vuelve a embestir, infligiendo daño igual al 2417.5% del ATK y activando 1 instancia(s) de Ímpetu Verde, atrayendo a los enemigos cercanos durante el golpe. \n Esta habilidad consume 2 puntos de Voluntad de batalla, aumenta el enfriamiento de las técnicas normales en 10 segundo(s) y puede encadenar directamente el 4.º golpe de su ataque básico.",
+        "en": "b6fe9199"
+      },
+      "Ultimate": {
+        "name": "Alaba, Gamuza",
+        "description": "Nelliel alza su Zanpakuto y libera el poder sellado en ella para entrar en Resurrección, transformándose en Gamuza y embistiendo al objetivo, infligiendo daño igual al 3322.5% del ATK y activando 1 instancia(s) de Ímpetu Verde. \n Durante la Resurrección, todos los ataques de Nelliel se potencian, y obtiene Cuerpo de hierro y un escudo igual al 100% + 2000 de su ATK, otorgando protección al siguiente compañero al salir. En Resurrección, la habilidad de campo Ataque combinado no puede activarse, y la habilidad de campo Cero Sincrético no puede usarse activamente. ~~Lanzador Verde~~ Durante la Resurrección, usa el Ultimate de nuevo con la energía de Ultimate al máximo \n Nelliel condensa Carga espiritual y arroja su lanza al enemigo, infligiendo daño igual al 5547.5% del ATK y activando Ímpetu Verde 1 veces. Tras usarlo, la Resurrección termina y el escudo se renueva. \n Con la habilidad de campo de Nelliel activa, cambiar a un compañero en los 8 segundos siguientes al último golpe activa automáticamente su contraataque en su primera entrada. El daño y la tasa de reducción de Presión espiritual de este contraataque se reducen un 50%.",
+        "en": "df0f7028"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Nelliel aprovecha la apertura creada al contrarrestar al enemigo para cortarlo varias veces, infligiendo daño igual al 1395% del ATK y activando 1 instancia(s) de Ímpetu Verde. Al golpear, genera Presión espiritual y energía de habilidad de campo, y puede encadenar directamente el 4.º golpe de su ataque básico. \n Al contraatacar con éxito, gana 1 punto(s) de Voluntad de batalla y 1 punto(s) de Amistad. ~~Pisotón heroico~~ Resurrección \n Nelliel pisotea al enemigo y lo clava con su lanza, luego se lanza en picado desde el aire, infligiendo un daño total igual al 2080% del ATK y activando 1 instancia(s) de Ímpetu Verde. Tras aterrizar, puede encadenar directamente el 4.º golpe de su ataque básico. Esta habilidad también puede usarse manualmente una vez manteniendo pulsado Contraataque, consumiendo 3 punto(s) de Voluntad de batalla.",
+        "en": "94b35f19"
+      },
+      "Battlefield Skill": {
+        "name": "Por mi amigo",
+        "description": "~~Con la habilidad de campo de Nelliel activa, todos los aliados ganan un 60% de maestría de estado.~~ \n \n Las habilidades de campo de Nelliel consumen dos tipos de energía, energía de habilidad de campo y Amistad, correspondientes a Ataque combinado y Cero Sincrético, respectivamente. Ambos tipos de energía se generan con los ataques de Nelliel y tienen un enfriamiento de 1.2 segundo. ~~Ataque combinado~~ \n Cuando los ataques de otro compañero golpean a un enemigo, se consume automáticamente 10 de energía de habilidad de campo para activar el Ataque combinado de Nelliel, infligiendo daño igual al 240% de su ATK y aplicando 20 punto(s) de Ímpetu Verde. Si el objetivo recibe otra instancia de daño de estado en los 2 segundos siguientes, Ataque combinado se activa una vez más sin consumir energía de habilidad de campo. Este efecto tiene un enfriamiento de 1 segundo. \n Cada Ataque combinado activado al consumir energía de habilidad de campo otorga 1 punto(s) de Amistad. ~~Cero Sincrético~~ Alcanza 15 puntos de Amistad \n Pesche y Dondochakka acuden junto a Nelliel y lanzan Cero Sincrético a los enemigos, infligiendo daño igual al 2997.5% del ATK y otorgando a Nelliel el estado Refuerzo.",
+        "en": "675416cc"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Nelliel gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "71d1071a"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Hora de ajustar cuentas",
+        "description": "Al usar el Ultimate Canta, Gamuza, gana de inmediato 3 puntos de Voluntad de batalla. Cada vez que se usa una habilidad de campo, Nelliel obtiene Ajuste de cuentas durante 8 segundos, en los que todas las habilidades de campo infligen un 50% más de daño. Todos los personajes del equipo infligen un 20% más de daño de estocada.",
+        "en": "1f83e727"
+      },
+      "2": {
+        "name": "Renacer en la calamidad",
+        "description": "Durante la Resurrección, usar la técnica: Remolino Verde, el ataque especial: Ejecución de lanza o acertar el último golpe del contraataque: Pisotón heroico otorga 1 acumulación de Acoso, aumentando el daño crítico de todo el equipo un 20% durante 30 segundos, acumulable hasta 4 veces.",
+        "en": "509d883b"
+      },
+      "4": {
+        "name": "Tú puedes",
+        "description": "Cuando cualquier compañero activa un contraataque, la prob. crítica y el daño crítico de Nelliel aumentan un 20% y un 40%, respectivamente, durante 30 segundos. No acumulable.",
+        "en": "1b59d1ca"
+      },
+      "6": {
+        "name": "El regreso de Gamuza",
+        "description": "Usar Cero Sincrético permite un contraataque inmediato. Durante la Resurrección, el primer golpe de Lanzador Verde cuesta 0 de energía de Ultimate y no pone fin al estado de Resurrección. También renueva Pisotón heroico y llena al máximo Voluntad de batalla.",
+        "en": "c10b5a73"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Carga Verde",
+        "description": "La mayoría de los ataques de Nelliel activan Ímpetu Verde, infligiendo daño de estado igual al 50% del ATK y aplicando 1 acumulación de Marca de Ímpetu Verde. Cada acumulación reduce la resistencia a estado del enemigo un 2.5% durante 20 segundo(s), acumulable hasta 10 veces.",
+        "en": "40b32d9a"
+      },
+      {
+        "name": "Triunfo",
+        "description": "El daño directo de Ímpetu Verde aumenta un 40%.",
+        "en": "67ce6806"
+      },
+      {
+        "name": "Presión aplastante",
+        "description": "En Resurrección, el ATK de Nelliel aumenta un 25% mientras el escudo esté activo.",
+        "en": "09f1de0d"
+      },
+      {
+        "name": "Puntería certera",
+        "description": "Aumenta la prob. crítica de Nelliel un 25% en batalla.",
+        "en": "eda9b9ea"
+      }
+    ]
+  }
 }

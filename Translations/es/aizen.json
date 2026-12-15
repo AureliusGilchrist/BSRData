@@ -64,5 +64,91 @@
       "name": "Falsa percepcion",
       "description": "Durante el estado Kyoka Suigetsu el ATK de todos los personajes del equipo aumenta en 15%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Corte",
+        "description": "Aizen blande su Zanpakuto y golpea 5 veces, infligiendo daño igual al 752.5% del ATK al enemigo de delante. Si el último golpe acierta con 3 acumulaciones de Presión, Aizen entra en Intimidación de Presión Espiritual; si no, gana 1 acumulación de Presión. Usar esquiva o contraataque entre ataques básicos no interrumpe la secuencia actual de ataques básicos. ~~Punto débil expuesto~~ Kyokasuigetsu \n Aizen blande su Zanpakuto y golpea 5 veces mientras libera Kido, infligiendo daño igual al 2852.5% del ATK al enemigo de delante y ganando 1 acumulación de Presión por cada acierto de los tres primeros golpes. Los dos últimos golpes activan Hado 90: Kurohitsugi, que cuenta como habilidad de campo. Usar esquiva o contraataque entre ataques básicos no interrumpe la secuencia actual de ataques básicos. \n Tras activarse Hado 90: Kurohitsugi, los ataques básicos cambian de Punto débil expuesto a Corte.",
+        "en": "a8f814a3"
+      },
+      "Technique": {
+        "name": "Fin predestinado",
+        "description": "Aizen retrocede y libera una Presión de espada, infligiendo daño igual al 645% del ATK y ganando 1 acumulación de Presión. \n Durante 6 segundos tras usar esta habilidad, los botones de técnica y de ataque básico se activan; al pulsarlos se lanza la segunda fase de la técnica, Inevitable, o el ataque especial Hado 63: Raikoho. Si Fin predestinado se usa en el momento en que ataca el enemigo, el daño de Inevitable y de Hado 63: Raikoho aumenta un 25%. ~~Inevitable~~ Tras usar la técnica \"Fin predestinado\", pulsa Técnica \n Aizen atraviesa al instante al enemigo que tiene delante, infligiendo daño igual al 642.5% del ATK y ganando 1 acumulación de Presión. Usar esta habilidad hace que tu siguiente ataque básico pase directamente a la tercera fase. ~~Hado 63: Raikoho~~ Tras usar la técnica \"Fin predestinado\", pulsa Ataque básico \n Aizen lanza Hado 63: Raikoho hacia delante, agrupando ligeramente a los enemigos, infligiendo daño igual al 645% del ATK y ganando 1 acumulación de Presión. Usar esta habilidad hace que tu siguiente ataque básico pase directamente a la tercera fase.",
+        "en": "6077b86f"
+      },
+      "Ultimate": {
+        "name": "Hazte añicos, Kyokasuigetsu",
+        "description": "Aizen alza su Zanpakuto, infligiendo daño igual al 1082.5% del ATK y activando Kyokasuigetsu durante 18 segundos. Durante Kyokasuigetsu, Aizen permanece todo el tiempo en Intimidación de Presión Espiritual y puede usar un combo de ataques básicos potenciado que incluye Hado 90: Kurohitsugi. \n Mientras Kyokasuigetsu está activo, Aizen puede usar una vez la habilidad de campo potenciada Me alzaré en lo alto de los cielos, y la mejora de daño de Supresión completa aplicada a ella se multiplica por 4.",
+        "en": "79681f00"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras bloquear el ataque de un enemigo, Aizen contraataca de inmediato en rápida sucesión, infligiendo daño igual al 1047.5% del ATK y ganando 1 acumulación de Presión. Cada acierto de los tres primeros golpes aplica 1 acumulación de Estrago al enemigo.",
+        "en": "59b74047"
+      },
+      "Battlefield Skill": {
+        "name": "Supremacía",
+        "description": "~~Mientras la habilidad de campo de Aizen está activa, el daño de todo tipo de todos los compañeros aumenta un 30%~~ \n \n Aizen tiene dos tipos de energía: energía de habilidad de campo y medidor de Supresión. La energía de habilidad de campo se acumula con los ataques de Aizen en el campo de batalla y es necesaria para usar la habilidad de campo Hado 90: Kurohitsugi. El medidor de Supresión se obtiene cuando otros compañeros golpean a los enemigos. Si Aizen es el único que queda en el equipo, todos los ataques, excepto Me alzaré en lo alto de los cielos, contribuyen al medidor de Supresión. Cuando el medidor de Supresión llega al máximo, Aizen entra en Supresión completa. Durante ese tiempo, usar una habilidad de campo desde la reserva consume todo el medidor de Supresión para aumentar su daño un 150%. Mientras Kyokasuigetsu está activo, la mejora de daño de Supresión completa a las habilidades de campo aumenta al 500%, pero el medidor de Supresión necesario se duplica. ~~Hipnosis completa~~ Aizen está en la reserva \n Aizen entra de inmediato, infligiendo daño igual al 322.5% del ATK y aumentando el daño espiritual un 15% durante 10 segundos. ~~Hado 90: Kurohitsugi~~ Aizen está en el campo y su energía de habilidad de campo llega al máximo \n Aizen acumula energía de habilidad de campo con sus ataques en el campo de batalla. Con la energía llena, puede usar Hado 90: Kurohitsugi, infligiendo daño igual al 1095% del ATK y aplicando 1 acumulación de Estrago a los enemigos golpeados. \n Mientras Kyokasuigetsu está activo, el botón de habilidad de campo de Hado 90: Kurohitsugi queda desactivado. ~~Me alzaré en lo alto de los cielos~~ Aizen está en la reserva durante Kyokasuigetsu \n Aizen entra de inmediato y asesta un golpe final, infligiendo daño igual al 2062.5% del ATK. Usar esta habilidad pone fin a Kyokasuigetsu. \n Si el botón de habilidad de campo de Aizen está activo y es el único que queda en el equipo, tras usar el Ultimate, pulsar de nuevo el botón de Ultimate durante Kyokasuigetsu activa la habilidad de campo Me alzaré en lo alto de los cielos.",
+        "en": "22cacb38"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Aizen gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "aa9dd022"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Percepción del poder",
+        "description": "Entra en Supresión completa al comenzar la batalla. Cuando Aizen usa una habilidad de campo desde la reserva en Supresión completa, gana un 50% de energía de habilidad de campo.",
+        "en": "80a24eff"
+      },
+      "2": {
+        "name": "Como esperaba",
+        "description": "Todos los personajes del equipo infligen un 20% más de daño espiritual.",
+        "en": "a52ddcb4"
+      },
+      "3": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate, contraataque y habilidad de campo.",
+        "en": "03b365b1"
+      },
+      "4": {
+        "name": "No me decepciones",
+        "description": "Los ataques básicos, técnicas y contraataques de Aizen ignoran un 50% de la DEF del enemigo. Cada acumulación de Estrago en el enemigo aumenta un 5% más la DEF ignorada. Cuando Aizen entra mediante una habilidad de campo desde la reserva, puede usar un contraataque. Este efecto dura hasta que Aizen vuelve a la reserva. Enfriamiento: 20 segundo(s). Aumenta el límite de Estrago a 3 acumulaciones.",
+        "en": "a2077332"
+      },
+      "5": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate, contraataque y habilidad de campo.",
+        "en": "b336d1d5"
+      },
+      "6": {
+        "name": "Bajo control",
+        "description": "Al usar una habilidad de campo, la prob. crítica actual se multiplica por 2. El exceso de prob. crítica se convierte en daño crítico para ese ataque en proporción 1:1.",
+        "en": "8ca9d5cc"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Batalla de presión espiritual",
+        "description": "Aizen acumula Presión con varios ataques. Al alcanzar 3 acumulaciones de Presión, usar cualquier habilidad de campo o acertar el último golpe del ataque básico activa Intimidación de Presión Espiritual durante 10 segundos. \n Mientras Intimidación de Presión Espiritual está activa, las acumulaciones de Presión obtenidas se convierten en acumulaciones de Presión potenciadas. Cuando Aizen usa la habilidad de campo Hado 90: Kurohitsugi, cada acierto consume 1 acumulación de Presión potenciada. Si se consumen 3 puntos a la vez, durante los siguientes 8 segundos, cambiar a otro compañero activa automáticamente su contraataque, con su daño y su tasa de reducción de Presión espiritual reducidos un 50%. Además, por cada 1 acumulación de Presión potenciada consumida, el equipo gana 1 acumulación de Escudo ilusorio durante 8 segundos, hasta 3 acumulaciones. \n Mientras Kyokasuigetsu no está activo, sacar a Aizen del campo pone fin al Dominio espiritual.",
+        "en": "cafc81ba"
+      },
+      {
+        "name": "Forma mancillada",
+        "description": "Al usar la habilidad de campo Hado 90: Kurohitsugi, cada acumulación de Presión potenciada consumida aplica 1 acumulación extra de Estrago al objetivo, hasta 6 acumulaciones extra. \nEl efecto de Estrago aumenta al 3%.",
+        "en": "799b4a0a"
+      },
+      {
+        "name": "Ala de polvo",
+        "description": "Cuando Aizen usa una habilidad de campo desde la reserva en Supresión completa, el daño del siguiente Hado 90: Kurohitsugi aumenta un 150%.",
+        "en": "217ccba7"
+      },
+      {
+        "name": "Falsa percepción",
+        "description": "Durante Kyokasuigetsu, todo el equipo gana un 15% de ATK extra.",
+        "en": "ff07656d"
+      }
+    ]
+  }
 }

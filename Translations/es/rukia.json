@@ -60,5 +60,78 @@
       "name": "Necrosis",
       "description": "Cada vez que se activa Hielo Rompedor la resistencia del enemigo en todas los tipos de ATK se reducirá en 15% durante 20 segundos. (Este efecto no se puede stackear)."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Danza, Sodenoshirayuki",
+        "description": "Rukia ataca velozmente al enemigo de delante con Sodenoshirayuki 5 veces, infligiendo daño igual al 325.12% del ATK.",
+        "en": "6df605b9"
+      },
+      "Technique": {
+        "name": "Tsuginomai Hakuren",
+        "description": "Rukia apunta su espada al enemigo y libera un Frío de avalancha, infligiendo daño igual al 357% del ATK al enemigo de delante, Congelando a los enemigos que no son élite durante 2 s y aplicando 50 punto(s) de Congelación a los élites y al jefe.",
+        "en": "621aa7ed"
+      },
+      "Ultimate": {
+        "name": "Somenomai Tsukishiro",
+        "description": "Rukia gira Sodenoshirayuki, trazando un círculo con la punta para crear un Reino helado delante. Dentro, la temperatura se desploma, infligiendo daño igual al 711% del ATK a los enemigos y Congelándolos durante 4 s.",
+        "en": "cd617919"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Al bloquear el ataque del enemigo, Rukia contraataca con Sodenoshirayuki, infligiendo daño igual al 484% del ATK y Congelándolo.",
+        "en": "4abd8690"
+      },
+      "Battlefield Skill": {
+        "name": "Nieve pura",
+        "description": "~~Con la habilidad de campo de Rukia activa, el daño de todo tipo de todos los compañeros aumenta un 15%.~~ \n \n La habilidad de campo de Rukia usa dos tipos de energía, energía de habilidad de campo y Frío, que activan dos habilidades de campo distintas: Onda de espada gélida y Liberación de frío. Los ataques básicos, ataques especiales y técnicas de los compañeros aumentan la energía de habilidad de campo al golpear. Enfriamiento: 0.2 s. Activar Romper el hielo añade 1 de Frío. ~~Romper el hielo~~ \n Cuando cualquier compañero ataca a un enemigo Congelado durante más de 1 s, activa Romper el hielo una vez, infligiendo daño extra igual al 146.25% del ATK de Rukia y eliminando el efecto normal de Congelación. Los enemigos Congelados por el Ultimate pueden activar Romper el hielo varias veces mientras están Congelados, con un intervalo de 0.2 s, pero solo la primera activación otorga Frío. ~~Onda de espada gélida~~ Requiere energía de habilidad de campo máxima \n Rukia aparece en el campo y lanza una onda de espada gélida al enemigo, infligiendo daño igual al 198% del ATK y aplicando 25 punto(s) de Congelación. ~~Liberación de frío~~ Requiere 3 acumulaciones de Frío \n Rukia clava Sodenoshirayuki en el suelo y libera todo el Frío, infligiendo daño igual al 391.5% del ATK a todos los enemigos y Congelándolos durante 2 s. También crea un gran Reino gélido. Cuando cualquier personaje ataca dentro, Rukia lanza un combo de Púas de hielo, infligiendo daño igual al 117% del ATK. Este efecto solo puede activarse una vez por segundo. \n \n El Reino gélido dura 10 s, y no pueden crearse más reinos durante ese tiempo.",
+        "en": "27bfa5e0"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Rukia gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "18aa7df1"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Mariposas del infierno",
+        "description": "Aumenta los puntos de Congelación aplicados por la habilidad de campo Onda de espada gélida en 25 extra.",
+        "en": "609d0efe"
+      },
+      "2": {
+        "name": "Lluvia del arrepentimiento",
+        "description": "Aumenta el daño infligido por la habilidad de campo Onda de espada gélida un 30%. Activar el combo de la habilidad de campo Liberación de frío otorga un 66% de probabilidad de lanzar una segunda Púa de hielo y un 33% de probabilidad de lanzar una tercera.",
+        "en": "cb11e9bc"
+      },
+      "4": {
+        "name": "Ascenso noble",
+        "description": "Aumenta el daño espiritual de Rukia un 20%.",
+        "en": "669cef72"
+      },
+      "6": {
+        "name": "Nieve de la danza",
+        "description": "Usa la habilidad de campo Liberación de frío al comenzar la batalla. Cuando un enemigo activa Romper el hielo o está en el alcance de la habilidad de campo Liberación de frío, su resistencia espiritual se reduce un 15% durante 20 s.",
+        "en": "0cca0089"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Congelación",
+        "description": "Algunos ataques de Rukia aplican puntos de Congelación. Cuando un enemigo alcanza 100 puntos de Congelación, queda Congelado, sin poder moverse ni atacar durante 2 s.",
+        "en": "664f25e1"
+      },
+      {
+        "name": "Necrosis",
+        "description": "Activar Romper el hielo reduce la resistencia a todo tipo del enemigo un 20% durante 20 s. No acumulable.",
+        "en": "45f3fd30"
+      },
+      {
+        "name": "Hielo sólido",
+        "description": "Con la habilidad de campo Liberación de frío activa, reduce el daño que recibe el personaje en el campo un 30% y restaura sus PV un 4% de sus propios PV máx. cada segundo.",
+        "en": "d1146f17"
+      }
+    ]
+  }
 }

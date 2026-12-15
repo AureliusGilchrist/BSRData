@@ -6,7 +6,12 @@
     "license": "CC BY-SA",
     "licenseUrl": "https://www.fandom.com/es/licensing-es"
   },
-  "names": {},
+  "names": {
+    "ichigo-initial": "Ichigo Kurosaki (Inicial)",
+    "ichigo-vasto-lorde": "Ichigo Kurosaki (Hollow Completo)",
+    "ichigo-ts": "Ichigo Kurosaki (Zangetsu Dual)",
+    "ichigo-white": "Ichigo Kurosaki (Hollow Interior)"
+  },
   "characters": [
     "aizen",
     "bambietta-basterbine",

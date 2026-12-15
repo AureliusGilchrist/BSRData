@@ -57,5 +57,81 @@
       "name": "Tactico",
       "description": "Cuando Perspicacia sea mayor o igual a 3 stacks, el daño espiritual del equipo aumentara en 13,5% adicional."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Estalla, Tobiume",
+        "description": "Hinamori blande Tobiume sin parar, encendiendo una llama lejana con cada corte, infligiendo daño igual al 30%~75% del ATK en 4 golpes. Si el enemigo está cerca de Hinamori al lanzar el ataque, también le inflige daño cuerpo a cuerpo igual al 15%~37.5% del ATK. ~~Bombardeo~~ Con la Presión espiritual al máximo, mantén pulsado el ataque básico \n Hinamori lanza un ataque de llamas más potente, infligiendo un 47%~117.5% de daño en área. La habilidad puede encender la Trampa de Kido y otorgar 1 acumulación de Percepción al equipo. \n \n La Presión espiritual de Hinamori se llena al máximo al comienzo de la batalla, y gana Presión espiritual automáticamente durante la batalla.",
+        "en": "c695e3f9"
+      },
+      "Technique": {
+        "name": "Hechizo combinado - Red de fuego carmesí",
+        "description": "Hinamori despliega en la ubicación del objetivo, durante 15 segundos, una Trampa de Kido tejida con Hado. Cuando el ataque especial, el contraataque o el Ultimate de Hinamori golpea la Trampa de Kido, esta se enciende e inflige daño igual al 53%~132.5% del ATK. \n \n La trampa se despliega delante de Hinamori si el objetivo está demasiado lejos. Solo puede haber 1 Trampa de Kido en el campo de batalla.",
+        "en": "0d919447"
+      },
+      "Ultimate": {
+        "name": "Chorro de Tobiume",
+        "description": "Hinamori blande Tobiume con todas sus fuerzas, lanzando al enemigo una enorme llama explosiva que inflige daño igual al 150%~375% del ATK. Si el ataque golpea una Trampa de Kido, la enciende y otorga 2 acumulaciones de Percepción al equipo.",
+        "en": "fd790553"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Al bloquear un ataque enemigo con Bakudo, Hinamori contraataca al enemigo con Hado, infligiendo daño igual al 477.5% del ATK. Si el contraataque golpea al enemigo, otorga al equipo un 18.75% de aumento de daño espiritual durante 20 s. Si el contraataque golpea la Trampa de Kido, esta se enciende y otorga 1 acumulación de Percepción al equipo.",
+        "en": "fa33c540"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Hinamori gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "d81e02cc"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Sentimientos lejanos",
+        "description": "El máximo de acumulaciones de Percepción aumenta a 6.",
+        "en": "2b971357"
+      },
+      "2": {
+        "name": "Hoja de la verdad",
+        "description": "Cuando Hinamori recibe daño letal, recupera de inmediato un 50% de los PV máx. en lugar de quedar incapacitada y gana 3 acumulaciones de Percepción. Se activa una vez cada 180 segundos.",
+        "en": "482c6772"
+      },
+      "3": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate y contraataque.",
+        "en": "bde8e2d6"
+      },
+      "4": {
+        "name": "Firme",
+        "description": "Aumenta el daño infligido por el ataque especial Bombardeo un 100%.",
+        "en": "3acb0a70"
+      },
+      "5": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate y contraataque.",
+        "en": "bde8e2d6"
+      },
+      "6": {
+        "name": "Flores de ciruelo danzantes",
+        "description": "El daño de la explosión al encender una Trampa de Kido aumenta al número de acumulaciones de Percepción x10%. Alcanzar el máximo de acumulaciones de Percepción aumenta el daño de la explosión un 30% extra.",
+        "en": "34380784"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Conflagración",
+        "description": "Al golpear la Trampa de Kido, el ataque especial, el Ultimate y el contraataque de Hinamori la encienden, infligen daño a los enemigos cercanos y otorgan el estado Percepción al equipo. \n Cada vez que se enciende la Trampa de Kido, la duración del efecto se prolonga 5 segundos.",
+        "en": "1fccea89"
+      },
+      {
+        "name": "Táctica",
+        "description": "Con 3 o más acumulaciones de Percepción, el daño espiritual del equipo aumenta un 13.5%~18% extra.",
+        "en": "7d73ff9e"
+      },
+      {
+        "name": "Plena floración",
+        "description": "Aumenta la tasa de carga de energía de Ultimate un 15%~20%.",
+        "en": "e17f4bde"
+      }
+    ]
+  }
 }

@@ -57,5 +57,73 @@
       "name": "Quemarse",
       "description": "Los enemigos dentro del área en llamas reducen su velocidad de movimiento y velocidad de ataque en 37,5%, Este efecto termina 2 segundos despues de que el enemigo abandone el Área en llamas."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Encantada de conocerte",
+        "description": "Ururu lanza un ataque cuerpo a cuerpo al objetivo y golpea 6 veces, infligiendo daño igual al 322.5% del ATK. \n Cada ataque básico que acierta restaura 1 acumulación de Reserva de Presión espiritual. ~~¡Objetivo a la vista! ¡Fuego!~~ Mantén pulsado el ataque básico con 1 o más acumulaciones de Reserva de Presión espiritual \n Ururu entra en estado de disparo apuntado, en el que cada pulsación de Ataque básico dispara dos balas de cañón al objetivo, infligiendo hasta el 81% del ATK y Penetrando hasta 2 objetivos, con el daño reducido a la mitad en los objetivos siguientes. Cada bala de cañón disparada consume 1 acumulación de Reserva de Presión espiritual.",
+        "en": "1731ce3d"
+      },
+      "Technique": {
+        "name": "Mantén una distancia segura",
+        "description": "Ururu se lanza hacia delante y usa el cañón para repeler al enemigo, infligiendo daño igual al 115.5% del ATK. Luego salta hacia atrás y dispara una bala de cañón al enemigo, infligiendo daño igual al 172.5% del ATK. Al golpear o caer al suelo, la bala de cañón explota y crea un Área en llamas durante 10 s. \n Si la técnica golpea al objetivo, restaura 5 acumulaciones de Reserva de Presión espiritual.",
+        "en": "880220c1"
+      },
+      "Ultimate": {
+        "name": "¡Amenaza neutralizada!",
+        "description": "Ururu dispara una ráfaga de balas de cañón al enemigo, infligiendo daño igual al 1530% del ATK. Al golpear, las balas de cañón crean un Área en llamas durante 10 s bajo los pies del enemigo.",
+        "en": "ba1a783f"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Ururu repele al enemigo con el cañón, infligiendo daño igual al 321% del ATK. Al mismo tiempo, dispara una bala de cañón al enemigo, infligiendo daño igual al 481.5% del ATK, lanzándolo por los aires y creando un Área en llamas bajo sus pies. \n Si el contraataque golpea al objetivo, restaura 5 acumulaciones de Reserva de Presión espiritual.",
+        "en": "eb198d53"
+      },
+      "Dodge": {
+        "name": "Esquiva",
+        "description": "Esquiva para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 s. Enfriamiento: 15 s. Las esquivas perfectas restauran 5 acumulaciones de la Reserva de Presión espiritual de Ururu.",
+        "en": "07850472"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Nacida de la nada",
+        "description": "Aumenta el límite de Reserva de Presión espiritual a 20.",
+        "en": "4f5a2cc3"
+      },
+      "2": {
+        "name": "Perecerás",
+        "description": "Al acumular Presión espiritual, hay un 50%/30%/20% de probabilidad de ganar 1/2/3 acumulaciones extra de Reserva de Presión espiritual.",
+        "en": "77176aae"
+      },
+      "4": {
+        "name": "Gentil",
+        "description": "Aumenta el daño infligido por la técnica Mantener distancia segura un 180%.",
+        "en": "c7262b9b"
+      },
+      "6": {
+        "name": "Amenaza neutralizada",
+        "description": "Al usar un ataque especial, el daño recibido se reduce un 25% y es más difícil interrumpirla. También hay un 40% de probabilidad de que el ataque especial no consuma Reserva de Presión espiritual.",
+        "en": "8bdbafda"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Lista para disparar",
+        "description": "Ururu gana Reserva de Presión espiritual al usar ataques básicos, técnicas y contraataque, y también al activar una esquiva perfecta, hasta 10 acumulaciones. La Reserva de Presión espiritual puede usarse para lanzar ataques especiales.",
+        "en": "7942e044"
+      },
+      {
+        "name": "Abrasar",
+        "description": "Los enemigos dentro del Área en llamas pierden un 50% de velocidad de movimiento y velocidad. El efecto termina 2 s después de salir del Área en llamas.",
+        "en": "9c96bc47"
+      },
+      {
+        "name": "Fuego de supresión",
+        "description": "Cuando hay un enemigo en el Área en llamas, Ururu inflige un 30% más de daño espiritual.",
+        "en": "714d1539"
+      }
+    ]
+  }
 }

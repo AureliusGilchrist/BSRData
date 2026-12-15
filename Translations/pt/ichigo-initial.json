@@ -1,0 +1,73 @@
+{
+  "slug": "ichigo-initial",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Golpe Oscilante",
+      "description": "Ichigo golpeia 5 vezes com uma Zanpakuto sem nome, causando dano igual a 587.5% do ATK e acumulando Pressão Espiritual. ~~Corte em Arco~~ Com a Pressão Espiritual no máximo, segure o ataque básico \n Ichigo corta horizontalmente com sua Zanpakuto, causando dano igual a 375% do ATK. ~~Corte Poderoso~~ Toque em ataque básico logo após um ataque especial ou Esquiva Perfeita \n Ichigo salta no ar e desce sua enorme Zanpakuto com as duas mãos, causando dano igual a 287.5% do ATK.",
+      "en": "3f559b2b"
+    },
+    "Technique": {
+      "name": "Golpe Oscilante Total",
+      "description": "Ichigo gira e corta à frente, causando dano igual a 360% do ATK e criando um ciclone que puxa os inimigos próximos para ele.",
+      "en": "29ca8b13"
+    },
+    "Ultimate": {
+      "name": "Combo de Ondas de Espada",
+      "description": "Ichigo corta rapidamente várias vezes com sua Zanpakuto, causando dano igual a 1012.5% do ATK. No fim, salta no ar e desfere um golpe final, causando dano igual a 692.5% do ATK. Em seguida, libera à frente uma onda de espada Penetrante que desaparece após 4 acertos, causando dano total igual a 300% do ATK.",
+      "en": "a4e3ec05"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após resistir a um ataque, Ichigo salta no ar e desfere uma Pancada Descendente no inimigo, causando dano igual a 1337.5% do ATK. Segure o botão de ataque básico logo em seguida para usar um ataque especial sem consumir Pressão Espiritual.",
+      "en": "6c6f1f2d"
+    },
+    "Dodge": {
+      "name": "Esquiva",
+      "description": "Esquive para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 s. Recarga: 15 s.",
+      "en": "c49c1f3a"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Tornar-se um Ceifeiro Substituto",
+      "description": "Reunião de Reishi agora pode acumular até 5 vezes em vez de 2 vezes.",
+      "en": "390568d0"
+    },
+    "2": {
+      "name": "Chuva Sem Fim",
+      "description": "Ichigo sofre 50% menos dano enquanto usa seu ataque especial.",
+      "en": "dd05fa03"
+    },
+    "4": {
+      "name": "Destino",
+      "description": "Aumenta o dano do ataque básico em 100%.",
+      "en": "4916a62f"
+    },
+    "6": {
+      "name": "Voto de Proteger",
+      "description": "Após usar um Ultimate, o próximo ataque especial causa 400% mais dano.",
+      "en": "35207952"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Reunião de Reishi",
+      "description": "Ichigo ganha 1 acúmulo de Reunião de Reishi cada vez que usa um ataque especial, aumentando o dano dos ataques especiais seguintes em 20%. Acumula até 2 vezes, e os efeitos duram até o personagem ser Gravemente Ferido ou a fase terminar.",
+      "en": "6e0a5cf2"
+    },
+    {
+      "name": "Coragem",
+      "description": "Cada inimigo atingido pelas técnicas de Ichigo aumenta o dano do próximo ataque especial em 40%, até um máximo de 200%.",
+      "en": "6d9f1330"
+    },
+    {
+      "name": "Determinação",
+      "description": "Aumenta todo o dano causado por Ichigo em 25%.",
+      "en": "12ce4a57"
+    }
+  ]
+}

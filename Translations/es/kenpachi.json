@@ -61,5 +61,78 @@
       "name": "Desoxidar",
       "description": "Obtener Frenesí aumenta el daño de los ataques especiales de Kenpachi en 90% durante los siguientes 15 segundos, cuando Kenpachi derrota a un enemigo, obtiene 1 stack de Frenesí."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Manía de cortar",
+        "description": "Kenpachi blande su Zanpakuto y golpea 5 veces, infligiendo daño igual al 870% del ATK al enemigo de delante, y gana 1 de Frenesí cuando acierta el último golpe. ~~Asalto devastador~~ Mantén pulsado el botón de ataque básico cuando haya suficiente Frenesí \n Kenpachi se abalanza con un ímpetu imparable, cortando al enemigo varias veces. Pulsar o mantener pulsado de nuevo Ataque básico desata un potente corte de seguimiento, con 5 golpes y un daño total del 1772.5% del ATK, mientras su Presión espiritual estalla con violencia. ~~Desgarro de hoja maligna~~ Estado Espectro de guerra \n Kenpachi corta al enemigo con un poder abrumador. Cada golpe inflige daño igual al 122.5% del ATK y acumula energía de Ultimate. Cuando la energía de Ultimate está casi llena de nuevo, asesta un golpe pesado que inflige daño igual al 635% del ATK. El daño infligido por Desgarro de hoja maligna cuenta como daño de Ultimate.",
+        "en": "6b00e00f"
+      },
+      "Technique": {
+        "name": "Persecución implacable",
+        "description": "Kenpachi embiste con su Zanpakuto e inflige daño de hasta el 315% del ATK a todos los enemigos en su camino. Al recibir un golpe o completar la embestida, se abalanza con una potente estocada, infligiendo daño igual al 1240% del ATK y ganando 1 punto de Frenesí. ~~Estallido de Presión espiritual~~ Presión espiritual máxima \n Kenpachi se lanza hacia el objetivo y libera un torrente de Presión espiritual, lanzándolo al cielo antes de golpear el suelo, con un daño total del 345% del ATK. Después, el tiempo se detiene brevemente. Pulsa Ataque básico para realizar un ataque de seguimiento que inflige daño igual al 345% del ATK en una gran área. Pulsa Ataque básico de nuevo tras el primer ataque de seguimiento para lanzar un segundo, infligiendo daño igual al 687.5% del ATK. Cada ataque de seguimiento consume Presión espiritual. Esquivar o esperar demasiado durante la detención del tiempo pone fin al Estallido de Presión espiritual.",
+        "en": "a057fec0"
+      },
+      "Ultimate": {
+        "name": "Fuerza total",
+        "description": "Kenpachi se quita el parche y libera por completo su Presión espiritual, cortando al enemigo e infligiendo daño igual al 2542.5% del ATK. Luego entra en el estado Espectro de guerra durante 15 segundos. Durante este estado, sus ataques básicos se potencian mucho y aún pueden generar energía de Ultimate, pero no puede usar técnicas. ~~\"Kendo\"~~ Estado Espectro de guerra \n Kenpachi empuña su Zanpakuto con ambas manos y asesta un golpe devastador, infligiendo daño igual al 4245% del ATK y poniendo fin al estado Espectro de guerra.",
+        "en": "4e76f9de"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Kenpachi contrarresta el ataque del enemigo y lo estrella contra el suelo, infligiendo daño igual al 1250% del ATK y ganando 1 punto de Frenesí.",
+        "en": "9e178ab0"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Kenpachi gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos. \n Al activar una esquiva perfecta, pulsar Ataque básico usa de inmediato el 5.º golpe de la cadena de ataques básicos. Si la esquiva perfecta se activa durante un ataque especial, puede usarse directamente el 3.º golpe del ataque especial.",
+        "en": "e8fad0dc"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Bestia errante",
+        "description": "La Presión espiritual obtenida con ataques especiales aumenta un 100%, y el daño infligido por ataques especiales aumenta un 50%.",
+        "en": "67c637a1"
+      },
+      "2": {
+        "name": "El nombre de Kenpachi",
+        "description": "Por cada 1% de mejora de daño de estado que tenga Kenpachi, su prob. crítica aumenta un 0.5%, hasta un 30%.",
+        "en": "4c6d36da"
+      },
+      "4": {
+        "name": "Demonio intrépido",
+        "description": "Aumenta el daño infligido por todos los ataques de Seccionar un 30%.",
+        "en": "79f8bb47"
+      },
+      "6": {
+        "name": "Llevado al límite",
+        "description": "Cada vez que un enemigo en el campo recibe Hender, el daño crítico y la maestría de estado de Kenpachi aumentan un 30% y un 20%, respectivamente, durante 30 segundos, acumulable hasta 2 veces.",
+        "en": "473488b5"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Hender",
+        "description": "El ataque especial, el Estallido de Presión espiritual y el Ultimate de Kenpachi son ataques de Seccionar que aplican puntos de Seccionar al enemigo. Al alcanzar 100 puntos de Seccionar, el enemigo recibe Hender. Usar ataques de Seccionar contra un enemigo con Hender inflige daño extra de Hender igual al 20% de ese ataque, que cuenta como daño de estado, pero ya no aplica puntos de Seccionar.",
+        "en": "6cdd0061"
+      },
+      {
+        "name": "Altruista",
+        "description": "Mientras Kenpachi usa ataques especiales, Estallido de Presión espiritual o su Ultimate, el daño que recibe se reduce un 60% y aumenta su resistencia a las interrupciones.",
+        "en": "3e65b303"
+      },
+      {
+        "name": "Emoción",
+        "description": "Tras empezar la batalla, Kenpachi gana 1 acumulación de Excitación cada 2 segundos. Cada acumulación aumenta su ATK un 2.5%, acumulable hasta 10 veces.",
+        "en": "9bff0bd9"
+      },
+      {
+        "name": "Quitar el óxido",
+        "description": "Obtener Frenesí aumenta el daño de los ataques especiales de Kenpachi un 90% durante los siguientes 15 segundos. \n Kenpachi gana 1 de Frenesí al derrotar a un enemigo.",
+        "en": "db2ae13e"
+      }
+    ]
+  }
 }

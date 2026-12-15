@@ -61,5 +61,78 @@
       "name": "Estrategia",
       "description": "Bajo el estado Mejora modificada, el poder de ataque de todos los personajes de tipo Slash en el equipo aumenta en 10%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Bankai - Kannon-Biraki Benihime Aratame",
+        "description": "Urahara blande a Benihime en una serie de 5 cortes, infligiendo un daño total igual al 84% del ATK ~~Automodificación~~ Con 3 Marcas de modificación, mantén pulsado Ataque básico o entra desde la reserva \n Urahara modifica sus manos, empuña su Zanpakuto con ambas y asesta un potente corte, consumiendo 3 Marcas de modificación e infligiendo daño igual al 97% del ATK",
+        "en": "0ec7bce0"
+      },
+      "Technique": {
+        "name": "Modificación del enemigo",
+        "description": "Urahara asesta velozmente dos potentes cortes imbuidos de poder de modificación, infligiendo daño igual al 80% del ATK. ~~Reconstrucción del entorno~~ Puede usarse una vez durante el estado de Mejora de modificación \n Urahara se lanza hacia el enemigo, modificando el terreno para agrupar parcialmente a los enemigos en su camino, y asesta un potente corte. Inflige un daño total igual al 141% del ATK, aplica 3 acumulaciones de Cicatrices de modificación al objetivo y gana 3 Marcas de modificación.",
+        "en": "d6f88b25"
+      },
+      "Ultimate": {
+        "name": "Ya modificado",
+        "description": "Tras ser reconstruido por la Benihime manifestada, Urahara salta sobre el enemigo y asesta un potente corte, infligiendo un daño total igual al 170% del ATK y entrando en Mejora de modificación durante 21 segundos. \n En este estado, aplica periódicamente 1 acumulación de Cicatrices de modificación a todos los enemigos y gana 1 Marca de modificación. ~~Demasiado tarde~~ Estado de Mejora de modificación \n Urahara se mueve velozmente por las líneas de sutura creadas al reconstruir el espacio, asestando varios cortes de inmenso poder que infligen un daño total igual al 211% del ATK y poniendo fin a su estado de Mejora de modificación.",
+        "en": "12a4c8fe"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras desviar un ataque enemigo, Urahara se lanza velozmente hacia el enemigo y asesta un corte, infligiendo un daño total igual al 320% del ATK.",
+        "en": "6599772c"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Urahara gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "91d74825"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Momento perfecto",
+        "description": "Al comienzo de la batalla, aumenta el daño de corte de todo el equipo un 10%. \n Aumenta la prob. crítica del personaje un 75%.",
+        "en": "2b2d8cec"
+      },
+      "2": {
+        "name": "Análisis completo",
+        "description": "Con Mejora de modificación activa, la DEF de todos los enemigos disminuye un 15%.",
+        "en": "f3d99aa9"
+      },
+      "4": {
+        "name": "Bankai peligroso",
+        "description": "Aumenta el daño crítico del personaje en una cantidad igual al 20% de su tasa de carga de Ultimate, hasta un 40%.",
+        "en": "3842d384"
+      },
+      "6": {
+        "name": "Tácticas ocultas",
+        "description": "Durante Mejora de modificación, acertar un ataque especial inflige daño extra igual al 2,000% del ATK del personaje y aumenta la maestría de todas las habilidades de todo el equipo un 10% durante 25 segundos.",
+        "en": "9d904c94"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Modificación",
+        "description": "Tras entrar en Mejora de modificación, Urahara aplica 1 acumulación de Cicatrices de modificación a los enemigos cada 4.5 segundos: cada acumulación reduce la resistencia a corte un 3%, hasta 3 acumulaciones durante 12 segundos. Además, cuando el ataque especial de Urahara golpea a un enemigo, aplica 1 acumulación de Exposición de cicatriz por cada acumulación de Cicatrices de modificación en el objetivo: aumenta el daño recibido un 1% por acumulación, hasta 3 acumulaciones durante 25 segundos. \n Cuando el equipo incluye tres tipos distintos, todo el equipo gana un 80% de mejora de daño crítico. Los efectos de la pasiva de núcleo y de la mejora pasiva del propio Urahara también se multiplican por 2.",
+        "en": "d064cbbf"
+      },
+      {
+        "name": "Revelación",
+        "description": "Durante la batalla, aumenta la tasa de carga de Ultimate un 22.5%.",
+        "en": "3e6fa6c6"
+      },
+      {
+        "name": "Construcción",
+        "description": "Al comienzo de la batalla, si el ATK de Urahara supera los 3200, todo el equipo gana un 3.75% de mejora de daño de corte. \n Por cada 480 de ATK adicional por encima de este umbral, todo el equipo gana un 1.5% extra de mejora de daño de corte, hasta una mejora extra máxima del 7.5%.",
+        "en": "6ce2689b"
+      },
+      {
+        "name": "Tácticas",
+        "description": "Con Mejora de modificación activa, aumenta el ATK de todos los personajes de corte un 7.5%.",
+        "en": "62099d0b"
+      }
+    ]
+  }
 }

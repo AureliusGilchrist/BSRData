@@ -57,5 +57,73 @@
       "name": "Coraje",
       "description": "Cada vez que las habilidades de Ichigo golpean al enemigo, el daño del siguente ataque especial aumentará en 30% y el máximo no prodrá exceder el 150%"
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Golpe oscilante",
+        "description": "Ichigo golpea 5 veces con una Zanpakuto sin nombre, infligiendo daño igual al 587.5% del ATK y acumulando Presión espiritual. ~~Corte en arco~~ Con la Presión espiritual al máximo, mantén pulsado el ataque básico \n Ichigo corta horizontalmente con su Zanpakuto, infligiendo daño igual al 375% del ATK. ~~Corte poderoso~~ Pulsa ataque básico justo después de un ataque especial o esquiva perfecta \n Ichigo salta en el aire y descarga su enorme Zanpakuto a dos manos, infligiendo daño igual al 287.5% del ATK.",
+        "en": "3f559b2b"
+      },
+      "Technique": {
+        "name": "Golpe oscilante total",
+        "description": "Ichigo gira y corta hacia delante, infligiendo daño igual al 360% del ATK y creando un ciclón que atrae a los enemigos cercanos hacia él.",
+        "en": "29ca8b13"
+      },
+      "Ultimate": {
+        "name": "Combo de ondas de espada",
+        "description": "Ichigo corta velozmente varias veces con su Zanpakuto, infligiendo daño igual al 1012.5% del ATK. Al final, salta en el aire y asesta un golpe final, infligiendo daño igual al 692.5% del ATK. Luego lanza hacia delante una onda de espada Penetrante que desaparece tras 4 impactos, infligiendo un daño total igual al 300% del ATK.",
+        "en": "a4e3ec05"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras resistir un ataque, Ichigo salta en el aire y asesta un Golpe descendente al enemigo, infligiendo daño igual al 1337.5% del ATK. Mantén pulsado el botón de ataque básico justo después para usar un ataque especial sin consumir Presión espiritual.",
+        "en": "6c6f1f2d"
+      },
+      "Dodge": {
+        "name": "Esquiva",
+        "description": "Esquiva para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 s. Enfriamiento: 15 s.",
+        "en": "c49c1f3a"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Convertirse en shinigami sustituto",
+        "description": "Acumulación de reishi ahora puede acumularse hasta 5 veces en lugar de 2 veces.",
+        "en": "390568d0"
+      },
+      "2": {
+        "name": "Lluvia interminable",
+        "description": "Ichigo recibe un 50% menos de daño mientras usa su ataque especial.",
+        "en": "dd05fa03"
+      },
+      "4": {
+        "name": "Destino",
+        "description": "Aumenta el daño del ataque básico un 100%.",
+        "en": "4916a62f"
+      },
+      "6": {
+        "name": "Juramento de proteger",
+        "description": "Tras usar un Ultimate, el siguiente ataque especial inflige un 400% más de daño.",
+        "en": "35207952"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Acumulación de reishi",
+        "description": "Ichigo gana 1 acumulación de Acumulación de reishi cada vez que usa un ataque especial, aumentando el daño de los siguientes ataques especiales un 20%. Acumulable hasta 2 veces; los efectos duran hasta que el personaje queda Gravemente herido o termina la fase.",
+        "en": "6e0a5cf2"
+      },
+      {
+        "name": "Coraje",
+        "description": "Cada enemigo golpeado por las técnicas de Ichigo aumenta el daño de su siguiente ataque especial un 40%, hasta un máximo del 200%.",
+        "en": "6d9f1330"
+      },
+      {
+        "name": "Determinación",
+        "description": "Aumenta todo el daño infligido por Ichigo un 25%.",
+        "en": "12ce4a57"
+      }
+    ]
+  }
 }

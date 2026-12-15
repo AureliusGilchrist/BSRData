@@ -60,5 +60,78 @@
       "name": "Arma espiritual",
       "description": "Cada vez que se lanza Ataque combinado, la tasa crítica de Ishida aumenta en 7,5% y dura 15 segundos, este efecto puede acumularse hasta 3 veces."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Blitz",
+        "description": "Uryu dispara flechas brillantes hacia delante, golpeando 4 veces e infligiendo un 264% de daño. \n Cada golpe del ataque básico otorga al acertar 1/1/2/6 de energía de habilidad de campo, respectivamente. Al usar el 4.º golpe, Uryu gana 1 acumulación de Marca Quincy.",
+        "en": "15693708"
+      },
+      "Technique": {
+        "name": "Andanada",
+        "description": "Tras apuntar brevemente, Uryu dispara Convergencia de reishi hacia delante varias veces, infligiendo daño igual al 270% del ATK y ganando 1 acumulación de Marca Quincy. \n Esta técnica otorga hasta 6 de energía de habilidad de campo al golpear.",
+        "en": "872f2345"
+      },
+      "Ultimate": {
+        "name": "Licht Regen",
+        "description": "Uryu desata una ráfaga de Convergencia de reishi sobre el área de delante, infligiendo daño en área igual al 756% del ATK y ganando 1 acumulación de Marca Quincy.",
+        "en": "16ca3771"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Uryu pisa a un enemigo y se impulsa hacia atrás, atacando hasta 8 veces en el aire para infligir un daño total igual al 540% del ATK. \n Con la habilidad de campo de Uryu activa, acumula 6 de energía de habilidad de campo cuando aciertan los ataques.",
+        "en": "3fc4daef"
+      },
+      "Battlefield Skill": {
+        "name": "Convergencia de reishi",
+        "description": "~~Con la habilidad de campo de Uryu activa, todos los personajes del equipo infligen un 15% más de daño de su tipo.~~ \n \n El ataque combinado de Uryu inflige daño igual al 270% del ATK. Cuando se activan ataques combinados al menos dos veces seguidas, se activa el botón de habilidad de campo. Usar la habilidad de campo en ese momento no consume energía de habilidad de campo. ~~Disparo de apoyo~~ Cuando el botón de habilidad de campo está activo \n Uryu entra al instante y dispara velozmente al objetivo, infligiendo daño igual al 189% del ATK. Esta técnica no consume la energía de habilidad de campo acumulada. ~~Flecha Quincy~~ Requiere energía de habilidad de campo máxima \n Uryu entra de inmediato y dispara una potente Flecha diluvio de reishi. Esto consume toda la energía de habilidad de campo para infligir daño igual al 597% del ATK.",
+        "en": "b01c157d"
+      },
+      "Dodge": {
+        "name": "Hirenkyaku",
+        "description": "Usa el Hirenkyaku para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 s y restauran al instante 150 de energía de Ultimate a Uryu. Enfriamiento: 15 s.",
+        "en": "3ea97212"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Clan extinto",
+        "description": "Cada acierto de ataque combinado reduce la resistencia a estocada del objetivo un 6% extra durante 15 s. Acumulable hasta 3 veces.",
+        "en": "2f9529b5"
+      },
+      "2": {
+        "name": "Odio y confusión",
+        "description": "Cuando Uryu activa 2 o más ataques combinados seguidos, inflige un 10% más de daño durante 5 s. Acumulable hasta 3 veces.",
+        "en": "5b9106d7"
+      },
+      "4": {
+        "name": "Flecha divina",
+        "description": "Aumenta el daño crítico de Uryu un 25%.",
+        "en": "114cd6ee"
+      },
+      "6": {
+        "name": "El último Quincy",
+        "description": "Aumenta la prob. crítica de la habilidad de campo un 20%. Acertar un golpe reduce la resistencia a estocada del objetivo un 15% extra durante 5 s.",
+        "en": "b6072432"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Ataque combinado",
+        "description": "Con la habilidad de campo de Uryu activa, siempre que un personaje en el campo usa una técnica o ataque especial, Uryu entra al campo y realiza un ataque combinado. Esto puede activarse hasta 3 veces consecutivas. Cada ataque combinado activado por técnicas consume 1 acumulación de Marca Quincy.",
+        "en": "6bebd9c4"
+      },
+      {
+        "name": "Arma espiritual",
+        "description": "Cada vez que Uryu usa un ataque combinado, aumenta su prob. crítica un 15% durante 15 s. Acumulable hasta 3 veces.",
+        "en": "d542144d"
+      },
+      {
+        "name": "Seeleschneider",
+        "description": "Aumenta el daño crítico de la habilidad de campo un 112.5%.",
+        "en": "8e0b7831"
+      }
+    ]
+  }
 }

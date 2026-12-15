@@ -61,5 +61,78 @@
       "name": "Impaciente",
       "description": "La eficiencia de carga de la ultimate propia aumenta un 10%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Bankai - Tekken Tachikaze",
+        "description": "Kensei golpea al enemigo con cuatro puñetazos consecutivos, infligiendo un daño total igual al 276% del ATK y ganando Presión espiritual. ~~Golpe imbuido~~ Con la Presión espiritual por encima de 50, pulsa Ataque básico tras el último golpe del ataque básico o tras usar una técnica. Kensei asesta un feroz puñetazo que hace estallar repetidamente el poder imbuido en el enemigo. Esto consume 50 de Presión espiritual y asesta 10 golpes, con un daño total igual al 360% del ATK. \n Tras usar esta habilidad, si Kensei aún tiene más de 50 de Presión espiritual, pulsa Ataque básico para consumir otros 50 y usar Golpe imbuido de nuevo, con su daño aumentado un 50%.",
+        "en": "4a559bc6"
+      },
+      "Technique": {
+        "name": "Directo potente",
+        "description": "Kensei embiste y golpea con su poder almacenado, infligiendo daño igual al 536% del ATK y ganando Presión espiritual.",
+        "en": "3a68bb53"
+      },
+      "Ultimate": {
+        "name": "Gancho explosivo",
+        "description": "Kensei asesta un potente golpe que provoca una explosión, infligiendo daño igual al 796% del ATK. Tras usar esta habilidad, gana 1 acumulación de Intención. ~~Ráfaga atronadora~~ Con 3 acumulaciones de Intención \n Kensei canaliza poder en ambos puños y golpea al enemigo, terminando con un golpe explosivo. Consume todas las acumulaciones de Intención e inflige daño igual al 2760% del ATK.",
+        "en": "a2b31bb3"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Al bloquear un ataque enemigo, Kensei contraataca con un golpe que hace temblar el suelo e inflige daño igual al 844% del ATK.",
+        "en": "06013035"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Kensei gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "c29c0358"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Afinidad de ideas",
+        "description": "Cuando la pasiva de núcleo - Viento de puños impetuoso reduce el enfriamiento de los Ultimates de otros compañeros, todo el equipo gana 1 acumulación de Asalto valiente, aumentando el daño de golpe un 15% durante 25 segundos. Aumenta la prob. crítica un 20%.",
+        "en": "f26028bf"
+      },
+      "2": {
+        "name": "Hoja de la ruptura",
+        "description": "Cada acierto de un ataque especial aplica 1 acumulación de Frágil al objetivo, reduciendo su resistencia a todo tipo un 1.2% durante 25 segundos, acumulable hasta 10 veces. Aumenta el daño del ataque especial un 50%.",
+        "en": "40ca73b1"
+      },
+      "4": {
+        "name": "Despiadado",
+        "description": "Cuando Kensei asesta un golpe crítico, todo el equipo gana 1 acumulación de Despiadado, aumentando el ATK un 0.8% durante 25 segundos, acumulable hasta 20 veces. Tras usar un ataque especial, aumenta el daño crítico un 50% durante 25 segundos.",
+        "en": "7d70f9c3"
+      },
+      "6": {
+        "name": "Golpe detonante",
+        "description": "Cada acierto de un ataque especial aplica 1 acumulación de Turbulencia al objetivo, acumulable hasta 20 veces. Cuando un compañero que no sea Kensei golpea al objetivo con un Ultimate, se consumen todas las acumulaciones de Turbulencia para activar Ruptura de turbulencia, infligiendo un daño enorme igual a (75% del ATK de Kensei (hasta 10,000) x acumulaciones de Turbulencia) y reduciendo además la Presión espiritual del objetivo. El objetivo recibe entonces Herida desgarradora, aumentando el daño que recibe un 10% durante 25 segundos. Ruptura de turbulencia cuenta como un Ultimate y le afectan las mejoras del compañero que la activó.",
+        "en": "89aa2ccc"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Viento de puños impetuoso",
+        "description": "Cuando Kensei usa su Ultimate - Gancho explosivo, el enfriamiento restante de los Ultimates de los demás compañeros se reduce en 1.25 segundo(s). Si el equipo tiene 1/2 otros personajes de golpe, la reducción de enfriamiento de su pasiva de núcleo - Viento de puños impetuoso se multiplica por 2/4, y los efectos de mejora de sus mejoras pasivas - Vendaval aplastante, Furia justiciera e Impaciente se multiplican por 2/4.",
+        "en": "c9f8ab0b"
+      },
+      {
+        "name": "Vendaval aplastante",
+        "description": "Cada acierto de un ataque especial aplica 1 acumulación de Presión de viento al objetivo, acumulable hasta 20 veces. Cuando un compañero de golpe que no sea Kensei acierta un ataque, se consume 1 acumulación de Presión de viento para activar Ruptura de presión de viento, infligiendo daño de golpe extra igual a (ATK de Kensei x 25%). Los personajes de golpe del equipo ganan entonces 1 acumulación de Refuerzo de presión de viento, aumentando el daño crítico un 2% durante 25 segundos, acumulable hasta 20 veces. Ruptura de presión de viento cuenta como un ataque especial y le afectan las mejoras del compañero que la activó.",
+        "en": "1dc74dd3"
+      },
+      {
+        "name": "Furia justa",
+        "description": "Tras usar el Ultimate, todo el equipo obtiene Valor, aumentando el ATK un 8% durante 30 segundos. Kensei también obtiene Reproche, aumentando su ATK un 1.5% durante 30 segundos.",
+        "en": "1899e498"
+      },
+      {
+        "name": "Impaciente",
+        "description": "Aumenta la tasa de carga de Ultimate un 10%.",
+        "en": "61731613"
+      }
+    ]
+  }
 }

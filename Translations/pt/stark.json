@@ -1,0 +1,79 @@
+{
+  "slug": "stark",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Golpe de Lâmina",
+      "description": "Stark corta os inimigos com Los Lobos, causando dano total igual a 196%~490% do ATK em 4 golpes e ganhando Pressão Espiritual. \n O último golpe do Ataque Básico concede 1 Ponto de Técnica ao acertar um inimigo. ~~Assalto Veloz~~ Ataque Especial \n Stark assume uma postura, se aproxima dos inimigos em velocidade imperceptível e desfere uma série de cortes, causando dano igual a 208%~520% do ATK. Em seguida, ganha Carga de Cero. \n Esta habilidade conta como um Ataque Especial. ~~Cero~~ Ataque Especial Aprimorado \n Stark dispara do vazio um Cero poderoso, causando dano igual a 560%~1400% do ATK, e ganha 1 Ponto de Técnica. \n Se esta habilidade e o Ataque Especial - Assalto Veloz estiverem disponíveis, Cero tem prioridade. \n Esta habilidade conta como um Ataque Especial.",
+      "en": "e837775f"
+    },
+    "Technique": {
+      "name": "Perfuração Carregada",
+      "description": "Após uma breve carga, Stark estoca os inimigos, causando dano igual a 236%~590% do ATK e acumulando Pressão Espiritual. Em seguida, ganha 1 Ponto de Técnica. ~~Assalto Relâmpago~~ Técnica Aprimorada \n Stark se aproxima rapidamente dos inimigos e desfere uma série de estocadas, causando dano igual a 894%~2235% do ATK.",
+      "en": "82656c0a"
+    },
+    "Entry Skill": {
+      "name": "Rotação de Assalto",
+      "description": "Da reserva, Stark lança um ataque veloz contra os inimigos antes de entrar em campo, causando dano igual a 680%~1700% do ATK. Depois disso, ganha 1 Ponto de Técnica.",
+      "en": "7ca8cc95"
+    },
+    "Ultimate": {
+      "name": "Desculpe, Eu Sou a Nº 1",
+      "description": "Stark revela sua tatuagem de n.º 1, demonstrando um poder digno do Primera Espada, e dispara da mão um Cero poderoso, causando dano igual a 2180%~5450% do ATK.",
+      "en": "b76bca76"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ao bloquear o ataque do inimigo, Stark desfere um golpe poderoso, causando dano igual a 538%~1345% do ATK.",
+      "en": "7c3e6f7f"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Stark ganha 15% de velocidade de ataque por 4 segundos. Recarga: 15 segundos.",
+      "en": "01bf7a55"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Aumenta a Taxa Crít. em 20%. \n Aumenta o dano do Ataque Especial em 100%.",
+      "en": "2f37117d"
+    },
+    "2": {
+      "description": "A Técnica - Perfuração Carregada e a Técnica Aprimorada - Assalto Relâmpago ignoram 75% da DEF do alvo ao causar dano.",
+      "en": "ee857a88"
+    },
+    "4": {
+      "description": "Aprimora a Passiva de Núcleo - Intelectual: aumenta o máximo de acúmulos de Fraqueza Exposta aplicados aos inimigos para 6. \n Aumenta o dano da Habilidade de Entrada - Troca de Cero em 50% e aplica 1 acúmulo extra de Fraqueza Exposta ao acertar.",
+      "en": "6988533c"
+    },
+    "6": {
+      "description": "Em campo, ganha 1 acúmulo de Unidos como Um a cada segundo: cada acúmulo aumenta o Dano de Destreza em 10%, até 8 acúmulos. O efeito é zerado ao sair de campo. Este bônus dobra se nenhum outro aliado puder lutar.",
+      "en": "54251794"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Intelectual",
+      "description": "Quando o Ataque Especial Aprimorado - Cero, a Habilidade de Entrada - Rotação de Assalto ou o Ultimate - Desculpe, Eu Sou o N.º 1 de Stark acerta um inimigo, aplica 1 acúmulo de Fraqueza Exposta: cada acúmulo aumenta o dano que o alvo sofre de Stark em 6% por 25 segundos. Acumula até 3 vezes.",
+      "en": "1d249d4f"
+    },
+    {
+      "name": "Entusiasmo",
+      "description": "Cada Ponto de Técnica consumido concede 1 acúmulo de Interesse Despertado, aumentando o ATK em 4.5%~6% por 25 segundos. Acumula até 3 vezes.",
+      "en": "0396d588"
+    },
+    {
+      "name": "Companheira",
+      "description": "Stark ganha 37.5~50 de Pressão Espiritual sempre que outro aliado usa uma Habilidade de Entrada.",
+      "en": "040b2863"
+    },
+    {
+      "name": "Apatia",
+      "description": "Usar a Habilidade de Entrada - Rotação de Assalto concede Forma da Solidão, aumentando a Taxa Crít. em 15%~20% por 30 segundos.",
+      "en": "884b3198"
+    }
+  ]
+}

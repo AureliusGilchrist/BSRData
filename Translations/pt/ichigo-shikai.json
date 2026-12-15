@@ -1,0 +1,73 @@
+{
+  "slug": "ichigo-shikai",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Pressão de Espada",
+      "description": "Ichigo empunha Zangetsu e ataca o inimigo 4 vezes com uma poderosa Pressão de Espada, causando dano igual a 567.5% do ATK e acumulando Pressão Espiritual. ~~Ataque de Continuação~~ Toque em ataque básico logo após usar a técnica Golpe do Colapso \n Ichigo realiza na hora um corte de continuação, causando dano igual a 170% do ATK.",
+      "en": "79d39553"
+    },
+    "Technique": {
+      "name": "Golpe Demolidor",
+      "description": "Ichigo salta em direção ao inimigo e desfere um corte giratório, causando dano igual a 297.5% do ATK. Em seguida, lança o inimigo ao ar, causando dano igual a 102.5% do ATK. Durante o ataque, Ichigo acumula Pressão Espiritual. ~~Explosão de Pressão Espiritual~~ Requer Pressão Espiritual máxima \n Ichigo lança o inimigo ao ar, joga-o contra o chão e libera toda a Pressão Espiritual acumulada na queda, causando dano igual a 627.5% do ATK.",
+      "en": "2d84bcb1"
+    },
+    "Ultimate": {
+      "name": "Getsuga Tensho",
+      "description": "Ichigo condensa Poder Espiritual em uma onda crescente e a libera à frente, atravessando todos os inimigos no caminho e causando dano igual a 867.5% do ATK.",
+      "en": "3b6eaea0"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ichigo empala um inimigo com Zangetsu e arranca a lâmina, causando dano igual a 1352.5% do ATK e aumentando o Dano de Corte que ele recebe em 20% por 8 s.",
+      "en": "5f0ae335"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos.",
+      "en": "145848bb"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Recuperar o Poder de Ceifeiro",
+      "description": "Aumenta o dano causado a inimigos com menos de 50% do HP em 40%.",
+      "en": "2c443495"
+    },
+    "2": {
+      "name": "De Volta da Escuridão",
+      "description": "Em Liberação de Poder Espiritual, todo o dano causado por Ichigo aumenta em 35%.",
+      "en": "cc8e7621"
+    },
+    "4": {
+      "name": "Determinação Inabalável",
+      "description": "Aumenta o dano do Ultimate Getsuga Tensho em 100%.",
+      "en": "87b635a0"
+    },
+    "6": {
+      "name": "Juramento da Alma",
+      "description": "Em Liberação de Poder Espiritual, os ataques básicos têm 35% de chance de liberar uma onda de espada extra.",
+      "en": "941fa1ab"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Liberação de Poder Espiritual",
+      "description": "Ao usar a técnica Explosão de Pressão Espiritual, Ichigo entra no estado de Liberação de Poder Espiritual por 5 s. Durante esse tempo, os ataques básicos liberam ondas de espada em vez de causar dano direto. Cada onda Penetra todos os inimigos no caminho, causando dano igual a 55% do ATK. (Cada nível de ataque básico aumenta o dano da onda de espada em 6%.)",
+      "en": "08d80772"
+    },
+    {
+      "name": "Ondas de Espada Ferozes",
+      "description": "No estado de Liberação de Poder Espiritual, os ataques básicos de Ichigo ganham 25% de velocidade de ataque.",
+      "en": "cb8472e8"
+    },
+    {
+      "name": "Determinação de Batalha",
+      "description": "No estado de Liberação de Poder Espiritual, há 50% de chance de dobrar o dano causado por todas as ondas de espada.",
+      "en": "10d8c7b6"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "gin",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Perfure-o, Shinso",
+      "description": "Gin golpeia rapidamente o inimigo à frente 5 vezes com Shinso, causando dano igual a 820% do ATK e aplicando 40 de Escala de Empalamento. \n Gin também acumula Pressão Espiritual se o ataque acertar o inimigo. ~~Penetração da Cauda da Serpente~~ Toque em ataque básico após ativar uma Esquiva Perfeita, ao usar Chuva de Lanças ou Lança Parte-Lâminas \n Gin empala rapidamente o inimigo com Shinso, causando dano igual a 675% do ATK e aplicando 30 de Escala de Empalamento. \n Ao acertar, a Pressão Espiritual de Gin aumenta. ~~Estocada Relâmpago~~  ~~Estocada de Lança~~ Segure o ataque básico com 50 ou mais de Pressão Espiritual \n Gin avança com uma estocada de Shinso, causando dano igual a 550% do ATK e aplicando 15 de Escala de Empalamento. \n Ao acertar, o tempo de recuperação dos Pontos de Técnica é reduzido em 1 segundo(s). ~~Chuva de Lanças~~ Toque rapidamente ou segure o ataque básico com pelo menos 50 de Pressão Espiritual após uma Estocada de Lança \n Gin salta sobre o inimigo e estende Shinso para atacar no ar, causando dano igual a 825% do ATK e aplicando 25 de Escala de Empalamento. \n Ao acertar, o tempo de recuperação dos Pontos de Técnica é reduzido em 2 segundo(s).",
+      "en": "678e45c3"
+    },
+    "Technique": {
+      "name": "Shinso Desembainhada",
+      "description": "Gin entra em estado de carga, consumindo 1 Ponto de Técnica por carga para aumentar o poder da Técnica. Soltar o botão da habilidade ou esgotar todos os Pontos de Técnica ativa um ataque conforme o total de pontos consumidos durante a carga. \n Gin fica invencível durante a carga. \n Recupera 1 Ponto de Técnica automaticamente a cada 10 segundos. ~~Lança Perfurante~~ Consome 1 Ponto de Técnica \n Gin estende Shinso na hora para atacar o inimigo, causando dano igual a 575% do ATK e aplicando 12 de Escala de Empalamento. ~~Lança da Sombra da Serpente~~ Consome 2 Pontos de Técnica \n Gin estende Shinso para atacar todos os inimigos em uma área em leque, causando dano igual a 1150% do ATK e aplicando 24 de Escala de Empalamento. ~~Lança Parte-Lâminas~~ Consome 3 Pontos de Técnica \n Gin corta rapidamente o inimigo várias vezes, avança para trás dele e o lança ao ar, causando dano igual a 2300% do ATK e aplicando 36 de Escala de Empalamento.",
+      "en": "aef69f05"
+    },
+    "Ultimate": {
+      "name": "Bankai - Kamishini no Yari",
+      "description": "Gin se aproxima rapidamente do inimigo e desfere vários cortes. Em seguida, libera sua Bankai e desfere um golpe fatal muito mais rápido que no estado Shikai, causando dano igual a 4050% do ATK e aplicando 60 de Escala de Empalamento.",
+      "en": "eecc4dc2"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Gin aproveita a abertura do inimigo e contra-ataca com Shinso, causando dano igual a 1600% do ATK e aplicando 50 de Escala de Empalamento. \n Gin ganha 1 Ponto(s) de Técnica se contra-atacar com sucesso.",
+      "en": "d0dfc766"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Gin Ichimaru ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos. \n Gin ganha 1 Ponto de Técnica ao ativar Esquiva Perfeita.",
+      "en": "b2b02b5f"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Boca Devoradora",
+      "description": "Ganha 3 Pontos de Técnica imediatamente ao entrar em batalha. Restaura totalmente os Pontos de Técnica após usar o Ultimate.",
+      "en": "dc3aeecd"
+    },
+    "2": {
+      "name": "Caçada Humana",
+      "description": "A cada 1 Ponto de Técnica consumido, o Dano Crít. do próximo Ultimate aumenta em 35%, acumulando até 6 vezes. Acertar o inimigo com o último golpe do Ataque Básico reduz o tempo de recuperação dos Pontos de Técnica em 2 segundos.",
+      "en": "ab3437a3"
+    },
+    "4": {
+      "name": "Semblante Gélido",
+      "description": "O dano de Empalamento aumenta em 100%.",
+      "en": "1f0b8343"
+    },
+    "6": {
+      "name": "Dissolução Celular",
+      "description": "O Ultimate aplica Veneno de Serpente ao inimigo, causando dano igual a 50% do ATK a cada segundo. O Veneno de Serpente explode após 12 segundos, causando mais dano igual a 40% do dano total causado por Gin nesse período de 12 segundos, até 2,500 do ATK atual de Gin. Ao carregar uma técnica, um ataque de Estocada adicional em área ampla é liberado sem interromper a carga (até 600% do ATK conforme o tempo de carga).",
+      "en": "d79ab012"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Cem Lâminas",
+      "description": "Os ataques de Gin aplicam Escala de Empalamento ao inimigo. Ao chegar a 100, ativa Empalamento uma vez, causando dano igual a 500% do ATK de Gin ao alvo. \n Além dos ataques de Gin, os ataques especiais, técnicas, Habilidades de Campo, Ultimates e contra-ataques dos aliados também aplicam 35 de Escala de Empalamento ao inimigo. Recarga: 1 segundo. O Empalamento ativado por ataques de aliados conta como ativado pelos ataques de Gin.",
+      "en": "5a357937"
+    },
+    {
+      "name": "Disfarce",
+      "description": "Aumenta a Taxa de Recarga de Pressão Espiritual em 100% ao acertar um ataque básico.",
+      "en": "fbf57c6d"
+    },
+    {
+      "name": "À Espreita",
+      "description": "Cada vez que o dano de Empalamento é ativado, o tempo de recuperação dos Pontos de Técnica é reduzido em 5 segundos. Recarga: 4 segundos.",
+      "en": "35b8c373"
+    },
+    {
+      "name": "Rumo ao Abismo",
+      "description": "Aumenta o dano da Técnica em 60% extra ao atacar inimigos afetados por efeitos negativos.",
+      "en": "7de9c9e8"
+    }
+  ]
+}

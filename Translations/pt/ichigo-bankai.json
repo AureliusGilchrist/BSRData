@@ -1,0 +1,86 @@
+{
+  "slug": "ichigo-bankai",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Corte de Altíssima Velocidade",
+      "description": "Ichigo golpeia 5 vezes com Tensa Zangetsu, causando dano igual a 617.5% do ATK e ganhando Pressão Espiritual. \n Pare de atacar após o 3º golpe e Ichigo carregará brevemente. Quando surgir um brilho, toque no botão de Ataque Básico para usar um ataque especial. ~~Tenbu Renjin~~ Ichigo corta 6 vezes em rápida sucessão, causando dano igual a 447.5% do ATK. ~~Hollowficação - Corte de Altíssima Velocidade~~ Hollowficado \n Aumenta o dano total dos 5 ataques básicos para 917.5%. Aumenta o dano total do ataque especial Tenbu Renjin para 665%.",
+      "en": "434246d7"
+    },
+    "Technique": {
+      "name": "Getsuga Tensho",
+      "description": "Ichigo libera uma onda de espada sombria que atinge o alvo de longe, causando dano igual a 580% do ATK e aplicando 1 acúmulo de Marca Getsuga por 5 s. \n Toque no botão de ataque básico quando a técnica acertar o inimigo, e Ichigo avançará até ele e usará um ataque especial. ~~Hollowficação - Getsuga Tensho~~ Hollowficado \n Após a Hollowficação, Ichigo libera Getsuga Tensho duas vezes seguidas, causando dano igual a 870% do ATK no primeiro ataque e 870% do ATK no segundo.",
+      "en": "67cea168"
+    },
+    "Ultimate": {
+      "name": "Hollowficação",
+      "description": "Ichigo libera seus poderes de Hollow para contra-atacar imediatamente, zerar a recarga da técnica e ficar Hollowficado por 10 s. \n Durante esse tempo, Ichigo ganha os seguintes efeitos: é mais difícil interrompê-lo, seu dano aumenta muito, pode usar técnicas duas vezes seguidas, seu HP não cai abaixo de 1 e seu Ultimate é substituído por Golpe Mortal. ~~Golpe Mortal~~ Use novamente enquanto Hollowficado \n Ichigo libera um Getsuga Tensho sombrio infundido com a Força do Hollow, causando 1242.5% de dano ao alvo. Getsuga Tensho então explode, causando 3750% de dano a todos os inimigos no alcance. Esta habilidade só pode ser usada uma vez durante o estado Hollowficado. Se não for usada manualmente durante o estado Hollowficado, será ativada automaticamente quando ele terminar.",
+      "en": "3313734e"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após esquivar de um ataque inimigo, Ichigo realiza um contra-ataque rápido com Tensa Zangetsu, causando 1262.5% de dano e lançando o atacante. \n O último golpe do contra-ataque aplica 1 acúmulo de Marca Getsuga ao alvo. Toque no botão de Ataque Básico para emendar na hora um ataque especial. \n Enquanto usa a habilidade, Ichigo fica invencível. ~~Hollowficação - Contra-ataque~~ Hollowficado \n Após esquivar de um ataque inimigo, Ichigo realiza um contra-ataque rápido com Tensa Zangetsu, causando 1262.5% de dano e lançando o atacante. \n O último golpe do contra-ataque aplica 1 acúmulo de Marca Getsuga ao alvo. Toque no botão de Ataque Básico para emendar na hora um ataque especial. \n Enquanto usa a habilidade, Ichigo fica invencível.",
+      "en": "73f5a913"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Ichigo ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "f4f92ce2"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Sol que Sela o Céu",
+      "description": "Após usar uma técnica ou contra-ataque, a Taxa Crít. do ataque especial aumenta em 30% por 6 segundos, acumulando até 2 vezes. Cada vez que um ataque especial causa um acerto crítico, a recarga da técnica é reduzida em 0.5 segundos. Isto é ativado uma vez a cada 0.5 segundos.",
+      "en": "0ee724d4"
+    },
+    "2": {
+      "name": "Lua Negra Ascendente",
+      "description": "Aumenta a duração da Marca Getsuga em 3 segundos. Cada vez que Ichigo acerta um inimigo com Marca Getsuga, todo o dano causado por ele aumenta em 3% por 5 segundos, acumulando até 5 vezes. Com Ichigo no estado Hollowficado, pode acumular até 10 vezes.",
+      "en": "b607ed6f"
+    },
+    "3": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate e Contra-ataque em 2.",
+      "en": "bde8e2d6"
+    },
+    "4": {
+      "name": "Convergência da Alma",
+      "description": "O contra-ataque de Ichigo causa 100% mais dano.",
+      "en": "6a016fbf"
+    },
+    "5": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate e Contra-ataque em 2.",
+      "en": "bde8e2d6"
+    },
+    "6": {
+      "name": "Fio do Preto e Branco",
+      "description": "Quando Ichigo usa um ataque especial, ganha uma carga rápida se ainda não tiver uma. Caso contrário, ela é consumida na hora, aumentando o dano do ataque especial em 100% adicionais.",
+      "en": "7e0f2f5e"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Getsuga",
+      "description": "Ataques especiais priorizam inimigos com Marca Getsuga.",
+      "en": "76d342eb"
+    },
+    {
+      "name": "Ataque de Continuação",
+      "description": "Ichigo causa 25% mais dano contra inimigos com Marca Getsuga.",
+      "en": "24f341c4"
+    },
+    {
+      "name": "Máscara de Hollow",
+      "description": "No estado Hollowficado, usar ataques especiais aumenta o dano do próximo Ultimate Golpe Mortal em 20%. Acumula até 4 vezes.",
+      "en": "ac7fb444"
+    },
+    {
+      "name": "Surto Espiritual",
+      "description": "Quando a Taxa Crít. de Ichigo passa de 100%, cada 1% excedente é convertido em 2% de Dano Crít. adicional.",
+      "en": "e3cd794b"
+    }
+  ]
+}

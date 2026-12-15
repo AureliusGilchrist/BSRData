@@ -1,0 +1,78 @@
+{
+  "slug": "kisuke",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Desperte, Benihime",
+      "description": "Urahara empunha Benihime e golpeia 5 vezes, causando dano igual a 180% do ATK e ganhando Pressão Espiritual. ~~Grite! Benihime!~~ Com a Pressão Espiritual no máximo, segure o ataque básico \n Urahara libera uma onda de espada de longo alcance, causando dano igual a 425% do ATK. \n Para ataques especiais, reserva uma vez com Pressão Espiritual máxima.",
+      "en": "d81d9e4a"
+    },
+    "Technique": {
+      "name": "Gigai Portátil",
+      "description": "Urahara arremessa um Gigai Portátil à frente e recua imediatamente, ganhando um acúmulo de Reserva de Pressão Espiritual. O Gigai Portátil provoca os inimigos próximos em uma grande área e explode em 6 s, causando dano igual a 237.5% do ATK.",
+      "en": "aa6e57bc"
+    },
+    "Ultimate": {
+      "name": "Hado Número 91: Senjukotentaiho",
+      "description": "Urahara dispara uma Bala Espiritual no inimigo, causando dano igual a 750% do ATK. O Dano Crít. da equipe então aumenta em 50% fixos + 50% do Dano Crít. de Urahara por 25 s.",
+      "en": "264891e4"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Urahara libera Pressão Espiritual em forma de rede da lâmina de Benihime, que prende o inimigo e explode, causando dano igual a 625% do ATK, elevando imediatamente sua Pressão Espiritual ao máximo e concedendo 1 acúmulo de Análise de Reishi.",
+      "en": "572bbfd3"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Urahara ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "7f3d07e9"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Mistério Desaparecido",
+      "description": "Ao ganhar Análise de Reishi, ganha 10% de bônus extra de Dano de Corte.",
+      "en": "ef4f3551"
+    },
+    "2": {
+      "name": "Pecado Sem Culpa",
+      "description": "Inimigos perto do Gigai Portátil sofrem 15% mais dano por 6 s. Sofrer dano de Explosão do Gigai Portátil renova a duração.",
+      "en": "47b9254e"
+    },
+    "4": {
+      "name": "Despreocupado",
+      "description": "Reduz a recarga do Ultimate em 5 s.",
+      "en": "546f385d"
+    },
+    "6": {
+      "name": "Grito da Benihime",
+      "description": "Cada acúmulo de Análise de Reishi aumenta a Taxa Crít. de Urahara em 10% extra e o Dano Crít. em 10% extra.",
+      "en": "799d9bf3"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Análise de Reishi",
+      "description": "Sempre que Urahara usa seu ataque especial, técnica, Ultimate ou contra-ataque, concede 1 acúmulo de Análise de Reishi à equipe. Cada acúmulo aumenta o ATK da equipe em 10% por 25 segundos, até 3 acúmulos.",
+      "en": "e39a5af2"
+    },
+    {
+      "name": "Observação do Campo de Batalha",
+      "description": "Urahara ganha 100% de Pressão Espiritual extra ao usar uma técnica.",
+      "en": "240c42f9"
+    },
+    {
+      "name": "Mestre do Kido",
+      "description": "A Taxa de Recarga de Energia de Ultimate de Urahara aumenta em 20%.",
+      "en": "8c9d51c4"
+    },
+    {
+      "name": "Reforço de Poder Espiritual",
+      "description": "Sempre que Urahara usa um ataque especial, aumenta o dano do próximo Ultimate em 20%, acumulando até 4 vezes.",
+      "en": "a402c3ea"
+    }
+  ]
+}

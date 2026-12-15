@@ -61,5 +61,86 @@
       "name": "El cielo esta a mi disposición",
       "description": "Por cada 1% de tasa critica de Toshiro, el daño causado por el ataque basico Estocada del dragon de hielo aumenta en 3% hasta un maximo de 180%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Reina sobre los cielos helados, Hyorinmaru",
+        "description": "Toshiro empuña a Hyorinmaru y golpea 5 veces, infligiendo daño igual al 215%~537.5% del ATK y acumulando Presión espiritual. ~~Embestida del dragón de hielo~~ Tenso Jyurin \n Toshiro condensa vapor de agua en un dragón de hielo que golpea 5 veces, infligiendo un daño total igual al 568%~1420% del ATK. Cada golpe acertado carga Flor de hielo según el número de aciertos. \n Esquivar o contraatacar no restablece la racha de ataques. Si el ataque es Interrumpido, Tenso Jyurin se elimina antes de tiempo. ~~Daiguren - Bandada de pilares de hielo~~ Estado Bankai \n Toshiro condensa púas de hielo de largo alcance que golpean hasta 5 veces, infligiendo un daño total igual al 755% del ATK. Cada acierto añade una acumulación de Filo de hielo. Cada golpe acertado carga Flor de hielo según el número de aciertos. \n Toshiro puede realizar ataques básicos en movimiento.",
+        "en": "d9204dbd"
+      },
+      "Technique": {
+        "name": "Muro de hielo",
+        "description": "Toshiro crea al instante enormes cristales de hielo y los dispara hacia delante, infligiendo daño igual al 105%~262.5% del ATK y acumulando Presión espiritual. Los enemigos golpeados por la técnica reciben 5 puntos de Congelación. Tras usar la técnica, crea delante un área llena de pilares de hielo. Los pilares de hielo explotan en 2.5 segundos, infligiendo daño igual al 67%~167.5% del ATK a los enemigos del área, aplicándoles 5 puntos de Congelación y otorgando Presión espiritual a Toshiro. ~~Picado del dragón de hielo~~ Requiere Presión espiritual máxima \n Toshiro salta en el aire, guiando a un dragón de hielo que cae en picado y choca contra el enemigo de delante. Esto inflige daño igual al 577.5% del ATK y aplica 10 puntos de Congelación. Toshiro entra entonces en Tenso Jyurin, durante el cual sus ataques básicos se sustituyen por Embestida del dragón de hielo. Esto dura 2 series de Embestida del dragón de hielo o 10 segundos. ~~Daiguren - Hyoryu Senbi~~ En estado Bankai con 5 acumulaciones de Filo de hielo \n Toshiro bate sus alas de hielo y se lanza en picado contra el enemigo, asestando un corte congelante que inflige daño igual al 642.5% del ATK y aplica 10 puntos de Congelación al enemigo. Al usar la técnica, Toshiro entra en estado de Invencibilidad, y puedes pulsar el botón de contraataque para usar Ryusenka.",
+        "en": "2e0d92b4"
+      },
+      "Ultimate": {
+        "name": "Bankai - Daiguren Hyorinmaru",
+        "description": "Toshiro cubre su cuerpo de hielo y entra en estado Bankai. En este estado, Toshiro puede volar sobre el suelo, y todos sus movimientos se sustituyen por otros más potentes. ~~Hyoten Hyakkaso~~ En estado Bankai con la energía de Ultimate al máximo \n Toshiro canaliza corrientes de aire helado, haciendo florecer innumerables flores de hielo en el cuerpo del enemigo. Esto inflige daño igual al 2760% del ATK y consume todas las Flores de hielo. Cada Flor de hielo consumida otorga un 6% extra de multiplicador de daño. Usar esta habilidad pone fin al estado Bankai.",
+        "en": "592a60a2"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Toshiro retrocede para ganar distancia y se abalanza sobre el enemigo para contraatacar, infligiendo daño igual al 1250% del ATK, aplicando 15 puntos de Congelación y ganando Presión espiritual. ~~Ryusenka~~ Estado Bankai \n Toshiro lanza una estocada y envuelve al enemigo en una enorme cruz de hielo, infligiendo daño igual al 1500% del ATK y aplicando 15 puntos de Congelación, además de aplicarse 2 acumulaciones de Filo de hielo. El daño del contraataque realizado al pulsar activamente el botón de contraataque se reduce al 25%.",
+        "en": "996bc0df"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Toshiro gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "f8fdd28f"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "En nombre de la nieve",
+        "description": "Al entrar en estado Bankai, gana de inmediato 3 Flores de hielo. Todo el daño infligido por Toshiro aumenta un 25%.",
+        "en": "4878c730"
+      },
+      "2": {
+        "name": "Picado",
+        "description": "Aumenta la prob. crítica un 20% durante 8 segundos tras usar una técnica o contraataque. Acumulable hasta 2 veces.",
+        "en": "61596524"
+      },
+      "3": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate y contraataque.",
+        "en": "bde8e2d6"
+      },
+      "4": {
+        "name": "Talento",
+        "description": "Aumenta todo el daño de técnica un 150%.",
+        "en": "f6de9424"
+      },
+      "5": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate y contraataque.",
+        "en": "bde8e2d6"
+      },
+      "6": {
+        "name": "Trono de escarcha",
+        "description": "Llena al instante la Presión espiritual al máximo al comienzo de la batalla. El Ultimate Hyoten Hyakkaso gana daño crítico extra igual a las acumulaciones actuales de Refuerzo x40%. Cada acumulación de Refuerzo consumida aumenta el daño del ataque básico un 60% durante 8 segundos.",
+        "en": "6dc3c4b2"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Flor de hielo",
+        "description": "Toshiro se carga al usar sus ataques básicos Embestida del dragón de hielo y Daiguren - Bandada de pilares de hielo, su técnica Daiguren - Hyoryu Senbi y su contraataque Ryusenka. Cargarse hasta cierto nivel genera 1 Flor de hielo, hasta un máximo de 8. El número de Flores de hielo se muestra con cristales de hielo en forma de cruz a la izquierda de los PV. \n Cuando Toshiro usa su Ultimate Hyoten Hyakkaso, se consumen todas las Flores de hielo para infligir un 6% de daño adicional por cada una.",
+        "en": "20150e35"
+      },
+      {
+        "name": "Acumulación",
+        "description": "Al usar un ataque básico en movimiento en estado Bankai, Toshiro gana 1 acumulación de Refuerzo, hasta 5 acumulaciones. \n Cuando Toshiro usa su Ultimate Hyoten Hyakkaso, se consumen todas las acumulaciones de Refuerzo para infligir un 5% de daño espiritual adicional por cada una. Si se consumen 5 acumulaciones de Refuerzo, la Presión espiritual de Toshiro se llena al instante al máximo al terminar el estado Bankai.",
+        "en": "f3418e28"
+      },
+      {
+        "name": "Toda el agua es mi arma",
+        "description": "Cuando Toshiro entra en estado Bankai, cada Flor de hielo otorga un 6% de energía de Ultimate. Si Toshiro usa el Ultimate Hyoten Hyakkaso en un plazo de 20 segundos, aumenta el daño del Ultimate un 80%.",
+        "en": "e511897d"
+      },
+      {
+        "name": "El cielo está a mi disposición",
+        "description": "Por cada 1% de prob. crítica que tenga Toshiro, su ataque básico Embestida del dragón de hielo inflige un 3% más de daño, hasta un 180%.",
+        "en": "3bb2feb6"
+      }
+    ]
+  }
 }

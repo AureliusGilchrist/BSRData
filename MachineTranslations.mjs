@@ -1,15 +1,17 @@
 #!/usr/bin/env node
 /**
- * MachineTranslations.mjs: the Japanese and Chinese character text, which is a
- * machine translation of the English data (no openly usable JA/ZH source
- * exists; see Translations/README.md).
+ * MachineTranslations.mjs: character text that is a machine translation of the
+ * English data (see Translations/README.md). Japanese, Chinese and Portuguese
+ * have no openly usable source. Spanish has a wiki, whose text stays as it is;
+ * its machine translation sits beside it in the file's `machine` group and fills
+ * what the wiki lacks.
  *
  *   node MachineTranslations.mjs status [dir]   list entries that are missing or
  *                                               stale; with a dir, also write
  *                                               <dir>/<slug>.en.tsv to translate
  *   node MachineTranslations.mjs apply <file.tsv|dir> ...
  *                                               merge translated rows into
- *                                               Translations/ja and zh
+ *                                               Translations/<lang>
  *
  * An entry is one skill, boundary or core passive. Each translated entry keeps
  * `en`, the fingerprint of the English name + description it came from. When
@@ -19,7 +21,9 @@
  * TSV rows, one per field, newlines written as \n:
  *
  *   <slug>.en.tsv   key <TAB> English
- *   <slug>.tsv      key <TAB> Japanese <TAB> Chinese
+ *   <slug>.tsv      key <TAB> Japanese <TAB> Chinese <TAB> Portuguese <TAB> Spanish
+ *
+ * Leave a column empty to leave that language alone.
  *
  * Keys: s.<skill kind>.n / .d, b.<boundary level>.n / .d, p.<passive index>.n / .d
  * (n = name, d = description). A file's slug is its name up to the first dot.
@@ -34,10 +38,14 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, 'Translations');
-const LANGS = ['ja', 'zh'];
+/** In the order of the TSV columns. */
+const LANGS = ['ja', 'zh', 'pt', 'es'];
+/** Languages whose own text comes from a wiki (ScrapeTranslations.mjs). */
+const WIKI = new Set(['es']);
 const SOURCE = {
   ja: { name: '英語データの機械翻訳', machine: true },
   zh: { name: '英文数据的机器翻译', machine: true },
+  pt: { name: 'Tradução automática dos dados em inglês', machine: true },
 };
 
 /** Same as the site's Web/Source/Lib/TextHash.ts. */
@@ -85,6 +93,13 @@ async function loadLang(lang, slug) {
   return { slug, lang, source: { machine: true }, skills: {}, boundaries: {}, corePassives: [] };
 }
 
+/** Where a language's machine text lives: beside the wiki's, or the file itself. */
+function machineText(lang, tr) {
+  if (!WIKI.has(lang)) return tr;
+  tr.machine ??= { skills: {}, boundaries: {}, corePassives: [] };
+  return tr.machine;
+}
+
 const pick = (tr, group, key) => (group === 'corePassives' ? tr.corePassives[key] : tr[group][key]);
 
 async function roster() {
@@ -101,17 +116,19 @@ async function status(dir) {
     const char = await readJson(file);
     const trs = Object.fromEntries(await Promise.all(LANGS.map(async (l) => [l, await loadLang(l, slug)])));
     const rows = [];
+    const behind = new Set();
     for (const e of entries(char)) {
       const hash = textHash(e.name, e.description);
-      const todo = LANGS.filter((l) => pick(trs[l], e.group, e.key)?.en !== hash);
+      const todo = LANGS.filter((l) => pick(machineText(l, trs[l]), e.group, e.key)?.en !== hash);
       if (!todo.length) continue;
+      for (const l of todo) behind.add(l);
       const k = `${PREFIX[e.group]}.${e.key}`;
       if (e.name) rows.push(`${k}.n\t${esc(e.name)}`);
       if (e.description) rows.push(`${k}.d\t${esc(e.description)}`);
     }
     if (!rows.length) continue;
     total += rows.length;
-    console.log(`${slug}: ${rows.length} field(s) to translate`);
+    console.log(`${slug}: ${rows.length} field(s) to translate (${[...behind].join(', ')})`);
     if (dir) await fs.writeFile(path.join(dir, `${slug}.en.tsv`), rows.join('\n') + '\n');
   }
   console.log(total ? `${total} field(s) in all` : 'Everything is translated and current.');
@@ -131,8 +148,8 @@ async function apply(files) {
     const rows = bySlug.get(slug) ?? [];
     for (const line of (await fs.readFile(f, 'utf8')).split(/\r?\n/)) {
       if (!line.trim()) continue;
-      const [key, ja, zh] = line.split('\t');
-      rows.push({ key, ja: unesc(ja ?? ''), zh: unesc(zh ?? '') });
+      const [key, ...texts] = line.split('\t');
+      rows.push({ key, ...Object.fromEntries(LANGS.map((l, i) => [l, unesc(texts[i] ?? '')])) });
     }
     bySlug.set(slug, rows);
   }
@@ -168,6 +185,8 @@ async function apply(files) {
         d[m[3] === 'n' ? 'name' : 'description'] = text;
         drafts.set(`${m[1]}.${m[2]}`, d);
       }
+      if (!drafts.size) continue;
+      const text = machineText(lang, tr);
       for (const { e, name, description } of drafts.values()) {
         // A part of the English entry without a translation would show in
         // English next to translated text; only whole entries are written.
@@ -178,11 +197,11 @@ async function apply(files) {
         }
         const value = { name, description, en: textHash(e.name, e.description) };
         if (e.group === 'corePassives') {
-          while (tr.corePassives.length <= e.key) tr.corePassives.push(null);
-          tr.corePassives[e.key] = value;
-        } else tr[e.group][e.key] = value;
+          while (text.corePassives.length <= e.key) text.corePassives.push(null);
+          text.corePassives[e.key] = value;
+        } else text[e.group][e.key] = value;
       }
-      tr.source = { machine: true };
+      if (!WIKI.has(lang)) tr.source = { machine: true };
       await fs.mkdir(path.join(OUT, lang), { recursive: true });
       await fs.writeFile(path.join(OUT, lang, `${slug}.json`), JSON.stringify(tr, null, 2) + '\n');
     }
@@ -200,7 +219,7 @@ async function writeIndex(lang) {
     .filter((n) => n.endsWith('.json') && n !== 'Index.json')
     .map((n) => n.slice(0, -5))
     .sort();
-  const out = { lang, source: SOURCE[lang], names: idx.names ?? {}, characters: slugs };
+  const out = { lang, source: SOURCE[lang] ?? idx.source, names: idx.names ?? {}, characters: slugs };
   await fs.writeFile(f, JSON.stringify(out, null, 2) + '\n');
 }
 

@@ -39,15 +39,22 @@ was translated from. When the English changes, the fingerprint no longer
 matches and the site shows the English text for that entry until it is
 translated again, so an old translation never shows outdated numbers.
 
+A Spanish file also has a `machine` group: `{ skills, boundaries, corePassives }`
+in the same shape, machine-translated from the English and with the same `en`
+fingerprints. The wiki writes no skill names and lists its own numbers, so the
+site takes names and anything else the wiki lacks from `machine`, and the
+calculators quote `machine` rather than the wiki.
+
 ## Languages
 
 | Lang | Text | Names | Source |
 |------|------|-------|--------|
-| es | skills, boundaries, passives | from the wiki | [Wiki Bleach Soul Resonance ESP (Fandom)](https://bleach-soul-resonance-esp.fandom.com/es), CC BY-SA. The site credits it on every character page that shows its text. |
+| es | skills, boundaries, passives | from the wiki | [Wiki Bleach Soul Resonance ESP (Fandom)](https://bleach-soul-resonance-esp.fandom.com/es), CC BY-SA. The site credits it on every character page that shows its text. Skill, boundary and passive names, and the text the calculators quote, are a machine translation of the English data (the `machine` group). |
+| pt | skills, boundaries, passives | written by hand | Machine translation of the English data, in Brazilian Portuguese. The site labels it as a machine translation on every character page. |
 | ja | skills, boundaries, passives | written by hand | Machine translation of the English data (no public Japanese wiki with skill text was found). The site labels it as a machine translation on every character page. |
 | zh | skills, boundaries, passives | written by hand | Machine translation of the English data (no openly licensed Chinese source was found). The site labels it as a machine translation on every character page. |
 
-## Updating Japanese and Chinese
+## Updating the machine translations (ja, zh, pt and es `machine`)
 
 ```
 node MachineTranslations.mjs status [dir]      # list missing or outdated entries
@@ -55,20 +62,21 @@ node MachineTranslations.mjs apply <file.tsv|dir> ...
 ```
 
 `status` compares every character's English text with the fingerprints in
-`Translations/ja` and `Translations/zh`, lists what is missing or outdated, and
+`Translations/<lang>`, lists what is missing or outdated and in which language, and
 (given a folder) writes `<dir>/<slug>.en.tsv` with the English to translate:
 one `key<TAB>English` row per field. Keys are `s.<skill kind>.n|d`,
 `b.<level>.n|d` and `p.<index>.n|d` (name or description); a newline in the
 text is written as `\n`.
 
-Translate each row into `key<TAB>Japanese<TAB>Chinese` and run `apply` on the
-file. It writes an entry only when both its name and description are present,
+Translate each row into
+`key<TAB>Japanese<TAB>Chinese<TAB>Portuguese<TAB>Spanish` and run `apply` on the
+file; leave a column empty to leave that language alone. It writes an entry only when both its name and description are present,
 and it rejects any translation whose numbers or `~~headings~~` differ from the
 English, so write words such as "twice" or "first" in words, not digits. It
 stamps the fingerprint, marks the file as machine-translated, and rebuilds the
 language's `Index.json` (keeping the hand-written names).
 
-## Updating Spanish
+## Updating the Spanish wiki text
 
 ```
 node ScrapeTranslations.mjs            # every character in Sources.json
@@ -77,7 +85,8 @@ node ScrapeTranslations.mjs --dry-run  # report, write nothing
 ```
 
 It reads the wiki's pages through the MediaWiki API, writes
-`Translations/es/<slug>.json`, and rebuilds `Translations/es/Index.json`. A
+`Translations/es/<slug>.json` (keeping its `machine` group), and rebuilds
+`Translations/es/Index.json`. A
 character without an entry in `Sources.json` → `es.pages` is looked up through
 the wiki's search and the match is logged; pin it in `Sources.json` once it
 looks right.

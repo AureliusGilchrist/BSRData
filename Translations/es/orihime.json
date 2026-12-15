@@ -57,5 +57,73 @@
       "name": "Protección de Rikka",
       "description": "El HP Máx de Orihime aumenta en 18,75%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Kotenzanshun",
+        "description": "Orihime transforma a Tsubaki en una hoja afilada que ataca a distancia, golpeando 4 veces e infligiendo daño igual al 130.5% del ATK.",
+        "en": "8e6eab3b"
+      },
+      "Technique": {
+        "name": "Santenkesshun",
+        "description": "Orihime transforma a Hinagiku, Baigon y Lily en un escudo que puede absorber daño de hasta el 9.75% de sus PV máx. + 1170 y dura 20 s. \n Con el escudo activo, obtiene Superarmadura, y este efecto se mantiene al cambiar de personaje.",
+        "en": "fc22f411"
+      },
+      "Ultimate": {
+        "name": "Sotenkishun",
+        "description": "Orihime hace que Shuno y Ayame formen un escudo que bloquea efectos negativos, restaurando de inmediato a todos los compañeros PV iguales al 12% de sus PV máx. + 1350.",
+        "en": "2d8c475b"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Orihime retrocede una corta distancia y ordena a Tsubaki atacar al objetivo, infligiendo daño igual al 288% del ATK y restaurando de inmediato a todos los compañeros PV iguales al 6% de sus PV máx. + 675.",
+        "en": "1763ea8d"
+      },
+      "Dodge": {
+        "name": "Esquiva",
+        "description": "Esquiva para evitar los ataques justo antes de que impacten. Cuando se activa la esquiva perfecta, aplica Congelación temporal verdadera durante 1.5 s. Este efecto puede activarse una vez cada 15 s.",
+        "en": "2a49ca15"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Fuerza de las flores",
+        "description": "Aumenta la duración del Apoyo de Tsubaki a 20 s.",
+        "en": "b9ea2f16"
+      },
+      "2": {
+        "name": "Todas las cosas negadas",
+        "description": "Tras usar la técnica Santenkesshun, cura al instante a todos los personajes del equipo un 10% de los PV máx. de Orihime.",
+        "en": "8d87f71f"
+      },
+      "4": {
+        "name": "Esplendor",
+        "description": "Aumenta los efectos de curación de Orihime un 20%.",
+        "en": "24853a18"
+      },
+      "6": {
+        "name": "El regalo final",
+        "description": "Cuando un personaje en el campo recibe daño letal, Inoue lo auxilia al instante, restaurando sus PV al 50% de los PV máx. y otorgándole Invencibilidad durante 3 s. Se activa solo una vez por fase.",
+        "en": "9c945eef"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Apoyo de Tsubaki",
+        "description": "El primer personaje que entre tras usar Orihime una técnica obtiene el Apoyo de Tsubaki durante 10 s. Apoyo de Tsubaki: aumenta el daño de todo tipo un 25%.",
+        "en": "40ada32c"
+      },
+      {
+        "name": "Protección de Rikka",
+        "description": "Aumenta los PV máx. de Orihime un 25%.",
+        "en": "aa2f8fcb"
+      },
+      {
+        "name": "Poder del rechazo",
+        "description": "El Apoyo de Tsubaki también aumenta el ATK del personaje actual un 25% extra.",
+        "en": "9de6eed6"
+      }
+    ]
+  }
 }

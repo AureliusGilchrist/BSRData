@@ -1,0 +1,73 @@
+{
+  "slug": "chad",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Barragem de Punhos de Ferro",
+      "description": "Chad desfere à frente uma rajada de Punhos de Ferro feita para proteger seus companheiros, golpeando 5 vezes e causando dano igual a 361.5% do ATK. Cada golpe que acerta concede Pressão Espiritual. ~~Investida Esmagadora~~ Com a Pressão Espiritual no máximo, segure o ataque básico \n Chad avança em investida, causando dano contínuo de até 247.5% do ATK aos inimigos no caminho. Ele perde HP continuamente durante a investida, até 33% do HP atual. Quando o HP de Chad cai abaixo de 25% do HP máx., a investida não consome mais HP. \n Ao atingir o limite de golpes ou soltar o botão de ataque básico antes, Chad libera na hora um ataque poderoso que causa dano igual a 310.37% do ATK.",
+      "en": "c23fd1f9"
+    },
+    "Technique": {
+      "name": "Arremesso Pesado",
+      "description": "Chad executa seu característico arremesso de ombro e joga o inimigo à frente no chão, causando dano igual a 91.5% do ATK. Em seguida, ele o arremessa com força tremenda, causando dano igual a 136.5% do ATK. Depois disso, toque imediatamente no botão de ataque básico para desferir um golpe perfurante no inimigo à frente, causando dano igual a 148.5% do ATK e acumulando uma grande quantidade de Pressão Espiritual.",
+      "en": "823fb6b5"
+    },
+    "Ultimate": {
+      "name": "Braço Direito Transformado",
+      "description": "Chad canaliza seu Poder Espiritual no Brazo Derecho Del Gigante e libera uma enorme onda de choque azul de Pressão Espiritual, causando dano igual a 481.5% do ATK ao inimigo atingido e restaurando na hora HP igual a 30% do HP máx.",
+      "en": "1f007499"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após bloquear um ataque inimigo com o punho esquerdo, Chad canaliza seu Poder Espiritual no braço direito e desfere um golpe poderoso à frente, causando dano igual a 802.5% do ATK ao inimigo atingido.",
+      "en": "2ceb35bc"
+    },
+    "Dodge": {
+      "name": "Esquiva",
+      "description": "Esquive para evitar ataques logo antes de acertarem. Chad pode ativar uma Esquiva Perfeita ao se esquivar contra um inimigo. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5. Recarga: 15 s.",
+      "en": "0e8132ca"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Corpo de Ferro",
+      "description": "Durante o ataque especial Investida Esmagadora, cada vez que o inimigo sofre dano, o multiplicador do 2º ataque de continuação seguinte aumenta em 15%, até 75%.",
+      "en": "6aa0e60b"
+    },
+    "2": {
+      "name": "Motivo para Socar",
+      "description": "Após acertar um golpe com uma técnica, o Dano de Impacto subsequente de Chad aumenta em 30% por 12 s.",
+      "en": "492ed828"
+    },
+    "4": {
+      "name": "Calor Abrasador",
+      "description": "Aumenta o dano da técnica Arremesso Pesado em 100%.",
+      "en": "d4e87433"
+    },
+    "6": {
+      "name": "Braço Direito Desperto",
+      "description": "Aumenta o Dano de Impacto de Chad em 30% enquanto a passiva Poder da Transformação está ativa.",
+      "en": "1a7d04dd"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Poder da Transformação",
+      "description": "Quando o HP de Chad cai abaixo de 75%, sua Taxa Crít. aumenta em 20% e seu Dano Crít. em 40%. Quando seu HP cai abaixo de 50%, sua Taxa Crít. aumenta em 30% e seu Dano Crít. em 60%.",
+      "en": "a802790b"
+    },
+    {
+      "name": "Corpo de Ferro",
+      "description": "Chad ganha ATK extra igual a 15% do seu HP extra, até 480.",
+      "en": "462368ca"
+    },
+    {
+      "name": "Transferência de Poder",
+      "description": "Ao ativar uma Esquiva Perfeita, Chad ganha na hora 100 de Pressão Espiritual e aumenta o dano do próximo ataque especial em 100% extra.",
+      "en": "63deb8ff"
+    }
+  ]
+}

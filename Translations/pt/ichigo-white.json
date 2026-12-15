@@ -1,0 +1,83 @@
+{
+  "slug": "ichigo-white",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "O Verdadeiro Poder de Zangetsu",
+      "description": "O Hollow Interior brande repetidamente sua Zanpakuto para cortar os inimigos à frente, com 4 golpes no total iguais a 600% do ATK, acumulando Pressão Espiritual. \n Com Explosão de Instinto ativa, o 4º golpe do seu ataque básico também consome 1 Ponto de Instinto para liberar um Getsuga Tensho extra, causando dano igual a 750% do ATK. ~~Fúria da Loucura~~ Estado Bankai \n O Hollow Interior brande Tensa Zangetsu de forma quase frenética, com 6 golpes no total iguais a 895% do ATK. Cada golpe consome automaticamente Pressão Espiritual para liberar um Getsuga Tensho, causando dano total igual a 3000% do ATK. ~~Arremesso Cortante~~ Com Pressão Espiritual máxima, segure o ataque básico \n O Hollow Interior segura as bandagens de Zangetsu, gira rapidamente e a arremessa contra inimigos distantes, causando dano igual a 987.5% do ATK. Ao puxar a lâmina de volta, também libera um Getsuga Tensho, causando dano igual a 500% do ATK e ganhando 1 Ponto de Instinto. \n Com a Habilidade de Campo do Hollow Interior ativa, na primeira vez que um aliado entrar em campo em até 8 segundos após este ataque acertar, esse aliado usará automaticamente seu contra-ataque. O dano e a Taxa de Redução de Pressão Espiritual desse contra-ataque são reduzidos em 50%.",
+      "en": "0aeab242"
+    },
+    "Technique": {
+      "name": "Queda Esmagadora",
+      "description": "O Hollow Interior corta horizontalmente, salta e crava sua Zanpakuto no chão, com 2 golpes no total iguais a 1430% do ATK, acumulando Pressão Espiritual. \n Com Explosão de Instinto ativa, o 2º golpe da pancada descendente também consome 1 Ponto de Instinto para liberar três rodadas extras de Getsuga Tensho, causando dano igual a 750% do ATK.",
+      "en": "78d8d41f"
+    },
+    "Ultimate": {
+      "name": "Bankai - Tensa Zangetsu",
+      "description": "O Hollow Interior libera o poder de sua Zanpakuto e entra em Bankai, depois desfere um Getsuga Tensho, causando dano igual a 1470% do ATK, elevando sua Pressão Espiritual ao máximo e entrando em Explosão de Instinto. Durante a Bankai, seus ataques básicos são muito aprimorados e podem continuar os combos na reserva, mas Técnicas e Ataques Especiais não podem ser usados. Com a Habilidade de Campo do Hollow Interior ativa, ele pode usar combos na reserva. ~~Getsuga Carmesim~~ Durante a Bankai, use novamente com a Energia de Ultimate máxima \n O Hollow Interior reúne poder em Tensa Zangetsu e golpeia o inimigo com força para liberar um enorme Getsuga Tensho, causando dano igual a 5882.5% do ATK. A Bankai termina após o uso.",
+      "en": "05892613"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "O Hollow Interior se defende de um ataque inimigo e contra-ataca com sua Zanpakuto, causando dano igual a 1440% do ATK. \n Com Explosão de Instinto ativa, seu contra-ataque também consome 1 Ponto de Instinto para liberar um Getsuga Tensho extra, causando dano igual a 750% do ATK.",
+      "en": "7aa24fde"
+    },
+    "Battlefield Skill": {
+      "name": "Eu Me Tornarei o Rei",
+      "description": "~~Com a Habilidade de Campo do Hollow Interior ativa, o Dano de Corte de todos os aliados aumenta em 40%.~~ \n \n A Habilidade de Campo do Hollow Interior usa dois tipos de energia, Energia de Habilidade de Campo e Ponto de Instinto, que liberam duas Habilidades de Campo diferentes: Rondó Esmagador e Golpe Final. Os ataques básicos, ataques especiais e técnicas dos aliados aumentam a Energia de Habilidade de Campo ao acertar. Recarga: 0.9 segundos. Usar Rondó Esmagador ou os Ataques Especiais do Hollow Interior concede Pontos de Instinto. Em Explosão de Instinto, não é mais possível ganhar Energia de Habilidade de Campo. ~~Rondó Esmagador~~ Requer Energia de Habilidade de Campo máxima \n Coloca o Hollow Interior em campo. Ele gira sua Zanpakuto em uma área ampla, puxando os inimigos próximos para si, causando dano igual a 2685% do ATK e ganhando 1 Ponto de Instinto. ~~Golpe Final~~ Obtenha e consuma todos os Pontos de Instinto \n O Hollow Interior salta alto no ar e desce sua Zanpakuto sobre os inimigos, causando dano igual a 4010% do ATK e encerrando Explosão de Instinto após o uso.",
+      "en": "cf621e45"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais o Hollow Interior ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos. Durante a Bankai, o Hollow Interior ativa Sonído automaticamente para evitar dano logo antes de ser atingido pelo inimigo.",
+      "en": "557888ae"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Você É Patético",
+      "description": "Aumenta o dano de todas as Habilidades de Campo em 30%. Com Explosão de Instinto ativa, o Dano de Corte do Hollow Interior aumenta em 30%.",
+      "en": "87a80361"
+    },
+    "2": {
+      "name": "Você Nunca Vai Aprender",
+      "description": "Aumenta o dano do Ataque Especial em 50%. Após usar um Ataque Especial, a Maestria de Corte de toda a equipe aumenta em 20% por 30 segundos.",
+      "en": "9d4be820"
+    },
+    "4": {
+      "name": "O Mesmo Instante",
+      "description": "Sempre que o Hollow Interior usa Getsuga Tensho, todos os personagens da equipe ganham 20% de Maestria de Todas as Habilidades por 20 segundos.",
+      "en": "4a19b932"
+    },
+    "6": {
+      "name": "É por Isso que Você É Mais Fraco",
+      "description": "Cada vez que Getsuga Tensho é usado, várias rodadas extras de Bala são disparadas no alvo, causando dano igual a 2,100% do ATK. Recarga: 2.5 segundo(s). Bala pode ativar todos os efeitos de Getsuga Tensho.",
+      "en": "9107e414"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Explosão de Instinto",
+      "description": "Após ganhar 2 Pontos de Instinto, o Hollow Interior entra em Explosão de Instinto, aumentando seu ATK em 20%. Em Shikai, o 4º golpe do ataque básico, o 2º golpe da técnica e o contra-ataque consomem cada um 1 Ponto de Instinto para liberar Getsuga Tensho. ~~O Rei e Seu Cavalo~~ \n Quando o Hollow Interior e Ichigo Kurosaki - Bankai estão na mesma equipe, o ATK de Ichigo aumenta em 30% durante o Ultimate em estado Hollowficado.",
+      "en": "eb17580e"
+    },
+    {
+      "name": "Ressonância Frenética",
+      "description": "Aumenta o Dano Crít. do Hollow Interior durante a batalha em 60%.",
+      "en": "f46d292e"
+    },
+    {
+      "name": "Intimidação da Hollowficação",
+      "description": "Cada acerto de Getsuga Tensho reduz a Resistência a Corte do alvo em 23% por 20 segundos, acumulando até 3 vezes.",
+      "en": "084449c6"
+    },
+    {
+      "name": "Razão Despida",
+      "description": "Aumenta o ATK do Hollow Interior em 20%.",
+      "en": "46c0d346"
+    }
+  ]
+}

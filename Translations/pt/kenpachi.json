@@ -1,0 +1,78 @@
+{
+  "slug": "kenpachi",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Mania de Cortar",
+      "description": "Kenpachi brande sua Zanpakuto e golpeia 5 vezes, causando dano igual a 870% do ATK ao inimigo à frente, e ganha 1 de Frenesi quando o último golpe acerta. ~~Investida Devastadora~~ Segure o botão de Ataque Básico quando houver Frenesi suficiente \n Kenpachi avança com ímpeto imparável, cortando o inimigo várias vezes. Tocar ou segurar Ataque Básico de novo desfere um poderoso corte de continuação, com 5 golpes e dano total de 1772.5% do ATK, enquanto sua Pressão Espiritual irrompe com violência. ~~Rasgo da Lâmina Maligna~~ Estado Espectro da Guerra \n Kenpachi corta o inimigo com poder avassalador. Cada golpe causa dano igual a 122.5% do ATK e acumula Energia de Ultimate. Quando a Energia de Ultimate está quase cheia de novo, ele desfere um golpe pesado que causa dano igual a 635% do ATK. O dano causado por Rasgo da Lâmina Maligna conta como dano de Ultimate.",
+      "en": "6b00e00f"
+    },
+    "Technique": {
+      "name": "Perseguição Implacável",
+      "description": "Kenpachi investe com sua Zanpakuto e causa dano de até 315% do ATK a todos os inimigos no caminho. Ao ser atingido ou completar a investida, ele avança com uma estocada poderosa, causando dano igual a 1240% do ATK e ganhando 1 ponto de Frenesi. ~~Explosão de Pressão Espiritual~~ Pressão Espiritual máxima \n Kenpachi avança até o alvo e libera uma torrente de Pressão Espiritual, lançando-o ao céu antes de esmagar o chão, com dano total de 345% do ATK. Depois disso, o tempo para brevemente. Toque em Ataque Básico para usar um ataque de continuação que causa dano igual a 345% do ATK em uma grande área. Toque em Ataque Básico de novo após o primeiro ataque de continuação para usar um segundo, causando dano igual a 687.5% do ATK. Cada ataque de continuação consome Pressão Espiritual. Esquivar ou esperar demais durante a parada do tempo encerra a Explosão de Pressão Espiritual.",
+      "en": "a057fec0"
+    },
+    "Ultimate": {
+      "name": "Força Total",
+      "description": "Kenpachi remove o tapa-olho e libera totalmente sua Pressão Espiritual, cortando o inimigo e causando dano igual a 2542.5% do ATK. Em seguida, entra no estado Espectro da Guerra por 15 segundos. Durante esse estado, seus ataques básicos são muito aprimorados e ainda podem gerar Energia de Ultimate, mas técnicas não podem ser usadas. ~~\"Kendo\"~~ Estado Espectro da Guerra \n Kenpachi segura sua Zanpakuto com as duas mãos e desfere um golpe devastador, causando dano igual a 4245% do ATK e encerrando o estado Espectro da Guerra.",
+      "en": "4e76f9de"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Kenpachi contra-ataca e joga o inimigo no chão, causando dano igual a 1250% do ATK e ganhando 1 ponto de Frenesi.",
+      "en": "9e178ab0"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Kenpachi ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos. \n Ao ativar Esquiva Perfeita, tocar em Ataque Básico usa imediatamente o 5º golpe da sequência de ataques básicos. Se a Esquiva Perfeita for ativada durante um Ataque Especial, o 3º golpe do Ataque Especial pode ser usado diretamente.",
+      "en": "e8fad0dc"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Fera Errante",
+      "description": "A Pressão Espiritual obtida com Ataques Especiais aumenta em 100%, e o dano causado por Ataques Especiais aumenta em 50%.",
+      "en": "67c637a1"
+    },
+    "2": {
+      "name": "O Nome de Kenpachi",
+      "description": "A cada 1% de Bônus de Dano de Estado que Kenpachi tem, sua Taxa Crít. aumenta em 0.5%, até 30%.",
+      "en": "4c6d36da"
+    },
+    "4": {
+      "name": "Demônio Destemido",
+      "description": "Aumenta o dano causado por todos os Ataques de Seccionar em 30%.",
+      "en": "79f8bb47"
+    },
+    "6": {
+      "name": "Levado ao Limite",
+      "description": "Cada vez que um inimigo em campo recebe Fender, o Dano Crít. e a Maestria de Estado de Kenpachi aumentam em 30% e 20%, respectivamente, por 30 segundos, acumulando até 2 vezes.",
+      "en": "473488b5"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Fender",
+      "description": "O Ataque Especial, a Explosão de Pressão Espiritual e o Ultimate de Kenpachi são ataques de Seccionar que aplicam Pontos de Seccionar ao inimigo. Ao atingir 100 Pontos de Seccionar, o inimigo recebe Fender. Usar Ataques de Seccionar em um inimigo com Fender causa dano extra de Fender igual a 20% desse ataque, que conta como Dano de Estado, mas não aplica mais Pontos de Seccionar.",
+      "en": "6cdd0061"
+    },
+    {
+      "name": "Altruísta",
+      "description": "Enquanto Kenpachi usa Ataques Especiais, Explosão de Pressão Espiritual ou o Ultimate, o dano que ele sofre é reduzido em 60% e sua resistência a interrupções aumenta.",
+      "en": "3e65b303"
+    },
+    {
+      "name": "Empolgação",
+      "description": "Após o início da batalha, Kenpachi ganha 1 acúmulo de Excitação a cada 2 segundos. Cada acúmulo aumenta seu ATK em 2.5%, acumulando até 10 vezes.",
+      "en": "9bff0bd9"
+    },
+    {
+      "name": "Tirar a Ferrugem",
+      "description": "Obter Frenesi aumenta o dano dos Ataques Especiais de Kenpachi em 90% pelos próximos 15 segundos. \n Kenpachi ganha 1 de Frenesi ao derrotar um inimigo.",
+      "en": "db2ae13e"
+    }
+  ]
+}

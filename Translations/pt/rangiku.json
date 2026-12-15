@@ -1,0 +1,73 @@
+{
+  "slug": "rangiku",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Rosne, Haineko",
+      "description": "Rangiku brande Haineko e golpeia 5 vezes, causando dano igual a 150% do ATK ao inimigo à frente. O último golpe aplica 1 acúmulo de Marca de Haineko ao inimigo atingido.",
+      "en": "019f5645"
+    },
+    "Technique": {
+      "name": "Como um Pássaro na Gaiola",
+      "description": "Rangiku transforma sua lâmina em cinzas, varre a área do alvo e puxa os inimigos próximos, causando dano igual a 475% do ATK e aplicando 2 acúmulos de Marca de Haineko. ~~Ataque Canalizado~~ Segure o botão de Técnica \n Quanto mais tempo você segurar o botão, mais a habilidade dura e mais dano causa, até 225% do ATK, aplicando também 3 acúmulos extras de Marca de Haineko ao inimigo.",
+      "en": "972c91e7"
+    },
+    "Ultimate": {
+      "name": "Neko Rinbu",
+      "description": "Rangiku guia a Haineko em alta rotação para criar um enorme tornado, puxando para dentro os inimigos em uma grande área, causando dano igual a 800% do ATK e aplicando 4 acúmulos de Marca de Haineko ao inimigo atingido. Após o uso da habilidade, todos os aliados causam 33% mais Dano de Perfuração por 20 s.",
+      "en": "ef2087d7"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Rangiku usa Haineko para criar uma parede defensiva, bloquear o ataque inimigo e contra-atacar, causando dano igual a 705% do ATK e aplicando 3 acúmulos de Marca de Haineko.",
+      "en": "b0cfb18b"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Rangiku ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "aeb5a6f4"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Poeira Assentada",
+      "description": "Cada vez que Lâmina de Cinzas atinge um inimigo, Rangiku ganha 2.5% de Energia de Ultimate.",
+      "en": "582d7a77"
+    },
+    "2": {
+      "name": "Uma Patinha Amiga",
+      "description": "A Assistência de Haineko concede aos aliados um Bônus de Dano de Estado extra igual a 30% do Bônus de Dano de Estado de Rangiku.",
+      "en": "08094045"
+    },
+    "4": {
+      "name": "Marcas de Garras",
+      "description": "Cada vez que Lâmina de Cinzas atinge um inimigo, o dano seguinte de Lâmina de Cinzas aumenta em 20% por 15 segundos. Acumula até 10 vezes.",
+      "en": "5c28cd2c"
+    },
+    "6": {
+      "name": "Tempestade de Areia",
+      "description": "O alcance de atração das técnicas é ampliado, e o dano delas aumenta em 200%.",
+      "en": "dd1a1d4a"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Assistência de Haineko",
+      "description": "Quando um aliado atinge um inimigo com Ataque Especial ou técnica, gera várias Lâminas de Cinzas conforme o número de inimigos com Marca de Haineko. Ao acertar, cada Lâmina de Cinzas causa dano igual a 200% do ATK do personagem em campo e consome 1 acúmulo de Marca de Haineko. \n Todos os personagens da equipe sofrem 10% menos dano. Os aliados além de Rangiku ganham 40% de Bônus de Dano de Estado.",
+      "en": "ad1d7a87"
+    },
+    {
+      "name": "Cinzas Penetrantes",
+      "description": "Ao segurar o botão de Técnica até o limite máximo, aplica 5 acúmulo(s) extra(s) de Marca de Haineko ao inimigo.",
+      "en": "63eabeb3"
+    },
+    {
+      "name": "Quebra-Ossos",
+      "description": "Aumenta o dano de Lâmina de Cinzas em 150%.",
+      "en": "9e3f45cc"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "yachiru",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Deixe o Forte Comigo",
+      "description": "Yachiru brande sua Zanpakuto à vontade, golpeando o inimigo até 3 vezes com 73.5% de dano total. Se sair de campo em até 3 s após o último golpe do ataque básico, ela começa imediatamente a Assistir.",
+      "en": "4f5921d7"
+    },
+    "Technique": {
+      "name": "Hora de Assistir",
+      "description": "Yachiru lança o inimigo ao ar, causando dano igual a 352.75% do ATK. Se sair de campo nos próximos 3 s, ela começa imediatamente a Assistir.",
+      "en": "3175e567"
+    },
+    "Ultimate": {
+      "name": "Yachiru Está Brava!",
+      "description": "Yachiru leva as coisas a sério por uma vez e libera todo o seu Poder Espiritual, causando dano igual a 517.5% do ATK a todos os inimigos próximos. Ela também concede Inspiração a todos os aliados, aumentando o Dano de Corte deles em 10% por 6 s. Se sair de campo nos próximos 3 s, ela começa imediatamente a Assistir.",
+      "en": "2054f246"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Yachiru arremessa sua Zanpakuto no inimigo, causando dano igual a 467.87% do ATK. Se sair de campo nos próximos 3 s, ela começa imediatamente a Assistir por 18 s.",
+      "en": "9cb07c64"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Yachiru ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "af15c634"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Sorriso Inocente",
+      "description": "Yachiru ganha 1% de Energia de Ultimate a cada segundo enquanto está Assistindo.",
+      "en": "86645dad"
+    },
+    "2": {
+      "name": "Sempre com a Lâmina",
+      "description": "Inspiração concede 8% extra de bônus de Dano de Corte.",
+      "en": "eac1b2c3"
+    },
+    "4": {
+      "name": "Mancha de Sangue",
+      "description": "A Taxa de Recarga de Energia de Ultimate de Yachiru aumenta em 30%.",
+      "en": "1a0cce26"
+    },
+    "6": {
+      "name": "Nome Distante",
+      "description": "Quando Yachiru está Assistindo, o ATK do personagem em campo aumenta em 12% extra.",
+      "en": "7c0043a1"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Torcida à Margem",
+      "description": "Assistir: em até 3 s após Yachiru usar sua técnica ou contra-atacar com sucesso, mande-a para a reserva para que ela comece a Assistir. Os personagens em campo aumentam seu ATK em 20%, e seus ataques básicos e especiais concedem Energia de Ultimate a Yachiru (uma vez por segundo). Colocar Yachiru de volta em campo faz com que ela pare de Assistir. ~~Inspiração~~ \n Quando a Energia de Ultimate de Yachiru chega a 50% ou 100%, todos os seus aliados ganham Inspiração, aumentando o Dano de Corte deles em 10% por 6 s. ~~Assento Exclusivo~~ \n Quando Kenpachi Zaraki está na equipe, os bônus de Assistir e Inspiração sobre ele aumentam 1.5 vezes.",
+      "en": "4b5f48e3"
+    },
+    {
+      "name": "Euforia",
+      "description": "Se outros personagens já tiverem Inspiração quando Yachiru usar seu Ultimate, a duração é renovada e o Dano de Corte aumenta em 10% por 15 s.",
+      "en": "63b3ed83"
+    },
+    {
+      "name": "Foco Absoluto",
+      "description": "A duração de Inspiração aumenta em 4 s quando concedida a personagens de Corte em campo.",
+      "en": "6ec6bb66"
+    }
+  ]
+}

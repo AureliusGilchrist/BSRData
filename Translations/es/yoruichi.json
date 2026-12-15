@@ -61,5 +61,78 @@
       "name": "Relámpago veloz",
       "description": "En estado Shunko, el ataque de Yoruichi aumenta en 30% adicional."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Hakuda - Combo",
+        "description": "Yoruichi golpea al enemigo 5 veces con artes marciales, infligiendo daño igual al 716% del ATK y ganando Presión espiritual. ~~Hakuda - Ataque fulminante~~ Mantén pulsado el ataque básico con la Presión espiritual al máximo \n Yoruichi salta muy alto y carga brevemente para aplastar al objetivo, infligiendo daño igual al 270% del ATK. ~~Hakuda - Golpe de pisotón~~ Pulsa ataque básico tras esquivar un ataque enemigo \n Yoruichi salta velozmente por encima del objetivo y lo pisotea, infligiendo daño igual al 136% del ATK.",
+        "en": "ba5ddbfd"
+      },
+      "Technique": {
+        "name": "Anken, espada oscura",
+        "description": "Yoruichi se acerca al objetivo con Paso relámpago, lo pisotea y ataca con un shuriken, infligiendo daño igual al 348% del ATK. \n Tras usar esta habilidad, pulsa de inmediato ataque básico para continuar con el ataque especial Hakuda - Golpe de pisotón.",
+        "en": "e734a46a"
+      },
+      "Ultimate": {
+        "name": "Shunko",
+        "description": "Yoruichi se envuelve en Kido altamente comprimido y entra en Shunko, asestando al instante un potente golpe al objetivo que inflige daño igual al 988% del ATK. Shunko dura 10 s, durante los cuales el ATK de Yoruichi aumenta un 20% y su tasa de carga de Presión espiritual un 60%. También puede usar al instante un ataque especial sin consumir Presión espiritual.",
+        "en": "b048652b"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Yoruichi se acerca velozmente al enemigo y lanza incontables ataques en un instante, infligiendo daño igual al 1500.25% del ATK.",
+        "en": "93f9e549"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Yoruichi gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s. Las esquivas perfectas también restauran un 20% de la Presión espiritual de Yoruichi.",
+        "en": "169d15d1"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Oculta en la noche",
+        "description": "Yoruichi gana un 20% de Presión espiritual siempre que esquiva un ataque.",
+        "en": "6ae18f12"
+      },
+      "2": {
+        "name": "Tenshiheiso",
+        "description": "Aumenta el límite de acumulaciones de Sello del relámpago a 8.",
+        "en": "f26afa99"
+      },
+      "4": {
+        "name": "Disfraz",
+        "description": "Aumenta el daño infligido por el ataque especial Hakuda - Golpe de pisotón un 100%.",
+        "en": "3f73761b"
+      },
+      "6": {
+        "name": "Pose de la diosa relámpago",
+        "description": "Reduce el enfriamiento de la esquiva perfecta de Yoruichi a 8 s. Cada esquiva perfecta aumenta el daño crítico un 30% durante 15 s, acumulable hasta 3 veces.",
+        "en": "5b8ed440"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Destello de relámpago",
+        "description": "Cuando Yoruichi esquive con éxito un ataque enemigo, pulsa el botón de ataque básico para usar el ataque de esquiva Hakuda - Golpe de pisotón y ganar un 20% de Presión espiritual. Esto cuenta como ataque especial. \n Tras usar Hakuda - Golpe de pisotón, pulsa de nuevo el botón de ataque básico para realizar al instante el 5.º golpe de su ataque básico.",
+        "en": "1b1e561b"
+      },
+      {
+        "name": "Trueno",
+        "description": "Yoruichi gana 1 acumulación de Sello del relámpago durante 15 segundos cada vez que usa técnica, contraataque o ataque especial. Acumulable hasta 4 veces. \n Sello del relámpago: aumenta el daño de golpe de Yoruichi un 10%.",
+        "en": "16077ce5"
+      },
+      {
+        "name": "Paso de las sombras",
+        "description": "Al esquivar hacia un enemigo, Yoruichi puede activar la esquiva perfecta y aumentar el daño de su siguiente ataque especial Hakuda - Ataque fulminante un 200%.",
+        "en": "5eb82043"
+      },
+      {
+        "name": "Relámpago veloz",
+        "description": "En la forma Shunko, Yoruichi gana un 30% extra de ATK.",
+        "en": "fcd33407"
+      }
+    ]
+  }
 }

@@ -64,5 +64,83 @@
       "name": "Un resultado vergonzoso para la capitana",
       "description": "Cuando Bambietta entra al campo de batalla activando su habilidad de entrada, su poder de ataque aumenta 25% durante 30 segundos."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "¡No me subestimes!",
+        "description": "Bambietta blande su hoja y libera bombas de reishi, golpeando a los enemigos varias veces con un daño total igual al 308%~770% del ATK y acumulando Presión espiritual. ~~Ataque de seguimiento en embestida~~ Pulsa Ataque básico con Ataque de seguimiento activo \n Bambietta se lanza frente al enemigo y libera una bomba de reishi, infligiendo daño igual al 268%~670% del ATK y acumulando Presión espiritual. \n Tras usar esta habilidad, puede encadenar directamente el 3.º ataque básico. ~~Gracias a todos ustedes~~ Mantén pulsado Ataque básico con la Presión espiritual llena \n Bambietta consume toda la Presión espiritual para entrar en Vollstandig. Si Bambietta pasa a la reserva con Vollstandig activo, el estado termina antes. ~~Bombardeo en cadena~~ Estado Vollstandig \n Bambietta lanza bombas de reishi aún más potentes contra los enemigos, infligiendo un daño total igual al 616%~1540% del ATK. \n Al golpear a un objetivo con el último golpe del ataque básico Bombardeo en cadena, consume toda la Presión espiritual (si es suficiente) para lanzar un Bombardeo final extra, infligiendo daño igual al 900%~2250% del ATK. Por cada 10 acumulaciones de Explosión en el objetivo, el Bombardeo final ignora un 5% de la DEF. Una vez resuelto este daño, se eliminan todas las acumulaciones de Explosión del objetivo y se restablece el máximo histórico registrado.",
+        "en": "29db0428"
+      },
+      "Technique": {
+        "name": "Bomba de reishi",
+        "description": "Bambietta libera una bomba de reishi y la patea hacia el enemigo, infligiendo daño igual al 220%~550% del ATK y acumulando Presión espiritual. \n Tras usar esta habilidad, obtiene Ataque de seguimiento. ~~Corte en picado~~ Estado Vollstandig \n Bambietta se lanza en picado hacia el enemigo y lo corta, infligiendo daño igual al 260%~650% del ATK. \n Usar esta técnica vacía toda su Presión espiritual y pone fin a Vollstandig. Esta técnica se usa automáticamente cuando termina Vollstandig. \n Tras usar esta habilidad, obtiene Ataque de seguimiento.",
+        "en": "931eb24c"
+      },
+      "Entry Skill": {
+        "name": "Bombardeo en planeo",
+        "description": "Bambietta entra al campo desde la reserva en Vollstandig y bombardea a los enemigos con bombas de reishi, infligiendo daño igual al 920%~2300% del ATK.",
+        "en": "da60c7f7"
+      },
+      "Ultimate": {
+        "name": "Quincy: Vollstandig",
+        "description": "Bambietta desata un enorme estallido de Presión espiritual, infligiendo daño igual al 400%~1000% del ATK y entrando en Vollstandig. Pasarla a la reserva durante el estado hace que Vollstandig termine antes. ~~Ráfaga desenfrenada~~ Entra en Vollstandig mediante un ataque especial y consume toda la Presión espiritual para activarla \n Bambietta desata un torrente implacable de bombas de reishi, infligiendo un daño total igual al 940%~2350% del ATK. ~~Devastación total~~ Entra en Vollstandig mediante un Ultimate y consume toda la Presión espiritual para activarla \n Bambietta libera una enorme bomba de reishi y la estrella contra el suelo, infligiendo daño igual al 2960%~7400% del ATK.",
+        "en": "7c9e68d7"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras contrarrestar un ataque enemigo, Bambietta se coloca velozmente detrás del enemigo y contraataca con una bomba de reishi, infligiendo daño igual al 640%~1600% del ATK, acumulando Presión espiritual y obteniendo Ataque de seguimiento. ~~¿Y ahora qué?~~ Estado Vollstandig \n Bambietta se esquiva hacia atrás y dispara una serie de bombas de reishi a los enemigos que tiene delante, infligiendo daño igual al 640%~1600% del ATK. \n En Vollstandig, pulsar Ataque básico tras activar una esquiva perfecta usa de inmediato esta habilidad, infligiendo daño igual al 320%~800% del ATK. \n Tras usar esta habilidad, Bambietta puede encadenar directamente el 3.º golpe del ataque básico.",
+        "en": "397a73d1"
+      },
+      "Dodge": {
+        "name": "Hirenkyaku",
+        "description": "Usa el Hirenkyaku para evitar los ataques justo antes de que impacten. \n Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Bambietta gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos, además de Ataque de seguimiento. Enfriamiento: 15 segundos.",
+        "en": "95a2be9d"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Bomba imbloqueable",
+        "description": "Aumenta el daño de destreza un 25%. Al comienzo de la batalla, la Presión espiritual sube de inmediato al máximo.",
+        "en": "9d45ca74"
+      },
+      "2": {
+        "name": "Tu Bankai es mío",
+        "description": "El máximo de acumulaciones de Explosión aplicables a los enemigos aumenta a 100. \n Cuando la habilidad de entrada Bombardeo en planeo golpea a un enemigo, puede aplicar hasta 30 acumulaciones de Explosión.",
+        "en": "a2c705e0"
+      },
+      "4": {
+        "name": "¡Fuera todos!",
+        "description": "Aumenta el multiplicador de daño de la habilidad de entrada Bombardeo en planeo un 200%. Aumenta la maestría de todas las habilidades un 25%.",
+        "en": "68e284cb"
+      },
+      "6": {
+        "name": "Tañido de la campana de la desesperación",
+        "description": "Gana 3 acumulaciones de Carga de detonación al comienzo de la batalla y 1 acumulaciones al entrar en Vollstandig, hasta 4 acumulaciones. Al usar el Ultimate Ráfaga desenfrenada, si hay 3 acumulaciones de Carga de detonación, consume 3 acumulaciones de Carga de detonación para potenciarlo al Ultimate Devastación total. \n Al comienzo de la batalla, gana un 50% de energía de Ultimate. \n Aumenta el daño del Ultimate un 50%.",
+        "en": "ff03486b"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Schrift E",
+        "description": "Bambietta almacena el exceso de Presión espiritual. Al salir del estado Vollstandig, la Presión espiritual almacenada se convierte en Presión espiritual fuera de Vollstandig en proporción 1:0.5. \n Bambietta puede entrar en el estado Vollstandig mediante ataque especial, habilidad de entrada o Ultimate. El estado Vollstandig dura 18 segundos, durante los cuales aumenta su resistencia a las interrupciones. Al terminar el estado Vollstandig, usa automáticamente la técnica: Corte en picado. \n En el estado Vollstandig, mientras su Presión espiritual esté por encima de cero, los golpes del ataque básico Bombardeo en cadena aplican Explosión a los enemigos durante 10 segundos, acumulable hasta 70 veces. \n Además, Bambietta registra continuamente el máximo histórico de acumulaciones de Explosión que ha aplicado. Al aplicar Explosión a un objetivo cuya cuenta actual está por debajo del máximo registrado, aplica directamente Explosión igual a esa cuenta registrada. Cuando el ataque básico Bombardeo en cadena inflige daño adicional, se restablece el máximo de acumulaciones registrado.",
+        "en": "f5567f47"
+      },
+      {
+        "name": "Capitana del Escuadrón Bambi",
+        "description": "Si un personaje distinto de Bambietta usa una habilidad de entrada, Bambietta gana Presión espiritual. Cuando otro personaje usa un contraataque, Bambietta gana 15~20 de Presión espiritual.",
+        "en": "762e1f89"
+      },
+      {
+        "name": "Conversión en bomba",
+        "description": "Siempre que Bambietta usa un Ultimate en Vollstandig, el ataque ignora un 37.5%~50% de la DEF del objetivo.",
+        "en": "87ceb2e7"
+      },
+      {
+        "name": "El precio de deshonrar a la capitana",
+        "description": "Cuando Bambietta entra al campo mediante una habilidad de entrada, su ATK aumenta un 18.75%~25% durante 30 segundo(s).",
+        "en": "9806e085"
+      }
+    ]
+  }
 }

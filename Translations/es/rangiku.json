@@ -57,5 +57,73 @@
       "name": "Rompe huesos",
       "description": "Aumenta el daño de las hojas de ceniza en 90%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Gruñe, Haineko",
+        "description": "Rangiku blande Haineko y golpea 5 veces, infligiendo daño igual al 150% del ATK al enemigo de delante. El último golpe aplica 1 acumulación de Marca de Haineko al enemigo golpeado.",
+        "en": "019f5645"
+      },
+      "Technique": {
+        "name": "Como un pájaro enjaulado",
+        "description": "Rangiku convierte su hoja en ceniza, barre el área objetivo y atrae a los enemigos cercanos, infligiendo daño igual al 475% del ATK y aplicando 2 acumulaciones de Marca de Haineko. ~~Ataque canalizado~~ Mantén pulsado el botón de técnica \n Cuanto más tiempo mantengas pulsado el botón, más dura la habilidad y más daño inflige, hasta el 225% del ATK, aplicando además 3 acumulaciones extra de Marca de Haineko al enemigo.",
+        "en": "972c91e7"
+      },
+      "Ultimate": {
+        "name": "Neko Rinbu",
+        "description": "Rangiku guía a Haineko girando a gran velocidad para crear un enorme tornado que atrae a los enemigos en una gran área, infligiendo daño igual al 800% del ATK y aplicando 4 acumulaciones de Marca de Haineko al enemigo golpeado. Tras usar la habilidad, todos los compañeros infligen un 33% más de daño de estocada durante 20 s.",
+        "en": "ef2087d7"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Rangiku usa Haineko para crear un muro defensivo, bloquear el ataque enemigo y contraatacar, infligiendo daño igual al 705% del ATK y aplicando 3 acumulaciones de Marca de Haineko.",
+        "en": "b0cfb18b"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Rangiku gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "aeb5a6f4"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Polvo asentado",
+        "description": "Cada vez que Hoja de ceniza golpea a un enemigo, Rangiku gana un 2.5% de energía de Ultimate.",
+        "en": "582d7a77"
+      },
+      "2": {
+        "name": "Una pata amiga",
+        "description": "La Asistencia de Haineko otorga a los compañeros una mejora extra de daño de estado igual al 30% de la mejora de daño de estado de Rangiku.",
+        "en": "08094045"
+      },
+      "4": {
+        "name": "Marcas de garras",
+        "description": "Cada vez que Hoja de ceniza golpea a un enemigo, el daño posterior de Hoja de ceniza aumenta un 20% durante 15 segundos. Acumulable hasta 10 veces.",
+        "en": "5c28cd2c"
+      },
+      "6": {
+        "name": "Tormenta de arena",
+        "description": "El alcance de atracción de las técnicas se amplía, y su daño aumenta un 200%.",
+        "en": "dd1a1d4a"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Asistencia de Haineko",
+        "description": "Cuando un compañero golpea a un enemigo con su ataque especial o técnica, genera varias Hojas de ceniza según el número de enemigos con Marca de Haineko. Al golpear, cada Hoja de ceniza inflige daño igual al 200% del ATK del personaje en el campo y consume 1 acumulación de Marca de Haineko. \n Todos los personajes del equipo reciben un 10% menos de daño. Los compañeros aparte de Rangiku ganan un 40% de mejora de daño de estado.",
+        "en": "ad1d7a87"
+      },
+      {
+        "name": "Ceniza penetrante",
+        "description": "Al mantener pulsado el botón de técnica hasta el límite máximo, aplica 5 acumulación(es) extra de Marca de Haineko al enemigo.",
+        "en": "63eabeb3"
+      },
+      {
+        "name": "Rompehuesos",
+        "description": "Aumenta el daño de Hoja de ceniza un 150%.",
+        "en": "9e3f45cc"
+      }
+    ]
+  }
 }

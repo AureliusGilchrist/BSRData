@@ -1,0 +1,78 @@
+{
+  "slug": "yoruichi",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Hakuda - Combo",
+      "description": "Yoruichi golpeia o inimigo 5 vezes com artes marciais, causando dano igual a 716% do ATK e ganhando Pressão Espiritual. ~~Hakuda - Blitz~~ Segure o ataque básico com Pressão Espiritual máxima \n Yoruichi salta alto no ar e carrega brevemente para esmagar o alvo, causando dano igual a 270% do ATK. ~~Hakuda - Golpe Pisoteador~~ Toque em ataque básico após esquivar de um ataque inimigo \n Yoruichi salta rapidamente acima do alvo e o pisoteia, causando dano igual a 136% do ATK.",
+      "en": "ba5ddbfd"
+    },
+    "Technique": {
+      "name": "Anken, Espada Sombria",
+      "description": "Yoruichi se aproxima do alvo com Passo Relâmpago, pisoteia-o e ataca com uma shuriken, causando dano igual a 348% do ATK. \n Após usar esta habilidade, toque imediatamente em ataque básico para emendar o ataque especial Hakuda - Golpe Pisoteador.",
+      "en": "e734a46a"
+    },
+    "Ultimate": {
+      "name": "Shunko",
+      "description": "Yoruichi se envolve em Kido altamente comprimido e entra em Shunko, desferindo na hora um golpe poderoso no alvo, que causa dano igual a 988% do ATK. Shunko dura 10 s, durante os quais o ATK de Yoruichi aumenta em 20% e sua Taxa de Recarga de Pressão Espiritual em 60%. Ela também pode usar na hora um ataque especial sem consumir Pressão Espiritual.",
+      "en": "b048652b"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Yoruichi se aproxima rapidamente do inimigo e desfere inúmeros ataques num instante, causando dano igual a 1500.25% do ATK.",
+      "en": "93f9e549"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Yoruichi ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s. Esquivas Perfeitas também restauram 20% da Pressão Espiritual de Yoruichi.",
+      "en": "169d15d1"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Oculta na Noite",
+      "description": "Yoruichi ganha 20% de Pressão Espiritual sempre que se esquiva de um ataque.",
+      "en": "6ae18f12"
+    },
+    "2": {
+      "name": "Tenshiheiso",
+      "description": "Aumenta o limite de acúmulos de Selo do Relâmpago para 8.",
+      "en": "f26afa99"
+    },
+    "4": {
+      "name": "Disfarce",
+      "description": "Aumenta o dano causado pelo ataque especial Hakuda - Golpe Pisoteador em 100%.",
+      "en": "3f73761b"
+    },
+    "6": {
+      "name": "Pose da Deusa Relâmpago",
+      "description": "Reduz a recarga da Esquiva Perfeita de Yoruichi para 8 s. Cada Esquiva Perfeita aumenta o Dano Crít. em 30% por 15 s, acumulando até 3 vezes.",
+      "en": "5b8ed440"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Clarão de Relâmpago",
+      "description": "Após Yoruichi esquivar com sucesso de um ataque inimigo, toque no botão de ataque básico para usar o ataque de esquiva Hakuda - Golpe Pisoteador e ganhar 20% de Pressão Espiritual. Isso conta como um ataque especial. \n Após usar Hakuda - Golpe Pisoteador, toque novamente no botão de ataque básico para realizar na hora o 5º golpe do ataque básico.",
+      "en": "1b1e561b"
+    },
+    {
+      "name": "Trovoada",
+      "description": "Yoruichi ganha 1 acúmulo de Selo do Relâmpago por 15 segundos cada vez que usa técnica, contra-ataque ou ataque especial. Acumula até 4 vezes. \n Selo do Relâmpago: aumenta o Dano de Impacto de Yoruichi em 10%.",
+      "en": "16077ce5"
+    },
+    {
+      "name": "Passo das Sombras",
+      "description": "Ao se esquivar contra um inimigo, Yoruichi pode ativar Esquiva Perfeita e aumentar o dano do próximo ataque especial Hakuda - Blitz em 200%.",
+      "en": "5eb82043"
+    },
+    {
+      "name": "Relâmpago Veloz",
+      "description": "Na forma Shunko, Yoruichi ganha 30% extra de ATK.",
+      "en": "fcd33407"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "rukia",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Dance, Sodenoshirayuki",
+      "description": "Rukia ataca rapidamente o inimigo à frente com Sodenoshirayuki 5 vezes, causando dano igual a 325.12% do ATK.",
+      "en": "6df605b9"
+    },
+    "Technique": {
+      "name": "Tsuginomai Hakuren",
+      "description": "Rukia aponta a espada para o inimigo e libera um Frio de avalanche, causando dano igual a 357% do ATK ao inimigo à frente, Congelando inimigos não elite por 2 s e aplicando 50 Ponto(s) de Congelamento a elites e ao chefe.",
+      "en": "621aa7ed"
+    },
+    "Ultimate": {
+      "name": "Somenomai Tsukishiro",
+      "description": "Rukia gira Sodenoshirayuki, traçando um círculo com a ponta para criar um Reino Congelado à frente. Dentro dele, a temperatura despenca, causando dano igual a 711% do ATK aos inimigos e Congelando-os por 4 s.",
+      "en": "cd617919"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ao bloquear o ataque do inimigo, Rukia contra-ataca com Sodenoshirayuki, causando dano igual a 484% do ATK e Congelando-o.",
+      "en": "4abd8690"
+    },
+    "Battlefield Skill": {
+      "name": "Neve Pura",
+      "description": "~~Com a Habilidade de Campo de Rukia ativa, o Dano de Todos os Tipos de todos os aliados aumenta em 15%.~~ \n \n A Habilidade de Campo de Rukia usa dois tipos de energia, Energia de Habilidade de Campo e Frio, que liberam duas Habilidades de Campo diferentes: Onda de Espada Gélida e Liberação do Frio. Os ataques básicos, ataques especiais e técnicas dos aliados aumentam a Energia de Habilidade de Campo ao acertar. Recarga: 0.2 s. Ativar Quebrar o Gelo adiciona 1 de Frio. ~~Quebrar o Gelo~~ \n Quando qualquer aliado ataca um inimigo Congelado há mais de 1 s, ativa Quebrar o Gelo uma vez, causando dano extra igual a 146.25% do ATK de Rukia e removendo o efeito normal de Congelamento. Inimigos Congelados pelo Ultimate podem ativar Quebrar o Gelo várias vezes enquanto Congelados, com intervalo de 0.2 s, mas só a primeira ativação concede Frio. ~~Onda de Espada Gélida~~ Requer Energia de Habilidade de Campo máxima \n Rukia surge em campo e libera uma onda de espada gélida no inimigo, causando dano igual a 198% do ATK e aplicando 25 Ponto(s) de Congelamento. ~~Liberação do Frio~~ Requer 3 acúmulos de Frio \n Rukia crava Sodenoshirayuki no chão e libera todo o Frio, causando dano igual a 391.5% do ATK a todos os inimigos e Congelando-os por 2 s. Ela também cria um grande Reino Gélido. Quando qualquer personagem ataca dentro dele, Rukia usa um combo de Espinhos de Gelo, causando dano igual a 117% do ATK. Este efeito só pode ser ativado uma vez por segundo. \n \n O Reino Gélido dura 10 s, e nenhum outro reino pode ser criado durante esse tempo.",
+      "en": "27bfa5e0"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Rukia ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "18aa7df1"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Borboletas do Inferno",
+      "description": "Aumenta os Pontos de Congelamento aplicados pela Habilidade de Campo Onda de Espada Gélida em 25 extra.",
+      "en": "609d0efe"
+    },
+    "2": {
+      "name": "Chuva do Arrependimento",
+      "description": "Aumenta o dano causado pela Habilidade de Campo Onda de Espada Gélida em 30%. Ativar o combo da Habilidade de Campo Liberação do Frio concede 66% de chance de liberar um segundo Espinho de Gelo e 33% de chance de liberar um terceiro.",
+      "en": "cb11e9bc"
+    },
+    "4": {
+      "name": "Ascensão Nobre",
+      "description": "Aumenta o Dano Espiritual de Rukia em 20%.",
+      "en": "669cef72"
+    },
+    "6": {
+      "name": "Neve da Dança",
+      "description": "Usa a Habilidade de Campo Liberação do Frio quando a batalha começa. Quando um inimigo ativa Quebrar o Gelo ou está no alcance da Habilidade de Campo Liberação do Frio, sua Resistência Espiritual é reduzida em 15% por 20 s.",
+      "en": "0cca0089"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Congelamento",
+      "description": "Alguns ataques de Rukia aplicam Pontos de Congelamento. Quando um inimigo chega a 100 Pontos de Congelamento, fica Congelado, sem poder se mover nem atacar por 2 s.",
+      "en": "664f25e1"
+    },
+    {
+      "name": "Necrose",
+      "description": "Ativar Quebrar o Gelo reduz a Resistência a Todos os Tipos do inimigo em 20% por 20 s. Não acumulável.",
+      "en": "45f3fd30"
+    },
+    {
+      "name": "Gelo Sólido",
+      "description": "Com a Habilidade de Campo Liberação do Frio ativa, reduz o dano que o personagem em campo sofre em 30% e restaura o HP dele em 4% do próprio HP máx. a cada segundo.",
+      "en": "d1146f17"
+    }
+  ]
+}

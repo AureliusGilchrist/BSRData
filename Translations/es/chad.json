@@ -57,5 +57,73 @@
       "name": "Cuerpo de Hierro",
       "description": "Sado gana un bonus de ATK adicional equivalente al 11,25% de su HP extra hasta un máximo de 480 puntos."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Ráfaga de puños de hierro",
+        "description": "Chad lanza hacia delante una ráfaga de puños de hierro pensada para proteger a sus compañeros, golpeando 5 veces e infligiendo daño igual al 361.5% del ATK. Cada golpe que acierta otorga Presión espiritual. ~~Embestida aplastante~~ Con la Presión espiritual al máximo, mantén pulsado el ataque básico \n Chad embiste hacia delante, infligiendo daño continuo de hasta el 247.5% del ATK a los enemigos en su camino. Pierde PV continuamente durante la embestida, hasta el 33% de sus PV actuales. Cuando los PV de Chad caen por debajo del 25% de los PV máx., la embestida deja de consumir PV. \n Al alcanzar el límite de golpes o soltar antes el botón de ataque básico, Chad lanza al instante un potente ataque que inflige daño igual al 310.37% del ATK.",
+        "en": "c23fd1f9"
+      },
+      "Technique": {
+        "name": "Lanzamiento pesado",
+        "description": "Chad ejecuta su característico lanzamiento de hombro y estrella contra el suelo al enemigo de delante, infligiendo daño igual al 91.5% del ATK. Luego lo lanza con una fuerza tremenda, infligiendo daño igual al 136.5% del ATK. Después, pulsa de inmediato el botón de ataque básico para asestar un golpe perforante al enemigo de delante, infligiendo daño igual al 148.5% del ATK y acumulando una gran cantidad de Presión espiritual.",
+        "en": "823fb6b5"
+      },
+      "Ultimate": {
+        "name": "Brazo derecho transformado",
+        "description": "Chad canaliza su poder espiritual en el Brazo Derecho Del Gigante y desata una enorme onda de choque azul de Presión espiritual, infligiendo daño igual al 481.5% del ATK al enemigo golpeado y restaurando al instante PV iguales al 30% de los PV máx.",
+        "en": "1f007499"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras bloquear un ataque enemigo con el puño izquierdo, Chad canaliza su poder espiritual en el brazo derecho y lanza un potente golpe hacia delante, infligiendo daño igual al 802.5% del ATK al enemigo golpeado.",
+        "en": "2ceb35bc"
+      },
+      "Dodge": {
+        "name": "Esquiva",
+        "description": "Esquiva para evitar los ataques justo antes de que impacten. Chad puede activar una esquiva perfecta al esquivar hacia un enemigo. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5. Enfriamiento: 15 s.",
+        "en": "0e8132ca"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Cuerpo de hierro",
+        "description": "Durante el ataque especial Embestida aplastante, cada vez que el enemigo recibe daño, el multiplicador del 2.º ataque de seguimiento siguiente aumenta un 15%, hasta un 75%.",
+        "en": "6aa0e60b"
+      },
+      "2": {
+        "name": "Motivo para golpear",
+        "description": "Tras acertar un golpe con una técnica, el daño de golpe posterior de Chad aumenta un 30% durante 12 s.",
+        "en": "492ed828"
+      },
+      "4": {
+        "name": "Calor abrasador",
+        "description": "Aumenta el daño de la técnica Lanzamiento pesado un 100%.",
+        "en": "d4e87433"
+      },
+      "6": {
+        "name": "Brazo derecho despierto",
+        "description": "Aumenta el daño de golpe de Chad un 30% mientras la pasiva Poder de transformación está activa.",
+        "en": "1a7d04dd"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Poder de transformación",
+        "description": "Cuando los PV de Chad caen por debajo del 75%, su prob. crítica aumenta un 20% y su daño crítico un 40%. Cuando sus PV caen por debajo del 50%, su prob. crítica aumenta un 30% y su daño crítico un 60%.",
+        "en": "a802790b"
+      },
+      {
+        "name": "Cuerpo de hierro",
+        "description": "Chad gana ATK extra igual al 15% de sus PV extra, hasta 480.",
+        "en": "462368ca"
+      },
+      {
+        "name": "Transferencia de poder",
+        "description": "Al activar una esquiva perfecta, Chad gana al instante 100 de Presión espiritual y aumenta el daño de su siguiente ataque especial un 100% extra.",
+        "en": "63deb8ff"
+      }
+    ]
+  }
 }

@@ -1,0 +1,91 @@
+{
+  "slug": "byakuya",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Zanjutsu",
+      "description": "Byakuya corta o inimigo à frente com Senbonzakura até 4 vezes, causando dano igual a 194%~???% do ATK. ~~Pétalas Dançantes~~ Estado Bankai \n  Byakuya empunha a lâmina formada por pétalas de sakura e ataca o inimigo até 5 vezes, causando dano igual a 410%~???% do ATK e acumulando Pressão Espiritual ao acertar. ~~Lâmina Perfurante~~ No estado Bankai, segure o ataque básico com a Pressão Espiritual acima de 50% \n Byakuya controla a Lâmina de Sakura para liberar uma onda de choque contínua no inimigo, consumindo Pressão Espiritual ao longo do tempo e causando dano igual a 594%~???% do ATK. Quando o ataque termina, causa dano extra igual a 360%~???% do ATK. \n Enquanto ativo, pausa todos os temporizadores de estado de Byakuya. Remove a Bankai quando o ataque termina.",
+      "en": "855fc6ae"
+    },
+    "Technique": {
+      "name": "Disperse-se, Senbonzakura",
+      "description": "A lâmina de Senbonzakura se dispersa em inúmeros fragmentos afiados que atingem o inimigo após 3.5 segundos, causando dano igual a 287%~???% do ATK. Durante esse tempo, você pode trocar o personagem em campo, e Byakuya permanecerá até o ataque terminar. \n Enquanto a Habilidade de Campo de Byakuya está ativa, usar esta técnica concede 4 de Energia de Habilidade de Campo. ~~Desespero Absoluto~~ Estado Bankai \n Byakuya controla uma enorme onda de pétalas de sakura para atacar até 3 vezes, causando dano igual a 969% do ATK e acumulando Pressão Espiritual ao acertar.",
+      "en": "626477fb"
+    },
+    "Ultimate": {
+      "name": "Bankai - Senbonsakura Kageyoshi",
+      "description": "Byakuya divide totalmente a lâmina em minúsculas lâminas e golpeia várias vezes mais rápido que na Shikai, causando dano igual a 264~???% do ATK. Em seguida, entra no estado Bankai, aprimorando seus ataques básicos e técnicas. O estado Bankai dura 15 s e continua ativo mesmo se Byakuya sair de campo.",
+      "en": "042312ea"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após contra-atacar, Byakuya libera instantaneamente Bakudo para prender um inimigo e emenda com Hado Número 33: Sokatsui, causando dano igual a ???% do ATK.",
+      "en": "17dbf63b"
+    },
+    "Battlefield Skill": {
+      "name": "Funeral das Mil Lâminas",
+      "description": "~~Enquanto a Habilidade de Campo de Byakuya está ativa, o Dano de Corte de todos os aliados aumenta em 30%.~~ \n \n O botão de Habilidade de Campo de Byakuya fica ativo por 2 s após qualquer personagem usar ataque especial, técnica ou contra-ataque, mas em nenhum outro momento. \n Byakuya transforma as pétalas em lâminas e perfura os inimigos, prendendo-os ao chão e causando dano igual a 159.37% do ATK. \n \n Se a Energia de Habilidade de Campo de Byakuya chegar a zero após usar esta habilidade, toque novamente no botão de Habilidade de Campo para ativar um ataque de continuação com o mesmo efeito do 4º golpe do ataque básico Pétalas Dançantes.",
+      "en": "fc8a2746"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Byakuya ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "2f9594bf"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Lua Solitária",
+      "description": "Quando Byakuya usa seu Ultimate, ganha imediatamente 30% de Pressão Espiritual.",
+      "en": "a323bf17"
+    },
+    "2": {
+      "name": "Desvanecer Carmesim",
+      "description": "Cada técnica usada por Byakuya em Bankai lhe concede Determinação conforme o número de acertos: cada acúmulo de Determinação aumenta todo o dano em 2% por 12 s. Acumula até 14 vezes. Quando a Determinação passa de 8 acúmulos, Byakuya ganha 40% de Dano Crít. extra.",
+      "en": "6f9077c0"
+    },
+    "3": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate, Contra-ataque e Habilidade de Campo em 2.",
+      "en": "03b365b1"
+    },
+    "4": {
+      "name": "Orgulho",
+      "description": "Aumenta o dano das técnicas Disperse-se, Senbonzakura e Desespero Absoluto em 100%.",
+      "en": "d1206d46"
+    },
+    "5": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate, Contra-ataque e Habilidade de Campo em 2.",
+      "en": "03b365b1"
+    },
+    "6": {
+      "name": "Sakura Caída",
+      "description": "Quando Byakuya usa Lâmina Perfurante, o consumo de Pressão Espiritual é reduzido em 50%.",
+      "en": "361c92b7"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Impecável",
+      "description": "Usar a Habilidade de Campo Funeral das Mil Lâminas reduz a recarga da técnica de Byakuya em 1.5 segundos. Cada vez que ele usa uma técnica, causa 20% mais dano com a próxima Habilidade de Campo. Este efeito dura 3.5 segundos e acumula até 4 vezes.",
+      "en": "349d2cbb"
+    },
+    {
+      "name": "Nobre Dignidade",
+      "description": "Byakuya causa 30% mais Dano de Corte com todos os seus ataques enquanto está fora de campo.",
+      "en": "79be68f7"
+    },
+    {
+      "name": "Senka",
+      "description": "Usar um Ultimate ou o Ataque Básico Lâmina Perfurante aplica Senka a todos os inimigos, reduzindo a Resistência a Corte deles em 30% por 15 segundos.",
+      "en": "89a755bf"
+    },
+    {
+      "name": "Sem Igual",
+      "description": "A Habilidade de Campo Funeral das Mil Lâminas aplica 1 acúmulo de Massacre ao acertar. Cada acúmulo de Massacre reduz a Resistência a Corte do inimigo em 6% por 15 segundos, acumulando até 4 vezes.",
+      "en": "89790f47"
+    }
+  ]
+}

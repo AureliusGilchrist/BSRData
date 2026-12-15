@@ -61,5 +61,78 @@
       "name": "Frenetico",
       "description": "Al comienzo de la batalla, por cada 60 Niveles de Hollowficación que poseas, tu tasa crítica aumentará en 1%, hasta un máximo de 35%. Cuando la tasa crítica supere el 100% durante el combate, el excedente se convertirá en daño crítico con una proporción de 1:2."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Golpe frenético",
+        "description": "Ichigo totalmente Hollowficado lanza un asalto veloz y salvaje, infligiendo un daño total igual al 1142.5% del ATK en 6 golpes mientras acumula Presión espiritual. \n El último golpe activa la técnica especial - Aullido intimidante o el ataque especial - Ráfaga de Cero, según su estado actual. ~~Combo salvaje~~ Mantén pulsado Ataque básico \n Ichigo totalmente Hollowficado salta en el aire y lanza un asalto aún más salvaje, infligiendo un daño total igual al 1480% del ATK en 6 golpes mientras acumula Presión espiritual. \n El último golpe activa la técnica especial - Aullido intimidante o el ataque especial - Ráfaga de Cero, según su estado actual. ~~Ráfaga de Cero~~ En Ferocidad, mantén pulsado Ataque básico tras el último golpe del ataque básico \n Ichigo totalmente Hollowficado salta en el aire y dispara un Cero a los enemigos, infligiendo daño igual al 1720% del ATK y acumulando una gran cantidad de Presión espiritual. ~~Rugido de Cero~~ En Obsesión, mantén pulsado Ataque básico con la Presión espiritual llena \n Ichigo totalmente Hollowficado ruge, salta en el aire y dispara un Cero a los enemigos, infligiendo daño igual al 2675.5% del ATK. Luego gana 1 punto de Vacío y cambia a Ferocidad. \n Pulsa Ataque básico después para continuar de inmediato con el 4.º golpe del ataque básico - Combo salvaje. \n Esta habilidad cuenta como una habilidad de Cero potenciado.",
+        "en": "86332761"
+      },
+      "Technique": {
+        "name": "Garra supresora",
+        "description": "Ichigo totalmente Hollowficado salta hacia los enemigos, los embiste y asesta un abrumador zarpazo descendente, infligiendo daño igual al 1392.5% del ATK. Luego obtiene Brutal. ~~Aullido intimidante~~ En Obsesión, pulsa Técnica tras el último golpe del ataque básico \n Ichigo totalmente Hollowficado lanza un aullido intimidante que repele y aterroriza a los enemigos cercanos, infligiendo daño igual al 1192.5% del ATK y acumulando una gran cantidad de Presión espiritual. ~~Cero de intimidación~~ En Ferocidad, pulsa Técnica con la Presión espiritual llena \n Ichigo totalmente Hollowficado aúlla y dispara un Cero a los enemigos, infligiendo daño igual al 2680% del ATK. Luego gana 1 punto de Vacío y cambia a Obsesión. \n Esta habilidad cuenta como una habilidad de Cero potenciado.",
+        "en": "7c3297d8"
+      },
+      "Ultimate": {
+        "name": "Cero de la ruina",
+        "description": "Ichigo totalmente Hollowficado inmoviliza a un enemigo bajo su pie y dispara un Cero capaz de hacer añicos el vacío, infligiendo daño igual al 3367.5% del ATK. Luego gana 1 punto de Vacío. \n Esta habilidad cuenta como una habilidad de Cero potenciado. ~~Cero de destrucción~~ Con 4 puntos de Vacío, pulsa Técnica o Ultimate, o mantén pulsado Ataque básico \n Ichigo totalmente Hollowficado salta muy alto y dispara un Cero potente y destructivo a los enemigos, infligiendo daño igual al 5455% del ATK. \n Esta habilidad cuenta como una habilidad de Cero potenciado.",
+        "en": "70592bb0"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Ichigo totalmente Hollowficado golpea hacia abajo con fuerza bruta, infligiendo daño igual al 45% del ATK y pudiendo contrarrestar el ataque de Presión espiritual de un enemigo. \n Si tiene éxito, pulsa Ataque básico para continuar con un contraataque. Ichigo totalmente Hollowficado somete velozmente al enemigo, luego lo arrastra y lo estrella, infligiendo daño igual al 1765% del ATK. Obtiene Brutal al contrarrestar con éxito el ataque de Presión espiritual de un enemigo. ~~Contraataque~~ Realiza con éxito un contraataque durante el ataque básico - Combo salvaje o cualquier ataque especial y pulsa Ataque básico \n Tras bloquear el ataque de un enemigo, Ichigo totalmente Hollowficado lo somete, luego lo arrastra y lo estrella brutalmente, infligiendo daño igual al 1765% del ATK. \n Pulsa Ataque básico después para continuar de inmediato con el 4.º golpe de su ataque básico - Combo salvaje.",
+        "en": "ac65970a"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. \n Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Ichigo totalmente Hollowficado gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos. \n Mantén pulsado el botón de Esquiva para cargar. Suéltalo para realizar un ataque de seguimiento distinto según si la carga está completa o no. Recibir un golpe mientras carga completa la carga al instante. ~~Perforación feroz~~ Suelta Esquiva antes de completar la carga \n Mientras carga, Ichigo se esquiva hacia atrás y luego lanza una estocada, infligiendo daño igual al 42.5% del ATK. \n Pulsa Ataque básico después para continuar de inmediato con el 2.º golpe de su ataque básico - Golpe furioso. \n Este ataque cuenta como ataque básico. ~~Corte cargado~~ Suelta Esquiva cuando la carga esté completa \n Con la carga completa, Ichigo se lanza contra los enemigos y desata una ráfaga de potentes cortes, infligiendo daño igual al 145% del ATK. \n Pulsa Ataque básico después para continuar de inmediato con el 3.º golpe de su ataque básico - Golpe furioso. \n Este ataque cuenta como ataque especial.",
+        "en": "5715651c"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "La llamada",
+        "description": "Aumenta la tasa de carga de Ultimate un 50%. \n Usar el Ultimate - Cero de la ruina otorga 1 punto de Vacío extra.",
+        "en": "e775e20a"
+      },
+      "2": {
+        "name": "Resurgimiento",
+        "description": "El Cero potenciado ignora un 35% de la DEF del objetivo. \n Activar Destrucción otorga Resurgimiento, aumentando el daño crítico un 50% durante 40 segundos.",
+        "en": "5cb1e038"
+      },
+      "4": {
+        "name": "Guardia",
+        "description": "Siempre que una habilidad activa Destrucción, su multiplicador de daño aumenta un 25% extra.",
+        "en": "e6864fbb"
+      },
+      "6": {
+        "name": "Rescate",
+        "description": "Al atacar a enemigos que no están en Disipación de Presión espiritual, los ataques también se benefician de la mejora de daño de Disipación; \n También puede activar Destrucción contra enemigos que no están en estado de Disipación de Presión espiritual. \n Aumenta aún más su propia mejora de daño de Disipación un 15%.",
+        "en": "1243680c"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Destrucción",
+        "description": "Cambio de estado \n Ichigo totalmente Hollowficado tiene dos estados: estado de Obsesión y estado de Ferocidad. Comienza en estado de Obsesión. El aspecto de su barra de Presión espiritual indica su estado actual. \n El último golpe de su ataque básico activa un ataque especial o una técnica especial, según su estado actual. Con la Presión espiritual llena, estos ataques se potencian. Usar un ataque especial potenciado o una técnica especial potenciada lo cambia al otro estado. \n Cuando Ichigo totalmente Hollowficado entra desde la reserva, usa de inmediato una de las siguientes habilidades según la prioridad indicada: \n 1. Al alcanzar 4 puntos de Vacío, usa de inmediato el Ultimate potenciado - Cero de destrucción. \n 2. Con la Presión espiritual al máximo, usa de inmediato la habilidad potenciada correspondiente a su estado actual y luego cambia de estado. \n 3. Con Brutal activo, usa de inmediato el 5.º golpe de su ataque básico - Golpe furioso. \n 4. En caso contrario, usa el ataque de esquiva - Perforación feroz. \n Hollowficación total \n Aumenta su resistencia a las interrupciones. Obtiene niveles de Hollowficación según sus PV máx.: para la parte de PV máx. hasta 18,000, cada 25 PV otorgan 1 nivel de Hollowficación. Para la parte por encima de 18,000, cada 5 PV otorgan 1 nivel de Hollowficación. \n Al comienzo de la batalla, cada nivel de Hollowficación otorga 1 de ATK. \n Disipación y Destrucción \n Cuando cualquier Ultimate golpea a un enemigo en Disipación de Presión espiritual o sin barra de Presión espiritual, activa Destrucción, aumentando el multiplicador de daño de ese golpe un 20%.",
+        "en": "02e419b3"
+      },
+      {
+        "name": "Sin corazón",
+        "description": "Aumenta la mejora de daño de Disipación un 20%.",
+        "en": "4d7a5de3"
+      },
+      {
+        "name": "Feroz",
+        "description": "Aumenta el daño de corte un 40% tras un contraataque con éxito durante 35 segundo(s).",
+        "en": "caa9946e"
+      },
+      {
+        "name": "Furia desatada",
+        "description": "Al comienzo de la batalla, cada 60 nivel(es) de Hollowficación aumentan la prob. crítica un 1%, hasta un 35%. \n Durante la batalla, la prob. crítica por encima del 100% se convierte en daño crítico en proporción 1:2.",
+        "en": "240e6dbc"
+      }
+    ]
+  }
 }

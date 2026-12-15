@@ -1,0 +1,83 @@
+{
+  "slug": "bambietta-basterbine",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Não Me Subestime!",
+      "description": "Bambietta brande sua lâmina e libera Bombas de Reishi, atingindo os inimigos várias vezes com dano total igual a 308%~770% do ATK e acumulando Pressão Espiritual. ~~Ataque de Continuação em Investida~~ Toque em Ataque Básico com Ataque de Continuação ativo \n Bambietta avança até o inimigo e libera uma Bomba de Reishi, causando dano igual a 268%~670% do ATK e acumulando Pressão Espiritual. \n Após usar esta habilidade, ela pode encadear diretamente o 3º ataque básico. ~~Graças a Todos Vocês~~ Toque e segure Ataque Básico com a Pressão Espiritual cheia \n Bambietta consome toda a Pressão Espiritual para entrar em Vollstandig. Se Bambietta for para a reserva com Vollstandig ativo, o estado termina antes. ~~Bombardeio em Cadeia~~ Estado Vollstandig \n Bambietta lança Bombas de Reishi ainda mais poderosas contra os inimigos, causando dano total igual a 616%~1540% do ATK. \n Ao atingir um alvo com o último golpe do Ataque Básico Bombardeio em Cadeia, consome toda a Pressão Espiritual (se suficiente) para liberar um Bombardeio Final extra, causando dano igual a 900%~2250% do ATK. A cada 10 acúmulos de Explosão no alvo, o Bombardeio Final ignora 5% da DEF. Depois que esse dano é calculado, todos os acúmulos de Explosão no alvo são removidos e o máximo histórico registrado é zerado.",
+      "en": "29db0428"
+    },
+    "Technique": {
+      "name": "Bomba de Reishi",
+      "description": "Bambietta libera uma Bomba de Reishi e a chuta contra o inimigo, causando dano igual a 220%~550% do ATK e acumulando Pressão Espiritual. \n Após usar esta habilidade, ela ganha Ataque de Continuação. ~~Corte em Mergulho~~ Estado Vollstandig \n Bambietta mergulha em direção ao inimigo e o corta, causando dano igual a 260%~650% do ATK. \n Usar esta técnica esvazia toda a Pressão Espiritual dela e encerra Vollstandig. Esta técnica é usada automaticamente quando Vollstandig termina. \n Após usar esta habilidade, ela ganha Ataque de Continuação.",
+      "en": "931eb24c"
+    },
+    "Entry Skill": {
+      "name": "Bombardeio Planado",
+      "description": "Bambietta entra em campo da reserva em Vollstandig e bombardeia os inimigos com Bombas de Reishi, causando dano igual a 920%~2300% do ATK.",
+      "en": "da60c7f7"
+    },
+    "Ultimate": {
+      "name": "Quincy: Vollstandig",
+      "description": "Bambietta libera uma enorme explosão de Pressão Espiritual, causando dano igual a 400%~1000% do ATK e entrando em Vollstandig. Mandá-la para a reserva durante o estado faz Vollstandig terminar antes. ~~Barragem Desenfreada~~ Entre em Vollstandig por um Ataque Especial e consuma toda a Pressão Espiritual para ativar \n Bambietta libera uma torrente implacável de Bombas de Reishi, causando dano total igual a 940%~2350% do ATK. ~~Devastação Total~~ Entre em Vollstandig por um Ultimate e consuma toda a Pressão Espiritual para ativar \n Bambietta libera uma enorme Bomba de Reishi e a arremessa contra o chão, causando dano igual a 2960%~7400% do ATK.",
+      "en": "7c9e68d7"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após contra-atacar um ataque inimigo, Bambietta se move rapidamente para trás do inimigo e revida com uma Bomba de Reishi, causando dano igual a 640%~1600% do ATK, acumulando Pressão Espiritual e ganhando Ataque de Continuação. ~~E Agora?~~ Estado Vollstandig \n Bambietta se esquiva para trás e dispara uma série de Bombas de Reishi nos inimigos à frente, causando dano igual a 640%~1600% do ATK. \n Em Vollstandig, tocar em Ataque Básico após ativar uma Esquiva Perfeita usa imediatamente esta habilidade, causando dano igual a 320%~800% do ATK. \n Após usar esta habilidade, Bambietta pode encadear diretamente o 3º golpe do ataque básico.",
+      "en": "397a73d1"
+    },
+    "Dodge": {
+      "name": "Hirenkyaku",
+      "description": "Use o Hirenkyaku para evitar ataques logo antes de acertarem. \n Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Bambietta ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos, além de Ataque de Continuação. Recarga: 15 segundos.",
+      "en": "95a2be9d"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Bomba Indefensável",
+      "description": "Aumenta o Dano de Destreza em 25%. No início da batalha, a Pressão Espiritual vai imediatamente ao máximo.",
+      "en": "9d45ca74"
+    },
+    "2": {
+      "name": "Sua Bankai É Minha",
+      "description": "O número máximo de acúmulos de Explosão que podem ser aplicados aos inimigos aumenta para 100. \n Quando a Habilidade de Entrada Bombardeio Planado atinge um inimigo, pode aplicar até 30 acúmulos de Explosão.",
+      "en": "a2c705e0"
+    },
+    "4": {
+      "name": "Saiam Todos!",
+      "description": "Aumenta o multiplicador de dano da Habilidade de Entrada Bombardeio Planado em 200%. Aumenta a Maestria de Todas as Habilidades em 25%.",
+      "en": "68e284cb"
+    },
+    "6": {
+      "name": "Badalar do Sino do Desespero",
+      "description": "Ganha 3 acúmulos de Carga de Detonação no início da batalha e 1 acúmulos ao entrar em Vollstandig, até 4 acúmulos. Ao usar o Ultimate Barragem Desenfreada, se houver 3 acúmulos de Carga de Detonação, consome 3 acúmulos de Carga de Detonação para aprimorá-lo no Ultimate Devastação Total. \n No início da batalha, ganha 50% de Energia de Ultimate. \n Aumenta o dano do Ultimate em 50%.",
+      "en": "ff03486b"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Schrift E",
+      "description": "Bambietta armazena o excesso de Pressão Espiritual. Ao sair do estado Vollstandig, a Pressão Espiritual armazenada é convertida em Pressão Espiritual fora de Vollstandig na proporção de 1:0.5. \n Bambietta pode entrar no estado Vollstandig por Ataque Especial, Habilidade de Entrada ou Ultimate. O estado Vollstandig dura 18 segundos, durante os quais a resistência dela a interrupções aumenta. Ao encerrar o estado Vollstandig, ela usa automaticamente a Técnica: Corte em Mergulho. \n No estado Vollstandig, enquanto sua Pressão Espiritual estiver acima de zero, os acertos do Ataque Básico Bombardeio em Cadeia aplicam Explosão aos inimigos por 10 segundos, acumulando até 70 vezes. \n Além disso, Bambietta registra continuamente o máximo histórico de acúmulos de Explosão que aplicou. Ao aplicar Explosão a um alvo cuja contagem atual está abaixo do máximo registrado, ela aplica diretamente Explosão igual a essa contagem registrada. Depois que o Ataque Básico Bombardeio em Cadeia causa dano adicional, o máximo de acúmulos registrado é zerado.",
+      "en": "f5567f47"
+    },
+    {
+      "name": "Capitã do Esquadrão Bambi",
+      "description": "Se um personagem que não seja Bambietta usar uma Habilidade de Entrada, Bambietta ganha Pressão Espiritual. Quando outro personagem usa contra-ataque, Bambietta ganha 15~20 de Pressão Espiritual.",
+      "en": "762e1f89"
+    },
+    {
+      "name": "Transformação em Bomba",
+      "description": "Sempre que Bambietta usa um Ultimate em Vollstandig, o ataque ignora 37.5%~50% da DEF do alvo.",
+      "en": "87ceb2e7"
+    },
+    {
+      "name": "O Preço de Desonrar a Capitã",
+      "description": "Quando Bambietta entra em campo por uma Habilidade de Entrada, seu ATK aumenta em 18.75%~25% por 30 segundo(s).",
+      "en": "9806e085"
+    }
+  ]
+}

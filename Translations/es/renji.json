@@ -57,5 +57,73 @@
       "name": "Heridas graves",
       "description": "El daño causado por Laceracion aumenta en 45%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "¡Ruge, Zabimaru!",
+        "description": "Renji corta al enemigo con Zabimaru 5 veces, infligiendo daño igual al 312% del ATK y acumulando Presión espiritual. Al golpear a enemigos con Marca Zabi, acumula el doble de Presión espiritual. ~~Danza frenética~~ Mantén pulsado el ataque básico con la Presión espiritual por encima del 20% \n Renji consume Presión espiritual continuamente para azotar velozmente a un enemigo con Zabimaru varias veces, infligiendo daño de hasta el 465% del ATK. Cuando se suelta antes el botón o se agota la Presión espiritual, Renji inflige una vez daño extra igual al 81% del ATK. \n \n Usar ataques especiales aplica continuamente puntos de Laceración a los enemigos, activando Lacerar una vez cuando llegan a 100 e infligiendo daño igual al 300% del ATK.",
+        "en": "7efba973"
+      },
+      "Technique": {
+        "name": "Estocada",
+        "description": "Renji clava a Zabimaru en el suelo, y la hoja emerge para golpear al enemigo, infligiendo daño igual al 199.5% del ATK y atrayéndolo hacia él. \n \n Esta habilidad aplica al golpear una Marca Zabi que dura 10 s.",
+        "en": "4226ee0d"
+      },
+      "Ultimate": {
+        "name": "Higazekko",
+        "description": "Renji divide a Zabimaru en hojas veloces que surcan el aire con aullidos siniestros, cortando al enemigo varias veces e infligiendo daño igual al 1482% del ATK.",
+        "en": "eb2ff37d"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras bloquear un ataque enemigo, Renji blande a Zabimaru, infligiendo daño igual al 871% del ATK y atrayendo al atacante hacia él. \n Se aplican 100 puntos de Laceración cuando aciertan los contraataques.",
+        "en": "2a10acac"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Renji gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "3fbc6fa9"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Rugir a las estrellas",
+        "description": "Cuando Renji usa su ataque especial, la prob. crítica aumenta un 40%. Si el objetivo está en Disipación de Presión espiritual, la prob. crítica aumenta un 60% en su lugar.",
+        "en": "4faa0fab"
+      },
+      "2": {
+        "name": "Las estrellas se separan",
+        "description": "Aplicar Marca Zabi a enemigos que ya tienen Marca Zabi les aplica Lacerar de inmediato, infligiendo daño igual al 300% del ATK de Renji. Este efecto se activa una vez cada 5 s.",
+        "en": "71fe85ec"
+      },
+      "4": {
+        "name": "Colmillos",
+        "description": "Aumenta el daño de estado de Renji un 100%",
+        "en": "c9deb640"
+      },
+      "6": {
+        "name": "Bajo las estrellas",
+        "description": "Cada vez que se activa Lacerar, inflige daño extra según los PV máx. del enemigo: 3% a enemigos con barra de Presión espiritual y 20% a los demás. El daño está limitado al 300% del ATK de Renji.",
+        "en": "dadc131c"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Lacerar",
+        "description": "Renji aplica continuamente puntos de Laceración durante sus ataques especiales. Alcanzar 100 puntos de Laceración activa Lacerar una vez, infligiendo daño igual al 300% del ATK.",
+        "en": "64fe01a9"
+      },
+      {
+        "name": "Herida grave",
+        "description": "Aumenta el daño de Lacerar un 75%.",
+        "en": "d3b209c0"
+      },
+      {
+        "name": "Colmillo afilado",
+        "description": "Aumenta la tasa de aplicación de puntos de Laceración de Renji un 100%.",
+        "en": "22add131"
+      }
+    ]
+  }
 }

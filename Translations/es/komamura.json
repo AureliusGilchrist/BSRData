@@ -64,5 +64,83 @@
       "name": "Armadura Fuerte",
       "description": "La cantidad maxima de absorcion de daño del escudo aplicado por Komamura aumenta en 50%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Ruge, Tenken",
+        "description": "Komamura corta a un enemigo con Tenken 5 veces, infligiendo daño igual al 468% del ATK. Durante el 5.º ataque básico, Tengen Myo-oh ataca junto a Komamura, ganando 1 acumulación de Refuerzo. ~~Corte de Myo-oh~~ Estado Bankai \n Tengen Myo-oh se manifiesta por completo y empuña una enorme hoja para asestar 2 cortes horizontales a todos los enemigos de delante, infligiendo daño en área igual al 368% del ATK. Cada corte otorga 1 acumulación de Refuerzo.",
+        "en": "7b3b8c91"
+      },
+      "Technique": {
+        "name": "Intimidación",
+        "description": "Komamura libera su poder espiritual, infligiendo daño igual al 191.25% del ATK a los enemigos cercanos y repeliéndolos. También obtiene durante 15 s un escudo que puede absorber daño igual al 30% de sus PV máx. El escudo se mantiene al cambiar de personaje. ~~Coerción~~ Estado Bankai \n Kokujo Tengen Myo-oh se manifiesta por completo y blande una enorme hoja para aplastar a los enemigos de delante 3 veces, infligiendo daño igual al 765% del ATK y ganando 2 acumulaciones de Refuerzo.",
+        "en": "05840e56"
+      },
+      "Ultimate": {
+        "name": "Bankai - Kokujo Tengen Myo-oh",
+        "description": "Komamura libera el Bankai, invocando al colosal Kokujo Tengen Myo-oh. Todos sus ataques se convierten en potentes movimientos al unísono con Kokujo Tengen Myo-oh, y su daño de golpe aumenta un 35% durante 20 s. \n Mientras Kokujo Tengen Myo-oh está en el campo, Komamura no puede usar Paso relámpago ni contraataque, y sus PV no bajan de 1.",
+        "en": "cd23bd9d"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Al contrarrestar con éxito el ataque enemigo, Komamura libera Presión espiritual desde la palma, infligiendo daño igual al 956% del ATK y derribando al enemigo. Durante los siguientes 6 s, la barra de Presión espiritual del enemigo golpeado se drena a un ritmo un 30% mayor cuando lo atacan.",
+        "en": "1a467de3"
+      },
+      "Battlefield Skill": {
+        "name": "Liberación de Tenken - Corte",
+        "description": "~~Con la habilidad de campo activa, todos los personajes del equipo aumentan su daño de golpe un 30%~~ \n \n El botón de habilidad de campo de Komamura se activa cuando cualquier compañero en el campo usa una técnica o el último golpe de sus ataques básicos. Enfriamiento: 3.5 s. ~~Ascensión de Tenken - Corte~~ \n Komamura ataca junto a Tengen Myo-oh, cortando al objetivo para infligir un 180.25% de daño en área y ganando 1 acumulación de Refuerzo. Tras cada 2 usos de Ascensión de Tenken - Corte, la siguiente habilidad de campo se convierte en la más potente Ascensión de Tenken - Aplastamiento. ~~Ascensión de Tenken - Aplastamiento~~ Tras usar Ascensión de Tenken - Corte dos veces \n Komamura entra de inmediato y asesta un corte junto a Tengen Myo-oh, infligiendo un 358.75% de daño en área al objetivo y ganando 1 acumulación de Refuerzo. ~~Ascensión de Tenken - Golpe cargado~~ Estado Bankai \n Kokujo Tengen Myo-oh consume todas las acumulaciones de Refuerzo para asestar un potente corte. Cada acumulación de Refuerzo consumida activa un golpe extra que inflige daño igual al 89.25% del ATK de Komamura. Usar esta habilidad pone fin al estado Bankai.",
+        "en": "45368579"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Komamura gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "ea450a90"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Tengen Myo'o",
+        "description": "Con el escudo de Komamura activo, el daño crítico del personaje protegido aumenta un 40%.",
+        "en": "8bf21b0e"
+      },
+      "2": {
+        "name": "La verdad",
+        "description": "Cuando se usa la habilidad de campo Ascensión de Tenken - Golpe cargado, su daño aumenta un 6% extra por cada acumulación de Refuerzo consumida.",
+        "en": "fde2507b"
+      },
+      "4": {
+        "name": "Humildad",
+        "description": "Aumenta el daño infligido por las técnicas Intimidación y Coerción un 66%.",
+        "en": "9845b990"
+      },
+      "6": {
+        "name": "Ilusión rota",
+        "description": "Duplica todo el Refuerzo obtenido con ataques de Kokujo Tengen Myo-oh y aumenta el límite de acumulaciones de Refuerzo a 16.",
+        "en": "f12d848b"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Acumulación",
+        "description": "Todos los ataques de Kokujo Tengen Myo-oh otorgan Refuerzo, hasta un máximo de 10 acumulaciones. Komamura tiene 2 acumulaciones de Refuerzo por defecto, y cada acumulación añade un ataque extra a la habilidad de campo Ascensión de Tenken - Golpe cargado.",
+        "en": "988bafac"
+      },
+      {
+        "name": "Castigo divino",
+        "description": "Cada vez que inflige daño con una habilidad de campo, reduce la resistencia a golpe del objetivo un 5% durante 15 s, acumulable hasta 3 veces.",
+        "en": "e42dc285"
+      },
+      {
+        "name": "Lealtad",
+        "description": "Con el escudo aplicado por Komamura activo, la prob. crítica del personaje protegido aumenta un 20%.",
+        "en": "1f14d534"
+      },
+      {
+        "name": "Armadura resistente",
+        "description": "El escudo aplicado por Komamura aumenta su absorción máxima de daño un 50%.",
+        "en": "758d197b"
+      }
+    ]
+  }
 }

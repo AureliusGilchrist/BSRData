@@ -1,0 +1,78 @@
+{
+  "slug": "grimmjow-pantera",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Ranja, Pantera!",
+      "description": "Grimmjow golpeia o inimigo 6 vezes com suas garras, causando dano igual a 850% do ATK e ganhando Pressão Espiritual. ~~Bote~~ Solte o Ataque Básico durante a Arrancada \n Após a Arrancada, Grimmjow dá um bote no alvo, causando dano igual a 270% do ATK. ~~Perseguição do Bote~~ Usado automaticamente após o Bote \n Após o bote no alvo, Grimmjow o persegue imediatamente, causando dano igual a 275% do ATK e ganhando 1 Ponto de Caça.",
+      "en": "97dce1e6"
+    },
+    "Technique": {
+      "name": "Chute Navalha",
+      "description": "Grimmjow varre os inimigos com as lâminas das pernas, causando dano igual a 600% do ATK. ~~Agarrão Violento~~ Toque em Técnica novamente após usar Chute Navalha \n Grimmjow agarra o alvo com força e emenda um chute poderoso, causando dano igual a 660% do ATK e obtendo 1 Ponto de Caça. ~~Combo Feroz~~ Consumindo Pontos de Caça após usar Perseguição do Bote \n Grimmjow salta acima do alvo e dispara pelo campo de batalha enquanto o corta, causando dano igual a 700% do ATK. \n Após usar esta técnica, ele pode consumir mais 2 Pontos de Caça para continuar perseguindo o inimigo. ~~Aperto da Morte~~ Consumindo Pontos de Caça após usar Combo Feroz \n Grimmjow salta alto novamente e despenca sobre o alvo com um forte impacto, causando dano igual a 1800% do ATK.",
+      "en": "bbb695ec"
+    },
+    "Ultimate": {
+      "name": "Desgarrón",
+      "description": "Grimmjow usa seu golpe mais forte, causando dano igual a 6600% do ATK aos inimigos com um ataque devastador.",
+      "en": "2935ba0e"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após contra-atacar um ataque inimigo, Grimmjow dispara várias Garras de Pantera dos cotovelos. Elas explodem ao acertar, causando dano igual a 1950% do ATK e concedendo a ele 1 Ponto de Caça.",
+      "en": "52fcf738"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Grimmjow ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos. \n Ativar a Esquiva Perfeita concede a Grimmjow 1 Ponto de Caça.",
+      "en": "471304d0"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Caminho da Evolução",
+      "description": "A passiva Intenção Assassina Exposta aumenta o máximo de acúmulos de Intenção Assassina para 10. Cada acúmulo também aumenta o dano do próximo Ataque Especial Bote em 5%.",
+      "en": "b389bc14"
+    },
+    "2": {
+      "name": "Não Poupar Ninguém",
+      "description": "Quando Bote acerta um inimigo, causa imediatamente dano de Lacerar. A Marca de Presa aplicada ao inimigo também reduz a Resistência a Impacto dele em 10%.",
+      "en": "4a6630fa"
+    },
+    "4": {
+      "name": "Digno da Caça",
+      "description": "Quando a Marca de Presa aplicada por Bote termina, causa uma rodada adicional de dano ao inimigo igual a 15% do Dano de Impacto total que o alvo sofreu durante a Marca de Presa, até um máximo de 3000× o ATK atual de Grimmjow.",
+      "en": "56a13162"
+    },
+    "6": {
+      "name": "Eu Serei o Rei",
+      "description": "Grimmjow entra em Ímpeto Destrutivo assim que a batalha começa. A taxa de acúmulo de Pontos de Laceração aumenta em 40%. Cada ativação de Lacerar concede 8% de Maestria de Todas as Habilidades e 20% de Dano Crít. por 15 segundos, acumulando até 3 vezes.",
+      "en": "738c2c4d"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Caçada Real",
+      "description": "Quando a Pressão Espiritual de Grimmjow é igual ou superior a 50, segure o Ataque Básico para entrar em Arrancada. \n Solte o botão de Ataque Básico durante a Arrancada para Grimmjow usar Bote no alvo e aplicar Marca de Presa. Quando Grimmjow ataca um alvo com Marca de Presa, aplica Pontos de Laceração. Ativa Lacerar uma vez a cada 100 Pontos de Laceração acumulados, causando Dano de Estado igual a 200% do ATK ao alvo.",
+      "en": "ac43220f"
+    },
+    {
+      "name": "Velocidade de Pantera",
+      "description": "Depois que Grimmjow se choca ativamente contra um inimigo usando Sonído ou sua técnica Chute Navalha, a Esquiva Perfeita é ativada. Cada vez que a Esquiva Perfeita é ativada, Grimmjow ganha 20% de ATK por 25 segundos. Não acumulável.",
+      "en": "ad1c5425"
+    },
+    {
+      "name": "Intenção Assassina Exposta",
+      "description": "Depois que Grimmjow entra em Arrancada, ganha 1 acúmulo de Intenção Assassina a cada 0.1 segundo, até 5 acúmulos. \n Ao usar o Ataque Especial Bote, todos os acúmulos de Intenção Assassina são consumidos para aumentar o Dano Crít. de Grimmjow em 15% por acúmulo durante 10 segundos.",
+      "en": "db397b87"
+    },
+    {
+      "name": "Dilacerar Tudo",
+      "description": "Aumenta a Maestria de Estado de Grimmjow em 80%.",
+      "en": "5bf82add"
+    }
+  ]
+}

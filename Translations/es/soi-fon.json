@@ -64,5 +64,83 @@
       "name": "Tecnicas de la Legión",
       "description": "• Por cada punto de Marca de muerte consumido, el daño critico de todo el equipo aumenta en 4%. Este efecto dura 15 segundos y se puede stackear hasta 10 veces. \n • Este efecto proporciona un aumento del 8% a Yoruichi."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Verdadero asesinato",
+        "description": "Soi Fon usa Hakuda en rápida sucesión, golpeando 5 veces con un daño total igual al 945% del ATK mientras acumula Presión espiritual. Al usar el 3.º y el 4.º golpe, Soi Fon gana 1 punto de Marca mortal. ~~Se acabó el tiempo~~ Con la Presión espiritual al máximo, usa el 2.º golpe o posterior del ataque básico \n Soi Fon corta al enemigo con Suzumebachi, infligiendo un daño total igual al 465% del ATK y aplicando Homonka. Si el enemigo ya está marcado con Homonka, el ataque inflige un 232.5% del ATK como daño, consume la marca e inflige un 275% extra del ATK como daño de Aguijón. El primer compañero que entre en los 8 segundos siguientes al ataque usará automáticamente su contraataque. El daño y la tasa de reducción de Presión espiritual del contraataque se reducen un 50%. ~~Molino de viento~~ Usa el ataque básico tras una esquiva perfecta, o pulsa el icono de Soi Fon tras la esquiva perfecta de un compañero \n Soi Fon se teletransporta delante del enemigo y lanza una serie de patadas, infligiendo daño igual al 157.5% del ATK y ganando 4 puntos de Marca mortal. ~~Golpe por la espalda~~ Pulsa Ataque básico tras usar Molino de viento \n Soi Fon se teletransporta detrás del enemigo y lanza un combo veloz, infligiendo daño igual al 157.5% del ATK y ganando 4 puntos de Marca mortal. \n Tras usar Golpe por la espalda, pulsa Ataque básico para usar de inmediato el 5.º golpe del ataque básico.",
+        "en": "2c9d9868"
+      },
+      "Technique": {
+        "name": "Batalla de ejecución",
+        "description": "Soi Fon embiste al enemigo y lanza una deslumbrante ráfaga de ataques, infligiendo daño igual al 1772.5% del ATK y ganando 4 puntos de Marca mortal. \n Tras usar una técnica, pulsa Ataque básico para usar de inmediato el 5.º golpe del ataque básico.",
+        "en": "cc4b9375"
+      },
+      "Ultimate": {
+        "name": "Bankai - Jakuho Raikoben",
+        "description": "Soi Fon libera su Bankai y dispara el devastador Jakuho Raikoben al enemigo, infligiendo daño igual al 6010% del ATK.",
+        "en": "fdba2727"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras usar Bakudo número 30: Shitotsusansen para inmovilizar al enemigo, Soi Fon se teletransporta delante de él y lanza un combo veloz, infligiendo daño igual al 1510% del ATK y ganando 4 puntos de Marca mortal.",
+        "en": "e73f1d2f"
+      },
+      "Battlefield Skill": {
+        "name": "Batalla de la Fuerza Sigilosa",
+        "description": "~~Con la habilidad de campo activa, todos los personajes del equipo ganan un 40% de daño de golpe.~~ \n \n La habilidad de campo de Soi Fon usa dos tipos de energía, Marca mortal y energía de habilidad de campo, que corresponden a dos habilidades de campo distintas, Ataque combinado y Ejecución de doble golpe. Soi Fon gana energía de habilidad de campo al consumir Marca mortal. \n Soi Fon entra al campo de batalla con la energía de habilidad de campo llena. ~~Ataque combinado~~ Cuando hay Marca mortal disponible \n Cuando otro compañero acierta un golpe, si la energía de habilidad de campo no está llena, se consume automáticamente 1 punto de Marca mortal para activar el ataque combinado de Soi Fon, infligiendo daño igual al 95% del ATK de Soi Fon y otorgando 1 de energía de habilidad de campo. ~~Ejecución de doble golpe~~ Cuando la energía de habilidad de campo está al máximo \n Soi Fon se teletransporta hasta el enemigo y lo atraviesa con Suzumebachi. Si el enemigo no está bajo Homonka, inflige daño igual al 1887.5% del ATK y aplica Homonka. Si el enemigo ya está bajo Homonka, inflige daño igual al 1655% del ATK y, en su lugar, activa una instancia de Aguijón igual al 275% del ATK, consumiendo Homonka. \n Tras usar la habilidad de campo, Soi Fon puede usar manualmente su contraataque.",
+        "en": "66bce68b"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Soi Fon gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "113b4eab"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Más allá de la admiración",
+        "description": "Reduce el enfriamiento del Ultimate en 10 segundos y aumenta la tasa de carga de energía de Ultimate un 100%. Aumenta la prob. crítica de Soi Fon un 15%.",
+        "en": "69d70b59"
+      },
+      "2": {
+        "name": "Traición imperdonable",
+        "description": "Aumenta la maestría de todas las habilidades un 40%.",
+        "en": "985f2c68"
+      },
+      "4": {
+        "name": "No me retrases",
+        "description": "Reduce la resistencia a golpe de los enemigos con Objetivo de ejecución un 20% extra y aumenta todo el daño que reciben un 15%.",
+        "en": "4c4299e7"
+      },
+      "6": {
+        "name": "Emboscada vistosa",
+        "description": "Cuando cualquier personaje del equipo asesta un golpe crítico, se activa un Aguijón extra que inflige daño igual al 500% del ATK de Soi Fon. Enfriamiento: 4 segundos.",
+        "en": "70669445"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Comienza la ejecución",
+        "description": "Cuando Soi Fon usa el ataque especial - Se acabó el tiempo o la habilidad de campo - Ejecución de doble golpe, aplica Objetivo de ejecución al enemigo durante 15 segundos. Durante ese tiempo, siempre que cualquier personaje ataca al enemigo, se activa un Aguijón extra igual al 55% del ATK de Soi Fon. Enfriamiento: 2 segundos. \n \n  Pulsar Ataque básico tras la esquiva perfecta de Soi Fon, o su icono tras la esquiva perfecta de un compañero, activa Molino de viento. Enfriamiento: 14 segundos.",
+        "en": "c9e30941"
+      },
+      {
+        "name": "Sin escapatoria",
+        "description": "Reduce la resistencia a golpe de los enemigos con Objetivo de ejecución un 20%.",
+        "en": "ea112678"
+      },
+      {
+        "name": "Parpadeo",
+        "description": "Cuando cualquier personaje del equipo activa una esquiva perfecta, todo el equipo gana un 15% de ATK durante 25 segundos. No acumulable. Esta mejora es del 30% para Yoruichi.",
+        "en": "dd529819"
+      },
+      {
+        "name": "Táctica de la Fuerza",
+        "description": "Cada vez que se consume 1 punto de Marca mortal, todo el equipo gana un 4% de daño crítico durante 15 segundos, acumulable hasta 10 veces. Esta mejora es del 8% para Yoruichi.",
+        "en": "df71d165"
+      }
+    ]
+  }
 }

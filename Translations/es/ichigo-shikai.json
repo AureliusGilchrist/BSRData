@@ -57,5 +57,73 @@
       "name": "Oleadas de espada feroz",
       "description": "En el estado de Liberación de poder espiritual, el ataque básico de Ichigo aumentará la velocidad de ataque en 18,75%"
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Presión de espada",
+        "description": "Ichigo empuña a Zangetsu y ataca al enemigo 4 veces con una potente Presión de espada, infligiendo daño igual al 567.5% del ATK y acumulando Presión espiritual. ~~Ataque de seguimiento~~ Pulsa ataque básico justo después de usar la técnica Golpe del colapso \n Ichigo realiza al instante un corte de seguimiento, infligiendo daño igual al 170% del ATK.",
+        "en": "79d39553"
+      },
+      "Technique": {
+        "name": "Golpe demoledor",
+        "description": "Ichigo salta hacia el enemigo y realiza un corte giratorio, infligiendo daño igual al 297.5% del ATK. Luego lanza al enemigo por los aires, infligiendo daño igual al 102.5% del ATK. Durante el ataque, Ichigo acumula Presión espiritual. ~~Estallido de Presión espiritual~~ Requiere Presión espiritual máxima \n Ichigo lanza al enemigo por los aires, lo estrella contra el suelo y libera toda la Presión espiritual acumulada cuando cae, infligiendo daño igual al 627.5% del ATK.",
+        "en": "2d84bcb1"
+      },
+      "Ultimate": {
+        "name": "Getsuga Tensho",
+        "description": "Ichigo condensa poder espiritual en una onda creciente y la lanza hacia delante, atravesando a todos los enemigos en su camino e infligiendo daño igual al 867.5% del ATK.",
+        "en": "3b6eaea0"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Ichigo empala a un enemigo con Zangetsu y arranca la hoja, infligiendo daño igual al 1352.5% del ATK y aumentando el daño de corte que recibe un 20% durante 8 s.",
+        "en": "5f0ae335"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos.",
+        "en": "145848bb"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Recuperar el poder de shinigami",
+        "description": "Aumenta el daño infligido a enemigos con menos del 50% de los PV un 40%.",
+        "en": "2c443495"
+      },
+      "2": {
+        "name": "De vuelta de la oscuridad",
+        "description": "En Liberación de poder espiritual, todo el daño infligido por Ichigo aumenta un 35%.",
+        "en": "cc8e7621"
+      },
+      "4": {
+        "name": "Determinación inquebrantable",
+        "description": "Aumenta el daño del Ultimate Getsuga Tensho un 100%.",
+        "en": "87b635a0"
+      },
+      "6": {
+        "name": "Juramento del alma",
+        "description": "En Liberación de poder espiritual, los ataques básicos tienen un 35% de probabilidad de lanzar una onda de espada extra.",
+        "en": "941fa1ab"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Liberación de poder espiritual",
+        "description": "Al usar la técnica Estallido de Presión espiritual, Ichigo entra en el estado de Liberación de poder espiritual durante 5 s. Durante ese tiempo, los ataques básicos lanzan ondas de espada en lugar de infligir daño directo. Cada onda Penetra a todos los enemigos en su camino, infligiendo daño igual al 55% del ATK. (Cada nivel de ataque básico aumenta el daño de la onda de espada un 6%.)",
+        "en": "08d80772"
+      },
+      {
+        "name": "Ondas de espada feroces",
+        "description": "En el estado de Liberación de poder espiritual, los ataques básicos de Ichigo ganan un 25% de velocidad de ataque.",
+        "en": "cb8472e8"
+      },
+      {
+        "name": "Determinación de batalla",
+        "description": "En el estado de Liberación de poder espiritual, hay un 50% de probabilidad de duplicar el daño infligido por todas las ondas de espada.",
+        "en": "10d8c7b6"
+      }
+    ]
+  }
 }

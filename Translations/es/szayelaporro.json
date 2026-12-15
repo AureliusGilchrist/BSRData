@@ -61,5 +61,78 @@
       "name": "Modificacion del corredor",
       "description": "Al comienzo de la batalla, si el daño crítico de Szayelaporro es superior a 75, cada 25 puntos adicionales de daño crítico aumentan el efecto de Análisis de muestra en un 0.25%, hasta un máximo de 1%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Investigación de modificación",
+        "description": "Szayelaporro blande su Zanpakuto, con 5 golpes y un daño total del 285% del ATK. Del 3.º al 5.º golpe, cada uno invoca a un Fracción para ayudar, dejando 1 Material de sacrificio en el lugar original.  ~~¡Maestro Szayelaporro!~~ Mantén pulsado Ataque básico mientras haya Material de sacrificio en el campo \n Detona todos los Materiales de sacrificio del campo, cada uno infligiendo daño igual al 80% del ATK. Durante la Resurrección, siempre que se obtiene Control de información, también se obtiene el mismo número de acumulaciones de Modificación brutal, hasta 6 acumulaciones. ~~No me obligues a hacerlo yo mismo~~ Resurrección \n Szayelaporro ordena a sus Fracciones atacar sin parar a los enemigos, con 3 golpes y un daño total del 415% del ATK. Cada golpe deja 1 Material de sacrificio en el lugar original.",
+        "en": "377295ba"
+      },
+      "Technique": {
+        "name": "Activación de trampa",
+        "description": "Szayelaporro activa una trampa bajo el enemigo, atrayendo ligeramente a los enemigos cercanos e infligiendo daño igual al 265% del ATK. Tras usarla, puede encadenar directamente el 3.º golpe del ataque básico.",
+        "en": "34952116"
+      },
+      "Ultimate": {
+        "name": "Sorbe, Fornicarás",
+        "description": "Szayelaporro libera el poder de su Zanpakuto para entrar en Resurrección. En este estado, sus ataques básicos y ataques especiales se potencian, pero no puede moverse, esquivar ni contraatacar. Durante la Resurrección, incluso fuera del campo, Szayelaporro ordena a sus Fracciones realizar combos siempre que el compañero en el campo inflige daño espiritual. Cada ronda de combos tiene 3 golpes, con un daño total igual al 420% de su ATK, y cada golpe deja 1 Material de sacrificio en el lugar original. ~~Control de los cinco sentidos~~ Durante la Resurrección, úsalo de nuevo con la energía de Ultimate al máximo \n Szayelaporro crea un muñeco del enemigo y aplasta sus órganos internos, infligiendo daño base igual al 1047.5% del ATK y consumiendo todas las acumulaciones de Modificación brutal. Cada acumulación de Modificación brutal aumenta el daño de esta habilidad un 10%. Si se consumen 6 acumulaciones a la vez, esta habilidad asesta un golpe crítico garantizado. Durante la Resurrección, si Szayelaporro es el único personaje que queda en el equipo, llena de inmediato la energía de Ultimate.",
+        "en": "e3837a1a"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras neutralizar un ataque enemigo, Szayelaporro invoca a dos Fracciones para golpear velozmente al enemigo, infligiendo daño igual al 625% del ATK y dejando 3 Materiales de sacrificio, y luego usa automáticamente un ataque especial. \n Durante la Resurrección, Szayelaporro no puede contraatacar activamente, y el contraataque que usa al entrar al campo se sustituye por un ataque especial.",
+        "en": "e752c24c"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Szayelaporro gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "b6e80568"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Intereses alineados",
+        "description": "Al usar un ataque especial, si hay 6 acumulaciones de Control de información, todo el equipo gana un 10% adicional de mejora de daño espiritual durante 20 segundos. Aumenta la tasa de carga de Ultimate un 40%.",
+        "en": "1ec87f9d"
+      },
+      "2": {
+        "name": "Un invitado de honor",
+        "description": "Cada vez que se usa un ataque especial, los enemigos golpeados reducen su resistencia espiritual un 10% durante 20 segundos.",
+        "en": "6a33ff3c"
+      },
+      "4": {
+        "name": "Entrada triunfal",
+        "description": "Aumenta el daño del Ultimate un 600%, hasta 1800 veces el ATK de Szayelaporro. La mejora que otorga la pasiva Experto en investigación aumenta un 5% extra.",
+        "en": "029e7e6b"
+      },
+      "6": {
+        "name": "Qué desafortunado",
+        "description": "Aumenta la prob. crítica de todos los ataques especiales y contraataques un 80% y el daño que infligen un 50%. Cada uso también aumenta el daño de contraataque de todo el equipo un 200% durante 20 segundos.",
+        "en": "40b819d5"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Final miserable",
+        "description": "Muchos de los ataques de Szayelaporro invocan a sus Fracciones para atacar. Tras atacar, estas Fracciones se convierten en Materiales de sacrificio en el campo. Szayelaporro puede detonarlos con un ataque especial para otorgar a los compañeros acumulaciones de Control de información. Cada acumulación aumenta la maestría espiritual un 0.4% durante 20 segundos, hasta 6 acumulaciones. \n Al entrar en Resurrección, Szayelaporro otorga a todos los personajes de espíritu 1 acumulación de Análisis de muestra. Siempre que un personaje en el campo con Análisis de muestra inflige daño, todos los personajes de espíritu ganan 1 acumulación adicional de Análisis de muestra. Cada acumulación aumenta su daño crítico un 0.5% durante 30 segundos, acumulable hasta 30 veces. \n Cuando el equipo incluye 1/2 personajes de espíritu aparte de Szayelaporro, las mejoras de Control de información, Análisis de muestra y de las pasivas Experto en investigación, Vigilancia entre bastidores y Modificación del corredor aumentan a 2/4 veces sus valores originales.",
+        "en": "34dc896f"
+      },
+      {
+        "name": "Experto en investigación",
+        "description": "Cada vez que Szayelaporro usa una técnica o contraataque, el ATK de todo el equipo aumenta un 10% durante 20 segundos.",
+        "en": "286f51f2"
+      },
+      {
+        "name": "Vigilancia entre bastidores",
+        "description": "Al comienzo de la batalla, si el ATK de Szayelaporro es superior a 3280, cada 500 de ATK adicional aumenta el efecto de Control de información un 0.15%, hasta un 0.6%.",
+        "en": "c9c8264b"
+      },
+      {
+        "name": "Modificación del corredor",
+        "description": "Al comienzo de la batalla, si el daño crítico de Szayelaporro es superior a 75, cada 25 de daño crítico adicional aumenta el efecto de Análisis de muestra un 0.25%, hasta un 1%.",
+        "en": "f2081be0"
+      }
+    ]
+  }
 }

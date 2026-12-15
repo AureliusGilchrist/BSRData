@@ -64,5 +64,83 @@
       "name": "Justicia sangrienta",
       "description": "Cuando Tosen ataca a un enemigo con efectos de Herida, cada stack de herida aumentará la tasa critica de Tosen en 4% hasta un maximo de 24%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Canta, Suzumushi",
+        "description": "Tosen corta consecutivamente al enemigo de delante con Suzumushi, golpeando 5 veces e infligiendo daño igual al 490% del ATK. El 4.º golpe lanza por los aires a los enemigos sin Superarmadura y les dispara 4 Aguijones cortos de Benihiko, aplicando 1 acumulación(es) de Herida al golpear.",
+        "en": "992a912e"
+      },
+      "Technique": {
+        "name": "Estocada de Suzumushi",
+        "description": "Tosen y su imagen residual retroceden en diagonal, agrupando a los enemigos. Luego se lanzan a la vez contra el objetivo y lo elevan por los aires, infligiendo daño igual al 310% del ATK y aplicando 2 acumulación(es) de Herida. ~~Tsuishiki - Estocada de Suzumushi~~ Estado Bankai \n En estado Bankai, Tosen realiza un ataque de seguimiento tras usar su técnica Estocada de Suzumushi, infligiendo daño igual al 825% del ATK y creando 4 imágenes residuales. Las imágenes residuales atacan entonces al enemigo junto a Tosen, infligiendo daño igual al 355% del ATK. \n Si aciertan todas las técnicas, aplica 3 acumulación(es) de Herida.",
+        "en": "e6bf81c4"
+      },
+      "Ultimate": {
+        "name": "Bankai - Suzumushi Tsuishiki - Enma Korogi",
+        "description": "Tosen libera el Bankai, generando 9 anillos desde la tsuba de Suzumushi para formar un gran reino alrededor de él y los enemigos cercanos. El reino atrae hacia el centro a los enemigos que hay dentro, infligiendo daño igual al 2250% del ATK y aplicando 5 acumulación(es) de Herida. El reino dura 10 s. \n Al usarlo, llena toda la energía de habilidad de campo y restablece el enfriamiento de la técnica.",
+        "en": "180c273b"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras contrarrestar con éxito a un enemigo, Tosen se lanza a su espalda y lo corta, infligiendo daño igual al 875% del ATK y aplicando 8 acumulaciones de Herida.",
+        "en": "50fe41c6"
+      },
+      "Battlefield Skill": {
+        "name": "Me juego mi honor",
+        "description": "~~Mientras está activa, esta habilidad de campo otorga a todo el equipo una mejora base del 30% de daño de estocada~~ ~~Suzumushi Nishiki - Benihiko~~ Se activa automáticamente cuando un compañero de estocada inflige daño \n Tosen aparece en el campo, realizando un golpe conjunto con el mismo efecto que el 4.º golpe de su ataque básico y ganando 25 de energía de habilidad de campo. Esta habilidad solo puede activarse una vez cada 3 s y, mientras está activa, Tosen no puede entrar al campo. \n Esta habilidad de campo no puede activarse de nuevo con la energía de habilidad de campo al máximo. ~~Golpe relámpago~~ Requiere energía de habilidad de campo máxima \n Tosen se teletransporta hasta el enemigo a gran velocidad y lo corta, infligiendo daño igual al 240% del ATK y aplicando 2 acumulaciones de Herida. Tras una breve pausa, una potente Presión espiritual recorre la trayectoria del teletransporte, infligiendo daño igual al 360% del ATK a los enemigos en su camino y activando al instante todas sus acumulaciones de Herida. \n Si los enemigos están dentro del reino del Ultimate de Tosen, activar Herida no elimina las acumulaciones de Herida.",
+        "en": "0e86bb84"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Kaname Tosen gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "fef57251"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Luz que se apaga",
+        "description": "Cuando la habilidad de campo Golpe relámpago golpea a enemigos con más de 10 acumulación(es) de Herida, 10 acumulación(es) de Herida permanecen al terminar la habilidad.",
+        "en": "83765836"
+      },
+      "2": {
+        "name": "Camino ensangrentado",
+        "description": "Aumenta el daño de Herida de la habilidad de campo Golpe relámpago un 100%.",
+        "en": "85b8bd61"
+      },
+      "4": {
+        "name": "Paz",
+        "description": "Aumenta el daño de estado de Kaname Tosen un 100%.",
+        "en": "e640dbd7"
+      },
+      "6": {
+        "name": "Jaula de los cinco sentidos",
+        "description": "Tras usar un Ultimate, los siguientes 2 uso(s) de la habilidad de campo Golpe relámpago no consumen energía de habilidad de campo.",
+        "en": "774dfe6d"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Herida",
+        "description": "Todos los ataques de Tosen aplican Herida. Cada acumulación de Herida inflige daño igual al 2% del ATK de quien la aplicó cada segundo durante 10 s, acumulable hasta 30 veces. Usar la habilidad de campo Golpe relámpago activa de inmediato todas las acumulaciones de Herida y las elimina. \n \n Herida es una mecánica universal de los personajes. Las acumulaciones de Herida de distintos personajes pueden sumarse, pero su daño se calcula por separado según el ATK de cada uno.",
+        "en": "12617af0"
+      },
+      {
+        "name": "Privación sensorial",
+        "description": "Las habilidades de campo de Tosen reducen la resistencia a estocada de los enemigos un 12% durante 10 s al golpear, acumulable hasta 3 veces.",
+        "en": "9e49732d"
+      },
+      {
+        "name": "Onda sonora desorientadora",
+        "description": "Aumenta el daño de la técnica Estocada de Suzumushi un 100% y el de Tsuishiki - Estocada de Suzumushi un 100%.",
+        "en": "6e0eb78b"
+      },
+      {
+        "name": "Justicia ensangrentada",
+        "description": "Al atacar a enemigos con Herida, cada acumulación de Herida aumenta la prob. crítica de Tosen un 4%, hasta un aumento máximo del 24%.",
+        "en": "a8b14585"
+      }
+    ]
+  }
 }

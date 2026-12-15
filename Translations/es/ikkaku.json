@@ -61,5 +61,78 @@
       "name": "Ryumon Carmesí",
       "description": "Cada vez que se lanza un ataque especial en el estado Bankai, proporcionara una bonificacion de daño critico del 100% para el siguiente Despacio, Hozukimaru, este efecto se puede acumular hasta 2 veces."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Extiéndete, Hozukimaru",
+        "description": "Ikkaku blande Hozukimaru sin parar y golpea 5 veces, infligiendo daño igual al 594% del ATK. Ikkaku acumula Presión espiritual con cada golpe al enemigo. ~~No te equivoques~~ Mantén pulsado el ataque básico con la Presión espiritual al máximo en estado Shikai \n Ikkaku avanza y lanza una estocada, infligiendo daño igual al 339.75% del ATK. Después, pulsa de inmediato otra vez el botón de ataque básico para que Ikkaku barra una gran área con Hozukimaru en su forma de bastón de tres secciones, infligiendo daño igual al 452% del ATK. ~~Corte de mandoble~~ Estado Bankai \n Ikkaku blande Ryumon Hozukimaru de lado a lado y golpea dos veces, infligiendo daño igual al 308% del ATK. Ikkaku acumula Presión espiritual con cada golpe al enemigo. ~~Barrido de torbellino~~ Mantén pulsado el ataque básico con la Presión espiritual al máximo en estado Bankai \n Ikkaku gira Ryumon Hozukimaru sin parar para crear un fuerte torbellino, infligiendo daño igual al 680% del ATK a los enemigos en una gran área y atrayéndolos hacia él. Cuando Ikkaku deje de girar su arma, pulsa de inmediato otra vez el botón de ataque básico para lanzar un potente ataque de seguimiento que inflige daño igual al 680% del ATK.",
+        "en": "46f2a296"
+      },
+      "Technique": {
+        "name": "Sepárate, Hozukimaru",
+        "description": "Ikkaku se lanza detrás del objetivo y encadena ataques con Hozukimaru en su forma de bastón de tres secciones, infligiendo daño igual al 378% del ATK. ~~Condensación de poder~~ Estado Bankai \n Ikkaku salta muy alto y lanza un corte que inflige daño igual al 282% del ATK. Cuando aterrice, pulsa de inmediato otra vez el botón de técnica para lanzar un ataque de seguimiento, infligiendo daño igual al 282% del ATK y aplicando 1 acumulación de Herida al enemigo.",
+        "en": "dab2ca7b"
+      },
+      "Ultimate": {
+        "name": "Bankai - Ryumon Hozukimaru",
+        "description": "Ikkaku blande Hozukimaru sin parar, infligiendo daño igual al 552% del ATK a los enemigos cercanos. Luego libera al máximo el poder de Hozukimaru y entra en estado Bankai durante 14 s, en los que todos los ataques se potencian y los PV no bajan de 1. ~~Hozukimaru lento~~ Pulsa el Ultimate de nuevo en estado Bankai. Se usa automáticamente al final del estado Bankai o cuando los PV de Ikkaku bajan a 0 \n Ikkaku libera todo el poder de Ryumon Hozukimaru en un golpe explosivo y potente, infligiendo daño igual al 1584% del ATK y poniendo fin al estado Bankai.",
+        "en": "1ac1f022"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras contrarrestar un ataque enemigo, Ikkaku lanza estocadas consecutivas hacia delante con Hozukimaru, infligiendo daño igual al 1000% del ATK y elevando su Presión espiritual al máximo. ~~Contraataque - Bankai~~ Tras contraatacar, Ikkaku usa automáticamente una técnica y eleva su Presión espiritual al máximo.",
+        "en": "3361047c"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Ikkaku gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s. ~~Golpe relámpago sacrificial~~ Estado Bankai \n Las esquivas de Ikkaku ya no evitan el daño del enemigo. En su lugar, Ikkaku ataca al enemigo mientras se mueve. Los ataques hacia delante infligen daño igual al 34% del ATK, y los ataques en retroceso infligen daño igual al 43% del ATK. Los efectos de esquiva perfecta también pueden activarse al infligir daño.",
+        "en": "f47da75b"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Danza del hacha demoníaca",
+        "description": "Aumenta la tasa de carga de Presión espiritual de Ikkaku un 100% mediante ataques.",
+        "en": "6352f2fc"
+      },
+      "2": {
+        "name": "Danza de lanzas",
+        "description": "Aumenta todo el daño infligido por Ikkaku un 12%. Aumenta al 24% al golpear a objetivos con Herida.",
+        "en": "bf8c1451"
+      },
+      "4": {
+        "name": "Oponente poderoso",
+        "description": "Aumenta la prob. crítica de los Ultimates Ryumon Hozukimaru y Hozukimaru lento un 20%.",
+        "en": "4b83628c"
+      },
+      "6": {
+        "name": "Vida o muerte",
+        "description": "Los ataques de Ikkaku aplican Infortunio a los enemigos. Con 8 acumulaciones, los ataques especiales de Ikkaku infligen daño extra igual al 500% del ATK al golpear. Esto consume todas las acumulaciones de Infortunio, e Ikkaku no puede aplicar más Infortunio durante 3 s. Este daño cuenta como ataque especial.",
+        "en": "3f309d36"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "¡Hoy es mi día de suerte!",
+        "description": "Ikkaku inflige un 3% más de daño de estocada por cada enemigo vivo a su alrededor, hasta un 15%.",
+        "en": "7f01d5d4"
+      },
+      {
+        "name": "¿Eso es todo?",
+        "description": "Siempre que derrota a un enemigo, Ikkaku acumula 25 de Presión espiritual y entra en el estado Pasión enardecida: inflige un 30% más de daño de estocada durante 8 s.",
+        "en": "99e41961"
+      },
+      {
+        "name": "Intercambio de hoja y vaina",
+        "description": "El daño del ataque especial de Ikkaku aumenta un 50% y aplica Herida al golpear.",
+        "en": "528d4649"
+      },
+      {
+        "name": "Ryumon carmesí",
+        "description": "Cada ataque especial en estado Bankai otorga un 100% de daño crítico al siguiente Hozukimaru lento. Acumulable hasta 2 veces.",
+        "en": "ed048656"
+      }
+    ]
+  }
 }

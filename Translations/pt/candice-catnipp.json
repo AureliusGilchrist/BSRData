@@ -1,0 +1,83 @@
+{
+  "slug": "candice-catnipp",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Golpe Trovejante",
+      "description": "Candice executa um combo corpo a corpo carregado de raios, com 4 golpes e dano total igual a 310% do ATK, gerando Pressão Espiritual. \n Quando o quarto golpe acerta, ela ganha 1 ponto(s) de Energização. ~~Dardo Galvano~~ Estado Vollstandig \n Candice gira o Dardo Galvano antes de arremessá-lo, com 4 golpes e dano total igual a 390% do ATK, gerando Pressão Espiritual. \n Acertar o 4º golpe concede 1 ponto(s) de Energização. ~~Bombardeio de Raios~~ Com a Pressão Espiritual no máximo, toque em Ataque Básico após o 4º golpe do Ataque Básico \n Candice salta alto no ar, reúne raios e despenca sobre o inimigo, causando dano igual a 600% do ATK. \n Ao usar, ela ganha 1 ponto(s) de Energização.",
+      "en": "9d3c0453"
+    },
+    "Technique": {
+      "name": "Explosão Galvânica",
+      "description": "Candice salta para trás e dispara uma poderosa onda de choque de seu Heilig Bogen, causando dano igual a 630% e gerando Pressão Espiritual. \n Ao usar, ela ganha 1 ponto(s) de Energização. \n Toque em Ataque Básico após o uso para emendar imediatamente o 4º golpe do Ataque Básico. ~~Clarão de Relâmpago~~ Em Vollstandig, consuma 1 de Energização \n Candice investe contra o inimigo com seu Dardo Galvano, causando dano igual a 160% do ATK. \n Ao usar, ela ganha 1 ponto(s) de Carga de Reishi. ~~Clarão de Relâmpago - Final~~ Quando a Carga de Reishi chega ao máximo \n Candice consome toda a Carga de Reishi e realiza uma série de investidas carregadas de raios contra o inimigo antes do golpe final, causando dano igual a 800% do ATK.",
+      "en": "4e5b2fe6"
+    },
+    "Entry Skill": {
+      "name": "Conversão de Energia",
+      "description": "Na reserva, Candice reúne raios antes de entrar no campo de batalha e lançar um ataque feroz, causando dano igual a 1200% do ATK e ganhando 1 ponto(s) de Energização. ~~Raios Gêmeos~~ Em Vollstandig e na reserva com Pressão Espiritual máxima \n Da reserva, Candice entra no campo de batalha empunhando seu Dardo Galvano, causando dano igual a 1200% do ATK e ganhando 1 ponto(s) de Energização.",
+      "en": "d74692e7"
+    },
+    "Ultimate": {
+      "name": "Quincy: Vollstandig",
+      "description": "Candice ativa Sklave Rai e entra em Vollstandig, causando dano igual a 900% do ATK e ganhando 1 ponto(s) de Energização. ~~Eletrocussão~~ Estado Vollstandig \n Candice libera os raios acumulados sobre o inimigo em um golpe de execução devastador, causando dano igual a 1420% do ATK, e concede a si mesma e aos aliados de Destreza o bônus Surto Iônico: aumenta o Dano Crít. em (número de aliados de Destreza x 50%) por 45 segundos; em seguida, sai da forma Vollstandig",
+      "en": "ac0916a9"
+    },
+    "Counter": {
+      "name": "Contragolpe",
+      "description": "Após contra-atacar um ataque inimigo, Candice invoca vários raios na posição do inimigo, causando dano igual a 660% do ATK. \n Contra-atacar com sucesso o Ataque de Pressão Espiritual de um inimigo concede 1 ponto(s) de Energização. ~~Retaliação Galvano~~ No estado Vollstandig \n Após contra-atacar um ataque inimigo, Candice lança uma série de investidas rápidas, causando dano igual a 660% do ATK. \n Contra-atacar com sucesso o Ataque de Pressão Espiritual de um inimigo concede 1 ponto(s) de Energização.",
+      "en": "71c2648a"
+    },
+    "Dodge": {
+      "name": "Hirenkyaku",
+      "description": "Use o Hirenkyaku para evitar ataques logo antes de acertarem. \n Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Candice ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos.",
+      "en": "3f352abc"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Teia Elétrica",
+      "description": "Aumenta o HP máx. em 10%. Quando a Habilidade de Entrada de qualquer aliado acerta, aplica 1 acúmulo de Eletrizado ao inimigo, reduzindo a Resistência a Destreza em 5%, até 2 vez(es), por 30 segundo(s).",
+      "en": "f57c6418"
+    },
+    "2": {
+      "name": "Investida de Raio",
+      "description": "Aumenta o dano da Técnica em 50%. Ao usar Clarão de Relâmpago - Final, toda a equipe ganha 10% de bônus de Dano de Destreza por 45 segundo(s).",
+      "en": "114901f5"
+    },
+    "4": {
+      "name": "Tempestade Rugidora",
+      "description": "A Passiva de Núcleo Schrift T recebe os seguintes aprimoramentos: 1. O ATK fixo obtido por Candice é dobrado e não tem mais limite máximo. 2. O bônus de dano que Candice ganha conforme o número de aliados é dobrado. Aumenta a Maestria de Todas as Habilidades de toda a equipe em 8%.",
+      "en": "e3e77acd"
+    },
+    "6": {
+      "name": "Trovão Divino",
+      "description": "A cada 6,600 de HP máx. de Candice, a Maestria de Ultimate de toda a equipe aumenta em 4%, até 20%.",
+      "en": "44eded16"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Schrift T",
+      "description": "Candice aumenta o ATK fixo de toda a equipe em (HP máx. de Candice x 2.5% x número de aliados de Destreza), até 500 x número de aliados de Destreza. Para cada Quincy na equipe além dela, o dano da Técnica e do Ultimate de Candice aumenta em 50%.",
+      "en": "570a632a"
+    },
+    {
+      "name": "Barreira",
+      "description": "Aumenta o HP máx. de Candice em 1800.",
+      "en": "eb45c31c"
+    },
+    {
+      "name": "Campo Elétrico",
+      "description": "Sempre que Candice usa Técnica, Ataque Especial ou Habilidade de Entrada, toda a equipe ganha 1 acúmulo de Reforço do Campo Elétrico: aumenta o ATK em 2% x número de aliados de Destreza. Acumula até 5 vez(es) e dura 40 segundo(s).",
+      "en": "5a27bebf"
+    },
+    {
+      "name": "Alta Voltagem",
+      "description": "A cada 3000 de HP máx. que Candice tem em batalha, sua Taxa Crít. aumenta em 5%, até um aumento máximo de 80%.",
+      "en": "3526502e"
+    }
+  ]
+}

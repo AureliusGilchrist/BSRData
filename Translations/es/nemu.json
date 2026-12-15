@@ -57,5 +57,73 @@
       "name": "Supremo",
       "description": "Aumenta la Intensificacion de extremidades inferiores, el efecto adicional de las extremidades inferiores, su valor equivale al 15% del ataque de Nemu hasta un máximo de 360 puntos."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Ráfaga",
+        "description": "En Modo tren superior, Nemu infunde en los brazos del Gigai el poder potenciador del alma artificial y lanza 5 puñetazos rápidos consecutivos, infligiendo daño igual al 117% del ATK y acumulando Presión espiritual. ~~Ráfaga potenciada~~ Mantén pulsado el ataque básico en Modo tren superior con la Presión espiritual al máximo \n  Nemu salta en el aire y lanza velozmente cortes consecutivos al enemigo de abajo, infligiendo un daño total igual al 240% del ATK. \n Activa la Sobrecarga del tren superior de Nemu si el último golpe acierta al objetivo: el objetivo en el campo recibe un 10% menos de daño durante 30 s. ~~Patada barredora~~ En Modo tren inferior \n Nemu infunde en las piernas del Gigai el poder potenciador del alma artificial y realiza 3 barridos consecutivos, infligiendo daño igual al 170.62% del ATK y acumulando Presión espiritual. ~~Patada barredora potenciada~~ Mantén pulsado el ataque básico en Modo tren inferior con la Presión espiritual al máximo \n Nemu gira las piernas como un torbellino, infligiendo un daño total igual al 240% del ATK al enemigo de delante con patadas circulares. \n Activa la Sobrecarga del tren inferior de Nemu si el último golpe acierta al objetivo: el personaje en el campo gana 100 de ATK durante 30 s.",
+        "en": "2980eb3a"
+      },
+      "Technique": {
+        "name": "Cambio de modo",
+        "description": "Nemu puede alternar entre dos modos, Modo tren superior y Modo tren inferior, cada uno con ataques básicos y especiales propios. ~~Cambio de ataque~~ Requiere Presión espiritual máxima \n Nemu cambia activamente de modo y usa de inmediato el ataque especial correspondiente al nuevo modo. El cambio consume toda su Presión espiritual.",
+        "en": "27a50ebd"
+      },
+      "Ultimate": {
+        "name": "Patada giratoria sónica",
+        "description": "Tras concentrar brevemente todo su poder en las piernas, Nemu lanza una patada, infligiendo daño igual al 500% del ATK al enemigo de delante y aumentando el daño de golpe de todos los compañeros un 15% durante 30 s. \n Si Nemu está en Sobrecarga de cuerpo entero al usar su Ultimate, la mejora de daño de golpe del equipo aumenta un 15% extra. \n \n Nemu cambia automáticamente a Modo tren inferior tras usar el Ultimate.",
+        "en": "a627d03a"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Nemu patea al enemigo por los aires y usa Paso relámpago hasta su espalda para contraatacar, infligiendo daño igual al 288% del ATK y llenando al instante la Presión espiritual al máximo. \n Nemu cambia automáticamente a Modo tren inferior tras contraatacar.",
+        "en": "a0d5d4ed"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Nemu gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "6fa58768"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Semilla de la evolución",
+        "description": "Aumenta todo el daño infligido por Nemu un 25%. Aumenta el ATK base de Nemu un 20%.",
+        "en": "5710834a"
+      },
+      "2": {
+        "name": "Cerca de la perfección",
+        "description": "Nemu acumula Presión espiritual cada segundo en Sobrecarga de cuerpo entero.",
+        "en": "d2604f0b"
+      },
+      "4": {
+        "name": "Deber",
+        "description": "Aumenta el daño infligido por los ataques especiales Ráfaga potenciada y Patada barredora potenciada un 50%.",
+        "en": "2067b6df"
+      },
+      "6": {
+        "name": "Obra maestra suprema",
+        "description": "Obtiene Sobrecarga del tren superior y Sobrecarga del tren inferior durante 30 s al comenzar la batalla y llena al instante la energía de Ultimate al máximo.",
+        "en": "ba316335"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Sobrecarga de cuerpo entero",
+        "description": "Cuando Sobrecarga del tren superior y Sobrecarga del tren inferior están activas a la vez, Nemu activa Sobrecarga de cuerpo entero: duplica los efectos de Sobrecarga del tren superior y Sobrecarga del tren inferior. \n \n Las duraciones de Sobrecarga del tren superior y Sobrecarga del tren inferior son independientes entre sí. Si termina cualquiera de los dos modos, también termina Sobrecarga de cuerpo entero. Las cuentas atrás del modo Sobrecarga continúan aunque Nemu esté fuera del campo.",
+        "en": "f82e6c94"
+      },
+      {
+        "name": "Suprema",
+        "description": "Aumenta los efectos de Sobrecarga del tren inferior en una cantidad igual al 20% del ATK base de Nemu, hasta un máximo de 360.",
+        "en": "581b3b0d"
+      },
+      {
+        "name": "Alma modificada",
+        "description": "El ATK base de Nemu aumenta un 40%.",
+        "en": "c59926b7"
+      }
+    ]
+  }
 }

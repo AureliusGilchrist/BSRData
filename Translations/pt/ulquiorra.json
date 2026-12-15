@@ -1,0 +1,78 @@
+{
+  "slug": "ulquiorra",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Desembainhada",
+      "description": "Ulquiorra realiza um combo de 5 golpes contra os inimigos à frente, causando dano total igual a (nív. 9: 616%) do ATK e acumulando Pressão Espiritual. O 5º ataque básico libera Combo de Cero - Ataque Básico. \n Usar Sonído durante os ataques básicos não interrompe a sequência atual de ataques básicos. ~~Perseguição da Lâmina~~ Após usar técnica, ataque especial ou contra-ataque, toque em Ataque Básico \n Ulquiorra saca sua lâmina, se aproxima rapidamente e corta os inimigos à frente, causando dano igual a (nív. 9: 252%) do ATK. Ao acertar, ganha uma grande quantidade de Pressão Espiritual. Após usar esta habilidade, ele pode encadear diretamente o 3º ataque básico. Esta habilidade pode ativar um contra-ataque e contra-atacar inimigos com sucesso quando usada no momento certo. ~~Barragem de Cero~~ Na Forma do Vazio, toque repetidamente ou segure Ataque Básico \n Libera em sequência Combo de Cero - Ataque Básico, Combo de Cero - Contra-ataque, Combo de Cero - Técnica e o aprimorado Combo de Cero - Ataque Especial. O aprimorado Combo de Cero - Ataque Especial causa dano igual a (nív. 9: 320%) do ATK e é considerado um Ataque Especial. ~~Impecável~~ Com Pressão Espiritual máxima, segure Ataque Básico \n Ulquiorra avança e realiza um ataque corpo a corpo. Toque em Ataque Básico de novo ou segure-o para continuar o ataque de continuação. No último golpe, salta no ar e libera Combo de Cero - Ataque Especial, causando dano total igual a (nív. 9: 400%) do ATK. \n Por um curto período após usar esta habilidade, toque em Ataque Básico para usar Perseguição da Lâmina.",
+      "en": "ecdf3500"
+    },
+    "Technique": {
+      "name": "Pressão Intensa",
+      "description": "Ulquiorra avança para o lado do inimigo, realiza uma série de estocadas e libera Combo de Cero - Técnica, causando dano total igual a (nív. 9: 560%) do ATK e acumulando Pressão Espiritual. ~~Clarão do Niilismo~~ Após ativar todas as Marcas de Cero, toque em Técnica \n Ulquiorra consome todas as Marcas de Cero e libera um Cero devastador, causando dano igual a (nív. 9: 924%) do ATK aos inimigos.",
+      "en": "2ff5e5cc"
+    },
+    "Ultimate": {
+      "name": "Beco Sem Saída",
+      "description": "Ulquiorra avança para a frente do inimigo e ergue a mão para perfurar seu corpo, causando dano igual a (nív. 9: 1920%) do ATK e entrando na Forma do Vazio por 4.5 segundos para aumentar o dano que causa em 20%. Durante esse estado, toque repetidamente ou segure Ataque Básico para usar Barragem de Cero, disparando em sequência diferentes tipos de Cero no inimigo.",
+      "en": "812c2936"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ao bloquear o ataque do inimigo, Ulquiorra libera Combo de Cero - Contra-ataque para revidar, causando dano igual a (nív. 9: 680%) do ATK.",
+      "en": "3c9ba6de"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Ulquiorra ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "f4917fdf"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Executor de Las Noches",
+      "description": "Aumenta a Taxa Crít. em 15% e o dano da Técnica Aprimorada Clarão do Niilismo em 20%.",
+      "en": "752854fe"
+    },
+    "2": {
+      "name": "O Significado do Vazio",
+      "description": "Aumenta o efeito de aumento de dano da Forma do Vazio em 80% extra.",
+      "en": "ed132bd7"
+    },
+    "4": {
+      "name": "Um Oponente Digno",
+      "description": "Aumenta todo o dano de Ataque Especial em 50% e o dano da Técnica em 125%.",
+      "en": "bf8d2275"
+    },
+    "6": {
+      "name": "Bloqueio do Anoitecer",
+      "description": "Com a Forma do Vazio ativa, todos os ataques ignoram 85% da defesa do inimigo.",
+      "en": "b169d86f"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Marca de Cero",
+      "description": "Técnicas ou Contra-ataques, dispara 4 tipos diferentes de Cero nos inimigos: Combo de Cero - Ataque Básico, Combo de Cero - Ataque Especial, Combo de Cero - Técnica e Combo de Cero - Contra-ataque. Cada Cero ativa sua Marca de Cero correspondente. Quando todas as 4 Marcas de Cero estão ativas, a técnica é aprimorada. Após cada 2 usos de Combo de Cero - Ataque Especial, Ulquiorra pode usar ativamente 1 contra-ataque, que causa 50% menos dano. \n Se os ataques básicos Desembainhada e Perseguição da Lâmina ou a técnica Pressão Pesada de Ulquiorra forem usados no momento certo, podem bloquear ataques inimigos.",
+      "en": "f3c62f5b"
+    },
+    {
+      "name": "Niilidade",
+      "description": "Para cada Marca de Cero que Ulquiorra consome, seu ATK aumenta em 3.5% por 25 segundos. Acumula até 4 vezes.",
+      "en": "b93af0c8"
+    },
+    {
+      "name": "Vazio",
+      "description": "Sempre que Ulquiorra libera um Cero, aumenta o dano do próximo Ultimate em 10%, acumulando até 8 vezes, com 20% extra no máximo de acúmulos.",
+      "en": "c1984953"
+    },
+    {
+      "name": "Obliteração",
+      "description": "Aumenta a Pressão Espiritual que Ulquiorra ganha com seu ataque básico Perseguição da Lâmina em 100%. \n Quando um ataque é bloqueado pela passiva de núcleo Marca de Cero, ele ganha 15 extra de Pressão Espiritual.",
+      "en": "d332b6e8"
+    }
+  ]
+}

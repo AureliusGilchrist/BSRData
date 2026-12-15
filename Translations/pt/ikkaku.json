@@ -1,0 +1,78 @@
+{
+  "slug": "ikkaku",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Estenda-se, Hozukimaru",
+      "description": "Ikkaku brande Hozukimaru sem parar e golpeia 5 vezes, causando dano igual a 594% do ATK. Ikkaku acumula Pressão Espiritual a cada acerto no inimigo. ~~Não Se Engane~~ Segure o ataque básico com Pressão Espiritual máxima no estado Shikai \n Ikkaku avança e estoca uma vez, causando dano igual a 339.75% do ATK. Depois disso, toque imediatamente no botão de ataque básico de novo para Ikkaku varrer uma grande área com Hozukimaru na forma de bastão de três seções, causando dano igual a 452% do ATK. ~~Corte de Espadão~~ Estado Bankai \n Ikkaku brande Ryumon Hozukimaru de um lado para o outro e golpeia duas vezes, causando dano igual a 308% do ATK. Ikkaku acumula Pressão Espiritual a cada acerto no inimigo. ~~Varredura do Turbilhão~~ Segure o ataque básico com Pressão Espiritual máxima no estado Bankai \n Ikkaku gira Ryumon Hozukimaru sem parar para criar um forte turbilhão, causando dano igual a 680% do ATK aos inimigos em uma grande área e puxando-os para si. Quando Ikkaku parar de girar a arma, toque imediatamente no botão de ataque básico de novo para usar um poderoso ataque de continuação que causa dano igual a 680% do ATK.",
+      "en": "46f2a296"
+    },
+    "Technique": {
+      "name": "Separe-se, Hozukimaru",
+      "description": "Ikkaku avança para trás do alvo e lança ataques consecutivos com Hozukimaru na forma de bastão de três seções, causando dano igual a 378% do ATK. ~~Condensação de Poder~~ Estado Bankai \n Ikkaku salta alto no ar e desfere um corte, causando dano igual a 282% do ATK. Quando ele aterrissar, toque imediatamente no botão de técnica de novo para usar um ataque de continuação, causando dano igual a 282% do ATK e aplicando 1 acúmulo de Ferimento ao inimigo.",
+      "en": "dab2ca7b"
+    },
+    "Ultimate": {
+      "name": "Bankai - Ryumon Hozukimaru",
+      "description": "Ikkaku brande Hozukimaru sem parar, causando dano igual a 552% do ATK aos inimigos próximos. Em seguida, libera o poder máximo de Hozukimaru e entra no estado Bankai por 14 s, durante os quais todos os ataques são aprimorados e o HP não cai abaixo de 1. ~~Hozukimaru Lento~~ Toque no Ultimate novamente no estado Bankai. Usado automaticamente no fim do estado Bankai ou quando o HP de Ikkaku cai para 0 \n Ikkaku libera todo o poder de Ryumon Hozukimaru em um golpe explosivo e poderoso, causando dano igual a 1584% do ATK e encerrando o estado Bankai.",
+      "en": "1ac1f022"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após contra-atacar um ataque inimigo, Ikkaku estoca várias vezes à frente com Hozukimaru, causando dano igual a 1000% do ATK e elevando sua Pressão Espiritual ao máximo. ~~Contra-ataque - Bankai~~ Após contra-atacar, Ikkaku usa automaticamente uma Técnica e eleva sua Pressão Espiritual ao máximo.",
+      "en": "3361047c"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Ikkaku ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s. ~~Golpe Relâmpago Sacrificial~~ Estado Bankai \n As esquivas de Ikkaku não evitam mais o dano do inimigo. Em vez disso, Ikkaku ataca o inimigo enquanto se move. Ataques para a frente causam dano igual a 34% do ATK, e ataques em recuo causam dano igual a 43% do ATK. Os efeitos de Esquiva Perfeita também podem ser ativados ao causar dano.",
+      "en": "f47da75b"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Dança do Machado Demoníaco",
+      "description": "Aumenta a Taxa de Recarga de Pressão Espiritual de Ikkaku em 100% por meio de ataques.",
+      "en": "6352f2fc"
+    },
+    "2": {
+      "name": "Dançando com Lanças",
+      "description": "Aumenta todo o dano causado por Ikkaku em 12%. Aumenta para 24% ao atingir alvos com Ferimento.",
+      "en": "bf8c1451"
+    },
+    "4": {
+      "name": "Oponente Poderoso",
+      "description": "Aumenta a Taxa Crít. dos Ultimates Ryumon Hozukimaru e Hozukimaru Lento em 20%.",
+      "en": "4b83628c"
+    },
+    "6": {
+      "name": "Vida ou Morte",
+      "description": "Os ataques de Ikkaku aplicam Infortúnio aos inimigos. Com 8 acúmulos, os ataques especiais de Ikkaku causam dano extra igual a 500% do ATK ao acertar. Isso consome todos os acúmulos de Infortúnio, e Ikkaku não pode aplicar mais Infortúnio por 3 s. Este dano conta como um ataque especial.",
+      "en": "3f309d36"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Hoje É Meu Dia de Sorte!",
+      "description": "Ikkaku causa 3% mais Dano de Perfuração para cada inimigo vivo ao seu redor, até 15%.",
+      "en": "7f01d5d4"
+    },
+    {
+      "name": "É Só Isso?",
+      "description": "Sempre que derrota um inimigo, Ikkaku acumula 25 de Pressão Espiritual e entra no estado Paixão Ardente: causa 30% mais Dano de Perfuração por 8 s.",
+      "en": "99e41961"
+    },
+    {
+      "name": "Troca de Lâmina e Bainha",
+      "description": "O dano do ataque especial de Ikkaku aumenta em 50% e aplica Ferimento ao acertar.",
+      "en": "528d4649"
+    },
+    {
+      "name": "Ryumon Carmesim",
+      "description": "Cada ataque especial no estado Bankai concede 100% de Dano Crít. ao próximo Hozukimaru Lento. Acumula até 2 vezes.",
+      "en": "ed048656"
+    }
+  ]
+}

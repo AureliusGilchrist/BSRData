@@ -61,5 +61,78 @@
       "name": "Destrozarlos a todos",
       "description": "La maestria de daño de estado de Grimmjow aumenta en un 80%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "¡Rechina, Pantera!",
+        "description": "Grimmjow golpea al enemigo 6 veces con sus garras, infligiendo daño igual al 850% del ATK y ganando Presión espiritual. ~~Salto felino~~ Suelta el ataque básico durante la Carrera \n Tras la Carrera, Grimmjow salta sobre el objetivo, infligiendo daño igual al 270% del ATK. ~~Persecución del salto felino~~ Se usa automáticamente tras el Salto felino \n Tras saltar sobre el objetivo, Grimmjow lo persigue de inmediato, infligiendo daño igual al 275% del ATK y ganando 1 punto de Caza.",
+        "en": "97dce1e6"
+      },
+      "Technique": {
+        "name": "Patada navaja",
+        "description": "Grimmjow barre a los enemigos con las cuchillas de sus piernas, infligiendo daño igual al 600% del ATK. ~~Agarre violento~~ Pulsa Técnica de nuevo tras usar Patada navaja \n Grimmjow agarra con fuerza al objetivo y continúa con una potente patada, infligiendo daño igual al 660% del ATK y obteniendo 1 punto de Caza. ~~Combo feroz~~ Consumiendo puntos de Caza tras usar Persecución del salto felino \n Grimmjow salta por encima del objetivo y cruza velozmente el campo de batalla mientras lo corta, infligiendo daño igual al 700% del ATK. \n Tras usar esta técnica, puede consumir 2 puntos de Caza más para seguir persiguiendo al enemigo. ~~Presa mortal~~ Consumiendo puntos de Caza tras usar Combo feroz \n Grimmjow vuelve a saltar muy alto y cae sobre el objetivo con un fuerte impacto, infligiendo daño igual al 1800% del ATK.",
+        "en": "bbb695ec"
+      },
+      "Ultimate": {
+        "name": "Desgarrón",
+        "description": "Grimmjow usa su movimiento más fuerte, infligiendo daño igual al 6600% del ATK a los enemigos con un golpe devastador.",
+        "en": "2935ba0e"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras contrarrestar un ataque enemigo, Grimmjow dispara varios Garfios de pantera desde los codos. Explotan al impactar, infligiendo daño igual al 1950% del ATK y otorgándole 1 punto de Caza.",
+        "en": "52fcf738"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Grimmjow gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos. \n Activar la esquiva perfecta otorga a Grimmjow 1 punto de Caza.",
+        "en": "471304d0"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Camino de la evolución",
+        "description": "La pasiva Intención asesina desnuda aumenta el máximo de acumulaciones de Intención asesina a 10. Cada acumulación también aumenta el daño del siguiente ataque especial Salto felino un 5%.",
+        "en": "b389bc14"
+      },
+      "2": {
+        "name": "Sin perdonar a nadie",
+        "description": "Cuando Salto felino golpea a un enemigo, inflige de inmediato daño de Lacerar. La Marca de presa aplicada al enemigo también reduce su resistencia a golpe un 10%.",
+        "en": "4a6630fa"
+      },
+      "4": {
+        "name": "Digno de la caza",
+        "description": "Cuando termina la Marca de presa aplicada por Salto felino, inflige una ronda adicional de daño al enemigo igual al 15% del daño de golpe total que recibió el objetivo durante la Marca de presa, hasta un máximo de 3000× el ATK actual de Grimmjow.",
+        "en": "56a13162"
+      },
+      "6": {
+        "name": "Yo seré el rey",
+        "description": "Grimmjow entra en Impulso destructivo en cuanto empieza la batalla. La tasa de acumulación de puntos de Laceración aumenta un 40%. Cada activación de Lacerar otorga un 8% de maestría de todas las habilidades y un 20% de daño crítico durante 15 segundos, acumulable hasta 3 veces.",
+        "en": "738c2c4d"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Cacería real",
+        "description": "Cuando la Presión espiritual de Grimmjow es igual o superior a 50, mantén pulsado el ataque básico para entrar en Carrera. \n Suelta el botón de ataque básico durante la Carrera para que Grimmjow use Salto felino sobre el objetivo y aplique Marca de presa. Cuando Grimmjow ataca a un objetivo con Marca de presa, aplica puntos de Laceración. Activa Lacerar una vez por cada 100 puntos de Laceración acumulados, infligiendo daño de estado igual al 200% del ATK al objetivo.",
+        "en": "ac43220f"
+      },
+      {
+        "name": "Velocidad de pantera",
+        "description": "Cuando Grimmjow choca activamente contra un enemigo usando Sonído o su técnica Patada navaja, se activa la esquiva perfecta. Cada vez que se activa la esquiva perfecta, Grimmjow gana un 20% de ATK durante 25 segundos. No acumulable.",
+        "en": "ad1c5425"
+      },
+      {
+        "name": "Intención asesina desnuda",
+        "description": "Cuando Grimmjow entra en Carrera, gana 1 acumulación de Intención asesina cada 0.1 segundo, hasta 5 acumulaciones. \n Al usar el ataque especial Salto felino, se consumen todas las acumulaciones de Intención asesina para aumentar el daño crítico de Grimmjow un 15% por acumulación durante 10 segundos.",
+        "en": "db397b87"
+      },
+      {
+        "name": "Desgarrarlo todo",
+        "description": "Aumenta la maestría de estado de Grimmjow un 80%.",
+        "en": "5bf82add"
+      }
+    ]
+  }
 }

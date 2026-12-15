@@ -1,0 +1,73 @@
+{
+  "slug": "nemu",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Barragem",
+      "description": "No Modo Parte Superior, Nemu infunde nos braços do Gigai o poder de aprimoramento da alma artificial e desfere 5 socos rápidos consecutivos, causando dano igual a 117% do ATK e acumulando Pressão Espiritual. ~~Barragem Aprimorada~~ Segure o ataque básico no Modo Parte Superior com Pressão Espiritual máxima \n  Nemu salta no ar e desfere rapidamente cortes consecutivos no inimigo abaixo, causando dano total igual a 240% do ATK. \n Ativa a Sobrecarga da Parte Superior de Nemu se o último golpe acertar o alvo: o alvo em campo sofre 10% menos dano por 30 s. ~~Chute Varredor~~ No Modo Parte Inferior \n Nemu infunde nas pernas do Gigai o poder de aprimoramento da alma artificial e realiza 3 rasteiras consecutivas, causando dano igual a 170.62% do ATK e acumulando Pressão Espiritual. ~~Chute Varredor Aprimorado~~ Segure o ataque básico no Modo Parte Inferior com Pressão Espiritual máxima \n Nemu gira as pernas como um turbilhão, causando dano total igual a 240% do ATK ao inimigo à frente com chutes circulares. \n Ativa a Sobrecarga da Parte Inferior de Nemu se o último golpe acertar o alvo: o personagem em campo ganha 100 de ATK por 30 s.",
+      "en": "2980eb3a"
+    },
+    "Technique": {
+      "name": "Troca de Modo",
+      "description": "Nemu pode alternar entre dois modos, Modo Parte Superior e Modo Parte Inferior, cada um com ataques básicos e especiais próprios. ~~Troca de Ataque~~ Requer Pressão Espiritual máxima \n Nemu troca ativamente de modo e usa imediatamente o ataque especial correspondente ao novo modo. A troca consome toda a Pressão Espiritual dela.",
+      "en": "27a50ebd"
+    },
+    "Ultimate": {
+      "name": "Chute Giratório Sônico",
+      "description": "Após concentrar brevemente todo o seu poder nas pernas, Nemu desfere um chute, causando dano igual a 500% do ATK ao inimigo à frente e aumentando o Dano de Impacto de todos os aliados em 15% por 30 s. \n Se Nemu estiver em Sobrecarga de Corpo Inteiro ao usar seu Ultimate, o bônus de Dano de Impacto da equipe aumenta em 15% extra. \n \n Nemu muda automaticamente para o Modo Parte Inferior após usar o Ultimate.",
+      "en": "a627d03a"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Nemu chuta o inimigo para o ar e usa Passo Relâmpago até as costas dele para contra-atacar, causando dano igual a 288% do ATK e enchendo na hora a Pressão Espiritual ao máximo. \n Nemu muda automaticamente para o Modo Parte Inferior após contra-atacar.",
+      "en": "a0d5d4ed"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Nemu ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "6fa58768"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Semente da Evolução",
+      "description": "Aumenta todo o dano causado por Nemu em 25%. Aumenta o ATK base de Nemu em 20%.",
+      "en": "5710834a"
+    },
+    "2": {
+      "name": "Perto da Perfeição",
+      "description": "Nemu acumula Pressão Espiritual a cada segundo em Sobrecarga de Corpo Inteiro.",
+      "en": "d2604f0b"
+    },
+    "4": {
+      "name": "Dever",
+      "description": "Aumenta o dano causado pelos ataques especiais Barragem Aprimorada e Chute Varredor Aprimorado em 50%.",
+      "en": "2067b6df"
+    },
+    "6": {
+      "name": "Obra-Prima Suprema",
+      "description": "Ganha Sobrecarga da Parte Superior e Sobrecarga da Parte Inferior por 30 s quando a batalha começa e enche na hora a Energia de Ultimate ao máximo.",
+      "en": "ba316335"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Sobrecarga de Corpo Inteiro",
+      "description": "Quando Sobrecarga da Parte Superior e Sobrecarga da Parte Inferior estão ativas ao mesmo tempo, Nemu ativa Sobrecarga de Corpo Inteiro: dobra os efeitos de bônus de Sobrecarga da Parte Superior e Sobrecarga da Parte Inferior. \n \n As durações de Sobrecarga da Parte Superior e Sobrecarga da Parte Inferior são independentes entre si. Se um dos modos terminar, Sobrecarga de Corpo Inteiro também termina. As contagens regressivas do modo Sobrecarga continuam mesmo com Nemu fora de campo.",
+      "en": "f82e6c94"
+    },
+    {
+      "name": "Suprema",
+      "description": "Aumenta os efeitos de bônus de Sobrecarga da Parte Inferior em um valor igual a 20% do ATK base de Nemu, até um máximo de 360.",
+      "en": "581b3b0d"
+    },
+    {
+      "name": "Alma Modificada",
+      "description": "O ATK base de Nemu aumenta em 40%.",
+      "en": "c59926b7"
+    }
+  ]
+}

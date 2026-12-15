@@ -61,5 +61,78 @@
       "name": "Vacío infinito",
       "description": "Cuando la tasa crítica supere el 100 % durante el combate, cada 1 % adicional se convertirá en un 2% de daño crítico adicional."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Enciérralo, Murciélago",
+        "description": "Ulquiorra blande una hoja de luz condensada de reishi, con 4 golpes y un daño total del 457.5% del ATK. ~~Contempla la desesperación~~ Resurrección: Segunda Etapa \n Ulquiorra blande una lanza de luz condensada de reishi, con 6 golpes y un daño total del 1085% del ATK, y el 3.º golpe dispara un Cero Oscuras. ~~Mundos aparte~~ Con la Presión espiritual al máximo, mantén pulsado el ataque básico \n Ulquiorra se eleva por los aires, se lanza en picado hacia la ubicación del objetivo y ataca, infligiendo daño igual al 3345% del ATK y ganando 1 Marca de Cero.",
+        "en": "94759533"
+      },
+      "Technique": {
+        "name": "Gran Rey Cero",
+        "description": "Ulquiorra dispara desde la punta del dedo un potente Cero exclusivo de los Espada, infligiendo daño igual al 600% del ATK y ganando 1 Marca de Cero. ~~Cero Oscuras~~ Ten 4 Marcas de Cero \n Ulquiorra consume 4 Marcas de Cero y lanza un Cero Oscuras devastador, infligiendo daño igual al 810% del ATK a los enemigos. ~~Lanza del Relámpago I~~ Resurrección: Segunda Etapa \n Ulquiorra consume cierta cantidad de Presión espiritual para usar Lanza del Relámpago I, infligiendo daño igual al 270% del ATK y ganando 1 Marca de trueno. ~~Lanza del Relámpago II~~ Ten 4 Marcas de trueno \n Ulquiorra consume todas las Marcas de trueno para usar la más potente Lanza del Relámpago II, infligiendo daño igual al 2242.5% del ATK y entrando en Asalto atronador. Ambos tipos de Lanza del Relámpago consumen cierta cantidad de Presión espiritual al usarse. \n En Asalto atronador, pulsa repetidamente el botón de técnica para arrojar Lanza del Relámpago I en rápida sucesión, pero no se pueden ganar Marcas de trueno durante ese tiempo.",
+        "en": "0db4dc89"
+      },
+      "Ultimate": {
+        "name": "Resurrección: Segunda Etapa",
+        "description": "Ulquiorra realiza su segunda liberación, entrando en Resurrección: Segunda Etapa, una forma que ni Aizen ha visto jamás. Su velocidad de movimiento y su resistencia a las interrupciones aumentan mucho, y obtiene un nuevo conjunto de ataques. \n Al usar esta habilidad, la Presión espiritual de Ulquiorra sube de inmediato al máximo, y su desbordante poder espiritual hace caer Lluvia de reishi por el campo de batalla, infligiendo daño igual al 900% del ATK a todos los enemigos en el campo cada 0.5 segundos. ~~Aniquilación~~ Durante Resurrección: Segunda Etapa, úsalo de nuevo con la energía de Ultimate al máximo \n Ulquiorra concentra una inmensa Presión espiritual en su arma y arroja la potente Lanza del Relámpago III a los enemigos, infligiendo daño igual al 3612.5% del ATK y poniendo fin a Resurrección: Segunda Etapa. Al mismo tiempo, cae Lluvia de reishi sobre el campo de batalla, infligiendo daño igual al 900% del ATK a todos los enemigos cada 0.5 segundos.",
+        "en": "ce211653"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras contrarrestar un ataque enemigo, Ulquiorra lanza al instante varios contraataques y desciende del aire con un potente corte, infligiendo un daño total igual al 1000% del ATK. ~~Voluntad aplastada~~ Resurrección: Segunda Etapa \n Ulquiorra aprovecha una apertura en el ataque del enemigo, contraataca sin piedad y lo repele, infligiendo daño igual al 1600% del ATK.",
+        "en": "de635cd3"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. \n Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Ulquiorra gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "b4336325"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Alas que sellan la noche",
+        "description": "En Resurrección: Segunda Etapa, usar el primer Ultimate Aniquilación no consume energía de Ultimate ni pone fin a Resurrección: Segunda Etapa. Además, el personaje entra de inmediato en Asalto atronador y restaura la Presión espiritual al máximo, lo que permite usar un segundo Ultimate Aniquilación tras 5 segundo(s). \n Reduce el enfriamiento del Ultimate Resurrección: Segunda Etapa en 5 segundo(s).",
+        "en": "0e06741f"
+      },
+      "2": {
+        "name": "Meros estándares humanos",
+        "description": "Las técnicas potenciadas Cero Oscuras y Lanza del Relámpago II ignoran un 100% de la DEF del objetivo. \n En Asalto atronador, Lanza del Relámpago I se usa un 50% más rápido y consume un 50% menos de Presión espiritual.",
+        "en": "cd41f190"
+      },
+      "4": {
+        "name": "Una existencia sin sentido",
+        "description": "Usar cualquier tipo de Cero aumenta el ATK del personaje un 5%. Usar cualquier Lanza del Relámpago reduce la resistencia espiritual del objetivo un 2.5%. Ambos efectos duran 30 segundos y se acumulan hasta 4 veces.",
+        "en": "9c230d71"
+      },
+      "6": {
+        "name": "El corazón trae la muerte",
+        "description": "Usar cualquier tipo de Cero o Lanza del Relámpago hace caer Lluvia de reishi en el campo. Este efecto tiene un enfriamiento de 5 segundos. Lluvia de reishi aplica Vacío al objetivo durante 8 segundos. Cuando cualquier personaje asesta un golpe crítico a un enemigo con Vacío, realiza de inmediato un ataque extra igual al 10% del daño de ese ataque. Cuando Ulquiorra activa este efecto, inflige daño igual al 20%. \n Aumenta el daño de Lluvia de reishi un 66%.",
+        "en": "69c6b0d7"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "El fin del vacío",
+        "description": "En Resurrección I, usar un contraataque o el 4.º golpe del ataque básico restablece el enfriamiento de la técnica. \n \n Cuando sus PV caen por debajo del 50%, Ulquiorra activa su regeneración instantánea, restaurando un 5% de sus PV máx. cada segundo durante 10 segundos. Este efecto tiene un enfriamiento de 30 segundos.",
+        "en": "3893b9eb"
+      },
+      {
+        "name": "Liberación total",
+        "description": "Aumenta la prob. crítica de Ulquiorra un 25% en batalla.",
+        "en": "ddb7c4d5"
+      },
+      {
+        "name": "Presión espiritual intensa",
+        "description": "Por cada 1% de prob. crítica que Ulquiorra tenga durante la batalla, su daño espiritual aumenta un 0.5%, hasta un 50%.",
+        "en": "f0eab8d9"
+      },
+      {
+        "name": "Vacío infinito",
+        "description": "Cuando la prob. crítica supera el 100% durante la batalla, cada 1% de exceso se convierte en un 2% de daño crítico extra.",
+        "en": "2a3a92f6"
+      }
+    ]
+  }
 }

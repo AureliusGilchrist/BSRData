@@ -64,5 +64,79 @@
       "name": "Indiferente",
       "description": "Al activar la habilidad de entrada Rotacion de Asalto, obtendrás Forma de la Soledad: la tasa crítica aumentará en 20% durante 30 segundos."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Golpe de hoja",
+        "description": "Stark corta a los enemigos con Los Lobos, infligiendo un daño total igual al 196%~490% del ATK en 4 golpes y ganando Presión espiritual. \n El último golpe de su ataque básico otorga 1 punto de técnica al golpear a un enemigo. ~~Asalto veloz~~ Ataque especial \n Stark adopta una postura, se acerca a los enemigos a una velocidad imperceptible y lanza una serie de cortes, infligiendo daño igual al 208%~520% del ATK. Luego obtiene Carga de Cero. \n Esta habilidad cuenta como ataque especial. ~~Cero~~ Ataque especial potenciado \n Stark dispara desde el vacío un potente Cero, infligiendo daño igual al 560%~1400% del ATK, y gana 1 punto de técnica. \n Si tanto esta habilidad como el ataque especial - Asalto veloz están disponibles, Cero tiene prioridad. \n Esta habilidad cuenta como ataque especial.",
+        "en": "e837775f"
+      },
+      "Technique": {
+        "name": "Perforación cargada",
+        "description": "Tras cargar brevemente, Stark lanza una estocada a los enemigos, infligiendo daño igual al 236%~590% del ATK y acumulando Presión espiritual. Luego gana 1 punto de técnica. ~~Asalto relámpago~~ Técnica potenciada \n Stark se acerca velozmente a los enemigos y lanza una serie de estocadas, infligiendo daño igual al 894%~2235% del ATK.",
+        "en": "82656c0a"
+      },
+      "Entry Skill": {
+        "name": "Rotación de asalto",
+        "description": "Desde la reserva, Stark lanza un asalto veloz contra los enemigos antes de entrar al campo, infligiendo daño igual al 680%~1700% del ATK. Después, gana 1 punto de técnica.",
+        "en": "7ca8cc95"
+      },
+      "Ultimate": {
+        "name": "Lo siento, soy la n.º 1",
+        "description": "Stark revela su tatuaje del n.º 1, mostrando un poder digno del Primera Espada, y dispara de su mano un potente Cero, infligiendo daño igual al 2180%~5450% del ATK.",
+        "en": "b76bca76"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Al bloquear el ataque del enemigo, Stark asesta un potente golpe, infligiendo daño igual al 538%~1345% del ATK.",
+        "en": "7c3e6f7f"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Stark gana un 15% de velocidad de ataque durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "01bf7a55"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "description": "Aumenta la prob. crítica un 20%. \n Aumenta el daño del ataque especial un 100%.",
+        "en": "2f37117d"
+      },
+      "2": {
+        "description": "La técnica - Perforación cargada y la técnica potenciada - Asalto relámpago ignoran un 75% de la DEF del objetivo al infligir daño.",
+        "en": "ee857a88"
+      },
+      "4": {
+        "description": "Potencia la pasiva de núcleo - Intelectual: aumenta a 6 el máximo de acumulaciones de Debilidad expuesta aplicadas a los enemigos. \n Aumenta el daño de la habilidad de entrada - Relevo de Cero un 50% y aplica 1 acumulación extra de Debilidad expuesta al golpear.",
+        "en": "6988533c"
+      },
+      "6": {
+        "description": "En el campo, gana 1 acumulación de Unidos como uno cada segundo: cada acumulación aumenta el daño de destreza un 10%, hasta 8 acumulaciones. El efecto se restablece al salir del campo. Esta mejora se duplica si ningún otro compañero puede luchar.",
+        "en": "54251794"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Intelectual",
+        "description": "Cuando el ataque especial potenciado - Cero, la habilidad de entrada - Rotación de asalto o el Ultimate - Lo siento, soy el n.º 1 de Stark golpea a un enemigo, aplica 1 acumulación de Debilidad expuesta: cada acumulación aumenta el daño que el objetivo recibe de Stark un 6% durante 25 segundos. Acumulable hasta 3 veces.",
+        "en": "1d249d4f"
+      },
+      {
+        "name": "Entusiasmo",
+        "description": "Cada punto de técnica consumido otorga 1 acumulación de Interés despertado, aumentando el ATK un 4.5%~6% durante 25 segundos. Acumulable hasta 3 veces.",
+        "en": "0396d588"
+      },
+      {
+        "name": "Compañera",
+        "description": "Stark gana 37.5~50 de Presión espiritual siempre que otro compañero usa una habilidad de entrada.",
+        "en": "040b2863"
+      },
+      {
+        "name": "Apatía",
+        "description": "Usar la habilidad de entrada - Rotación de asalto otorga Forma de soledad, aumentando la prob. crítica un 15%~20% durante 30 segundos.",
+        "en": "884b3198"
+      }
+    ]
+  }
 }

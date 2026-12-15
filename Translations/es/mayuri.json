@@ -61,5 +61,78 @@
       "name": "Terror",
       "description": "Cada vez que se activa un daño de estado en un enemigo, aumenta el daño critico del que lo activo en 100% durante 30 segundos y no se puede stackear."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Desgarra, Ashisogi Jizo",
+        "description": "Mayuri Kurotsuchi blande su Zanpakuto y golpea 5 veces, infligiendo daño igual al 375% del ATK al enemigo de delante y aplicando Escala de veneno. ~~Obra maestra~~ Tras usar una técnica, pulsa Ataque básico \n Mayuri Kurotsuchi invoca a Nemu al campo para ayudar. Nemu lanza una patada giratoria veloz, atrayendo hasta cierto punto a los enemigos cercanos, infligiendo daño igual al 450% del ATK de Mayuri y aplicando Escala de veneno.",
+        "en": "d694d5e9"
+      },
+      "Technique": {
+        "name": "Elegir al indicado",
+        "description": "Mayuri Kurotsuchi elige y usa al azar uno de estos dos inventos: Poción sobrehumana y Bomba de carne. Cada uso de su técnica acumula su Presión espiritual. Cuando llega al máximo, la técnica se potencia a Doble cañón. \n Siempre que Mayuri Kurotsuchi usa una técnica, si algún miembro del equipo está por debajo del 50% de los PV, la técnica obtiene el efecto Hojiku-zai, restaurando de inmediato a todo el equipo PV iguales al 40%+450 del ATK de Mayuri Kurotsuchi y 150 PV fijos cada 2 segundos durante los siguientes 10 segundos. ~~Esencia de poción sobrehumana~~  \n Aplica Retardo a todos los enemigos en el alcance durante 5 segundo(s) y aumenta todo el daño que reciben un 15% durante 35 segundos. ~~Bomba de carne~~ \n Ataca a los enemigos de delante, infligiendo daño igual al 640% del ATK, reduciendo además su Presión espiritual en 800 y aplicando Escala de veneno. ~~Doble cañón~~ \n Mayuri Kurotsuchi usa a la vez Esencia de poción sobrehumana y Bomba de carne, infligiendo daño igual al 640% del ATK a los enemigos en el alcance, reduciendo además su Presión espiritual en 800 y aplicando Escala de veneno. Aplica Retardo a todos los enemigos en el alcance durante 5 segundo(s) y aumenta todo el daño que reciben un 15% durante 35 segundos.",
+        "en": "debec7e9"
+      },
+      "Ultimate": {
+        "name": "Bankai: Konjiki Ashisogijizo",
+        "description": "Mayuri Kurotsuchi libera su Bankai y ordena al enorme Konjiki Ashisogijizo que embista a los enemigos, infligiendo daño igual al 800% del ATK. Al golpear, aplica Escala de veneno. Además, deja un charco corrosivo durante 25 segundos, infligiendo un daño total igual al 185% del ATK a los enemigos en su área. \n Tras usar esta habilidad, todos los personajes del equipo ganan un 5% de maestría de todas las habilidades durante 35 segundos. No acumulable.",
+        "en": "b8cfa16d"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras bloquear un ataque enemigo con Ashisogi Jizo, Mayuri Kurotsuchi ordena a Nemu lanzar una serie de ataques, infligiendo daño igual al 675% del ATK de Mayuri Kurotsuchi y aplicando Escala de veneno.",
+        "en": "8c222085"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Mayuri Kurotsuchi gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "7a44f943"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Corazón de investigador",
+        "description": "Excitación ahora puede acumularse 4 veces.",
+        "en": "a8dbc60f"
+      },
+      "2": {
+        "name": "Funciones colapsadas",
+        "description": "Aumenta la tasa de carga de Presión espiritual un 50% y la eficiencia al aplicar Escala de veneno a los enemigos un 100%. Aumenta las mejoras de daño de Poción sobrehumana y Doble cañón un 5% extra.",
+        "en": "9d46d0d3"
+      },
+      "4": {
+        "name": "Locura absoluta",
+        "description": "Aumenta la mejora de daño de estado de todo el equipo en un 20% de la tasa de carga de Ultimate de Mayuri Kurotsuchi, hasta un 50%.",
+        "en": "9e6d86b0"
+      },
+      "6": {
+        "name": "Injerto de agotamiento",
+        "description": "Aumenta el efecto de reducción de Presión espiritual de Bomba de carne y Doble cañón al golpear a enemigos un 50% extra. Aumenta el daño infligido un 10% al golpear a enemigos en Disipación de Presión espiritual.",
+        "en": "96ba2e71"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Invasión de toxinas",
+        "description": "Todos los ataques de Mayuri Kurotsuchi que infligen daño aplican cierta cantidad de Escala de veneno a los enemigos. Cuando llega a 100, el efecto negativo Veneno se activa una vez, infligiendo daño igual al 100% del ATK. \n Cada vez que se activa Veneno, todos los personajes del equipo ganan 1 acumulación de Excitación, aumentando su maestría de estado un 7.5% durante 15 segundos, hasta 3 acumulaciones.",
+        "en": "bace01eb"
+      },
+      {
+        "name": "Obsesión por investigar",
+        "description": "Aumenta la tasa de carga de Ultimate de Mayuri Kurotsuchi durante la batalla un 50%.",
+        "en": "5e53e1a7"
+      },
+      {
+        "name": "Formulación",
+        "description": "Aumenta la mejora de daño de estado de Mayuri Kurotsuchi durante la batalla un 75%.",
+        "en": "d64311b6"
+      },
+      {
+        "name": "Terror",
+        "description": "Cada vez que se activa un efecto negativo en un enemigo, el daño crítico de quien lo activó aumenta un 100% durante 30 segundos. No acumulable.",
+        "en": "bd6fc6bb"
+      }
+    ]
+  }
 }

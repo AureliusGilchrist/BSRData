@@ -325,6 +325,9 @@ async function scrapeLanguage(lang, cfg, roster) {
       if (pinned || page) console.warn(`[${lang}] ${row.slug}: no character card on the page`);
       continue;
     }
+    const file = path.join(dir, `${row.slug}.json`);
+    // MachineTranslations.mjs keeps its own text beside the wiki's: carry it over.
+    const { machine } = (await readJson(file)) ?? {};
     const record = {
       slug: row.slug,
       lang,
@@ -334,8 +337,9 @@ async function scrapeLanguage(lang, cfg, roster) {
         revision: page.revid,
       },
       ...toTranslation(params),
+      ...(machine ? { machine } : {}),
     };
-    if (await writeIfChanged(path.join(dir, `${row.slug}.json`), record)) {
+    if (await writeIfChanged(file, record)) {
       changed++;
       console.log(`[${lang}] ${row.slug}: updated from "${page.title}" (rev ${page.revid})`);
     }

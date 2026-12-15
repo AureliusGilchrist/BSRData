@@ -1,0 +1,88 @@
+{
+  "slug": "uryu-vollstandig",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Flecha de Pluma de Reishi",
+      "description": "Uryu comanda Flechas de Pluma de Reishi para bombardear os inimigos, com 4 golpes e dano total igual a 682.5% do ATK, gerando Pressão Espiritual. Conforme o estado atual de Uryu, ele ganha Energia de Habilidade de Campo ou Pontos de Convergência.",
+      "en": "271cd160"
+    },
+    "Technique": {
+      "name": "Investida de Reishi",
+      "description": "Uryu reúne Reishi em um pentagrama e o dispara no inimigo, causando dano igual a 1437.5% do ATK e acumulando Pressão Espiritual.",
+      "en": "abbaf306"
+    },
+    "Entry Skill": {
+      "name": "Heilig Pfeil",
+      "description": "Da reserva, Uryu entra no campo de batalha junto com uma barragem de Flechas de Pluma de Reishi para lançar uma série de ataques e depois dispara uma flecha enorme no inimigo, causando dano total igual a 3795% do ATK. Ganha Energia de Habilidade de Campo ou consome Pontos de Convergência conforme o estado atual de Uryu.",
+      "en": "27709a09"
+    },
+    "Ultimate": {
+      "name": "Poeira Estelar",
+      "description": "Uryu salta no ar e dispara uma poderosa Flecha Espiritual, causando dano igual a 8937.5% do ATK, depois esvazia toda a Energia de Habilidade de Campo e entra em Sklave Rai.",
+      "en": "995109dc"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Uryu condensa Reishi em um escudo para bloquear ataques, depois cria uma Jaula de Reishi para prender o inimigo e a detona, causando dano igual a 1585% do ATK.",
+      "en": "bdea8b75"
+    },
+    "Battlefield Skill": {
+      "name": "Esta É Minha Determinação",
+      "description": "~~Com a Habilidade de Campo de Uryu Ishida - Vollstandig ativa, o Dano de Destreza causado por todos os aliados aumenta em 40%.~~ \n A Habilidade de Campo de Uryu Ishida - Vollstandig usa dois tipos de energia: Energia de Habilidade de Campo e Pontos de Convergência. No estado normal, ganha Energia de Habilidade de Campo; em Sklave Rai, ganha Pontos de Convergência. ~~Ataque Combinado~~ Ativada automaticamente quando um aliado causa dano com a Energia de Habilidade de Campo abaixo da capacidade máxima. \n Uryu comanda Flechas de Pluma de Reishi para um golpe conjunto, causando dano igual a 205% do ATK e ganhando Energia de Habilidade de Campo ou Pontos de Convergência conforme seu estado atual. ~~Surto de Plumas~~ Atinja a Energia de Habilidade de Campo máxima \n Uryu cerca o inimigo com Flechas de Pluma de Reishi, formando uma jaula esférica e detonando-a para causar dano igual a 2975% do ATK. ~~Torrente de Plumas~~ Atinja o estágio 5 de Sklave Rai \n Uryu comanda inúmeras Flechas de Pluma de Reishi para convergirem em uma enorme torrente que se choca contra o inimigo, causando dano igual a 3750% do ATK e encerrando Sklave Rai.",
+      "en": "497fed87"
+    },
+    "Dodge": {
+      "name": "Hirenkyaku",
+      "description": "Use o Hirenkyaku para evitar ataques logo antes de acertarem. \n Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Uryu ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos.",
+      "en": "21f08cca"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Sangue dos Quincy",
+      "description": "Reduz a recarga da técnica em 5 segundo(s). Aumenta todo o dano causado em 25%.",
+      "en": "612d1e96"
+    },
+    "2": {
+      "name": "Flecha de Despedida",
+      "description": "Na reserva, ganha 1 acúmulo de Blut Arterie a cada segundo: aumenta a Taxa Crít. em 3.5%, acumulando até 10 vezes. Usar a Habilidade de Campo Surto de Plumas e o último golpe do ataque básico reduz a Resistência a Destreza do alvo em 10% por 35 segundos.",
+      "en": "7d91eca0"
+    },
+    "4": {
+      "name": "Força Desperta",
+      "description": "Sempre que qualquer personagem da equipe usa uma Habilidade de Entrada, Uryu ganha 1 acúmulo de Vontade Firme: aumenta o dano da Habilidade de Campo em 15%, acumulando até 4 vezes.",
+      "en": "91e7cd0c"
+    },
+    "6": {
+      "name": "Revertido",
+      "description": "Enquanto Uryu está em Sklave Rai, ganha um a um os seguintes bônus conforme o estágio atual, com duração de 30 segundos. Estágio 1: aumenta a Taxa de Redução de Pressão Espiritual em 30%. Estágio 2: aumenta a Maestria de Destreza em 10%. Estágio 3: aumenta o dano da Habilidade de Campo em 30%. Estágio 4: aumenta a Maestria de Todas as Habilidades em 10%. Estágio 5: o dano causado ignora 20% da DEF do alvo.",
+      "en": "100f8846"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Schrift A",
+      "description": "Com a Habilidade de Campo de Uryu Ishida - Vollstandig ativa, toda a equipe ganha mais resistência a interrupções. Além disso, após sofrer dano, recuperam todo o HP 10 segundos depois. Quando Uryu entra em Sklave Rai, ganha 100 Pontos de Convergência. Nesse estado, sua Técnica, Habilidade de Campo - Surto de Plumas, Contra-ataque ou Habilidade de Entrada deixam de ser limitados pela condição de ativação original. Em vez disso, cada um consome 50 Pontos de Convergência. O Contra-ataque ativo e a Habilidade de Entrada só podem ser usados uma vez. Durante esse período, Uryu não pode gerar Pressão Espiritual, Energia de Habilidade de Campo nem Energia de Ultimate por nenhum outro meio. Cada uso dessas habilidades aumenta Sklave Rai em 1 estágio e o dano das habilidades seguintes em 25%. Ao atingir o estágio 5 de Sklave Rai, Uryu não pode mais ganhar Pontos de Convergência, e a Habilidade de Campo - Torrente de Plumas é ativada. Usar a Habilidade de Campo - Torrente de Plumas esvazia toda a energia e encerra Sklave Rai. Os Pontos de Convergência podem ser obtidos das seguintes formas: 1. Enquanto Uryu está na reserva, ganha 5 a cada segundo. 2. Ganha 10 quando a Habilidade de Campo - Ataque Combinado é ativada. 3. Ganha ao realizar Ataques Básicos. Máximo de Pontos de Convergência: 100",
+      "en": "a6c7bca0"
+    },
+    {
+      "name": "Adeus",
+      "description": "Aumenta o dano da Habilidade de Campo - Ataque Combinado em 50%.",
+      "en": "9d26e2a0"
+    },
+    {
+      "name": "Linhagem",
+      "description": "Aumenta o Dano de Destreza em 40%.",
+      "en": "965e9ecd"
+    },
+    {
+      "name": "Interrogatório",
+      "description": "Aumenta a Taxa de Recarga de Ultimate em 60% e o dano do Ultimate em 100%.",
+      "en": "ee159977"
+    }
+  ]
+}

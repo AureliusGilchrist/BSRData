@@ -1,0 +1,78 @@
+{
+  "slug": "kisuke-bankai",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Bankai - Kannon-Biraki Benihime Aratame",
+      "description": "Urahara brande Benihime em uma série de 5 cortes, causando dano total igual a 84% do ATK ~~Automodificação~~ Com 3 Marcas de Modificação, segure Ataque Básico ou entre em campo da reserva \n Urahara modifica as próprias mãos, segura sua Zanpakuto com ambas e desfere um corte poderoso, consumindo 3 Marcas de Modificação e causando dano igual a 97% do ATK",
+      "en": "0ec7bce0"
+    },
+    "Technique": {
+      "name": "Modificação do Inimigo",
+      "description": "Urahara desfere rapidamente dois cortes poderosos imbuídos de poder de modificação, causando dano igual a 80% do ATK. ~~Reconstrução do Ambiente~~ Pode ser usada uma vez durante o estado de Aprimoramento de Modificação \n Urahara avança em direção ao inimigo, modificando o terreno para agrupar parcialmente os inimigos no caminho, e desfere um corte poderoso. Causa dano total igual a 141% do ATK, aplica 3 acúmulos de Cicatrizes de Modificação ao alvo e ganha 3 Marcas de Modificação.",
+      "en": "d6f88b25"
+    },
+    "Ultimate": {
+      "name": "Já Modificado",
+      "description": "Após ser reconstruído pela Benihime manifestada, Urahara salta sobre o inimigo e desfere um corte poderoso, causando dano total igual a 170% do ATK e entrando em Aprimoramento de Modificação por 21 segundos. \n Nesse estado, aplica periodicamente 1 acúmulo de Cicatrizes de Modificação a todos os inimigos e ganha 1 Marca de Modificação. ~~Tarde Demais~~ Estado de Aprimoramento de Modificação \n Urahara se move rapidamente pelas linhas de sutura criadas ao reconstruir o espaço, desferindo vários cortes de imenso poder que causam dano total igual a 211% do ATK e encerrando seu estado de Aprimoramento de Modificação.",
+      "en": "12a4c8fe"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após aparar um ataque inimigo, Urahara avança rapidamente até o inimigo e desfere um corte, causando dano total igual a 320% do ATK.",
+      "en": "6599772c"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Urahara ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "91d74825"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Momento Perfeito",
+      "description": "No início da batalha, aumenta o Dano de Corte de toda a equipe em 10%. \n Aumenta a Taxa Crít. do personagem em 75%.",
+      "en": "2b2d8cec"
+    },
+    "2": {
+      "name": "Análise Completa",
+      "description": "Com Aprimoramento de Modificação ativo, a DEF de todos os inimigos diminui em 15%.",
+      "en": "f3d99aa9"
+    },
+    "4": {
+      "name": "Bankai Perigosa",
+      "description": "Aumenta o Dano Crít. do personagem em um valor igual a 20% da sua Taxa de Recarga de Ultimate, até 40%.",
+      "en": "3842d384"
+    },
+    "6": {
+      "name": "Táticas Ocultas",
+      "description": "Durante Aprimoramento de Modificação, acertar um Ataque Especial causa dano extra igual a 2,000% do ATK do personagem e aumenta a Maestria de Todas as Habilidades de toda a equipe em 10% por 25 segundos.",
+      "en": "9d904c94"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Modificação",
+      "description": "Após entrar em Aprimoramento de Modificação, Urahara aplica 1 acúmulo de Cicatrizes de Modificação aos inimigos a cada 4.5 segundos: cada acúmulo reduz a Resistência a Corte em 3%, até 3 acúmulos por 12 segundos. Além disso, quando o Ataque Especial de Urahara atinge um inimigo, aplica 1 acúmulo de Exposição de Cicatriz para cada acúmulo de Cicatrizes de Modificação no alvo: aumenta o dano sofrido em 1% por acúmulo, até 3 acúmulos por 25 segundos. \n Quando a equipe inclui três tipos diferentes, toda a equipe ganha 80% de bônus de Dano Crít. Os efeitos da Passiva de Núcleo e do Reforço Passivo do próprio Urahara também são multiplicados por 2.",
+      "en": "d064cbbf"
+    },
+    {
+      "name": "Revelação",
+      "description": "Durante a batalha, aumenta a Taxa de Recarga de Ultimate em 22.5%.",
+      "en": "3e6fa6c6"
+    },
+    {
+      "name": "Construção",
+      "description": "No início da batalha, se o ATK de Urahara passar de 3200, toda a equipe ganha 3.75% de bônus de Dano de Corte. \n A cada 480 de ATK adicional acima desse limite, toda a equipe ganha 1.5% extra de bônus de Dano de Corte, até um bônus extra máximo de 7.5%.",
+      "en": "6ce2689b"
+    },
+    {
+      "name": "Táticas",
+      "description": "Com Aprimoramento de Modificação ativo, aumenta o ATK de todos os personagens de Corte em 7.5%.",
+      "en": "62099d0b"
+    }
+  ]
+}

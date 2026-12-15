@@ -1,0 +1,78 @@
+{
+  "slug": "szayelaporro",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Pesquisa de Modificação",
+      "description": "Szayelaporro brande sua Zanpakuto, com 5 golpes e dano total de 285% do ATK. Do 3º ao 5º golpe, cada um invoca uma Fracción para ajudar, deixando 1 Material Sacrificial no local original.  ~~Mestre Szayelaporro!~~ Segure Ataque Básico enquanto houver Material Sacrificial em campo \n Detona todos os Materiais Sacrificiais em campo, cada um causando dano igual a 80% do ATK. Durante a Resurrección, sempre que Controle de Informação é obtido, o mesmo número de acúmulos de Modificação Brutal também é obtido, até 6 acúmulos. ~~Não Me Faça Agir Pessoalmente~~ Resurrección \n Szayelaporro ordena que suas Fracciones ataquem os inimigos sem parar, com 3 golpes e dano total de 415% do ATK. Cada golpe deixa 1 Material Sacrificial no local original.",
+      "en": "377295ba"
+    },
+    "Technique": {
+      "name": "Ativação de Armadilha",
+      "description": "Szayelaporro ativa uma armadilha sob o inimigo, puxando levemente os inimigos próximos e causando dano igual a 265% do ATK. Após o uso, pode encadear diretamente o 3º golpe do ataque básico.",
+      "en": "34952116"
+    },
+    "Ultimate": {
+      "name": "Sorva, Fornicarás",
+      "description": "Szayelaporro libera o poder da sua Zanpakuto para entrar em Resurrección. Nesse estado, seus ataques básicos e Ataques Especiais são aprimorados, mas ele não pode se mover, esquivar nem contra-atacar. Durante a Resurrección, mesmo fora de campo, Szayelaporro ordena que suas Fracciones realizem combos sempre que o aliado em campo causa Dano Espiritual. Cada rodada de combos tem 3 golpes, com dano total igual a 420% do ATK dele, e cada golpe deixa 1 Material Sacrificial no local original. ~~Controle dos Cinco Sentidos~~ Durante a Resurrección, use novamente com Energia de Ultimate máxima \n Szayelaporro cria um boneco do inimigo e esmaga seus órgãos internos, causando dano base igual a 1047.5% do ATK e consumindo todos os acúmulos de Modificação Brutal. Cada acúmulo de Modificação Brutal aumenta o dano desta habilidade em 10%. Se 6 acúmulos forem consumidos de uma vez, esta habilidade causa um acerto crítico garantido. Durante a Resurrección, se Szayelaporro for o único personagem restante na equipe, ele enche imediatamente a Energia de Ultimate.",
+      "en": "e3837a1a"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após neutralizar um ataque inimigo, Szayelaporro invoca duas Fracciones para golpear rapidamente o inimigo, causando dano igual a 625% do ATK e deixando 3 Materiais Sacrificiais, e depois usa automaticamente um Ataque Especial. \n Durante a Resurrección, Szayelaporro não pode contra-atacar ativamente, e o contra-ataque usado ao entrar em campo é substituído por um Ataque Especial.",
+      "en": "e752c24c"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Szayelaporro ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "b6e80568"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Interesses Alinhados",
+      "description": "Ao usar um Ataque Especial, se houver 6 acúmulos de Controle de Informação, toda a equipe ganha 10% adicionais de bônus de Dano Espiritual por 20 segundos. Aumenta a Taxa de Recarga de Ultimate em 40%.",
+      "en": "1ec87f9d"
+    },
+    "2": {
+      "name": "Um Convidado de Honra",
+      "description": "Cada vez que um Ataque Especial é usado, os inimigos atingidos têm a Resistência Espiritual reduzida em 10% por 20 segundos.",
+      "en": "6a33ff3c"
+    },
+    "4": {
+      "name": "Entrada Triunfal",
+      "description": "Aumenta o dano do Ultimate em 600%, até 1800 vezes o ATK de Szayelaporro. O bônus concedido pela passiva Especialista em Pesquisa aumenta em 5% extra.",
+      "en": "029e7e6b"
+    },
+    "6": {
+      "name": "Que Infelicidade",
+      "description": "Aumenta a Taxa Crít. de todos os Ataques Especiais e contra-ataques em 80% e o dano causado por eles em 50%. Cada uso também aumenta o dano de contra-ataque de toda a equipe em 200% por 20 segundos.",
+      "en": "40b819d5"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Fim Miserável",
+      "description": "Muitos ataques de Szayelaporro invocam suas Fracciones para atacar. Após atacar, essas Fracciones se transformam em Materiais Sacrificiais em campo. Szayelaporro pode detoná-los com um Ataque Especial para conceder aos aliados acúmulos de Controle de Informação. Cada acúmulo aumenta a Maestria Espiritual em 0.4% por 20 segundos, até 6 acúmulos. \n Ao entrar em Resurrección, Szayelaporro concede a todos os personagens de Espírito 1 acúmulo de Análise de Amostra. Sempre que um personagem em campo com Análise de Amostra causa dano, todos os personagens de Espírito ganham 1 acúmulo adicional de Análise de Amostra. Cada acúmulo aumenta o Dano Crít. deles em 0.5% por 30 segundos, acumulando até 30 vezes. \n Quando a equipe inclui 1/2 personagens de Espírito além de Szayelaporro, os bônus de Controle de Informação, Análise de Amostra e das passivas Especialista em Pesquisa, Monitoramento dos Bastidores e Modificação do Corredor aumentam para 2/4 vezes os valores originais.",
+      "en": "34dc896f"
+    },
+    {
+      "name": "Especialista em Pesquisa",
+      "description": "Cada vez que Szayelaporro usa uma técnica ou contra-ataque, o ATK de toda a equipe aumenta em 10% por 20 segundos.",
+      "en": "286f51f2"
+    },
+    {
+      "name": "Vigilância dos Bastidores",
+      "description": "No início da batalha, se o ATK de Szayelaporro for maior que 3280, cada 500 de ATK adicional aumenta o efeito de Controle de Informação em 0.15%, até 0.6%.",
+      "en": "c9c8264b"
+    },
+    {
+      "name": "Modificação do Corredor",
+      "description": "No início da batalha, se o Dano Crít. de Szayelaporro for maior que 75, cada 25 de Dano Crít. adicional aumenta o efeito de Análise de Amostra em 0.25%, até 1%.",
+      "en": "f2081be0"
+    }
+  ]
+}

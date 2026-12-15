@@ -61,5 +61,78 @@
       "name": "Aumento de energia espiritual",
       "description": "Cada vez que Urahara lanza un ataque especial, el daño de la siguiente Ultimate aumentara en 20%, este efecto se puede acumular hasta 4 veces."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Despierta, Benihime",
+        "description": "Urahara empuña a Benihime y golpea 5 veces, infligiendo daño igual al 180% del ATK y ganando Presión espiritual. ~~¡Grita! ¡Benihime!~~ Con la Presión espiritual al máximo, mantén pulsado el ataque básico \n Urahara lanza una onda de espada de largo alcance, infligiendo daño igual al 425% del ATK. \n Para los ataques especiales, reserva una vez con la Presión espiritual al máximo.",
+        "en": "d81d9e4a"
+      },
+      "Technique": {
+        "name": "Gigai portátil",
+        "description": "Urahara lanza un Gigai portátil hacia delante y retrocede de inmediato, ganando una acumulación de Reserva de Presión espiritual. El Gigai portátil provoca a los enemigos cercanos en una gran área y explota en 6 s, infligiendo daño igual al 237.5% del ATK.",
+        "en": "aa6e57bc"
+      },
+      "Ultimate": {
+        "name": "Hado número 91: Senjukotentaiho",
+        "description": "Urahara dispara una bala espiritual al enemigo, infligiendo daño igual al 750% del ATK. El daño crítico del equipo aumenta entonces un 50% fijo + 50% del daño crítico de Urahara durante 25 s.",
+        "en": "264891e4"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Urahara libera Presión espiritual en forma de red desde la hoja de Benihime, que inmoviliza al enemigo y explota, infligiendo daño igual al 625% del ATK, elevando de inmediato su Presión espiritual al máximo y otorgando 1 acumulación de Análisis de reishi.",
+        "en": "572bbfd3"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Urahara gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "7f3d07e9"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Misterio desvanecido",
+        "description": "Al obtener Análisis de reishi, gana un 10% de mejora extra de daño de corte.",
+        "en": "ef4f3551"
+      },
+      "2": {
+        "name": "Pecado sin culpa",
+        "description": "Los enemigos cercanos al Gigai portátil reciben un 15% más de daño durante 6 s. Recibir daño de explosión del Gigai portátil renueva la duración.",
+        "en": "47b9254e"
+      },
+      "4": {
+        "name": "Despreocupado",
+        "description": "Reduce el enfriamiento del Ultimate en 5 s.",
+        "en": "546f385d"
+      },
+      "6": {
+        "name": "Grito de Benihime",
+        "description": "Cada acumulación de Análisis de reishi aumenta la prob. crítica de Urahara un 10% extra y el daño crítico un 10% extra.",
+        "en": "799d9bf3"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Análisis de reishi",
+        "description": "Siempre que Urahara usa su ataque especial, técnica, Ultimate o contraataque, otorga 1 acumulación de Análisis de reishi al equipo. Cada acumulación aumenta el ATK del equipo un 10% durante 25 segundos, hasta 3 acumulaciones.",
+        "en": "e39a5af2"
+      },
+      {
+        "name": "Observación del campo de batalla",
+        "description": "Urahara gana un 100% de Presión espiritual extra al usar una técnica.",
+        "en": "240c42f9"
+      },
+      {
+        "name": "Maestro del kido",
+        "description": "La tasa de carga de energía de Ultimate de Urahara aumenta un 20%.",
+        "en": "8c9d51c4"
+      },
+      {
+        "name": "Refuerzo de poder espiritual",
+        "description": "Siempre que Urahara usa un ataque especial, aumenta el daño del siguiente Ultimate un 20%, acumulable hasta 4 veces.",
+        "en": "a402c3ea"
+      }
+    ]
+  }
 }

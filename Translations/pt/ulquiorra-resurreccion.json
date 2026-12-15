@@ -1,0 +1,78 @@
+{
+  "slug": "ulquiorra-resurreccion",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Encerre, Murciélago",
+      "description": "Ulquiorra brande uma lâmina de luz condensada de Reishi, com 4 golpes e dano total de 457.5% do ATK. ~~Contemple o Desespero~~ Resurrección: Segunda Etapa \n Ulquiorra brande uma lança de luz condensada de Reishi, com 6 golpes e dano total de 1085% do ATK, e o 3º golpe dispara um Cero Oscuras. ~~Mundos Distantes~~ Com Pressão Espiritual máxima, segure o ataque básico \n Ulquiorra voa alto, mergulha rapidamente no local do alvo e ataca, causando dano igual a 3345% do ATK e ganhando 1 Marca de Cero.",
+      "en": "94759533"
+    },
+    "Technique": {
+      "name": "Gran Rey Cero",
+      "description": "Ulquiorra dispara da ponta do dedo um Cero poderoso exclusivo dos Espada, causando dano igual a 600% do ATK e ganhando 1 Marca de Cero. ~~Cero Oscuras~~ Tenha 4 Marcas de Cero \n Ulquiorra consome 4 Marcas de Cero e libera um Cero Oscuras devastador, causando dano igual a 810% do ATK aos inimigos. ~~Lanza del Relámpago I~~ Resurrección: Segunda Etapa \n Ulquiorra consome certa quantidade de Pressão Espiritual para usar Lanza del Relámpago I, causando dano igual a 270% do ATK e ganhando 1 Marca do Trovão. ~~Lanza del Relámpago II~~ Tenha 4 Marcas do Trovão \n Ulquiorra consome todas as Marcas do Trovão para usar a mais poderosa Lanza del Relámpago II, causando dano igual a 2242.5% do ATK e entrando em Ataque Trovejante. Os dois tipos de Lanza del Relámpago consomem certa quantidade de Pressão Espiritual ao serem usados. \n Em Ataque Trovejante, toque repetidamente no botão de Técnica para arremessar Lanza del Relámpago I em rápida sucessão, mas não é possível ganhar Marcas do Trovão durante esse tempo.",
+      "en": "0db4dc89"
+    },
+    "Ultimate": {
+      "name": "Resurrección: Segunda Etapa",
+      "description": "Ulquiorra realiza sua segunda liberação, entrando em Resurrección: Segunda Etapa, uma forma que nem Aizen jamais viu. Sua velocidade de movimento e sua resistência a interrupções aumentam muito, e ele ganha um novo conjunto de ataques. \n Ao usar esta habilidade, a Pressão Espiritual de Ulquiorra vai imediatamente ao máximo, e seu Poder Espiritual transbordante faz cair Chuva de Reishi pelo campo de batalha, causando dano igual a 900% do ATK a todos os inimigos em campo a cada 0.5 segundos. ~~Aniquilação~~ Durante Resurrección: Segunda Etapa, use novamente com Energia de Ultimate máxima \n Ulquiorra concentra uma imensa Pressão Espiritual em sua arma e arremessa a poderosa Lanza del Relámpago III nos inimigos, causando dano igual a 3612.5% do ATK e encerrando Resurrección: Segunda Etapa. Ao mesmo tempo, Chuva de Reishi cai no campo de batalha, causando dano igual a 900% do ATK a todos os inimigos a cada 0.5 segundos.",
+      "en": "ce211653"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após contra-atacar um ataque inimigo, Ulquiorra lança na hora vários contra-ataques e desce do ar com um corte poderoso, causando dano total igual a 1000% do ATK. ~~Vontade Esmagada~~ Resurrección: Segunda Etapa \n Ulquiorra aproveita uma abertura no ataque do inimigo, contra-ataca sem piedade e o repele, causando dano igual a 1600% do ATK.",
+      "en": "de635cd3"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. \n Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Ulquiorra ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "b4336325"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Asas que Selam a Noite",
+      "description": "Em Resurrección: Segunda Etapa, usar o primeiro Ultimate Aniquilação não consome Energia de Ultimate nem encerra Resurrección: Segunda Etapa. Além disso, o personagem entra imediatamente em Ataque Trovejante e restaura a Pressão Espiritual ao máximo, permitindo usar um segundo Ultimate Aniquilação após 5 segundo(s). \n Reduz a recarga do Ultimate Resurrección: Segunda Etapa em 5 segundo(s).",
+      "en": "0e06741f"
+    },
+    "2": {
+      "name": "Meros Padrões Humanos",
+      "description": "As Técnicas Aprimoradas Cero Oscuras e Lanza del Relámpago II ignoram 100% da DEF do alvo. \n Em Ataque Trovejante, Lanza del Relámpago I é usada 50% mais rápido e consome 50% menos Pressão Espiritual.",
+      "en": "cd41f190"
+    },
+    "4": {
+      "name": "Uma Existência Sem Sentido",
+      "description": "Usar qualquer tipo de Cero aumenta o ATK do personagem em 5%. Usar qualquer Lanza del Relámpago reduz a Resistência Espiritual do alvo em 2.5%. Os dois efeitos duram 30 segundos e acumulam até 4 vezes.",
+      "en": "9c230d71"
+    },
+    "6": {
+      "name": "Corações Trazem a Morte",
+      "description": "Usar qualquer tipo de Cero ou Lanza del Relámpago faz cair Chuva de Reishi em campo. Este efeito tem recarga de 5 segundos. Chuva de Reishi aplica Vazio ao alvo por 8 segundos. Quando qualquer personagem causa um acerto crítico em um inimigo com Vazio, realiza imediatamente um ataque extra igual a 10% do dano desse ataque. Quando Ulquiorra ativa este efeito, causa dano igual a 20%. \n Aumenta o dano de Chuva de Reishi em 66%.",
+      "en": "69c6b0d7"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "O Fim do Vazio",
+      "description": "Em Resurrección I, usar um contra-ataque ou o 4º golpe do ataque básico zera a recarga da técnica. \n \n Quando o HP cai abaixo de 50%, Ulquiorra ativa sua regeneração instantânea, restaurando 5% do seu HP máx. a cada segundo por 10 segundos. Este efeito tem recarga de 30 segundos.",
+      "en": "3893b9eb"
+    },
+    {
+      "name": "Liberação Total",
+      "description": "Aumenta a Taxa Crít. de Ulquiorra em 25% em batalha.",
+      "en": "ddb7c4d5"
+    },
+    {
+      "name": "Pressão Espiritual Intensa",
+      "description": "A cada 1% de Taxa Crít. que Ulquiorra tem durante a batalha, seu Dano Espiritual aumenta em 0.5%, até 50%.",
+      "en": "f0eab8d9"
+    },
+    {
+      "name": "Vazio Infinito",
+      "description": "Quando a Taxa Crít. passa de 100% durante a batalha, cada 1% excedente é convertido em 2% de Dano Crít. extra.",
+      "en": "2a3a92f6"
+    }
+  ]
+}

@@ -64,5 +64,91 @@
       "name": "Sacrificio",
       "description": "Cuando la habilidad de campo de batalla de Byakuya golpea a un enemigo, aplicara 1 stack de Sacrificio. Cada stack de Sacrificio reducirá la resistencia al daño de corte del enemigo en 6% y durara 15 segundos y se puede acumular hasta 4 veces."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Zanjutsu",
+        "description": "Byakuya corta al enemigo de delante con Senbonzakura hasta 4 veces, infligiendo daño igual al 194%~???% del ATK. ~~Pétalos danzantes~~ Estado Bankai \n  Byakuya empuña la hoja formada por pétalos de sakura y ataca al enemigo hasta 5 veces, infligiendo daño igual al 410%~???% del ATK y acumulando Presión espiritual al golpear. ~~Hoja perforante~~ En estado Bankai, mantén pulsado el ataque básico con la Presión espiritual por encima del 50% \n Byakuya controla la Hoja de sakura para lanzar una onda de choque continua contra el enemigo, consumiendo Presión espiritual con el tiempo e infligiendo daño igual al 594%~???% del ATK. Cuando el ataque termina, inflige daño extra igual al 360%~???% del ATK. \n Mientras está activo, pausa todos los temporizadores de estado de Byakuya. Elimina el Bankai cuando termina el ataque.",
+        "en": "855fc6ae"
+      },
+      "Technique": {
+        "name": "Dispérsate, Senbonzakura",
+        "description": "La hoja de Senbonzakura se dispersa en incontables fragmentos afilados que golpean al enemigo tras 3.5 segundos, infligiendo daño igual al 287%~???% del ATK. Durante ese tiempo puedes cambiar el personaje en el campo, y Byakuya permanecerá hasta que el ataque termine. \n Mientras la habilidad de campo de Byakuya está activa, usar esta técnica otorga 4 de energía de habilidad de campo. ~~Desesperación absoluta~~ Estado Bankai \n Byakuya controla una enorme ola de pétalos de sakura para atacar hasta 3 veces, infligiendo daño igual al 969% del ATK y acumulando Presión espiritual al golpear.",
+        "en": "626477fb"
+      },
+      "Ultimate": {
+        "name": "Bankai - Senbonsakura Kageyoshi",
+        "description": "Byakuya divide por completo la hoja en hojas diminutas y golpea varias veces más rápido que en Shikai, infligiendo daño igual al 264~???% del ATK. Luego entra en el estado Bankai, potenciando sus ataques básicos y técnicas. El estado Bankai dura 15 s y sigue activo aunque Byakuya salga del campo.",
+        "en": "042312ea"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Tras contraatacar, Byakuya lanza al instante Bakudo para inmovilizar a un enemigo y continúa con Hado número 33: Sokatsui, infligiendo daño igual al ???% del ATK.",
+        "en": "17dbf63b"
+      },
+      "Battlefield Skill": {
+        "name": "Funeral de las mil hojas",
+        "description": "~~Mientras la habilidad de campo de Byakuya está activa, el daño de corte de todos los compañeros aumenta un 30%.~~ \n \n El botón de habilidad de campo de Byakuya se activa durante 2 s después de que cualquier personaje use un ataque especial, técnica o contraataque, pero en ningún otro momento. \n Byakuya transforma los pétalos en hojas y atraviesa a los enemigos, clavándolos al suelo e infligiendo daño igual al 159.37% del ATK. \n \n Si la energía de habilidad de campo de Byakuya cae a cero tras usar esta habilidad, pulsa de nuevo el botón de habilidad de campo para activar un ataque de seguimiento con el mismo efecto que el 4.º golpe del ataque básico Pétalos danzantes.",
+        "en": "fc8a2746"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Byakuya gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "2f9594bf"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Luna solitaria",
+        "description": "Cuando Byakuya usa su Ultimate, gana de inmediato un 30% de Presión espiritual.",
+        "en": "a323bf17"
+      },
+      "2": {
+        "name": "Desvanecer carmesí",
+        "description": "Cada técnica usada por Byakuya en Bankai le otorga Determinación según el número de aciertos: cada acumulación de Determinación aumenta todo el daño un 2% durante 12 s. Acumulable hasta 14 veces. Cuando Determinación supera las 8 acumulaciones, Byakuya gana un 40% de daño crítico extra.",
+        "en": "6f9077c0"
+      },
+      "3": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate, contraataque y habilidad de campo.",
+        "en": "03b365b1"
+      },
+      "4": {
+        "name": "Orgullo",
+        "description": "Aumenta el daño de las técnicas Dispérsate, Senbonzakura y Desesperación absoluta un 100%.",
+        "en": "d1206d46"
+      },
+      "5": {
+        "description": "Aumenta en 2 el nivel de ataque básico, técnica, Ultimate, contraataque y habilidad de campo.",
+        "en": "03b365b1"
+      },
+      "6": {
+        "name": "Sakura caída",
+        "description": "Cuando Byakuya usa Hoja perforante, su consumo de Presión espiritual se reduce un 50%.",
+        "en": "361c92b7"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Impecable",
+        "description": "Usar la habilidad de campo Funeral de las mil hojas reduce el enfriamiento de la técnica de Byakuya en 1.5 segundos. Cada vez que usa una técnica, inflige un 20% más de daño con su siguiente habilidad de campo. Este efecto dura 3.5 segundos y se acumula hasta 4 veces.",
+        "en": "349d2cbb"
+      },
+      {
+        "name": "Noble dignidad",
+        "description": "Byakuya inflige un 30% más de daño de corte con todos sus ataques mientras está fuera del campo.",
+        "en": "79be68f7"
+      },
+      {
+        "name": "Senka",
+        "description": "Usar un Ultimate o el ataque básico Hoja perforante aplica Senka a todos los enemigos, reduciendo su resistencia a corte un 30% durante 15 segundos.",
+        "en": "89a755bf"
+      },
+      {
+        "name": "Sin igual",
+        "description": "La habilidad de campo Funeral de las mil hojas aplica 1 acumulación de Masacre al golpear. Cada acumulación de Masacre reduce la resistencia a corte del enemigo un 6% durante 15 segundos, acumulable hasta 4 veces.",
+        "en": "89790f47"
+      }
+    ]
+  }
 }

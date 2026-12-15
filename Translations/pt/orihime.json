@@ -1,0 +1,73 @@
+{
+  "slug": "orihime",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Kotenzanshun",
+      "description": "Orihime transforma Tsubaki em uma lâmina afiada que ataca à distância, golpeando 4 vezes e causando dano igual a 130.5% do ATK.",
+      "en": "8e6eab3b"
+    },
+    "Technique": {
+      "name": "Santenkesshun",
+      "description": "Orihime transforma Hinagiku, Baigon e Lily em um escudo que pode absorver dano de até 9.75% do HP máx. dela + 1170 e dura 20 s. \n Com o escudo ativo, ela ganha Superarmadura, e este efeito permanece ao trocar de personagem.",
+      "en": "fc22f411"
+    },
+    "Ultimate": {
+      "name": "Sotenkishun",
+      "description": "Orihime faz Shuno e Ayame formarem um escudo que bloqueia efeitos negativos, restaurando imediatamente o HP de todos os aliados em 12% do HP máx. dela + 1350.",
+      "en": "2d8c475b"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Orihime recua uma curta distância e ordena que Tsubaki ataque o alvo, causando dano igual a 288% do ATK e restaurando imediatamente o HP de todos os aliados em 6% do HP máx. dela + 675.",
+      "en": "1763ea8d"
+    },
+    "Dodge": {
+      "name": "Esquiva",
+      "description": "Esquive para evitar ataques logo antes de acertarem. Quando a Esquiva Perfeita é ativada, aplica Congelamento Temporal Verdadeiro por 1.5 s. Este efeito pode ser ativado uma vez a cada 15 s.",
+      "en": "2a49ca15"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Força das Flores",
+      "description": "Aumenta a duração do Apoio de Tsubaki para 20 s.",
+      "en": "b9ea2f16"
+    },
+    "2": {
+      "name": "Todas as Coisas Negadas",
+      "description": "Após usar a técnica Santenkesshun, cura na hora todos os personagens da equipe em 10% do HP máx. de Orihime.",
+      "en": "8d87f71f"
+    },
+    "4": {
+      "name": "Esplendor",
+      "description": "Aumenta os efeitos de cura fornecidos por Orihime em 20%.",
+      "en": "24853a18"
+    },
+    "6": {
+      "name": "O Presente Final",
+      "description": "Quando um personagem em campo sofre dano fatal, Inoue presta ajuda na hora, restaurando o HP dele para 50% do HP máx. e concedendo Invencibilidade por 3 s. Ativa apenas uma vez por fase.",
+      "en": "9c945eef"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Apoio de Tsubaki",
+      "description": "O primeiro personagem que entrar em campo após Orihime usar uma técnica ganha o Apoio de Tsubaki por 10 s. Apoio de Tsubaki: aumenta o Dano de Todos os Tipos em 25%.",
+      "en": "40ada32c"
+    },
+    {
+      "name": "Proteção da Rikka",
+      "description": "Aumenta o HP máx. de Orihime em 25%.",
+      "en": "aa2f8fcb"
+    },
+    {
+      "name": "Poder da Rejeição",
+      "description": "O Apoio de Tsubaki também aumenta o ATK do personagem atual em 25% extra.",
+      "en": "9de6eed6"
+    }
+  ]
+}

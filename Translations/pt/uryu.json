@@ -1,0 +1,78 @@
+{
+  "slug": "uryu",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Blitz",
+      "description": "Uryu dispara flechas brilhantes à frente, golpeando 4 vezes e causando 264% de dano. \n Cada golpe do ataque básico concede, ao acertar, 1/1/2/6 de Energia de Habilidade de Campo, respectivamente. Ao usar o 4º golpe, Uryu ganha 1 acúmulo de Marca Quincy.",
+      "en": "15693708"
+    },
+    "Technique": {
+      "name": "Salva de Tiros",
+      "description": "Após mirar brevemente, Uryu dispara Convergência de Reishi à frente várias vezes, causando dano igual a 270% do ATK e ganhando 1 acúmulo de Marca Quincy. \n Esta técnica concede até 6 de Energia de Habilidade de Campo ao acertar.",
+      "en": "872f2345"
+    },
+    "Ultimate": {
+      "name": "Licht Regen",
+      "description": "Uryu desfere uma barragem de Convergência de Reishi na área à frente, causando dano em área igual a 756% do ATK e ganhando 1 acúmulo de Marca Quincy.",
+      "en": "16ca3771"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Uryu pisa em um inimigo e se lança para trás, atacando até 8 vezes no ar para causar dano total igual a 540% do ATK. \n Com a Habilidade de Campo de Uryu ativa, ele acumula 6 de Energia de Habilidade de Campo quando os ataques acertam.",
+      "en": "3fc4daef"
+    },
+    "Battlefield Skill": {
+      "name": "Convergência de Reishi",
+      "description": "~~Com a Habilidade de Campo de Uryu ativa, todos os personagens da equipe têm 15% mais dano do seu tipo.~~ \n \n O ataque combinado de Uryu causa dano igual a 270% do ATK. Quando ataques combinados são ativados pelo menos duas vezes seguidas, o botão de Habilidade de Campo é ativado. Usar a Habilidade de Campo nesse momento não consome Energia de Habilidade de Campo. ~~Disparo de Apoio~~ Quando o botão de Habilidade de Campo está ativo \n Uryu entra em campo na hora e dispara rapidamente no alvo, causando dano igual a 189% do ATK. Esta técnica não consome a Energia de Habilidade de Campo acumulada. ~~Flecha Quincy~~ Requer Energia de Habilidade de Campo máxima \n Uryu entra em campo imediatamente e dispara uma poderosa Flecha Dilúvio de Reishi. Isso consome toda a Energia de Habilidade de Campo para causar dano igual a 597% do ATK.",
+      "en": "b01c157d"
+    },
+    "Dodge": {
+      "name": "Hirenkyaku",
+      "description": "Use o Hirenkyaku para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 s e restauram na hora 150 de Energia de Ultimate de Uryu. Recarga: 15 s.",
+      "en": "3ea97212"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Clã Extinto",
+      "description": "Cada acerto de ataque combinado reduz a Resistência a Perfuração do alvo em 6% extra por 15 s. Acumula até 3 vezes.",
+      "en": "2f9529b5"
+    },
+    "2": {
+      "name": "Ódio e Confusão",
+      "description": "Quando Uryu ativa 2 ou mais ataques combinados seguidos, causa 10% mais dano por 5 s. Acumula até 3 vezes.",
+      "en": "5b9106d7"
+    },
+    "4": {
+      "name": "Flecha Divina",
+      "description": "Aumenta o Dano Crít. de Uryu em 25%.",
+      "en": "114cd6ee"
+    },
+    "6": {
+      "name": "O Último Quincy",
+      "description": "Aumenta a Taxa Crít. da Habilidade de Campo em 20%. Acertar um golpe reduz a Resistência a Perfuração do alvo em 15% extra por 5 s.",
+      "en": "b6072432"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Ataque Combinado",
+      "description": "Com a Habilidade de Campo de Uryu ativa, sempre que um personagem em campo usa Técnica ou ataque especial, Uryu entra em campo e realiza um ataque combinado. Isso pode ser ativado até 3 vezes consecutivas. Cada ataque combinado ativado por Técnicas consome 1 acúmulo de Marca Quincy.",
+      "en": "6bebd9c4"
+    },
+    {
+      "name": "Arma Espiritual",
+      "description": "Cada vez que Uryu usa um ataque combinado, aumenta sua Taxa Crít. em 15% por 15 s. Acumula até 3 vezes.",
+      "en": "d542144d"
+    },
+    {
+      "name": "Seeleschneider",
+      "description": "Aumenta o Dano Crít. da Habilidade de Campo em 112.5%.",
+      "en": "8e0b7831"
+    }
+  ]
+}

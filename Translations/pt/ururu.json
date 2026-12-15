@@ -1,0 +1,73 @@
+{
+  "slug": "ururu",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Prazer em Conhecer",
+      "description": "Ururu lança um ataque corpo a corpo no alvo e golpeia 6 vezes, causando dano igual a 322.5% do ATK. \n Cada ataque básico que acerta restaura 1 acúmulo de Reserva de Pressão Espiritual. ~~Alvo à Vista! Fogo!~~ Segure o ataque básico com 1 ou mais acúmulos de Reserva de Pressão Espiritual \n Ururu entra no estado de tiro mirado, durante o qual cada toque em Ataque Básico dispara duas balas de canhão no alvo, causando até 81% do ATK e Penetrando até 2 alvos, com o dano reduzido à metade nos alvos seguintes. Cada bala de canhão disparada consome 1 acúmulo de Reserva de Pressão Espiritual.",
+      "en": "1731ce3d"
+    },
+    "Technique": {
+      "name": "Mantenha Distância Segura",
+      "description": "Ururu avança e usa o canhão para repelir o inimigo, causando dano igual a 115.5% do ATK. Em seguida, salta para trás e dispara uma bala de canhão no inimigo, causando dano igual a 172.5% do ATK. Ao acertar ou cair no chão, a bala de canhão explode e cria uma Área em Chamas por 10 s. \n Se a técnica acertar o alvo, restaura 5 acúmulos de Reserva de Pressão Espiritual.",
+      "en": "880220c1"
+    },
+    "Ultimate": {
+      "name": "Ameaça Neutralizada!",
+      "description": "Ururu dispara uma barragem de balas de canhão no inimigo, causando dano igual a 1530% do ATK. Ao acertar, as balas de canhão criam uma Área em Chamas por 10 s sob os pés do inimigo.",
+      "en": "ba1a783f"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ururu repele o inimigo com o canhão, causando dano igual a 321% do ATK. Ao mesmo tempo, dispara uma bala de canhão no inimigo, causando dano igual a 481.5% do ATK, lançando-o ao ar e criando uma Área em Chamas sob seus pés. \n Se o contra-ataque acertar o alvo, restaura 5 acúmulos de Reserva de Pressão Espiritual.",
+      "en": "eb198d53"
+    },
+    "Dodge": {
+      "name": "Esquiva",
+      "description": "Esquive para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 s. Recarga: 15 s. Esquivas Perfeitas restauram 5 acúmulos da Reserva de Pressão Espiritual de Ururu.",
+      "en": "07850472"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Nascida do Nada",
+      "description": "Aumenta o limite de Reserva de Pressão Espiritual para 20.",
+      "en": "4f5a2cc3"
+    },
+    "2": {
+      "name": "Você Vai Perecer",
+      "description": "Ao acumular Pressão Espiritual, há 50%/30%/20% de chance de ganhar 1/2/3 acúmulos extras de Reserva de Pressão Espiritual.",
+      "en": "77176aae"
+    },
+    "4": {
+      "name": "Gentil",
+      "description": "Aumenta o dano causado pela técnica Manter Distância Segura em 180%.",
+      "en": "c7262b9b"
+    },
+    "6": {
+      "name": "Ameaça Neutralizada",
+      "description": "Ao usar um ataque especial, o dano sofrido é reduzido em 25%, e é mais difícil interrompê-la. Também há 40% de chance de o ataque especial não consumir Reserva de Pressão Espiritual.",
+      "en": "8bdbafda"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Pronta para Atirar",
+      "description": "Ururu ganha Reserva de Pressão Espiritual ao usar ataques básicos, Técnicas e contra-ataque, e também ao ativar Esquiva Perfeita, até 10 acúmulos. A Reserva de Pressão Espiritual pode ser usada para lançar ataques especiais.",
+      "en": "7942e044"
+    },
+    {
+      "name": "Queimadura",
+      "description": "Inimigos na Área em Chamas perdem 50% de velocidade de movimento e velocidade. O efeito termina 2 s após saírem da Área em Chamas.",
+      "en": "9c96bc47"
+    },
+    {
+      "name": "Fogo de Supressão",
+      "description": "Quando há um inimigo na Área em Chamas, Ururu causa 30% mais Dano Espiritual.",
+      "en": "714d1539"
+    }
+  ]
+}

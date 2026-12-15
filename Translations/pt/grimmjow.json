@@ -1,0 +1,78 @@
+{
+  "slug": "grimmjow",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Não Me Desaponte",
+      "description": "Grimmjow lança uma série de ataques à queima-roupa, com 4 golpes e dano total igual a 769.5% do ATK, ganhando Pressão Espiritual. ~~Golpe Relâmpago~~ Quando a Reserva de Pressão Espiritual chegar a 2, toque em contra-ataque \n Grimmjow salta no ar e saca sua lâmina para cortar o inimigo à frente, causando dano igual a 742.5% do ATK e ganhando Pressão Espiritual. Esta habilidade consome 2 pontos da Reserva de Pressão Espiritual.",
+      "en": "2fa819a1"
+    },
+    "Technique": {
+      "name": "Intenção Assassina",
+      "description": "Grimmjow se aproxima do inimigo num instante e o corta, causando dano igual a 360% do ATK e aplicando 1 acúmulo de Marca de Destruição aos inimigos atingidos. Após o uso, pode encadear diretamente o 4º golpe do ataque básico, detonando na hora 1 acúmulo de Marca de Destruição e concedendo 1 acúmulo de Reserva de Pressão Espiritual.",
+      "en": "028868bd"
+    },
+    "Ultimate": {
+      "name": "Gran Rey Cero",
+      "description": "Grimmjow usa o próprio sangue como meio para liberar o Gran Rey Cero mais forte, causando dano igual a 603% do ATK ao inimigo e entrando na Forma da Destruição. Durante esse estado, os ataques básicos são muito aprimorados e a Energia de Ultimate se esgota continuamente. Quando a Energia de Ultimate chega a zero, a Forma da Destruição termina. \n Ao usar esta habilidade, aplica imediatamente 5 acúmulos de Marca de Destruição ao inimigo. ~~Forma da Destruição~~ Durante o Ultimate \n Grimmjow saca sua Zanpakuto e corta rapidamente o inimigo, com 3 golpes e dano total igual a 774% do ATK. Ao usar esta habilidade, cada golpe detona 1 acúmulo de Marca de Destruição no inimigo.",
+      "en": "8820e1a6"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Grimmjow contra-ataca e dispara um Cero à queima-roupa, causando dano igual a 1350% do ATK e aplicando 2 acúmulos de Marca de Destruição.",
+      "en": "bd77147b"
+    },
+    "Dodge": {
+      "name": "Sonído",
+      "description": "Use o Sonído para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Grimmjow ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "19dcf635"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Aniquilação Total",
+      "description": "A Técnica pode ser usada 1 vez adicional. Depois que Grimmjow usa seu Ultimate e entra na Forma da Destruição, mandá-lo para a reserva impede que a Energia de Ultimate se esgote. Cada ponto de Reserva de Pressão Espiritual dobra o bônus de Dano de Impacto de Grimmjow.",
+      "en": "924ee987"
+    },
+    "2": {
+      "name": "Sede de Batalha",
+      "description": "O Ultimate Gran Rey Cero e o Ataque Básico Aprimorado Forma da Destruição ignoram 60% da DEF do inimigo.",
+      "en": "17a6823a"
+    },
+    "4": {
+      "name": "Cero Supremo",
+      "description": "Aumenta o dano do Ultimate Gran Rey Cero e do Ataque Básico Aprimorado Forma da Destruição de Grimmjow em 50%. Ao usar o Ultimate Gran Rey Cero, aplica adicionalmente 5 acúmulos de Marca de Destruição ao inimigo.",
+      "en": "7fa01268"
+    },
+    "6": {
+      "name": "Duelo de Iguais",
+      "description": "Cada vez que a Marca de Destruição é detonada, aplica 1 acúmulo de Marca de Batalha ao inimigo, aumentando o dano que ele sofre do Ultimate Gran Rey Cero e do Ataque Básico Aprimorado Forma da Destruição de Grimmjow em 7.5%. Dura 20 segundos, acumulando até 10 vezes.",
+      "en": "47e55abc"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Presa Digna",
+      "description": "A técnica, o Ultimate e o contra-ataque de Grimmjow aplicam Marca de Destruição aos inimigos. Ela pode ser detonada pelos ataques básicos durante o Ultimate e pelos ataques básicos encadeados após uma técnica ou contra-ataque, concedendo 1 ponto de Reserva de Pressão Espiritual. Cada ponto de Reserva de Pressão Espiritual aumenta a velocidade de ataque básico e o Dano de Impacto de Grimmjow em 3%, até 5 pontos. Durante a batalha, a Pressão Espiritual de Grimmjow se esgota continuamente. Quanto mais Reserva de Pressão Espiritual ele tem, mais rápido ela se esgota. Quando a Pressão Espiritual chega a zero, 1 ponto de Reserva de Pressão Espiritual é deduzido automaticamente. \n Grimmjow pode usar seu Ultimate quando a Energia de Ultimate chega a 50%.",
+      "en": "bd6eb86d"
+    },
+    {
+      "name": "Veloz e Mortal",
+      "description": "Usar o Sonído para se chocar contra inimigos permite que Grimmjow ative a Esquiva Perfeita manualmente. Na Forma da Destruição, após usar o Ultimate, a Esquiva Perfeita também é ativada automaticamente sempre que ele é atacado. Cada ativação aumenta o Dano de Impacto de Grimmjow em 20% por 20 segundos.",
+      "en": "baab735b"
+    },
+    {
+      "name": "Fervor",
+      "description": "Durante a batalha, o Dano de Impacto de Grimmjow aumenta em um valor igual a 15% da sua Taxa de Recarga de Ultimate.",
+      "en": "a9b90dc5"
+    },
+    {
+      "name": "Impulso",
+      "description": "Ao usar o Ultimate, se a Energia de Ultimate estiver acima de 50%, o excedente aumenta em certa proporção o dano de Gran Rey Cero e do Ataque Básico Aprimorado Forma da Destruição, até 100%. Cada vez que Grimmjow derrota um inimigo em batalha, ganha Pressão Espiritual e Energia de Ultimate.",
+      "en": "138e95ea"
+    }
+  ]
+}

@@ -64,5 +64,83 @@
       "name": "Alto Voltaje",
       "description": "Durante el combate, por cada 3000 puntos de HP Maximo que tenga Candice, su tasa crítica aumenta un 5%, hasta un máximo del 80%."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Golpe de trueno",
+        "description": "Candice ejecuta un combo cuerpo a cuerpo cargado de rayos, con 4 golpes y un daño total igual al 310% del ATK, generando Presión espiritual. \n Cuando acierta el cuarto golpe, gana 1 punto(s) de Carga. ~~Jabalina Galvano~~ Estado Vollstandig \n Candice blande la Jabalina Galvano antes de arrojarla, con 4 golpes y un daño total igual al 390% del ATK, generando Presión espiritual. \n Acertar el 4.º golpe otorga 1 punto(s) de Carga. ~~Bombardeo de rayos~~ Con la Presión espiritual al máximo, pulsa Ataque básico tras el 4.º golpe del ataque básico \n Candice salta muy alto, concentra rayos y cae sobre el enemigo, infligiendo daño igual al 600% del ATK. \n Al usarla, gana 1 punto(s) de Carga.",
+        "en": "9d3c0453"
+      },
+      "Technique": {
+        "name": "Explosión galvánica",
+        "description": "Candice salta hacia atrás y dispara una potente onda de choque desde su Heilig Bogen, infligiendo daño igual al 630% y generando Presión espiritual. \n Al usarla, gana 1 punto(s) de Carga. \n Pulsa Ataque básico tras usarla para continuar de inmediato con el 4.º golpe del ataque básico. ~~Destello de relámpago~~ En Vollstandig, consume 1 de Carga \n Candice embiste al enemigo con su Jabalina Galvano, infligiendo daño igual al 160% del ATK. \n Al usarla, gana 1 punto(s) de Carga de reishi. ~~Destello de relámpago - Final~~ Cuando la Carga de reishi llega al máximo \n Candice consume toda la Carga de reishi y realiza una serie de embestidas cargadas de rayos contra el enemigo antes del golpe final, infligiendo daño igual al 800% del ATK.",
+        "en": "4e5b2fe6"
+      },
+      "Entry Skill": {
+        "name": "Conversión de energía",
+        "description": "En la reserva, Candice concentra rayos antes de entrar al campo de batalla y lanzar un asalto feroz, infligiendo daño igual al 1200% del ATK y ganando 1 punto(s) de Carga. ~~Rayos gemelos~~ En Vollstandig y en la reserva con la Presión espiritual al máximo \n Desde la reserva, Candice entra al campo de batalla empuñando su Jabalina Galvano, infligiendo daño igual al 1200% del ATK y ganando 1 punto(s) de Carga.",
+        "en": "d74692e7"
+      },
+      "Ultimate": {
+        "name": "Quincy: Vollstandig",
+        "description": "Candice activa Sklave Rai y entra en Vollstandig, infligiendo daño igual al 900% del ATK y ganando 1 punto(s) de Carga. ~~Electrocución~~ Estado Vollstandig \n Candice desata los rayos acumulados sobre el enemigo en un devastador golpe de ejecución, infligiendo daño igual al 1420% del ATK, y otorga a sí misma y a los compañeros de destreza la mejora Oleada iónica: aumenta el daño crítico en (número de compañeros de destreza x 50%) durante 45 segundos; luego sale de la forma Vollstandig",
+        "en": "ac0916a9"
+      },
+      "Counter": {
+        "name": "Contragolpe",
+        "description": "Tras contrarrestar un ataque enemigo, Candice invoca varios rayos en la posición del enemigo, infligiendo daño igual al 660% del ATK. \n Contrarrestar con éxito el ataque de Presión espiritual de un enemigo otorga 1 punto(s) de Carga. ~~Represalia Galvano~~ En estado Vollstandig \n Tras contrarrestar un ataque enemigo, Candice lanza una serie de asaltos rápidos, infligiendo daño igual al 660% del ATK. \n Contrarrestar con éxito el ataque de Presión espiritual de un enemigo otorga 1 punto(s) de Carga.",
+        "en": "71c2648a"
+      },
+      "Dodge": {
+        "name": "Hirenkyaku",
+        "description": "Usa el Hirenkyaku para evitar los ataques justo antes de que impacten. \n Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Candice gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos.",
+        "en": "3f352abc"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Red eléctrica",
+        "description": "Aumenta los PV máx. un 10%. Cuando acierta la habilidad de entrada de cualquier compañero, aplica 1 acumulación de Electrizado al enemigo, reduciendo la resistencia a destreza un 5%, hasta 2 vez/veces, durante 30 segundo(s).",
+        "en": "f57c6418"
+      },
+      "2": {
+        "name": "Embestida de rayo",
+        "description": "Aumenta el daño de la técnica un 50%. Al usar Destello de relámpago - Final, todo el equipo gana un 10% de mejora de daño de destreza durante 45 segundo(s).",
+        "en": "114901f5"
+      },
+      "4": {
+        "name": "Tempestad rugiente",
+        "description": "La pasiva de núcleo Schrift T obtiene las siguientes mejoras: 1. El ATK fijo que obtiene Candice se duplica y deja de tener límite máximo. 2. La mejora de daño que Candice obtiene según el número de compañeros se duplica. Aumenta la maestría de todas las habilidades de todo el equipo un 8%.",
+        "en": "e3e77acd"
+      },
+      "6": {
+        "name": "Trueno divino",
+        "description": "Por cada 6,600 PV máx. de Candice, la maestría de Ultimate de todo el equipo aumenta un 4%, hasta un 20%.",
+        "en": "44eded16"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Schrift T",
+        "description": "Candice aumenta el ATK fijo de todo el equipo en (PV máx. de Candice x 2.5% x número de compañeros de destreza), hasta 500 x número de compañeros de destreza. Por cada Quincy del equipo aparte de ella, el daño de la técnica y del Ultimate de Candice aumenta un 50%.",
+        "en": "570a632a"
+      },
+      {
+        "name": "Barrera",
+        "description": "Aumenta los PV máx. de Candice en 1800.",
+        "en": "eb45c31c"
+      },
+      {
+        "name": "Campo eléctrico",
+        "description": "Siempre que Candice usa técnica, ataque especial o habilidad de entrada, todo el equipo gana 1 acumulación de Refuerzo del campo eléctrico: aumenta el ATK un 2% x número de compañeros de destreza. Acumulable hasta 5 vez/veces; dura 40 segundo(s).",
+        "en": "5a27bebf"
+      },
+      {
+        "name": "Alto voltaje",
+        "description": "Por cada 3000 PV máx. que Candice tiene en batalla, su prob. crítica aumenta un 5%, hasta un aumento máximo del 80%.",
+        "en": "3526502e"
+      }
+    ]
+  }
 }

@@ -57,5 +57,73 @@
       "name": "Regocijo",
       "description": "Cuando Yachiru lanza su Ultimate, si otros personajes han recibido el efecto [Inspiración], la duración de este efecto se restablecerá y el daño de corte aumentará en 7,5% durante 15 segundos."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Déjame al fuerte a mí",
+        "description": "Yachiru blande su Zanpakuto a su antojo, golpeando al enemigo hasta 3 veces con un 73.5% de daño total. Si sale del campo en los 3 s siguientes al último golpe de su ataque básico, empieza de inmediato a Observar.",
+        "en": "4f5921d7"
+      },
+      "Technique": {
+        "name": "Hora de mirar",
+        "description": "Yachiru lanza al enemigo por los aires, infligiendo daño igual al 352.75% del ATK. Si sale del campo en los siguientes 3 s, empieza de inmediato a Observar.",
+        "en": "3175e567"
+      },
+      "Ultimate": {
+        "name": "¡Yachiru está enfadada!",
+        "description": "Yachiru se toma las cosas en serio por una vez y desata todo su poder espiritual, infligiendo daño igual al 517.5% del ATK a todos los enemigos cercanos. También otorga Inspiración a todos los compañeros, aumentando su daño de corte un 10% durante 6 s. Si sale del campo en los siguientes 3 s, empieza de inmediato a Observar.",
+        "en": "2054f246"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Yachiru arroja su Zanpakuto al enemigo, infligiendo daño igual al 467.87% del ATK. Si sale del campo en los siguientes 3 s, empieza de inmediato a Observar durante 18 s.",
+        "en": "9cb07c64"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Yachiru gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 s.",
+        "en": "af15c634"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Sonrisa inocente",
+        "description": "Yachiru gana un 1% de energía de Ultimate cada segundo mientras está Observando.",
+        "en": "86645dad"
+      },
+      "2": {
+        "name": "Siempre con la hoja",
+        "description": "Inspiración otorga un 8% extra de mejora de daño de corte.",
+        "en": "eac1b2c3"
+      },
+      "4": {
+        "name": "Mancha de sangre",
+        "description": "La tasa de carga de energía de Ultimate de Yachiru aumenta un 30%.",
+        "en": "1a0cce26"
+      },
+      "6": {
+        "name": "Nombre lejano",
+        "description": "Cuando Yachiru está Observando, el ATK del personaje en el campo aumenta un 12% extra.",
+        "en": "7c0043a1"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Ánimo desde la banda",
+        "description": "Observar: en los 3 s siguientes a que Yachiru use su técnica o contraataque con éxito, pásala a la reserva para que empiece a Observar. Los personajes en el campo aumentan su ATK un 20%, y sus ataques básicos y especiales otorgan energía de Ultimate a Yachiru (una vez por segundo). Volver a meter a Yachiru en el campo hace que deje de Observar. ~~Inspiración~~ \n Cuando la energía de Ultimate de Yachiru llega al 50% o al 100%, todos sus compañeros obtienen Inspiración, aumentando su daño de corte un 10% durante 6 s. ~~Asiento exclusivo~~ \n Cuando Kenpachi Zaraki está en el equipo, las mejoras de Observar e Inspiración sobre él se multiplican por 1.5.",
+        "en": "4b5f48e3"
+      },
+      {
+        "name": "Euforia",
+        "description": "Si otros personajes ya tienen Inspiración cuando Yachiru usa su Ultimate, su duración se renueva y el daño de corte aumenta un 10% durante 15 s.",
+        "en": "63b3ed83"
+      },
+      {
+        "name": "Concentración absoluta",
+        "description": "La duración de Inspiración aumenta 4 s cuando se otorga a personajes de corte desplegados.",
+        "en": "6ec6bb66"
+      }
+    ]
+  }
 }

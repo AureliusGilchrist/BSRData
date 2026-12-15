@@ -1,0 +1,83 @@
+{
+  "slug": "soi-fon",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Verdadeiro Assassinato",
+      "description": "Soi Fon usa Hakuda em rápida sucessão, golpeando 5 vezes com dano total igual a 945% do ATK enquanto acumula Pressão Espiritual. Ao usar o 3º e o 4º golpe, Soi Fon ganha 1 ponto de Marca da Morte. ~~O Tempo Acabou~~ Com Pressão Espiritual máxima, use o 2º golpe ou posterior do Ataque Básico \n Soi Fon corta o inimigo com Suzumebachi, causando dano total igual a 465% do ATK e aplicando Homonka. Se o inimigo já estiver marcado com Homonka, o ataque causa 232.5% do ATK como dano, consome a marca e causa mais 275% do ATK como dano de Ferroada. O primeiro aliado que entrar em campo em até 8 segundos após o ataque usará automaticamente seu contra-ataque. O dano e a Taxa de Redução de Pressão Espiritual do contra-ataque são reduzidos em 50%. ~~Moinho de Vento~~ Use o Ataque Básico após uma Esquiva Perfeita, ou toque no ícone de Soi Fon após a Esquiva Perfeita de um aliado \n Soi Fon se teleporta para a frente do inimigo e desfere uma série de chutes, causando dano igual a 157.5% do ATK e ganhando 4 pontos de Marca da Morte. ~~Golpe pelas Costas~~ Toque em Ataque Básico após usar Moinho de Vento \n Soi Fon se teleporta para trás do inimigo e desfere um combo rápido, causando dano igual a 157.5% do ATK e ganhando 4 pontos de Marca da Morte. \n Após usar Golpe pelas Costas, toque em Ataque Básico para usar imediatamente o 5º golpe do Ataque Básico.",
+      "en": "2c9d9868"
+    },
+    "Technique": {
+      "name": "Batalha de Execução",
+      "description": "Soi Fon investe contra o inimigo e desfere uma barragem deslumbrante de ataques, causando dano igual a 1772.5% do ATK e ganhando 4 pontos de Marca da Morte. \n Após usar uma técnica, toque em Ataque Básico para usar imediatamente o 5º golpe do Ataque Básico.",
+      "en": "cc4b9375"
+    },
+    "Ultimate": {
+      "name": "Bankai - Jakuho Raikoben",
+      "description": "Soi Fon libera sua Bankai e dispara o devastador Jakuho Raikoben no inimigo, causando dano igual a 6010% do ATK.",
+      "en": "fdba2727"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após usar Bakudo Número 30: Shitotsusansen para prender o inimigo, Soi Fon se teleporta para a frente dele e desfere um combo rápido, causando dano igual a 1510% do ATK e ganhando 4 pontos de Marca da Morte.",
+      "en": "e73f1d2f"
+    },
+    "Battlefield Skill": {
+      "name": "Batalha da Força Furtiva",
+      "description": "~~Com a Habilidade de Campo ativa, todos os personagens da equipe ganham 40% de Dano de Impacto.~~ \n \n A Habilidade de Campo de Soi Fon usa dois tipos de energia, Marca da Morte e Energia de Habilidade de Campo, que correspondem a duas Habilidades de Campo diferentes, Ataque Combinado e Execução de Golpe Duplo. Soi Fon ganha Energia de Habilidade de Campo ao consumir Marca da Morte. \n Soi Fon entra no campo de batalha com a Energia de Habilidade de Campo cheia. ~~Ataque Combinado~~ Quando há Marca da Morte disponível \n Quando outro aliado acerta um golpe, se a Energia de Habilidade de Campo não estiver cheia, 1 ponto de Marca da Morte é consumido automaticamente para ativar o ataque combinado de Soi Fon, causando dano igual a 95% do ATK de Soi Fon e concedendo 1 de Energia de Habilidade de Campo. ~~Execução de Golpe Duplo~~ Quando a Energia de Habilidade de Campo está no máximo \n Soi Fon se teleporta até o inimigo e o perfura com Suzumebachi. Se o inimigo não estiver sob Homonka, causa dano igual a 1887.5% do ATK e aplica Homonka. Se o inimigo já estiver sob Homonka, causa dano igual a 1655% do ATK e, em vez disso, ativa uma instância de Ferroada igual a 275% do ATK, consumindo Homonka. \n Após usar a Habilidade de Campo, Soi Fon pode usar manualmente seu contra-ataque.",
+      "en": "66bce68b"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Soi Fon ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "113b4eab"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Além da Admiração",
+      "description": "Reduz a recarga do Ultimate em 10 segundos e aumenta a Taxa de Recarga de Energia de Ultimate em 100%. Aumenta a Taxa Crít. de Soi Fon em 15%.",
+      "en": "69d70b59"
+    },
+    "2": {
+      "name": "Traição Imperdoável",
+      "description": "Aumenta a Maestria de Todas as Habilidades em 40%.",
+      "en": "985f2c68"
+    },
+    "4": {
+      "name": "Não Me Atrase",
+      "description": "Reduz a Resistência a Impacto de inimigos com Alvo de Execução em 20% extra e aumenta todo o dano que sofrem em 15%.",
+      "en": "4c4299e7"
+    },
+    "6": {
+      "name": "Emboscada Vistosa",
+      "description": "Quando qualquer personagem da equipe causa um acerto crítico, uma Ferroada extra é ativada, causando dano igual a 500% do ATK de Soi Fon. Recarga: 4 segundos.",
+      "en": "70669445"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "A Execução Começa",
+      "description": "Quando Soi Fon usa o Ataque Especial - O Tempo Acabou ou a Habilidade de Campo - Execução de Golpe Duplo, aplica Alvo de Execução ao inimigo por 15 segundos. Durante esse tempo, sempre que o inimigo é atacado por qualquer personagem, uma Ferroada extra igual a 55% do ATK de Soi Fon é ativada. Recarga: 2 segundos. \n \n  Tocar em Ataque Básico após a Esquiva Perfeita de Soi Fon, ou no ícone dela após a Esquiva Perfeita de um aliado, ativa Moinho de Vento. Recarga: 14 segundos.",
+      "en": "c9e30941"
+    },
+    {
+      "name": "Sem Para Onde Fugir",
+      "description": "Reduz a Resistência a Impacto de inimigos com Alvo de Execução em 20%.",
+      "en": "ea112678"
+    },
+    {
+      "name": "Piscar de Olhos",
+      "description": "Quando qualquer personagem da equipe ativa uma Esquiva Perfeita, toda a equipe ganha 15% de ATK por 25 segundos. Não acumulável. Este bônus é de 30% para Yoruichi.",
+      "en": "dd529819"
+    },
+    {
+      "name": "Tática da Força",
+      "description": "Cada vez que 1 ponto de Marca da Morte é consumido, toda a equipe ganha 4% de Dano Crít. por 15 segundos, acumulando até 10 vezes. Este bônus é de 8% para Yoruichi.",
+      "en": "df71d165"
+    }
+  ]
+}

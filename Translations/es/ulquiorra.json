@@ -61,5 +61,78 @@
       "name": "Borrar",
       "description": "La presión espiritual que Ulquiorra obtiene a través del ataque básico Hoja Perseguidora aumenta 100%. Cuando el ataque y el bloqueo son activados por la pasiva principal Marca de Destello del Vacío, se ganarán 15% puntos adicionales\"."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Desenvainada",
+        "description": "Ulquiorra realiza un combo de 5 golpes contra los enemigos de delante, infligiendo un daño total igual al (niv. 9: 616%) del ATK y acumulando Presión espiritual. El 5.º ataque básico lanza Combo de Cero - Ataque básico. \n Usar Sonído durante los ataques básicos no interrumpe la secuencia actual de ataques básicos. ~~Persecución de la hoja~~ Tras usar una técnica, ataque especial o contraataque, pulsa Ataque básico \n Ulquiorra desenvaina su hoja, se acerca velozmente y corta a los enemigos de delante, infligiendo daño igual al (niv. 9: 252%) del ATK. Al golpear, gana una gran cantidad de Presión espiritual. Tras usar esta habilidad, puede encadenar directamente el 3.º ataque básico. Esta habilidad puede activar un contraataque y contrarrestar con éxito a los enemigos si se usa en el momento justo. ~~Ráfaga de Ceros~~ En Forma de vacío, pulsa repetidamente o mantén pulsado Ataque básico \n Lanza en secuencia Combo de Cero - Ataque básico, Combo de Cero - Contraataque, Combo de Cero - Técnica y el potenciado Combo de Cero - Ataque especial. El potenciado Combo de Cero - Ataque especial inflige daño igual al (niv. 9: 320%) del ATK y se considera un ataque especial. ~~Impecable~~ Con la Presión espiritual al máximo, mantén pulsado Ataque básico \n Ulquiorra se lanza hacia delante y realiza un ataque cuerpo a cuerpo. Pulsa Ataque básico de nuevo o mantenlo pulsado para continuar el ataque de seguimiento. En el último golpe, salta en el aire y lanza Combo de Cero - Ataque especial, infligiendo un daño total igual al (niv. 9: 400%) del ATK. \n Durante un breve tiempo tras usar esta habilidad, pulsa Ataque básico para usar Persecución de la hoja.",
+        "en": "ecdf3500"
+      },
+      "Technique": {
+        "name": "Presión intensa",
+        "description": "Ulquiorra se lanza al costado del enemigo, realiza una serie de estocadas y lanza Combo de Cero - Técnica, infligiendo un daño total igual al (niv. 9: 560%) del ATK y acumulando Presión espiritual. ~~Destello de la nada~~ Tras activar todas las Marcas de Cero, pulsa Técnica \n Ulquiorra consume todas las Marcas de Cero y lanza un Cero devastador, infligiendo daño igual al (niv. 9: 924%) del ATK a los enemigos.",
+        "en": "2ff5e5cc"
+      },
+      "Ultimate": {
+        "name": "Callejón sin salida",
+        "description": "Ulquiorra se lanza frente al enemigo y alza la mano para atravesar su cuerpo, infligiendo daño igual al (niv. 9: 1920%) del ATK y entrando en Forma de vacío durante 4.5 segundos para aumentar el daño que inflige un 20%. Durante este estado, pulsa repetidamente o mantén pulsado Ataque básico para usar Ráfaga de Ceros, lanzando en secuencia distintos tipos de Cero al enemigo.",
+        "en": "812c2936"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Al bloquear el ataque del enemigo, Ulquiorra lanza Combo de Cero - Contraataque para responder, infligiendo daño igual al (niv. 9: 680%) del ATK.",
+        "en": "3c9ba6de"
+      },
+      "Dodge": {
+        "name": "Sonído",
+        "description": "Usa el Sonído para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Ulquiorra gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos.",
+        "en": "f4917fdf"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Ejecutor de Las Noches",
+        "description": "Aumenta la prob. crítica un 15% y el daño de la técnica potenciada Destello de la nada un 20%.",
+        "en": "752854fe"
+      },
+      "2": {
+        "name": "El significado del vacío",
+        "description": "Aumenta el efecto de mejora de daño de Forma de vacío un 80% extra.",
+        "en": "ed132bd7"
+      },
+      "4": {
+        "name": "Un oponente digno",
+        "description": "Aumenta todo el daño de ataque especial un 50% y el daño de la técnica un 125%.",
+        "en": "bf8d2275"
+      },
+      "6": {
+        "name": "Bloqueo del anochecer",
+        "description": "Con Forma de vacío activa, todos los ataques ignoran un 85% de la defensa del enemigo.",
+        "en": "b169d86f"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Marca de Cero",
+        "description": "Técnicas o contraataques, lanza 4 tipos distintos de Cero a los enemigos: Combo de Cero - Ataque básico, Combo de Cero - Ataque especial, Combo de Cero - Técnica y Combo de Cero - Contraataque. Cada Cero activa su Marca de Cero correspondiente. Cuando están activas las 4 Marcas de Cero, la técnica se potencia. Tras cada 2 usos de Combo de Cero - Ataque especial, Ulquiorra puede usar activamente 1 contraataque, que inflige un 50% menos de daño. \n Si los ataques básicos Desenvainada y Persecución de la hoja o la técnica Presión pesada de Ulquiorra se usan en el momento justo, pueden bloquear ataques enemigos.",
+        "en": "f3c62f5b"
+      },
+      {
+        "name": "Nihilidad",
+        "description": "Por cada Marca de Cero que consume Ulquiorra, su ATK aumenta un 3.5% durante 25 segundos. Acumulable hasta 4 veces.",
+        "en": "b93af0c8"
+      },
+      {
+        "name": "Vacío",
+        "description": "Siempre que Ulquiorra lanza un Cero, aumenta el daño del siguiente Ultimate un 10%, acumulable hasta 8 veces, con un 20% extra al máximo de acumulaciones.",
+        "en": "c1984953"
+      },
+      {
+        "name": "Obliteración",
+        "description": "Aumenta la Presión espiritual que Ulquiorra gana con su ataque básico Persecución de la hoja un 100%. \n Cuando un ataque es bloqueado por su pasiva de núcleo Marca de Cero, gana 15 extra de Presión espiritual.",
+        "en": "d332b6e8"
+      }
+    ]
+  }
 }

@@ -1,0 +1,83 @@
+{
+  "slug": "tosen",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Cante, Suzumushi",
+      "description": "Tosen corta consecutivamente o inimigo à frente com Suzumushi, golpeando 5 vezes e causando dano igual a 490% do ATK. O 4º golpe lança ao ar os inimigos sem Superarmadura e dispara neles 4 Ferrões Curtos de Benihiko, aplicando 1 acúmulo(s) de Ferimento ao acertar.",
+      "en": "992a912e"
+    },
+    "Technique": {
+      "name": "Estocada de Suzumushi",
+      "description": "Tosen e sua imagem residual recuam na diagonal, agrupando os inimigos. Em seguida, avançam ao mesmo tempo contra o alvo e o lançam ao ar, causando dano igual a 310% do ATK e aplicando 2 acúmulo(s) de Ferimento. ~~Tsuishiki - Estocada de Suzumushi~~ Estado Bankai \n No estado Bankai, Tosen realiza um ataque de continuação após usar sua técnica Estocada de Suzumushi, causando dano igual a 825% do ATK e criando 4 imagens residuais. As imagens residuais então atacam o inimigo junto com Tosen, causando dano igual a 355% do ATK. \n Se todas as técnicas acertarem, aplica 3 acúmulo(s) de Ferimento.",
+      "en": "e6bf81c4"
+    },
+    "Ultimate": {
+      "name": "Bankai - Suzumushi Tsuishiki - Enma Korogi",
+      "description": "Tosen libera a Bankai, gerando 9 anéis da tsuba de Suzumushi para formar um grande reino ao redor de si e dos inimigos próximos. O reino puxa para o centro os inimigos dentro dele, causando dano igual a 2250% do ATK e aplicando 5 acúmulo(s) de Ferimento. O reino dura 10 s. \n Ao usar, enche toda a Energia de Habilidade de Campo e zera a recarga da técnica.",
+      "en": "180c273b"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Após contra-atacar um inimigo com sucesso, Tosen avança para trás dele e o corta, causando dano igual a 875% do ATK e aplicando 8 acúmulos de Ferimento.",
+      "en": "50fe41c6"
+    },
+    "Battlefield Skill": {
+      "name": "Aposto Minha Honra",
+      "description": "~~Enquanto ativa, esta Habilidade de Campo concede a toda a equipe um bônus padrão de 30% de Dano de Perfuração~~ ~~Suzumushi Nishiki - Benihiko~~ Ativada automaticamente quando um aliado de Perfuração causa dano \n Tosen surge em campo, realizando um golpe conjunto com o mesmo efeito do 4º golpe do seu ataque básico e ganhando 25 de Energia de Habilidade de Campo. Esta habilidade só pode ser ativada uma vez a cada 3 s e, enquanto ativa, Tosen não pode entrar em campo. \n Esta Habilidade de Campo não pode ser ativada de novo com a Energia de Habilidade de Campo no máximo. ~~Golpe Relâmpago~~ Requer Energia de Habilidade de Campo máxima \n Tosen se teleporta até o inimigo em alta velocidade e o corta, causando dano igual a 240% do ATK e aplicando 2 acúmulos de Ferimento. Após uma breve pausa, uma poderosa Pressão Espiritual irrompe pelo caminho do teleporte, causando dano igual a 360% do ATK aos inimigos no caminho e ativando na hora todos os acúmulos de Ferimento neles. \n Se os inimigos estiverem no reino do Ultimate de Tosen, ativar Ferimento não remove os acúmulos de Ferimento.",
+      "en": "0e86bb84"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Kaname Tosen ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "fef57251"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Luz que se Apaga",
+      "description": "Quando a Habilidade de Campo Golpe Relâmpago atinge inimigos com mais de 10 acúmulo(s) de Ferimento, 10 acúmulo(s) de Ferimento permanecem após o fim da habilidade.",
+      "en": "83765836"
+    },
+    "2": {
+      "name": "Caminho Ensanguentado",
+      "description": "Aumenta o dano de Ferimento da Habilidade de Campo Golpe Relâmpago em 100%.",
+      "en": "85b8bd61"
+    },
+    "4": {
+      "name": "Paz",
+      "description": "Aumenta o Dano de Estado de Kaname Tosen em 100%.",
+      "en": "e640dbd7"
+    },
+    "6": {
+      "name": "Jaula dos Cinco Sentidos",
+      "description": "Após usar um Ultimate, o(s) próximo(s) 2 uso(s) da Habilidade de Campo Golpe Relâmpago não consome(m) Energia de Habilidade de Campo.",
+      "en": "774dfe6d"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Ferimento",
+      "description": "Todos os ataques de Tosen aplicam Ferimento. Cada acúmulo de Ferimento causa dano igual a 2% do ATK de quem o aplicou a cada segundo por 10 s, acumulando até 30 vezes. Usar a Habilidade de Campo Golpe Relâmpago ativa imediatamente todos os acúmulos de Ferimento e os remove. \n \n Ferimento é uma mecânica universal de personagens. Os acúmulos de Ferimento de personagens diferentes podem se somar, mas o dano é calculado separadamente com base no ATK de cada um.",
+      "en": "12617af0"
+    },
+    {
+      "name": "Privação Sensorial",
+      "description": "As Habilidades de Campo de Tosen reduzem a Resistência a Perfuração dos inimigos em 12% por 10 s ao acertar, acumulando até 3 vezes.",
+      "en": "9e49732d"
+    },
+    {
+      "name": "Onda Sonora Desorientadora",
+      "description": "Aumenta o dano da técnica Estocada de Suzumushi em 100% e o de Tsuishiki - Estocada de Suzumushi em 100%.",
+      "en": "6e0eb78b"
+    },
+    {
+      "name": "Justiça Ensanguentada",
+      "description": "Ao atacar inimigos com Ferimento, cada acúmulo de Ferimento aumenta a Taxa Crít. de Tosen em 4%, até um aumento máximo de 24%.",
+      "en": "a8b14585"
+    }
+  ]
+}

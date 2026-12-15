@@ -1,0 +1,86 @@
+{
+  "slug": "toshiro",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Reine sobre os céus gélidos, Hyorinmaru",
+      "description": "Toshiro empunha Hyorinmaru e golpeia 5 vezes, causando dano igual a 215%~537.5% do ATK e acumulando Pressão Espiritual. ~~Investida do Dragão de Gelo~~ Tenso Jyurin \n Toshiro condensa vapor d'água em um dragão de gelo que acerta 5 vezes, causando dano total igual a 568%~1420% do ATK. Cada golpe acertado carrega Flor de Gelo conforme o número de acertos. \n Esquivar ou contra-atacar não interrompe a sequência de ataques. Se o ataque for Interrompido, Tenso Jyurin é removido antes da hora. ~~Daiguren - Bando de Pilares de Gelo~~ Estado Bankai \n Toshiro condensa espinhos de gelo de longo alcance que acertam até 5 vezes, causando dano total igual a 755% do ATK. Cada acerto adiciona um acúmulo de Gume de Gelo. Cada golpe acertado carrega Flor de Gelo conforme o número de acertos. \n Toshiro pode usar ataques básicos em movimento.",
+      "en": "d9204dbd"
+    },
+    "Technique": {
+      "name": "Muralha de Gelo",
+      "description": "Toshiro cria na hora enormes cristais de gelo e os dispara à frente, causando dano igual a 105%~262.5% do ATK e acumulando Pressão Espiritual. Inimigos atingidos pela técnica recebem 5 Pontos de Congelamento. Após usar a técnica, cria à frente uma área cheia de pilares de gelo. Os pilares de gelo explodem em 2.5 segundos, causando dano igual a 67%~167.5% do ATK aos inimigos na área, aplicando 5 Pontos de Congelamento a eles e concedendo Pressão Espiritual a Toshiro. ~~Mergulho do Dragão de Gelo~~ Requer Pressão Espiritual máxima \n Toshiro salta no ar, guiando um dragão de gelo que mergulha e se choca contra o inimigo à frente. Isso causa dano igual a 577.5% do ATK e aplica 10 Pontos de Congelamento. Toshiro então entra em Tenso Jyurin, durante o qual seus ataques básicos são substituídos por Investida do Dragão de Gelo. Isso dura 2 sequências de Investida do Dragão de Gelo ou 10 segundos. ~~Daiguren - Hyoryu Senbi~~ No estado Bankai com 5 acúmulos de Gume de Gelo \n Toshiro bate suas asas de gelo e mergulha contra o inimigo, desferindo um corte congelante que causa dano igual a 642.5% do ATK e aplica 10 Pontos de Congelamento ao inimigo. Ao usar a técnica, Toshiro entra em estado de Invencibilidade, e você pode tocar no botão de contra-ataque para usar Ryusenka.",
+      "en": "2e0d92b4"
+    },
+    "Ultimate": {
+      "name": "Bankai - Daiguren Hyorinmaru",
+      "description": "Toshiro cobre o corpo de gelo e entra no estado Bankai. Nesse estado, Toshiro pode voar acima do chão, e todos os seus golpes são substituídos por outros mais poderosos. ~~Hyoten Hyakkaso~~ No estado Bankai com Energia de Ultimate máxima \n Toshiro canaliza correntes de ar congelante, fazendo inúmeras flores de gelo desabrocharem no corpo do inimigo. Isso causa dano igual a 2760% do ATK e consome todas as Flores de Gelo. Cada Flor de Gelo consumida concede 6% extra de multiplicador de dano. Usar esta habilidade encerra o estado Bankai.",
+      "en": "592a60a2"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Toshiro recua para ganhar distância e investe contra o inimigo para contra-atacar, causando dano igual a 1250% do ATK, aplicando 15 Pontos de Congelamento e ganhando Pressão Espiritual. ~~Ryusenka~~ Estado Bankai \n Toshiro estoca à frente e envolve o inimigo em uma enorme cruz de gelo, causando dano igual a 1500% do ATK e aplicando 15 Pontos de Congelamento, além de aplicar 2 acúmulos de Gume de Gelo a si mesmo. O dano do contra-ataque usado ao tocar ativamente no botão de contra-ataque é reduzido para 25%.",
+      "en": "996bc0df"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Toshiro ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "f8fdd28f"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Em Nome da Neve",
+      "description": "Ao entrar no estado Bankai, ganha imediatamente 3 Flores de Gelo. Todo o dano causado por Toshiro aumenta em 25%.",
+      "en": "4878c730"
+    },
+    "2": {
+      "name": "Mergulho",
+      "description": "Aumenta a Taxa Crít. em 20% por 8 segundos após usar uma técnica ou contra-ataque. Acumula até 2 vezes.",
+      "en": "61596524"
+    },
+    "3": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate e Contra-ataque em 2.",
+      "en": "bde8e2d6"
+    },
+    "4": {
+      "name": "Talento",
+      "description": "Aumenta todo o dano de técnicas em 150%.",
+      "en": "f6de9424"
+    },
+    "5": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate e Contra-ataque em 2.",
+      "en": "bde8e2d6"
+    },
+    "6": {
+      "name": "Trono de Geada",
+      "description": "Enche na hora a Pressão Espiritual ao máximo no início da batalha. O Ultimate Hyoten Hyakkaso ganha Dano Crít. extra igual aos acúmulos atuais de Reforço x40%. Cada acúmulo de Reforço consumido aumenta o dano do ataque básico em 60% por 8 segundos.",
+      "en": "6dc3c4b2"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Flor de Gelo",
+      "description": "Toshiro se carrega ao usar seus ataques básicos Investida do Dragão de Gelo e Daiguren - Bando de Pilares de Gelo, sua Técnica Daiguren - Hyoryu Senbi e seu Contra-ataque Ryusenka. Carregar até certo nível gera 1 Flor de Gelo, até um máximo de 8. O número de Flores de Gelo é exibido em cristais de gelo em forma de cruz à esquerda do HP. \n Quando Toshiro usa seu Ultimate Hyoten Hyakkaso, todas as Flores de Gelo são consumidas para causar 6% de dano adicional para cada uma.",
+      "en": "20150e35"
+    },
+    {
+      "name": "Acumulação",
+      "description": "Ao usar um ataque básico em movimento no estado Bankai, Toshiro ganha 1 acúmulo de Reforço, até 5 acúmulos. \n Quando Toshiro usa seu Ultimate Hyoten Hyakkaso, todos os acúmulos de Reforço são consumidos para causar 5% de Dano Espiritual adicional para cada acúmulo consumido. Se 5 acúmulos de Reforço forem consumidos, a Pressão Espiritual de Toshiro é enchida ao máximo na hora em que o estado Bankai termina.",
+      "en": "f3418e28"
+    },
+    {
+      "name": "Toda Água É Minha Arma",
+      "description": "Quando Toshiro entra no estado Bankai, cada Flor de Gelo concede 6% de Energia de Ultimate. Se Toshiro usar o Ultimate Hyoten Hyakkaso em até 20 segundos, aumenta o dano do Ultimate em 80%.",
+      "en": "e511897d"
+    },
+    {
+      "name": "O Céu Está ao Meu Dispor",
+      "description": "A cada 1% de Taxa Crít. que Toshiro tem, seu ataque básico Investida do Dragão de Gelo causa 3% mais dano, até 180%.",
+      "en": "3bb2feb6"
+    }
+  ]
+}

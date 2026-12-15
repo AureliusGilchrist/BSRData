@@ -1,0 +1,81 @@
+{
+  "slug": "momo",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Estale, Tobiume",
+      "description": "Hinamori brande Tobiume sem parar, acendendo uma chama distante a cada corte, causando dano igual a 30%~75% do ATK em 4 golpes. Se o inimigo estiver perto de Hinamori quando o ataque for lançado, também causa a ele dano corpo a corpo igual a 15%~37.5% do ATK. ~~Bombardeio~~ Com a Pressão Espiritual no máximo, segure o ataque básico \n Hinamori libera um ataque de chamas mais poderoso, causando 47%~117.5% de dano em área. A habilidade pode incendiar a Armadilha de Kido e conceder 1 acúmulo de Percepção à equipe. \n \n A Pressão Espiritual de Hinamori é enchida ao máximo no início da batalha, e ela ganha Pressão Espiritual automaticamente durante a batalha.",
+      "en": "c695e3f9"
+    },
+    "Technique": {
+      "name": "Feitiço Combinado - Rede de Fogo Carmesim",
+      "description": "Hinamori estende no local do alvo, por 15 segundos, uma Armadilha de Kido tecida com Hado. Quando o ataque especial, o contra-ataque ou o Ultimate de Hinamori atinge a Armadilha de Kido, ela se incendeia e causa dano igual a 53%~132.5% do ATK. \n \n A armadilha é estendida à frente de Hinamori se o alvo estiver longe demais. Só pode haver 1 Armadilha de Kido no campo de batalha.",
+      "en": "0d919447"
+    },
+    "Ultimate": {
+      "name": "Jato de Tobiume",
+      "description": "Hinamori brande Tobiume com toda a força, lançando no inimigo uma enorme chama explosiva que causa dano igual a 150%~375% do ATK. Se o ataque atingir uma Armadilha de Kido, incendeia a armadilha e concede 2 acúmulos de Percepção à equipe.",
+      "en": "fd790553"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ao bloquear um ataque inimigo com Bakudo, Hinamori contra-ataca o inimigo com Hado, causando dano igual a 477.5% do ATK. Se o contra-ataque acertar o inimigo, concede à equipe 18.75% de aumento de Dano Espiritual por 20 s. Se o contra-ataque atingir a Armadilha de Kido, ela se incendeia e concede 1 acúmulo de Percepção à equipe.",
+      "en": "fa33c540"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Hinamori ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 s.",
+      "en": "d81e02cc"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Sentimentos Distantes",
+      "description": "O número máximo de acúmulos de Percepção aumenta para 6.",
+      "en": "2b971357"
+    },
+    "2": {
+      "name": "Lâmina da Verdade",
+      "description": "Quando Hinamori sofre dano fatal, recupera imediatamente 50% do HP máx. em vez de ficar incapacitada e ganha 3 acúmulos de Percepção. Ativa uma vez a cada 180 segundos.",
+      "en": "482c6772"
+    },
+    "3": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate e Contra-ataque em 2.",
+      "en": "bde8e2d6"
+    },
+    "4": {
+      "name": "Firme",
+      "description": "Aumenta o dano causado pelo ataque especial Bombardeio em 100%.",
+      "en": "3acb0a70"
+    },
+    "5": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate e Contra-ataque em 2.",
+      "en": "bde8e2d6"
+    },
+    "6": {
+      "name": "Flores de Ameixeira Dançantes",
+      "description": "O dano da explosão ao incendiar uma Armadilha de Kido aumenta para o número de acúmulos de Percepção x10%. Atingir o máximo de acúmulos de Percepção aumenta o dano da Explosão em 30% extra.",
+      "en": "34380784"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Conflagração",
+      "description": "Ao atingir a Armadilha de Kido, o ataque especial, o Ultimate e o contra-ataque de Hinamori a incendeiam, causam dano aos inimigos próximos e concedem o estado Percepção à equipe. \n Cada vez que a Armadilha de Kido é incendiada, a duração do efeito é estendida em 5 segundos.",
+      "en": "1fccea89"
+    },
+    {
+      "name": "Tática",
+      "description": "Com 3 ou mais acúmulos de Percepção, o Dano Espiritual da equipe aumenta em 13.5%~18% extra.",
+      "en": "7d73ff9e"
+    },
+    {
+      "name": "Plena Floração",
+      "description": "Aumenta a Taxa de Recarga de Energia de Ultimate em 15%~20%.",
+      "en": "e17f4bde"
+    }
+  ]
+}

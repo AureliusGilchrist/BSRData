@@ -1,0 +1,78 @@
+{
+  "slug": "kensei-bankai",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Bankai - Tekken Tachikaze",
+      "description": "Kensei golpeia o inimigo com quatro socos consecutivos, causando dano total igual a 276% do ATK e ganhando Pressão Espiritual. ~~Golpe Infundido~~ Com a Pressão Espiritual acima de 50, toque em Ataque Básico após o último golpe do Ataque Básico ou após usar uma Técnica. Kensei desfere um soco feroz, fazendo o poder infundido no inimigo irromper repetidamente. Isso consome 50 de Pressão Espiritual e acerta 10 golpes, com dano total igual a 360% do ATK. \n Após usar esta habilidade, se Kensei ainda tiver mais de 50 de Pressão Espiritual, toque em Ataque Básico para consumir mais 50 e usar Golpe Infundido de novo, com o dano aumentado em 50%.",
+      "en": "4a559bc6"
+    },
+    "Technique": {
+      "name": "Direto Poderoso",
+      "description": "Kensei investe e golpeia com seu poder armazenado, causando dano igual a 536% do ATK e ganhando Pressão Espiritual.",
+      "en": "3a68bb53"
+    },
+    "Ultimate": {
+      "name": "Gancho Explosivo",
+      "description": "Kensei acerta um golpe poderoso que provoca uma explosão, causando dano igual a 796% do ATK. Após usar esta habilidade, ganha 1 acúmulo de Intenção. ~~Barragem Trovejante~~ Com 3 acúmulos de Intenção \n Kensei canaliza poder nos dois punhos e golpeia o inimigo, terminando com um golpe explosivo. Ele consome todos os acúmulos de Intenção e causa dano igual a 2760% do ATK.",
+      "en": "a2b31bb3"
+    },
+    "Counter": {
+      "name": "Contra-ataque",
+      "description": "Ao bloquear um ataque inimigo, Kensei contra-ataca com um golpe que abala o chão e causa dano igual a 844% do ATK.",
+      "en": "06013035"
+    },
+    "Dodge": {
+      "name": "Passo Relâmpago",
+      "description": "Use o Passo Relâmpago para evitar ataques logo antes de acertarem. Esquivas Perfeitas aplicam Congelamento Temporal Verdadeiro por 1.5 segundos, durante os quais Kensei ganha 15% de velocidade de ataque e 25% de velocidade de movimento por 4 segundos. Recarga: 15 segundos.",
+      "en": "c29c0358"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "name": "Mesma Sintonia",
+      "description": "Quando a Passiva de Núcleo - Vento de Punhos Impetuoso reduz a recarga dos Ultimates dos outros aliados, toda a equipe ganha 1 acúmulo de Ataque Valente, aumentando o Dano de Impacto em 15% por 25 segundos. Aumenta a Taxa Crít. em 20%.",
+      "en": "f26028bf"
+    },
+    "2": {
+      "name": "Lâmina da Ruptura",
+      "description": "Cada acerto de um Ataque Especial aplica 1 acúmulo de Frágil ao alvo, reduzindo a Resistência a Todos os Tipos em 1.2% por 25 segundos, acumulando até 10 vezes. Aumenta o dano do Ataque Especial em 50%.",
+      "en": "40ca73b1"
+    },
+    "4": {
+      "name": "Impiedoso",
+      "description": "Quando Kensei causa um acerto crítico, toda a equipe ganha 1 acúmulo de Impiedoso, aumentando o ATK em 0.8% por 25 segundos, acumulando até 20 vezes. Após usar um Ataque Especial, aumenta o Dano Crít. em 50% por 25 segundos.",
+      "en": "7d70f9c3"
+    },
+    "6": {
+      "name": "Golpe Detonante",
+      "description": "Cada acerto de um Ataque Especial aplica 1 acúmulo de Turbulência ao alvo, acumulando até 20 vezes. Quando um aliado que não seja Kensei acerta o alvo com um Ultimate, todos os acúmulos de Turbulência são consumidos para ativar Ruptura da Turbulência, causando dano enorme igual a (75% do ATK de Kensei (até 10,000) x acúmulos de Turbulência) e reduzindo também a Pressão Espiritual do alvo. O alvo então recebe Ferida Dilacerante, aumentando o dano que sofre em 10% por 25 segundos. Ruptura da Turbulência conta como um Ultimate e é afetada pelos bônus do aliado que a ativou.",
+      "en": "89aa2ccc"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Vento de Punhos Impetuoso",
+      "description": "Quando Kensei usa seu Ultimate - Gancho Explosivo, a recarga restante dos Ultimates dos outros aliados é reduzida em 1.25 segundo(s). Se a equipe tiver 1/2 outros personagens de Impacto, a redução de recarga da sua Passiva de Núcleo - Vento de Punhos Impetuoso é multiplicada por 2/4, e os bônus dos seus Reforços Passivos - Vendaval Esmagador, Fúria Justa e Impaciente são multiplicados por 2/4.",
+      "en": "c9f8ab0b"
+    },
+    {
+      "name": "Vendaval Esmagador",
+      "description": "Cada acerto de um Ataque Especial aplica 1 acúmulo de Pressão do Vento ao alvo, acumulando até 20 vezes. Quando um aliado de Impacto que não seja Kensei acerta um ataque, 1 acúmulo de Pressão do Vento é consumido para ativar Ruptura da Pressão do Vento, causando Dano de Impacto extra igual a (ATK de Kensei x 25%). Os personagens de Impacto da equipe então ganham 1 acúmulo de Reforço da Pressão do Vento, aumentando o Dano Crít. em 2% por 25 segundos, acumulando até 20 vezes. Ruptura da Pressão do Vento conta como um Ataque Especial e é afetada pelos bônus do aliado que a ativou.",
+      "en": "1dc74dd3"
+    },
+    {
+      "name": "Fúria Justa",
+      "description": "Após usar o Ultimate, toda a equipe ganha Valor, aumentando o ATK em 8% por 30 segundos. Kensei também ganha Repreensão, aumentando seu ATK em 1.5% por 30 segundos.",
+      "en": "1899e498"
+    },
+    {
+      "name": "Impaciente",
+      "description": "Aumenta a Taxa de Recarga de Ultimate em 10%.",
+      "en": "61731613"
+    }
+  ]
+}

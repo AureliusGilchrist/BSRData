@@ -61,5 +61,78 @@
       "name": "Atracción abisal",
       "description": "Aumenta el daño de la técnica en 60% extra cuando Gin ataca a un enemigo afectado por debuffs."
     }
-  ]
+  ],
+  "machine": {
+    "skills": {
+      "Basic Attack": {
+        "name": "Atraviésalo, Shinso",
+        "description": "Gin golpea velozmente 5 veces al enemigo de delante con Shinso, infligiendo daño igual al 820% del ATK y aplicando 40 de Escala de empalamiento. \n Gin también acumula Presión espiritual si su ataque golpea al enemigo. ~~Penetración de la cola de serpiente~~ Pulsa ataque básico tras activar una esquiva perfecta, al usar Lluvia de lanzas o Lanza quiebrahojas \n Gin empala velozmente al enemigo con Shinso, infligiendo daño igual al 675% del ATK y aplicando 30 de Escala de empalamiento. \n Al acertar, aumenta la Presión espiritual de Gin. ~~Estocada relámpago~~  ~~Estocada de lanza~~ Mantén pulsado el ataque básico con 50 o más de Presión espiritual \n Gin lanza una estocada con Shinso, infligiendo daño igual al 550% del ATK y aplicando 15 de Escala de empalamiento. \n Al acertar, el tiempo de recuperación de los puntos de técnica se reduce en 1 segundo(s). ~~Lluvia de lanzas~~ Pulsa rápidamente o mantén pulsado el ataque básico con al menos 50 de Presión espiritual tras una Estocada de lanza \n Gin salta por encima del enemigo y extiende Shinso para atacar en el aire, infligiendo daño igual al 825% del ATK y aplicando 25 de Escala de empalamiento. \n Al acertar, el tiempo de recuperación de los puntos de técnica se reduce en 2 segundo(s).",
+        "en": "678e45c3"
+      },
+      "Technique": {
+        "name": "Shinso desenvainada",
+        "description": "Gin entra en estado de carga, consumiendo 1 punto de técnica por carga para aumentar la potencia de la técnica. Soltar el botón de la habilidad o agotar todos los puntos de técnica activa un ataque según el total de puntos consumidos durante la carga. \n Gin es invencible durante la carga. \n Recupera 1 punto de técnica automáticamente cada 10 segundos. ~~Lanza penetrante~~ Consume 1 punto de técnica \n Gin extiende Shinso al instante para atacar al enemigo, infligiendo daño igual al 575% del ATK y aplicando 12 de Escala de empalamiento. ~~Lanza de la sombra de serpiente~~ Consume 2 puntos de técnica \n Gin extiende Shinso para atacar a todos los enemigos en un área en abanico, infligiendo daño igual al 1150% del ATK y aplicando 24 de Escala de empalamiento. ~~Lanza quiebrahojas~~ Consume 3 puntos de técnica \n Gin corta velozmente al enemigo varias veces, se lanza a su espalda y lo eleva por los aires, infligiendo daño igual al 2300% del ATK y aplicando 36 de Escala de empalamiento.",
+        "en": "aef69f05"
+      },
+      "Ultimate": {
+        "name": "Bankai - Kamishini no Yari",
+        "description": "Gin se acerca velozmente al enemigo y lanza varios cortes. Luego libera su Bankai y asesta un golpe letal mucho más rápido que en estado Shikai, infligiendo daño igual al 4050% del ATK y aplicando 60 de Escala de empalamiento.",
+        "en": "eecc4dc2"
+      },
+      "Counter": {
+        "name": "Contraataque",
+        "description": "Gin aprovecha la apertura del enemigo y contraataca con Shinso, infligiendo daño igual al 1600% del ATK y aplicando 50 de Escala de empalamiento. \n Gin gana 1 punto(s) de técnica si contraataca con éxito.",
+        "en": "d0dfc766"
+      },
+      "Dodge": {
+        "name": "Paso relámpago",
+        "description": "Usa el Paso relámpago para evitar los ataques justo antes de que impacten. Las esquivas perfectas aplican Congelación temporal verdadera durante 1.5 segundos, en los que Gin Ichimaru gana un 15% de velocidad de ataque y un 25% de velocidad de movimiento durante 4 segundos. Enfriamiento: 15 segundos. \n Gin gana 1 punto de técnica al activar una esquiva perfecta.",
+        "en": "b2b02b5f"
+      }
+    },
+    "boundaries": {
+      "1": {
+        "name": "Boca devoradora",
+        "description": "Gana 3 puntos de técnica de inmediato al entrar en batalla. Restaura por completo los puntos de técnica tras usar el Ultimate.",
+        "en": "dc3aeecd"
+      },
+      "2": {
+        "name": "Cacería humana",
+        "description": "Por cada 1 punto de técnica consumido, el daño crítico del siguiente Ultimate aumenta un 35%, acumulable hasta 6 veces. Golpear al enemigo con el último golpe del ataque básico reduce el tiempo de recuperación de los puntos de técnica en 2 segundos.",
+        "en": "ab3437a3"
+      },
+      "4": {
+        "name": "Semblante gélido",
+        "description": "El daño de Empalamiento aumenta un 100%.",
+        "en": "1f0b8343"
+      },
+      "6": {
+        "name": "Disolución celular",
+        "description": "El Ultimate aplica Veneno de serpiente al enemigo, infligiendo daño igual al 50% del ATK cada segundo. El Veneno de serpiente explota tras 12 segundos, infligiendo más daño igual al 40% del daño total infligido por Gin en ese período de 12 segundos, hasta 2,500 del ATK actual de Gin. Al cargar una técnica, se lanza un ataque de estocada adicional en área amplia sin interrumpir la carga (hasta el 600% del ATK según el tiempo de carga).",
+        "en": "d79ab012"
+      }
+    },
+    "corePassives": [
+      {
+        "name": "Cien hojas",
+        "description": "Los ataques de Gin aplican Escala de empalamiento al enemigo. Al llegar a 100, activa Empalamiento una vez, infligiendo daño igual al 500% del ATK de Gin al objetivo. \n Además de los ataques de Gin, los ataques especiales, técnicas, habilidades de campo, Ultimates y contraataques de sus compañeros también aplican 35 de Escala de empalamiento al enemigo. Enfriamiento: 1 segundo. El Empalamiento activado por ataques de compañeros cuenta como activado por los ataques de Gin.",
+        "en": "5a357937"
+      },
+      {
+        "name": "Disfraz",
+        "description": "Aumenta la tasa de carga de Presión espiritual un 100% al acertar un ataque básico.",
+        "en": "fbf57c6d"
+      },
+      {
+        "name": "Al acecho",
+        "description": "Cada vez que se activa el daño de Empalamiento, el tiempo de recuperación de los puntos de técnica se reduce en 5 segundos. Enfriamiento: 4 segundos.",
+        "en": "35b8c373"
+      },
+      {
+        "name": "Hacia el abismo",
+        "description": "Aumenta el daño de la técnica un 60% extra al atacar a enemigos afectados por efectos negativos.",
+        "en": "7de9c9e8"
+      }
+    ]
+  }
 }
