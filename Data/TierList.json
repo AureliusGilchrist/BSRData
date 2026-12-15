@@ -17,13 +17,18 @@
         "szayelaporro",
         "soi-fon",
         "mayuri",
-        "nelliel",
-        "kenpachi",
         "aizen"
       ]
     },
     {
       "tier": "A",
+      "characters": [
+        "kenpachi",
+        "nelliel"
+      ]
+    },
+    {
+      "tier": "B",
       "characters": [
         "gin",
         "toshiro",
@@ -33,7 +38,7 @@
       ]
     },
     {
-      "tier": "B",
+      "tier": "C",
       "characters": [
         "tosen",
         "grimmjow",
@@ -43,7 +48,7 @@
       ]
     },
     {
-      "tier": "C",
+      "tier": "D",
       "characters": [
         "byakuya",
         "ikkaku",
@@ -55,7 +60,7 @@
       ]
     },
     {
-      "tier": "D",
+      "tier": "E",
       "characters": [
         "ichigo-initial",
         "orihime",
@@ -64,10 +69,6 @@
         "uryu",
         "chad"
       ]
-    },
-    {
-      "tier": "E",
-      "characters": []
     },
     {
       "tier": "TBD",
