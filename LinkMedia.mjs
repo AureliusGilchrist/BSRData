@@ -7,7 +7,8 @@
  *   node LinkMedia.mjs --dry-run       only report what would change
  *   node LinkMedia.mjs --local         use the local Artwork/ folder instead of the live list
  *   node LinkMedia.mjs --files <list>  use a saved file list: one path per line
- *                                      ("Images/aizen/art.png"), or a copy of
+ *                                      ("Images/aizen/art.png", optionally
+ *                                      followed by its md5), or a copy of
  *                                      media-manifest.json
  *   node LinkMedia.mjs --data <folder> update the Characters/ and Banners/ in that
  *                                      folder instead of the ones next to this file
@@ -132,7 +133,9 @@ function savedKeys(file) {
     if (!doc || typeof doc.files !== 'object') throw new Error(`${file} is malformed`);
     keys = Object.keys(doc.files);
   } else {
-    keys = text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+    // One file per line: "Images/<path>", optionally followed by its md5
+    // (the form the site's Deploy and Promote workflows save).
+    keys = text.split(/\r?\n/).map((line) => line.trim().split(/\s+/)[0]).filter(Boolean);
   }
   // An empty list would look like every file had vanished.
   if (!keys.length) throw new Error(`${file} lists no files`);
