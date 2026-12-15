@@ -112,7 +112,8 @@
   "perfectStamps": [],
   "rarity": "SSR",
   "rationale": [
-    "At B1 and higher, no Ult Charge is required."
+    "At B1 and higher, no Ult Charge is required.",
+    "Vasto Lorde's technique grants Brutal upon cast; the technique can be cancelled immediately with a dodge or counter, and upon next swap in, VL will skip to the 5th hit of his basic attack combo. 150% Ult Charge is not enough to have his Ultimate ready however. 4% more is required."
   ],
   "recommendedStopBoundary": 6,
   "recommendedStopBoundaryF2P": 1,
@@ -173,7 +174,7 @@
       "variant": null
     },
     {
-      "description": "Fully-Hollowfied Ichigo swings downward with brute force, dealing damage equal to 45% of ATK and allowing him to counter an enemy's Spiritual Pressure attack. \n If successful, tap Basic Attack to follow up with a counterattack. Fully-Hollowfied Ichigo quickly overpowers the enemy, then drags and slams them, dealing damage equal to 1765% of ATK. Gains Brutal upon successfully countering an enemy's Spiritual Pressure attack. ~~Counter~~ Sucecssfully perform a Counter during the Basic Attack - Savage Combo or any Special Attack, then tap Basic Attack \n After blocking an enemy's attack, Fully-Hollowfied Ichigo overpowers them, then drags and brutally slams them, dealing damage equal to 1765% of ATK. \n Tap Basic Attack afterwards to immediately follow up with the 4th hit of his Basic Attack - Savage Combo.",
+      "description": "Fully-Hollowfied Ichigo swings downward with brute force, dealing damage equal to 45% of ATK and allowing him to counter an enemy's Spiritual Pressure attack. \n If successful, tap Basic Attack to follow up with a counterattack. Fully-Hollowfied Ichigo quickly overpowers the enemy, then drags and slams them, dealing damage equal to 1765% of ATK. Gains Brutal upon successfully countering an enemy's Spiritual Pressure attack. ~~Counter~~ Successfully perform a Counter during the Basic Attack - Savage Combo or any Special Attack, then tap Basic Attack \n After blocking an enemy's attack, Fully-Hollowfied Ichigo overpowers them, then drags and brutally slams them, dealing damage equal to 1765% of ATK. \n Tap Basic Attack afterwards to immediately follow up with the 4th hit of his Basic Attack - Savage Combo.",
       "icon": "/Images/_shared/skill-counter.png",
       "kind": "Counter",
       "name": "Counter",
