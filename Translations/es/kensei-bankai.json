@@ -1,0 +1,65 @@
+{
+  "slug": "kensei-bankai",
+  "lang": "es",
+  "source": {
+    "title": "Kensei Muguruma",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kensei_Muguruma",
+    "revision": 7708
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Bankai: Tekken Tachikaze~~ Kensei lanza continuamente golpes con sus puños de hierro contra el enemigo, infligiendo 4 impactos que suman un 276% de poder de ataque y acumulando su propia presión espiritual. ~~Ataque especial - Golpe de infusión~~ Kensei lanza un golpe feroz al enemigo y hace estallar continuamente la energía canalizada en el cuerpo de este, consumiendo 50 puntos de presión espiritual y asestando 10 golpes que suman un daño equivalente al 360% de su poder de ataque. Tras utilizar esta habilidad, si tu presión espiritual se mantiene por encima de 50, puedes pulsar el botón de ataque básico para consumir otros 50 puntos de presión espiritual y lanzar de nuevo Golpe de Infusión, aumentando el daño infligido en un 50%."
+    },
+    "Technique": {
+      "description": "~~¡Directo y contundente!~~ Kensei carga ferozmente hacia adelante, liberando el poder acumulado contra el enemigo, infligiendo un daño de ataque del 536% y acumulando su propia presión espiritual."
+    },
+    "Ultimate": {
+      "description": "~~¡Uppercut Explosivo!~~ Kensei lanza un golpe majestuoso contra el enemigo, provocando una explosión que inflige un daño de ataque del 796%. Tras usar esta habilidad, obtienes 1 acumulación de Intención. ~~¡Bombardeo estruendoso!~~ (Al tener 3 acumulaciones de Intención): Kensei canaliza energía en ambos puños y golpea al enemigo de forma continua, para finalmente lanzar un golpe explosivo que consume todos los stacks de Intención e inflige un daño de ataque del 2760%."
+    },
+    "Counter": {
+      "description": "Tras bloquear el ataque enemigo, Kensei responde con un contraataque lo suficientemente potente como para hacer temblar el suelo, infligiendo un daño de ataque del 844%."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque de un enemigo está a punto de impactar, puedes usar Shunpo para esquivarlo. Al activar una Esquiva extrema, el enemigo queda bajo el efecto de [Parada temporal absoluta] durante 1,5 segundos, y la velocidad de ataque de Kensei aumenta un 15%, mientras que su velocidad de movimiento aumenta un 25% durante 4 segundos. Este efecto tiene un tiempo de reutilización de 15 segundos."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Al reducir el tiempo de reutilización de las ultimates de otros compañeros de equipo mediante la pasiva principal Ráfaga de puños, todo el equipo obtiene 1 acumulación del efecto Asalto de Combate: el ATK aumenta un 15% durante 25 segundos. \n • La tasa Crítica aumenta un 20%."
+    },
+    "2": {
+      "description": "• Al lanzar un ataque especial, cada golpe aplica 1 acumulación de Fragil al objetivo: reduce todos los tipos de resistencia en un 1,2% durante 25 segundos, hasta un máximo de 10 acumulaciones. \n • El daño de tu propio ataque especial aumenta un 50%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• Cuando Kensei asesta un golpe crítico, todo el equipo obtiene 1 acumulación del efecto Sin piedad: el ataque aumenta un 0,8% durante 25 segundos, hasta un máximo de 20 acumulaciones. \n • Tras lanzar un ataque especial, el daño crítico aumenta un 50% durante 25 segundos."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Al lanzar un ataque especial, se aplica 1 acumulación de Turbulencia al objetivo por cada golpe de daño infligido, hasta un máximo de 20 acumulaciones. \n • Cuando compañeros de equipo distintos a Kensei utilizan una ultimate para golpear al objetivo, se consumen todas las acumulaciones de Turbulencia para liberar la habilidad Explosion de Turbulencia, que inflige un daño masivo. El valor del daño es (75% x ATK de Kensei (ataque limitado a 10000) x Acumulaciones de Turbulencia); además, reduce la presión espiritual del objetivo. Posteriormente, se aplica Ruptura al objetivo: el daño recibido aumenta un 10% durante 25 segundos. \n • Explosion de Turbulencia se considera una ultimate y se ve afectada por los buffs propios de los compañeros de equipo."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Ráfaga de puños",
+      "description": "Cuando Kensei lanza su ultimate Uppercut Explosivo, el tiempo de reutilización de las ultimates de otros compañeros de equipo que se encuentren en espera se reduce en 1,25 segundos. Cuando hay 1 o 2 personajes de tipo Strike en el equipo además de Kensei, la reducción del tiempo de reutilización que otorga la pasiva principal Ráfaga de puños pasa a ser de 2/4 del valor original, y los efectos de mejora de las pasivas potenciadas Vendaval Aplastante, Furor Justiciero e Impaciente pasan a ser de 2/4 del valor original."
+    },
+    {
+      "name": "Vendaval Aplastante",
+      "description": "Al lanzar un ataque especial, cada golpe infligido aplicará 1 acumulación de Presión de viento al objetivo, hasta un máximo de 20 acumulaciones. Cuando un compañero de equipo de tipo Strike que no sean Kensei acierta un ataque, se consume 1 acumulación de Presión de viento y se activa la habilidad Ruptura de presión de viento, capaz de infligir daño de Strike adicional equivalente a (ATK de Kensei x 25%) tras esto, los personajes de tipo Strike del equipo obtienen 1 acumulación de Amplificación de presión de viento: el daño crítico aumenta un 2% durante 25 segundos, acumulable hasta 20 veces. Ruptura de presión de viento se considera un ataque especial y se ve afectada por los buffs propios de los compañeros."
+    },
+    {
+      "name": "Furor Justiciero",
+      "description": "Tras lanzar la ultimate, todo el equipo obtiene Valor: el ATK aumenta un 8% durante 30 segundos, además, el usuario obtiene Reproche: el ATK aumenta un 1,5% durante 30 segundos."
+    },
+    {
+      "name": "Impaciente",
+      "description": "La eficiencia de carga de la ultimate propia aumenta un 10%."
+    }
+  ]
+}

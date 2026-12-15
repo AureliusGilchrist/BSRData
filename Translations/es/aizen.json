@@ -1,0 +1,68 @@
+{
+  "slug": "aizen",
+  "lang": "es",
+  "source": {
+    "title": "Sōsuke Aizen",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/S%C5%8Dsuke_Aizen",
+    "revision": 7433
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico~~ Aizen blande su espada e inflinge 5 golpes de daño al enemigo frente a el causando 602% de su ATK. Si el golpe final acierta cuando tienes 3 Puntos de presión espiritual, Aizen entrará en estado Intimidación de presión espiritual si no, el ganará 1 stack de Presión espiritual. Durante un ataque básico, usar esquiva o contraataque no interrumpirá la secuencia de ataque actual. ~~Ataque básico en estado Kyoka Suigetsu~~ Aizen desata su kido mientras empuña su espada, infligiendo 5 golpes de daño a los enemigos frente a el haciendo un daño igual al 2290% de su ATK y ganando 1 stack de Presión espiritual con cada golpe de los 3 primeros golpes, mientras que los dos ultimos desatan Kurohitsugi ataques considerados habilidad de campo. Durante su ataque básico, usar evasión y contraataque no interrumpirá la secuencia de ataque básico. \n Despues de que se active Kurohitsugi el ataque básico en estado de Kyoka Suigetsu volvera a ser un ataque básico normal."
+    },
+    "Technique": {
+      "description": "Aizen retrocede y lanza un golpe de espada que inflinge un daño igual al 516% de su ATK y obtiene 1 stack de Presión espiritual. Dentro de los 6 segundos despues de lanzar la habilidad, los botones de técnica y ataque básico se activarán; al pulsarlos, se activará una técnica de segunda etapa o un ataque básico, respectivamente. Activar la técnica en el momento exacto del ataque enemigo tambien aumentará el daño tanto de la técnica de segunda etapa como del ataque básico en 25%. ~~·Primera etapa~~ Aizen lanza Hado nº63: Raikoho hacia adelante, atrayendo enemigos e infligiendo daño igual al 516% de su ATK, a la vez que obtiene 1 stack de Presión espiritual. Realizar un ataque básico despues de usar esta habilidad conectará directamente con el tercer golpe del ataque básico. ~~·Segunda etapa~~ Aizen atraviesa instantaneamente al enemigo frente a el, infligiendo un daño igual al 514% de su ATK y obteniendo 1 stack de Presión espiritual. Tras usar esta habilidad, al ejecutar un ataque básico, se conectará directamente con el tercer golpe de dicho ataque."
+    },
+    "Ultimate": {
+      "description": "Aizen desata su zanpakuto, infligiendo daño a los enemigos igual al 866% de su ATK y activando el estado Kyoka Suigetsu por 18 segundos. Aizen entrará en estado Intimidacion de presion espiritual todo el tiempo y podra lanzar ataques básicos mejorados que incluyen Kurohitsugi. \n Durante Kyoka Suigetsu, Aizen podra lanzar 1 habilidad de campo mejorada Me mantendre en el cielo y la mejora de daño de Supresion completa aplicada a la habilidad de campo se aumenta por 4 veces."
+    },
+    "Counter": {
+      "description": "Despues de bloquear el ataque del enemigo, Aizen rapidamente blande su espada para contraatacar infligiendo daño igual al 838% de su ATK y obteniendo 1 stack de Presión espiritual, mientras que tambien aplica 3 stacks de Estrago al enemigo por cada golpe de los 3 primeros que des al enemigo."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Aizen obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "Todo el daño del equipo aumenta en 30% ~~Supremacia~~ Aizen posee dos tipos de energia: Cantidad de habilidad de campo y Valor de supresión. Aizen puede acumular Cantidad de habilidad de campo al atacar en el campo y usarla para desatar habilidades de campo Kurohitsugi. \n • El Valor de supresión se acumulará cuando los ataques de otros compañeros impacten. Si solo queda Aizen en el equipo, todos los ataques, excepto la habilidad Me mantendré en el cielo, tambien acumularán Valor de supresión. Cuando Valor de supresión alcance su máximo, entrará en el estado Supresión completa. En ese momento, al liberar la habilidad de campo en segundo plano, se consumirá todo el Valor de supresión para aumentar el daño de la habilidad de campo en 150%. \n • Durante el estado Kyoka Suigetsu, el efecto de mejora de daño aumentara en 500% pero valor máximo necesario de Valor de supresión será el doble. \n • Cuando Aizen ataca en el campo, acumula puntos de habilidad de campo. Al alcanzar el máximo, puede usar Kurohitsugi, que inflinge daño igual al 876% de su ATK y aplica un stack de Estrago a los enemigos que golpee. En el estado Kyoka Suigetsu, Kurohitsugi no se puede activar haciendo click en las habilidades de campo. \n Estrago: Lanzar la habilidad de campo Hado 90 Kurohitsugi o hacer contraataque inflingira Estrago, que reduce todas las resistencias al daño al enemigo por 18 segundos. ~~Me quedaré en el cielo~~ Cambia inmediatamente a Aizen y lanza un golpe final que inflinge daño al enemigo igual al 1650% de su ATK. Usar esta habilidad eliminará el estado Kyoka Suigetsu de la ultimate. Si el boton de habilidad de campo esta activa y Aizen es el unico personaje que queda del equipo despues de lanzar la ultimate, haz click en el boton de ultimate de nuevo durante el estado Kyoka Suigetsu lanzara la habilidad de campo Me mantendré en el cielo. ~~Hipsosis completa~~ Cambia inmediatamente a Aizen y entra al campo para infligir daño al enemigo igual al 258% de su ATK y aumentando el daño espiritual en 15% por 10 segundos."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Entra en Supresion completa cuando entra a la batalla, cuando Aizen lanza una habilidad de campo cuando no esta en el campo cuando esta en estado Supresion completa, el gana 50% de energia de habilidad de campo."
+    },
+    "2": {
+      "description": "Todos los personajes del equipo hacen 20% más de daño espiritual."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "• El ataque básico, tecnicas y contraataques ignoran el 50% de la DEF del enemigo, cada stack de Estrago aplicado al enemigo aumentara la DEF ignorada en 5% \n • Cuando Aizen es cambiado por la habilidad de campo, el puede lanzar un contraataque. Este efecto se podrá lanzar cada 20 segundos. \n • Aumenta los stacks de Estrago en 3."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Cuando lanzas la habilidad de campo, la tasa critica actual se multiplica por 2. Cualquier exceso de tasa critica se convierte en daño critico para ese ataque en un ratio de 1:1."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Batalla de presion espiritual",
+      "description": "Aizen puede obtener Presión espiritual mediante diversos metodos de ataque. Al alcanzar 3 stacks de Presión espiritual puede liberar cualquier habilidad de campo o dando el ultimo golpe de sus ataques básicos entrara en un estado de Intimidacion presión espiritual durante 10 segundos. Durante Intimidacion de presión espiritual, los Puntos de presión espiritual obtenidos se convertiran en Puntos de presión espiritual mejorados. Aizen consumira todos los Puntos de presión espiritual mejorados al liberar la habilidad de campo Kurohitsugi cada golpe exitoso consumira 1 stack. Si se consumen 3 puntos a la vez dentro de 8 segundos, al cambiar de compañero de equipo, se liberará automaticamente su contraataque, cuyo daño y eficacia de reduccion de presion espiritual se reducira 50%. Ademas por cada Puntos de presión espiritual mejorados consumido, todo el equipo obtendrá un stack de Escudo de ilusión por 8 segundos, hasta un máximo de 3 stacks."
+    },
+    {
+      "name": "Quitar el polvo",
+      "description": "Si Aizen esta en el estado Supresión completa cuando lanza su habilidad de campo mientras no este en campo, el daño de su proxima habilidad de campo Kurohitsugi aumentará en 150%."
+    },
+    {
+      "name": "Forma contaminada",
+      "description": "Al usar la habilidad de campo Kurohitsugi, cada Punto de presión espiritual mejorado consumido aplicara una stack adicional de Estrago al objetivo, hasta un maximo de 6 stacks adicionales. El efecto Estrago se aumenta en 3%."
+    },
+    {
+      "name": "Falsa percepcion",
+      "description": "Durante el estado Kyoka Suigetsu el ATK de todos los personajes del equipo aumenta en 15%."
+    }
+  ]
+}

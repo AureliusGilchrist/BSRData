@@ -1,0 +1,65 @@
+{
+  "slug": "mayuri",
+  "lang": "es",
+  "source": {
+    "title": "Kurotsuchi Mayuri",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurotsuchi_Mayuri",
+    "revision": 7447
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico~~ Mayuri golpea al objetivo a corta distancia, infligiendo 6 golpes con un total de 300% de su ATK. \n Los Ataques Normales aplican Valor de Veneno al impactar. ~~Ataque especial~~ Mayuri llama a Nemu para que le ayude en la batalla. Nemu ejecuta una patada giratoria que barre a los enemigos cercanos como un torbellino e inflige un total de 360% del ATK de Mayuri. \n Los golpes aplican Valor de Veneno."
+    },
+    "Technique": {
+      "description": "Mayuri considera qué herramienta usar y selecciona al azar una de las siguientes: Tónico de Carne, Droga Sobrehumana o Bomba de Carne. Cada habilidad lanzada acumula presión espiritual. Cuando llega al máximo, la habilidad se reemplazarña con Doble cañon. ~~·Tónico de carne~~ Restaura instantáneamente PS a todos los aliados equivalente al 32% + 360 del ATK de Mayuri. Luego restaura 120 PS cada 2 segundos durante 10 segundos. (Esta habilidad solo aparece si al menos un aliado no tiene PS al máximo). ~~·Droga sobrehumana~~ Ralentiza a los enemigos dentro del alcance durante 5.2 segundos y aumanta el daño que reciben los enemigos en 18% durante 25 segundos. ~~·Bomba de carne~~ Mayuri lanza una Bomba de Carne a los enemigos que tiene al frente, infligiendo un daño igual al 512% de su ATK y reduciendo adicionalmente su Presión Espiritual en 640. (Los golpes aplican Valor de Veneno). ~~·Doble Cañon~~ Mayuri lanza una Bomba de Carne y una droga sobrehumana simultaneamente, infligiendo un daño igual al 512% de su ATK a los enemigos dentro del alcance, reduciendo su Presión Espiritual en 640 y aplicando Valor de Veneno, ralentiza a los enemigos dentro del alcance durante 5.2 segundos y aumenta el daño que reciben en 18% durante 25 segundos."
+    },
+    "Ultimate": {
+      "description": "Mayuri libera su Bankai atacando una gran área frontal e infligiendo un daño total equivalente al 640% del ATK y dejando en el campo un charco de veneno que dura 25 segundos que hace un total de 148% de ATK mientras el enemigo este dentro de esa area. \n Tras lanzar la ultimate, todos los aliados obtienen un 5.2% de Maestria de habilidades durante 35 segundos. (No se puede stackear)"
+    },
+    "Counter": {
+      "description": "Tras bloquear un ataque enemigo con Ashisogi Jizo, Mayuri invoca a Nemu para desatar una serie de ataques que infligen un daño igual al 540% del ATK de Mayuri y aplican Valor de Veneno."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Mayuri obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Emoción se puede stackear hasta 4 veces."
+    },
+    "2": {
+      "description": "• Aumenta la eficiencia de recarga de presión espiritual en 50% y la eficiencia de infligir Valor de Veneno en 100%. \n • Aumenta el daño bonus hecho por Droga sobrehumana y Doble Cañon en 5%"
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Aumenta el daño de estados/Ailment de todo el equipo igual al 20% de la recarga de ultimate de Mayuri, hasta un 50%"
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Aumenta el efecto de reducción de presión espiritual de Bomba de Carne y Doble Cañon en 50% adicional. \n • Aumenta el daño hecho en 10% cuando golpeas a un enemigo que este en disipación espiritual."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Invasión de Toxina",
+      "description": "Todos los ataques de Mayuri que inflingen daño aplican Valor de Veneno. Cuando este alcanza su máximo [100], inflige daño de Veneno equivalente al 100% del ATK de Mayuri. \n Cuando se activa el daño de Veneno, el equipo obtiene 1 stack de Emoción, lo que aumenta la Maestría de estados/Ailment de todos los aliados en un 7.5% durante 15 segundos. Se puede stackear hasta 3 veces."
+    },
+    {
+      "name": "Obsesión de investigar",
+      "description": "La eficiencia de Carga de ultimate de Mayuri aumenta un 50%."
+    },
+    {
+      "name": "Formulación",
+      "description": "El daño de estados/Ailement de Mayuri aumenta un 75%."
+    },
+    {
+      "name": "Terror",
+      "description": "Cada vez que se activa un daño de estado en un enemigo, aumenta el daño critico del que lo activo en 100% durante 30 segundos y no se puede stackear."
+    }
+  ]
+}

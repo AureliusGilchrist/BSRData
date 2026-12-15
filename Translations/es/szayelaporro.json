@@ -1,0 +1,65 @@
+{
+  "slug": "szayelaporro",
+  "lang": "es",
+  "source": {
+    "title": "Szayelaporro Granz",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Szayelaporro_Granz",
+    "revision": 7432
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Szayelaporro balancea su Zanpakuto, asestando 5 golpes con un daño total del 228% del ATK. Del tercer al quinto golpe, cada uno invoca a una Fracción para que le ayude, dejando 1 Material de Sacrificio en su ubicación original. ~~·Ataque especial~~ Detona todos los Materiales de Sacrificio en el campo, cada uno infligiendo un daño equivalente al 64% del ATK. Durante Resurrección, cada vez que se obtiene Control de inteligencia, también se obtiene la misma cantidad de stacks de Modificación brutal, hasta un máximo de 6 stacks. \n Szayelaporro ordena a sus Fracciones que ataquen continuamente a los enemigos, infligiendo 3 golpes que causan un daño total del 332% del ATK. Cada golpe deja 1 Material de Sacrificio en la ubicación original."
+    },
+    "Technique": {
+      "description": "Szayelaporro activa una trampa bajo el enemigo, atrayendo ligeramente a los enemigos cercanos e infligiendo un daño equivalente al 212% del ATK. Tras su liberación, puede encadenarse directamente con el tercer golpe del ataque básico."
+    },
+    "Ultimate": {
+      "description": "Szayelaporro libera el poder de su Zanpakuto para entrar en Resurrección. En este estado, sus ataques básicos y especiales se potencian, pero no puede moverse, esquivar ni contraatacar. Durante Resurrección, incluso fuera del campo de batalla, Szayelaporro ordena a sus Fracciones que realicen ataques combinados cada vez que un compañero en el campo inflija daño espiritual. Cada ronda de ataques combinados consta de 3 golpes, infligiendo un daño total equivalente al 336% de su ATK, y cada golpe deja 1 Material de Sacrificio en su ubicación original. \n Szayelaporro crea una muñeca del enemigo y aplasta sus órganos internos, infligiendo un daño base equivalente al 838% del ATK y consumiendo todas los stacks de Modificación brutal. Cada stack de Modificación brutal aumenta el daño de esta habilidad en un 10%. Si se consumen 6 stacks a la vez, esta habilidad garantiza un golpe crítico. Durante Resurrección, si Szayelaporro es el único personaje restante en el equipo, obtiene inmediatamente toda su Energía de ultimate."
+    },
+    "Counter": {
+      "description": "Tras neutralizar un ataque enemigo, Szayelaporro invoca dos Fracciones para atacar rápidamente al enemigo, infligiendo un daño equivalente al 500% de su ATK y dejando 3 Materiales de Sacrificio. A continuación, ejecuta automáticamente un Ataque Especial. \n Durante Resurrección, Szayelaporro no puede contraatacar activamente, y el contraataque que ejecuta al entrar en combate se reemplaza por un Ataque Especial."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Szayelaporro obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Al realizar un Ataque Especial, si hay 6 stacks de Control de inteligencia, todo el equipo obtiene un 10% adicional de Daño Espiritual durante 20 segundos. \n • Aumenta la de Carga de ultimate en 40%."
+    },
+    "2": {
+      "description": "Cada vez que se ejecuta un Ataque Especial, la Resistencia Espiritual de los enemigos alcanzados se reduce en un 10% durante 20 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• Aumenta el daño de ultimate en 600%, hasta 1800 veces el ATK de Szayelaporro. \n • La mejora proporcionada por la habilidad pasiva Experto en Investigación aumenta un 5% adicional."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Aumenta la tasa crítica de todos los ataques especiales y contraataques en 80% y el daño que infligen en 50%. Cada lanzamiento también aumenta el daño de contraataque de todo el equipo en 200% durante 20 segundos."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Final miserable",
+      "description": "• Muchos de los ataques de Szayelaporro invocan a sus Fracciones. Tras atacar, estas Fracciones se convierten en Materiales de Sacrificio en el campo. Szayelaporro puede detonarlas con un Ataque Especial para otorgar a sus compañeros stacks de Control de inteligencia. Cada stack aumenta la Maestría Espiritual en un 0.4% durante 20 segundos, hasta un máximo de 6 stacks. \n • Al entrar en Resurrección, Szayelaporro otorga a todos los personajes Espirituales 1 stack de Análisis de Muestras. Siempre que un personaje en el campo con Análisis de Muestras inflige daño, todos los personajes Espírituales obtienen 1 stack adicional de Análisis de Muestras. Cada acumulación aumenta su Daño Crítico en un 0.5% durante 30 segundos, acumulándose hasta 30 veces. \n • Cuando el equipo incluye 1 o 2 personajes Espírituales además de Szayelaporro, los efectos de mejora proporcionados por Control de Inteligencia, Análisis de Muestras y las mejoras pasivas Experto en Investigación, Monitoreo entre bastidores y Modificación de Corredor aumentan a 2 o 4 veces sus valores originales."
+    },
+    {
+      "name": "Experto en investigacion",
+      "description": "Cada vez que Szayelaporro ejecuta una técnica o un contraataque, el ATK de todo el equipo aumenta un 10% durante 20 segundos."
+    },
+    {
+      "name": "Monitoreo entre bastidores",
+      "description": "Al comienzo de la batalla, si el ATK de Szayelaporro es superior a 3280, cada 500 ATK adicionales aumentan el efecto de Control de Inteligencia en un 0.15%, hasta un máximo de 0.60%."
+    },
+    {
+      "name": "Modificacion del corredor",
+      "description": "Al comienzo de la batalla, si el daño crítico de Szayelaporro es superior a 75, cada 25 puntos adicionales de daño crítico aumentan el efecto de Análisis de muestra en un 0.25%, hasta un máximo de 1%."
+    }
+  ]
+}

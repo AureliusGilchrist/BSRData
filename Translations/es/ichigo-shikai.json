@@ -1,0 +1,61 @@
+{
+  "slug": "ichigo-shikai",
+  "lang": "es",
+  "source": {
+    "title": "Kurosaki Ichigo (Shikai)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurosaki_Ichigo_(Shikai)",
+    "revision": 7454
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Ichigo balancea continuamente a Zangetsu, golpeando 4 veces al enemigo causando un daño equivalente al 454% del ATK y acumulando presión espiritual. ~~·Ataque especial~~ (Después de lanzar la tecnica Glope de colapso), pulsa inmediatamente en el boton de ataque, e Ichigo hara un ataque de seguimiento causando daño igual al 136% del ATK."
+    },
+    "Technique": {
+      "description": "~~·Golpe de colapso~~ Ichigo salta hacia el enemigo y lanza un corte giratorio, causando un daño equivalente al 238% del ATK. Luego lanza al enemigo al aire y lo daña nuevamente causando un daño equivalente al 82% del ATK. Durante este período, Ichigo acumulará energía espiritual. ~~Explosión espiritual~~ (Requiere tener la energia espiritual al maximo) Ichigo levanta al enemigo y luego lo apuñala en el suelo liberando toda la energía espiritual causando un daño igual al 502% del ATK."
+    },
+    "Ultimate": {
+      "description": "Ichigo condensa su poder espiritual en el Getsuga Tenshō y lo lanza hacia adelante. El Getsuga Tenshō atravesará a los enemigos en su camino y les causará un daño equivalente al 694% del ATK."
+    },
+    "Counter": {
+      "description": "Ichigo apuñala al enemigo causandole un daño igual al 770% del ATK y aumentando el daño de corte recibido por el enemigo en 20% durante 8 segundos."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Ichigo hace 40% más de daño a enemigos que tengan menos del 50% de HP."
+    },
+    "2": {
+      "description": "Cuando estas en el estado Liberación de poder espiritual, todo el daño hecho por Ichigo aumenta en 35%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Aumenta el daño de la ultimate en 100%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando estas en estado Liberación de poder espiritual, los ataques básicos tienen 35% de probabilidad de lanzar un corte de energia espiritual extra."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Liberación de poder espiritual",
+      "description": "Despues de que Ichigo libere su técnica Explosión de Reiatsu, entrará en estado Liberación de poder espiritual que dura 5 segundos, durante este estado los ataques básicos liberarán cortes de energia espiritual en lugar de daño directo, cada corte de energia hará un daño equivalente al 55% del ATK. (Cada nivel de ataque básico aumenta el daño de la energía en 6%)"
+    },
+    {
+      "name": "Resolucion de batalla",
+      "description": "La energía de la espada liberada cuando se libera el poder espiritual tiene 30% de causar el doble de daño por ondas de la espada."
+    },
+    {
+      "name": "Oleadas de espada feroz",
+      "description": "En el estado de Liberación de poder espiritual, el ataque básico de Ichigo aumentará la velocidad de ataque en 18,75%"
+    }
+  ]
+}

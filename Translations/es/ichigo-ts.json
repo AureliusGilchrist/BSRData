@@ -1,0 +1,65 @@
+{
+  "slug": "ichigo-ts",
+  "lang": "es",
+  "source": {
+    "title": "Kurosaki Ichigo - Zangetsu Dual",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurosaki_Ichigo_-_Zangetsu_Dual",
+    "revision": 7448
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Motivo para empuñar la espada~~ Ichigo empuña Zangetsu para atacar continuamente al enemigo frente a él, infligiendo 5 niveles de daño que suman un 684% de poder de ataque y aplicando 2 stack de Marcas de Ruptura al enemigo. \n Haz clic en el botón de técnica inmediatamente después de liberar el tercer, cuarto y quinto nivel del ataque básico para ejecutar 3 habilidades diferentes de Getsuga Tensho, respectivamente, y acumular aún más la presión espiritual de dos Zangetsu. ~~Ataque básico - Danza rápida~~ [En estado Transcendencia] Ichigo realiza múltiples ataques al enemigo desde distintas direcciones, infligiendo un daño total del 5240% de poder de ataque. Cada golpe consumirá 1 stacks de Marcas de ruptura del objetivo y activará 1 instancia de Ruptura. \n El daño causado por Danza rápida se considera daño ultimate."
+    },
+    "Technique": {
+      "description": "~~Tecnica - Getsuga Tensho~~ Mediante la concentración de poder espiritual, Ichigo agranda el tajo y lo lanza, causando un daño del 900% de poder de ataque. Además, acumula 50 puntos de presión espiritual de Zangetsu en sus dos manos, mientras aplica 4 stacks de Marcas de Ruptura. \n Mantén pulsado el botón de técnica para cargarla. Al completar la carga, puede causar un 1350% de daño de ataque y aplicar 8 stacks de Marcas de Ruptura. ~~Tecnica - Getsuga Luna Nueva~~ Ichigo balancea su mano izquierda, Zangetsu, para liberar Getsuga Tenshō, causando un 720% de daño de ataque y aplicando 1 stacks de Marcas de Ruptura. \n Al liberar esta habilidad, se acumulan 25 puntos de presión espiritual de Zangetsu en la mano izquierda, y se puede conectar directamente con la quinta etapa del ataque básico tras su liberación. ~~Tecnica - Getsuga Doble Creciente~~ Ichigo retrocede y lanza dos Cargas Getsuga consecutivas, causando un 840% de daño de ataque y aplicando 1 stacks de Marcas de Ruptura. \n Al usar esta habilidad, puede acumular 15 puntos de presión espiritual de Zangetsu en la mano izquierda y 15 puntos de presión espiritual de Zangetsu en la mano derecha. ~~Tecnica - Getsuga Luna Llena~~ Ichigo se lanza sobre el enemigo y agita su mano derecha, Zangetsu, para liberar Getsuga Tenshō, causando un 960% de daño de ataque y aplicando 1 stacks de Marcas de Ruptura. Al liberar esta habilidad, acumula 25 puntos de presión espiritual de Zangetsu en su mano derecha."
+    },
+    "Ultimate": {
+      "description": "~~Getsuga Jujisho~~ Ichigo consume toda la presión espiritual de las dos Zangetsu y lanza dos Getsuga Tenshō en forma de cruz, uno horizontal y otro vertical, causando un 2720% de daño de ataque y aplicando 8 stacks de Marcas de Ruptura. \n Al usar esta habilidad, obtienes 1 puntos de Punto de Trascendencia. ~~Getsuga Jujisho - Transcendencia~~ Ichigo acumula un poderoso poder espiritual y libera la Carga del Getsuga Jujisho, causando un aumento total del 5760% en el poder de ataque. \n Cada vez que esta habilidad inflige daño, consume 1 stack de Marcas de Ruptura y activa 1 instancia de Ruptura."
+    },
+    "Counter": {
+      "description": "Ichigo aprovecha el punto débil del enemigo y realiza múltiples ataques, causando un 1440% de daño y aplicando 3 stacks de Marcas de Ruptura al objetivo."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Ichigo obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos. ~~Muerte más allá de la muerte~~ Ichigo libera instantáneamente todo su poder, infligiendo daño equivalente al 600% de su poder de ataque al enemigo y obteniendo el estado Poder de la Trascendencia. Mientras dure Poder de la Trascendencia, el ataque básico se potenciará a [Ráfaga Veloz]. Cada vez que este ataque impacte, Ichigo obtendrá una cierta cantidad de [Energía]. \n Cuando la [Energía] alcance su valor máximo, al hacer clic en el ataque básico se ejecutará el movimiento especial Getsuga Jujisho · Trascendencia."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• El daño Thrust causado por Ichigo aumenta un 20%. \n • El límite máximo de Carga aumenta a 6. \n • Cuando Ichigo está en segundo plano, automáticamente obtiene 1 stack de Carga cada 2 segundos. \n • Al entrar en combate, obtendrá inmediatamente 6 stacks de Carga."
+    },
+    "2": {
+      "description": "Al lanzar la ultimate Getsuga Jujisho · Trascendencia, el daño final consumirá todas las Marcas de Ruptura restantes en el objetivo y activará la capa correspondiente de Ruptura."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• Cada vez que se lanza una técnica, el daño de las técnicas subsiguientes aumenta un 30%. \n • Cuando este efecto se acumula hasta el stack 5, el daño causado por la ultimate aumenta un 100%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Tras lanzar la ultimate Getsuga Jujisho · Trascendencia, todos los enemigos recibirán daño equivalente al 260% del poder de ataque de Ichigo cada 0,3 segundos, durante 3 segundos. \n • Al recibir daño, la presión espiritual del enemigo también se reducirá. En el caso de enemigos con presión espiritual vacía o sin presión espiritual, el daño continuo mencionado anteriormente aumentará un 20% adicional."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Soy la espada",
+      "description": "La mayoría de los ataques de Ichigo aplicarán Marcas de Ruptura al enemigo. \n Todos los ataques durante el periodo de obtención de Poder transcendente consumirán stacks de Marcas de Ruptura para activar Ruptura. \n Cada activación causará un daño anormal del 60% del poder de ataque. \n Mientras Ichigo esté en el campo, seguirá aplicando Valor de Ruptura a los enemigos cercanos. Cada vez que el Valor de Ruptura alcance 100, se aplicará un stack de Marca de Ruptura. \n Cuando Ichigo ejecuta el ataque básico Motivo para empuñar la espada, obtendrá 1 stack de Carga por cada 4 golpes y puede acumular hasta 3 stacks. \n Cada vez que ejecuta una técnica, se consumirán todos los stacks de Carga y cada stack de Poder cargado aumenta la tasa crítica en un 6%, con una duración de 15 segundos."
+    },
+    {
+      "name": "Creencias compartidas",
+      "description": "Excepto Ichigo, por cada personaje Thrust en el equipo, el poder de ataque de Ichigo aumentará un 25%."
+    },
+    {
+      "name": "Luna creciente que recorre",
+      "description": "Cada vez que uses cualquier técnica, tu Ailment Mastery aumentará un 7.5% durante 15 segundos. \n Este efecto se acumula hasta 4 stacks."
+    },
+    {
+      "name": "Fusión de poder",
+      "description": "Durante la batalla, por cada 1% de Ailment DMG que tenga Ichigo, su daño crítico aumentará un 0.70%, hasta un máximo del 150%."
+    }
+  ]
+}

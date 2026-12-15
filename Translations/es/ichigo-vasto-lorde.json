@@ -1,0 +1,65 @@
+{
+  "slug": "ichigo-vasto-lorde",
+  "lang": "es",
+  "source": {
+    "title": "Kurosaki Ichigo (Hollow Completo)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurosaki_Ichigo_(Hollow_Completo)",
+    "revision": 8151
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Golpe veloz furioso~~ Ichigo, en un estado Hollow Completo, lanza una combinación rápida y violenta contra el enemigo, infligiendo un total de 6 niveles de daño con un poder de ataque de 914% y acumulando su propia presión espiritual. Tras ejecutar la fase final de esta habilidad, se activará (dependiendo del estado actual) la tecnica especial Rugido Impactante o el ataque especial Impacto de Cero. ~~Ataque básico - Combo Feroz~~ Ichigo, en un estado Hollow Completo, saltó por los aires y lanzó contra el enemigo una combinación de ataques aún más feroz y brutal, infligiendo un total de 6 niveles de daño de ataque 1184% y acumulando presión espiritual. Tras ejecutar la fase final de esta habilidad, se activará la técnica especial Rugido Impactante o el ataque derivado Impacto de Cero, dependiendo del estado en el que se encuentre el personaje. ~~Ataque especial - Impacto de Cero~~ Ichigo, en un estado Hollow Completo, salta por los aires y lanza un cero contra el enemigo, infligiendo un daño equivalente a 1376% de su poder de ataque y acumulando una gran cantidad de presión espiritual. ~~Ataque especial - Rugido de Cero~~ Ichigo, en su forma Hollow Completo, ruge, salta por los aires y lanza un Cero contra el enemigo, infligiendo un daño equivalente a 2138% de su poder de ataque; tras esto, obtiene 1 Punto de Vacio y cambia al Estado Violento. Tras utilizar esta habilidad, pulsa el botón de ataque básico para enlazar con la cuarta fase del ataque básico: Combo Feroz. Esta habilidad se clasifica como un Cero Potenciado."
+    },
+    "Technique": {
+      "description": "~~¡Garra de supresion!~~ Ichigo, Hollow Completo, salta hacia el enemigo, arremete contra él y lanza un ataque con una garra opresiva, infligiendo un daño equivalente al poder de ataque de 1114%, tras lo cual obtiene Brutal. ~~¡Rugido Intimidante!~~ Ichigo, Hollow Completo, lanza un rugido aterrador que hace retroceder a los enemigos cercanos y provoca un efecto impactante, infligiendo 954% puntos de daño y acumulando una gran cantidad de presión espiritual. ~~¡Cero de Intimidacion!~~ Ichigo Hollow Completo ruge y luego lanza un Cero contra el enemigo, infligiendo un daño equivalente a 2144% de su poder de ataque; acto seguido, obtiene 1 Punto de Vacio y entra en el Estado Obsesión. Esta habilidad es de tipo Cero Potenciado."
+    },
+    "Ultimate": {
+      "description": "~~Cero de Ruina~~ Ichigo, Hollow Completo, pisotea al enemigo y dispara un Cero capaz de desintegrar el vacío; esto inflige un daño equivalente a 2694% de su poder de ataque y le otorga 1 Punto de Vacio. Esta habilidad es de tipo Cero Potenciado. ~~Cero de Destrucción~~ Ichigo, Hollow Completo, salta hacia el cielo y lanza un devastador y potente cero contra el enemigo, infligiendo un daño equivalente a 4364% de su poder de ataque. Esta habilidad es de tipo Cero Potenciado."
+    },
+    "Counter": {
+      "description": "Ichigo, en su estado Hollow Completo, lanza un tajo feroz hacia adelante que inflige un daño equivalente a 18% de su poder de ataque; \n este movimiento permite bloquear los ataques de presión espiritual del enemigo. Si logras bloquear con éxito un ataque de presión espiritual enemigo, puedes pulsar el botón de ataque básico para ejecutar un contraataque. Ichigo, en su forma Hollow Completo, someterá rápidamente al oponente, lo arrastrará y le propinará una paliza, infligiendo un daño equivalente a 1412% de su poder de ataque. Al bloquear con éxito un ataque de presión espiritual enemigo, obtendrás Brutal. ~~Golpear Violentamente~~ Tras resistir el ataque enemigo, Ichigo Hollow Completo somete al adversario, lo arrastra y le propina una paliza, infligiendo un daño equivalente al poder de ataque de 1412%. Al finalizar la acción, pulsa el botón de ataque básico para enlazar inmediatamente con la cuarta fase del ataque básico Combo Feroz."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque del enemigo esté a punto de impactar, puedes usar sonido para esquivarlo. Al realizar una esquiva perfecta, el enemigo quedará bajo el efecto \n de Detención Temporal Absoluta durante 1,5 segundos; además, la velocidad de ataque de Ichigo Hollow Completo aumentará un 15 % y su velocidad de movimiento un 25 %, con una duración de 4 segundos. Este efecto tiene un tiempo de reutilización de 15 segundos. Mantén presionado el botón de esquiva para cargar. Si sueltas el botón durante la carga, se ejecutarán distintos ataques derivados dependiendo de si la carga se ha completado o no. Si recibes un ataque enemigo mientras estás cargando, la carga se completará al instante y obtendrás el efecto Crueldad. ~~Ataque Basico - Estocada Audaz~~ (Cuando la carga no este completa suelta el dodge): Ichigo esquiva hacia atrás mientras carga, luego lanza una estocada recta hacia adelante, infligiendo un daño equivalente al poder de ataque de 34%. Pulsa el botón de ataque básico tras ejecutar este movimiento para enlazar inmediatamente con la segunda fase del ataque básico Golpe Veloz Furioso. ~~Ataque especial - Corte Cargado~~ (Cuando la carga este completa suelta el dodge): Tras cargarse por completo, Ichigo se lanza hacia el enemigo y desata numerosos y potentes tajos, infligiendo un daño equivalente al poder de ataque de 116%. Tras la liberación, pulsa el botón de ataque básico para enlazar inmediatamente con la tercera fase del ataque básico Combo Feroz."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Se ha mejorado la eficiencia de la carga de Ultimate en 50%. Al lanzar la ultimate Cero de Ruina, obtendrás 1 Punto de Vacio adicional."
+    },
+    "2": {
+      "description": "El Cero Mejorado ignorará la defensa del objetivo en 35%. Al activarse Destruccion, obtendrás Resurgimiento: el daño crítico aumenta en 50% durante 40 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Cuando cualquier tecnica activa Destruccion el multiplicador de daño aumenta adicionalmente en 25%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Al lanzar cualquier ataque contra un enemigo que no se encuentre en estado de colapso por presión espiritual, también puedes beneficiarte de Daño de Disipacion \n • Asimismo, puedes activar Destrucción contra un enemigo que no esté en estado de disipación por presión espiritual \n • Tu propio Daño de Disipacion aumenta, además, en 15%"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Destruye",
+      "description": "Cambio de Estado Ichigo, en su forma hollow, se divide en Estado obsesivo y Estado violento. El estado inicial es Estado obsesivo. Es posible distinguir entre ambos estados observando la forma del depósito de presión espiritual. Tras ejecutar la última fase del ataque básico, se activarán ataques derivados o tecnicas especiales, dependiendo del estado actual. Cuando la presión espiritual está al máximo, estos ataques derivados y tecnicas especiales se potencian. Al utilizar un ataque derivado o una tecnica especial potenciados, el estado actual cambiará. \n Cuando Ichigo hollow completo se encuentra en segundo plano y entra en combate, se ejecutará automáticamente una de las siguientes habilidades, siguiendo este orden de prioridad: \n 1. Cuando tienes 4 Puntos de Vacio, inmediatamente lanzará la Ultimate mejorada Cero de Destruccion; \n 2. Si la presión espiritual está al máximo, se activará inmediatamente la habilidad potenciada correspondiente al estado actual, tras lo cual el estado cambiará; \n 3. Si se posee el efecto Brutal, se enlazará con la quinta fase del ataque básico, Combo Veloz Furioso; \n 4. Si no se cumplen las condiciones anteriores, se ejecutará el ataque de esquiva Estocada Audaz. \n Hollow Completo Mayor resistencia a las interrupciones. Se obtiene Nivel de Hollowficación basado en la salud máxima: por cada 25 puntos de salud (hasta un máximo de 18000), se obtiene 1 Nivel de Hollowficación; por cada 5 puntos que superen los 18 000, se obtiene 1 Nivel de Hollowficación adicional. Al comienzo de la batalla, obtendrás 1 punto de poder de ataque por cada Nivel de Hollowficación. Disipación y Destrucción Cuando cualquier ultimate impacta contra un enemigo que se encuentra en estado de disipación de presión espiritual o no, se activa Destrucción: el multiplicador de daño aumenta en 20%."
+    },
+    {
+      "name": "Despiadado",
+      "description": "El daño de Disipacion aumenta en 20%."
+    },
+    {
+      "name": "Violento",
+      "description": "Cuando el counter tiene éxito, el Slash DMG aumenta en 40% durante 35 segundos."
+    },
+    {
+      "name": "Frenetico",
+      "description": "Al comienzo de la batalla, por cada 60 Niveles de Hollowficación que poseas, tu tasa crítica aumentará en 1%, hasta un máximo de 35%. Cuando la tasa crítica supere el 100% durante el combate, el excedente se convertirá en daño crítico con una proporción de 1:2."
+    }
+  ]
+}

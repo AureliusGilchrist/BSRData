@@ -1,0 +1,65 @@
+{
+  "slug": "kisuke",
+  "lang": "es",
+  "source": {
+    "title": "Urahara Kisuke",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Urahara_Kisuke",
+    "revision": 7430
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Urahara empuña a Benihime, causando 5 golpes por un daño total del 144% del ATK y ganando energia espiritual. ~~·Ataque especial~~ Urahara libera una energia que puede atacar desde la distancia, causando daño equivalente al 340% del ATK, el ataque especial puede reservar energia espiritual una vez cuando la energia espiritual alcanza el maximo."
+    },
+    "Technique": {
+      "description": "Urahara deja caer un gigai portatil delante suya y se retira rapidamente ganando al mismo tiempo 1 stack de Reserva de presión espiritual. El gigai portatil provocará a los enemigos cercanos en un amplio rango y explotará despues de 6 segundos, causando un daño de 190% del ATK."
+    },
+    "Ultimate": {
+      "description": "Urahara dispara varias balas espirituales al enemigo, causando 600% de daño y aumentando el daño crítico de todo el equipo igual al 40% del daño critico de Urahara + 40% de daño critico, con una duracion de 25 segundos."
+    },
+    "Counter": {
+      "description": "Urahara libera el escudo de sangre y dispara un rayo rojo para contraatacar, causando un daño igual al 504% del ATK y acumula energia espiritual hasta el nivel maximo y gana 1 stack de Analisis de Reishi."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Urahara obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando ganas Analisis de Reishi, el personaje tambien ganará 10% de daño de corte."
+    },
+    "2": {
+      "description": "Los enemigos cerca del Gigai portatil, recibirán 15% más de daño por 6 segundos. Recibir daño de explosión del Gigai portatil reseteará la duración de este efecto."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Reduce el CD de la ultimate en 5 segundos."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cada stack de Analisis de Reishi aumentará el % crítico y daño crítico de Urahara en 10%."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Analisis de Reishi",
+      "description": "Cada vez que Urahara lanza un ataque especial, técnica, ultimate o contraataque, otorgará 1 stack de Analisis de Reishi a todo el equipo. Cada stack aumentará el poder de ataque del equipo en 10% durante 15 segundos y se puede acumular hasta 3 veces."
+    },
+    {
+      "name": "Maestro del Kido",
+      "description": "La recarga de la ultimate de Urahara aumenta en 20%"
+    },
+    {
+      "name": "Observación del campo de batalla",
+      "description": "Urahara gana 100% adicional de energia espiritual al liberar una técnica."
+    },
+    {
+      "name": "Aumento de energia espiritual",
+      "description": "Cada vez que Urahara lanza un ataque especial, el daño de la siguiente Ultimate aumentara en 20%, este efecto se puede acumular hasta 4 veces."
+    }
+  ]
+}

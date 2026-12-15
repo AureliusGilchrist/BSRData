@@ -1,0 +1,61 @@
+{
+  "slug": "nemu",
+  "lang": "es",
+  "source": {
+    "title": "Kurotsuchi Nemu",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurotsuchi_Nemu",
+    "revision": 7461
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Despues de que Nemu ponga su energia espiritual en su brazo, lanza continuamente 5 golpes rapidos causando un daño del 156% del ATK y acumulando energia espiritual. ~~Bombardeo Mejorado - Ataque especial~~ Nemu salta en el aire y rapidamente lanza cortes continuos al enemigo causando un daño del 320% del ATK. Si el ultimo golpe impacta, se activara el estado Fortalecimiento de extremidades superiores de Nemu que reduce todo el daño recibido por el personaje actual en el campo en 10% durante 30 segundos. ~~Patada de barrido~~ Despues de que Nemu ponga su energia espiritual en su pierna, lanza 3 patadas causando un daño del 210% del ATK y acumula energia espiritual ~~·Patada de barrido mejorado - Ataque especial~~ Nemu mueve sus piernas rapidamente como un remolino causando un daño del 320% del ATK. Si el ultimo golpe impacta se activara Fortalecimiento de extremidades inferiores de Nemu que aumentara el ataque del personaje actualmente en campo en 100 puntos con una duracion de 30 segundos."
+    },
+    "Technique": {
+      "description": "• Nemu tiene 2 estados intercambiables Amplificación de brazos y Amplificación de piernas. En diferentes estados, el ataque basico y los ataques especiales de Nemu tienen metodos de ataque completamente diferentes. \n • Cambio de ataque: Nemu cambia activamente el estado actual e inmediatamente libera el ataque especial correspondiente al estado cambiado. Al cambiar se consumira toda la energia espiritual."
+    },
+    "Ultimate": {
+      "description": "• Nemu acumula toda la energia espiritual en su pierna y lanza una patada causando un daño del 500% del ATK y al mismo tiempo le da a todos los personajes del equipo un efecto de asistencia que aumenta el daño en 15% con una duracion de 30 segundos. \n • Si Nemu se encuentra en un estado de fortalecimiento de extremidades o de cuerpo completo al lanzar la ultimate, el efecto de asistencia dado a los aliados aumenta en 15% de daño adicional. \n • Despues de lanzar la ultimate, Nemu cambiará automaticamente al estado Amplificación de piernas."
+    },
+    "Counter": {
+      "description": "• Nemu patea al enemigo en el aire y se teletransporta detras de el para contraatacar, causando un daño del 384% del ATK y la energia espiritual se acumula hasta su punto maximo. \n • Despues de que Nemu haga el contraataque, cambiara automaticamente al estado Amplificación de piernas."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Nemu obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Aumenta todo el daño hecho por Nemu en 25% y aumenta el ATK base en 20%."
+    },
+    "2": {
+      "description": "Cuando Nemu esta en el estado Amplificación de cuerpo completo ella ganará presión espiritual cada segundo."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El ataque especial hace 50% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Gana Amplificación de extremidades superiores y Amplificación de extremidades inferiores al inicio del combate por 30 segundos y rellena la energia de ultimate instantaneamente."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Amplificacion de cuerpo completo",
+      "description": "• Cuando Nemu tenga 2 estados de intesificación de extremidades, Superior e Inferior al mismo tiempo, se activará Amplificación de cuerpo completo lo que hará efectos de intensificación superior e inferior se duplicarán. \n • La duración de Intensificación de extemidades superior e inferior son independientes entre si, cuando finalice cualquiera de los estados Amplificación de cuerpo completo terminará, el estado de intensificación seguirá contando cuando Nemu esté en segundo plano."
+    },
+    {
+      "name": "Modificacion",
+      "description": "El ATK de Nemu aumenta en 30%."
+    },
+    {
+      "name": "Supremo",
+      "description": "Aumenta la Intensificacion de extremidades inferiores, el efecto adicional de las extremidades inferiores, su valor equivale al 15% del ataque de Nemu hasta un máximo de 360 puntos."
+    }
+  ]
+}

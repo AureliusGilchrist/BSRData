@@ -1,0 +1,65 @@
+{
+  "slug": "kenpachi",
+  "lang": "es",
+  "source": {
+    "title": "Zaraki Kenpachi",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Zaraki_Kenpachi",
+    "revision": 7426
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Mania del corte~~ Kenpachi asesta un tremendo tajo al enemigo, infligiendo hasta 5 cortes con un daño igual al 696% de su ATK y gana 1 stack de Frenesi cuando acierta el ultimo golpe. ~~Desgarro de hoja maliciosa~~ Kenpachi ataca al enemigo con una potencia abrumadora. Cada golpe inflige un daño equivalente al 98% del ATK y acumula Energía de ultimate. Cuando esta se encuentra casi al máximo, lanza un golpe contundente que inflige un daño equivalente al 508% del ATK. \n El daño infligido por Desgarro de hoja maliciosa cuenta como daño de ultimate. ~~Ataque especial~~ Kenpachi se lanza hacia adelante con un impulso imparable, asestando múltiples tajos al enemigo. Al activar o mantener pulsado el Ataque Básico, desata un poderoso tajo posterior que inflige 5 golpes con un daño total del 1418% del ATK mientras su Presión Espiritual aumenta con fuerza."
+    },
+    "Technique": {
+      "description": "Kenpachi carga hacia adelante con su Zanpakuto e inflige daño de hasta el 252% de su ATK a todos los enemigos en su camino. Al recibir un golpe o completar su carga, se lanza hacia adelante con una poderosa estocada, infligiendo daño equivalente al 992% de su ATK y obteniendo 1 stack de Frenesi. ~~Explosión de energia espiritual~~ Kenpachi se lanza hacia el objetivo y libera una oleada torrencial de Presión Espiritual, impulsándolo hacia el cielo antes de impactar contra el suelo, infligiendo un daño total del 276% del ATK. Después, el tiempo se detiene brevemente. Pulsa Ataque Básico para realizar un ataque posterior que inflige un daño equivalente al 276% del ATK en un área extensa. Pulsa Ataque Básico de nuevo después del primer ataque posterior para liberar un segundo, que inflige un daño equivalente al 550% del ATK. Cada ataque posterior consume Presión Espiritual. Esquivar o esperar demasiado durante la detención temporal finaliza la Explosión de Presión Espiritual."
+    },
+    "Ultimate": {
+      "description": "Kenpachi se quita el parche y desata por completo su Presión Espiritual, cortando al enemigo e infligiendo daño equivalente al 2034% de su ATK. Luego, entra en el estado Espectro de guerra durante 15 segundos. Durante este estado, sus ataques básicos se potencian considerablemente y aún puede generar Energía de ultimate, pero no puede usar técnicas. ~~Kendo~~ Kenpachi agarra su Zanpakuto con ambas manos y lanza un golpe devastador, causando un daño equivalente al 3396% del ATK y poniendo fin al estado de Espectro de guerra."
+    },
+    "Counter": {
+      "description": "Kenpachi contrarresta el ataque del enemigo, lo inmoviliza contra el suelo y lo apuñala, infligiendo un daño igual al 1000% de su ATK y ganando 1 stack de Frenesí."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Kenpachi obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos. \n Cuando activas la esquiva perfecta, pulsa el boton de ataque basico para lanzar inmediatamente la 5ª fase del ataque basico. \n Si la esquiva perfecta se lanza cuando estas haciendo un ataque especial, el 3º golpe del ataque especial se lanzará directamente."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• La presión espiritual obtenida de los Ataques especiales aumenta en 100%. \n • El daño de los Ataques especiales aumenta en 50%."
+    },
+    "2": {
+      "description": "Por cada 1% de Bonificación de daño de estado, aumenta la tasa critica en 0.5%, hasta un máximo del 30%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El daño de todos los ataques severos aumenta un 30%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando un monstruo entra en estado de Hendidura, el Daño Crítico aumenta un 30% y la Maestría Anormal aumenta un 20% durante 30 segundos y se stackea hasta 2 veces."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Hendidura",
+      "description": "El Ataque Especial de Kenpachi, Explosión de Presión Espiritual y ultimate son ataques severos que aplican Puntos severos al enemigo. Al alcanzar 100 Puntos severos, el enemigo recibirá Hendidura. Aplicar Ataques de Corte a un enemigo con Hendidura inflige daño de Hendidura adicional equivalente al 20% de ese ataque, que cuenta como daño de estado, pero ya no aplica Puntos severos."
+    },
+    {
+      "name": "Desinteres",
+      "description": "Mientras Kenpachi esté usando Ataques Especiales, Explosión de Presión Espiritual o su Ultimate, el daño que recibe se reduce en un 60% y la resistencia a las interrupciones aumenta."
+    },
+    {
+      "name": "Emoción",
+      "description": "Tras el inicio del combate, Kenpachi obtiene 1 stack de Emoción cada 2 segundos. Cada stack aumenta su ATK en 2.5%, acumulándose hasta 10 veces."
+    },
+    {
+      "name": "Desoxidar",
+      "description": "Obtener Frenesí aumenta el daño de los ataques especiales de Kenpachi en 90% durante los siguientes 15 segundos, cuando Kenpachi derrota a un enemigo, obtiene 1 stack de Frenesí."
+    }
+  ]
+}

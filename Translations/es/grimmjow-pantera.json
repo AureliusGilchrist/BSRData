@@ -1,0 +1,65 @@
+{
+  "slug": "grimmjow-pantera",
+  "lang": "es",
+  "source": {
+    "title": "Grimmjow - Resurreción",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Grimmjow_-_Resurreci%C3%B3n",
+    "revision": 7438
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Grimmjow usa sus garras para atacar, infligiendo 6 golpes de daño equivalentes al 800% de su ATK al enemigo, y acumulando presión espiritual. ~~·Salto~~ Grimmjow salta hacia el objetivo tras usar Embestida, infligiendo daño equivalente al 216% de su ATK. ~~·Persecución con embestida~~ Grimmjow persigue inmediatamente al objetivo tras saltar hacia él, infligiendo daño equivalente al 264% de su ATK y obteniendo 1 Punto de Caza."
+    },
+    "Technique": {
+      "description": "~~·Patada de cuchillas~~ Grimmjow usa las afiladas cuchillas de sus piernas para barrer al enemigo, infligiendo daño equivalente al 480% de su ATK. ~~·Estrangulamiento violento~~ Grimmjow sujeta firmemente al objetivo con su mano y luego lanza una poderosa patada, infligiendo daño equivalente al 528% de su ATK y obteniendo 1 Punto de Caza. ~~·Combo feroz~~ Grimmjow salta hacia la cabeza del objetivo y luego la ataca mientras se desplaza a gran velocidad por el campo de batalla, infligiendo daño equivalente al 560% de su ATK. \n (Tras lanzar esta técnica, puedes gastar otros 2 Punto de Caza para seguir persiguiendo al enemigo). ~~·Agarre mortal~~ Grimmjow salta alto en el aire de nuevo y lanza un poderoso impacto contra el objetivo, infligiendo daño equivalente al 1440% de su ATK."
+    },
+    "Ultimate": {
+      "description": "~~·Desgarron~~ Grimmjow desata su ataque más poderoso, infligiendo daño equivalente al 5280% de su ATK al enemigo con un golpe devastador."
+    },
+    "Counter": {
+      "description": "Tras contrarrestar el ataque enemigo, Grimmjow lanza varios ganchos desde sus codos. Al impactar contra el enemigo, provoca una explosión que infligie daño equivalente al 1560% de su ATK y le otorga 1 Punto de Caza."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Grimmjow obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos. \n Activar una esquiva perfecta le otorgará a Grimmjow 1 Punto de Caza."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "El número máximo de acumulaciones de Intención asesina que puede acumular la habilidad pasiva Intención asesina revelada se ha aumentado a 10, \n y cada acumulación también aumenta el daño del siguiente ataque especial Salto en un 5%."
+    },
+    "2": {
+      "description": "Cuando Salto golpea a un enemigo, inflige inmediatamente daño Laceración. \n La Marca de presa aplicada al enemigo también reduce su resistencia al daño Strike en un 10%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Cuando finaliza el estado Marca de presa impuesto por Salto, se inflige daño adicional al enemigo. \n El valor es el 15% del daño total recibido por el objetivo durante la duración de Marca de presa, hasta un maximo de 3000 * ATK actual de Grimmjow."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Grimmjow entrará inmediatamente en el estado Sed de destrución al comenzar la batalla. \n • La eficiencia de acumulación de Laceracion aumenta un 40 %. \n • Cada vez que se activa Laceracion, la maestria de todas las habilidades de Grimmjow aumenta un 8 %, y el daño de crítico aumenta un 20 % durante 15 segundos. \n Este efecto se puede acumular hasta 3 veces."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Caza del Rey",
+      "description": "Cuando la presión espiritual de Grimmjow no sea inferior a 50, puede entrar en el estado Embestida manteniendo pulsado el ataque básico. \n Al soltar el botón de ataque básico durante Embestida, Grimmjow lanzará Salto sobre el objetivo y le aplicará Marca de presa. \n Cuando Grimmjow ataca a un objetivo con Marca de presa, le aplicará Puntos de Laceración. Cada vez que los Puntos de Laceración alcance 100, se activará Laceración una vez, causando un daño de estado del 200% de su ATK."
+    },
+    {
+      "name": "Rapidez de Pantera",
+      "description": "Tras lanzar sonido o su técnica Patada de cuchillas para golpear activamente al enemigo, se activará el efecto de esquiva perfecta. \n Cada vez que se activa la esquiva perfecta, el poder de ataque de Grimmjow aumenta un 25% durante 25 segundos. Este efecto no se acumula."
+    },
+    {
+      "name": "Pura intención asesina",
+      "description": "Después de que Grimmjow entre en el estado Embestida, acumulará 1 carga de Intención asesina cada 0.1 segundos, hasta un máximo de 5 cargas. \n Al usar el ataque especial Salto, todas las cargas de Intención asesina se consumirán para aumentar el daño crítico de Grimmjow. \n Cada carga aumenta el daño critico en un 15% durante 10 segundos."
+    },
+    {
+      "name": "Destrozarlos a todos",
+      "description": "La maestria de daño de estado de Grimmjow aumenta en un 80%."
+    }
+  ]
+}

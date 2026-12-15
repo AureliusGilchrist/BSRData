@@ -1,0 +1,61 @@
+{
+  "slug": "momo",
+  "lang": "es",
+  "source": {
+    "title": "Hinamori Momo",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Hinamori_Momo",
+    "revision": 7459
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico~~ Hinamori continua balanceando a Tobiume y cada corte puede producir llamas de larga distancia, causando 4 golpes de daño por un total de 60%, Si el enemigo esta cerca de Hinamori al atacar, tambien puede causar daño cuerpo a cuerpo por un total de 30% de daño. ~~Ataque especial~~ Hinamori lanza un ataque de fuego mas poderoso, causando 94% de daño en area. Esta habilidad puede encender Trampa de Kido y ganar 1 stack de Perspicacia para todo el equipo. \n Cuando comienza la batalla, la energia espiritual de Hinamori se acumulara hasta el valor maximo y la energia espiritual se acumulara automaticamente durante la batalla."
+    },
+    "Technique": {
+      "description": "• Hinamori despliega una trampa de Kido en la ubicacion del objetivo, que dura 15 segundos. Cuando los ataques especiales, los contraataques y las ultimates de Hinamori entran en contacto con la trampa de Kido, se encendera y explotará, causando un daño equivalente al 106%. \n • Si el objetivo esta demasiado lejos, se desplegara frente a Hinamori. Solo puede existir una trampa de Kido en el campo al mismo tiempo."
+    },
+    "Ultimate": {
+      "description": "Hinamori balancea a Tobiume con todas sus fuerzas y lanza enormes llamas explosivas al enemigo, causando 300% de daño. Si el ataque entra en contacto con la Trampa de Kido, se puede encender y todo el equipo obtendra 2 puntos de Perspicacia."
+    },
+    "Counter": {
+      "description": "• Despues de que Hinamori bloquee el ataque del enemigo, contraatacara causando un daño equivalente al 382%, si el contraataque golpea con exito al enemigo, todo el equipo recibira un aumento de daño espiritual de 15% que dura 20 segundos. \n • Si el contraataque toca la Trampa de Kido, se puede encender y todo el equipo obtendra 1 punto de Perspicacia."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Hinamori obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "El número máximo de stacks de Perspicacia aumenta a 6."
+    },
+    "2": {
+      "description": "• Cuando Hinamori recibe daño letal en lugar de quedar incapacitada, recuperará inmediatamente el 50% de su vida y obtendrá 3 stacks de Perspicacia. \n • Este efecto se puede activar 1 vez cada 180 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El daño infligido por el ataque especial aumenta en 100%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "El daño de encender Trampa de Kido aumenta igual al numero de stacks de Perspicacia x 10%; si los stacks de Perspicacia alcanzan el máximo, \n el daño de la explosión aumenta en 30% adicional."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Conflagración",
+      "description": "• Cuando los ataques especiales, las ultimates y contraataques de Hinamori entran en contacto con la Trampa de Kido, la encenderá y causara daño a los enemigos cercanos, al mismo tiempo que proporcionara el estado Perspicacia a todo el equipo. \n • Cada vez que se enciende Trampa de Kido, su duracion aumentara en 5 segundos. \n • Perspicacia: Cada stack de perspicacia, proporciona una bonificacion de poder de ataque total de 5% que dura 30 segundos: adquirir un cierto número de stacks, tambien otorgará un aumento adicional en el daño espiritual."
+    },
+    {
+      "name": "Plena floracion",
+      "description": "El porcentaje de adquisicion de energia de Hinamori aumenta en 15%."
+    },
+    {
+      "name": "Tactico",
+      "description": "Cuando Perspicacia sea mayor o igual a 3 stacks, el daño espiritual del equipo aumentara en 13,5% adicional."
+    }
+  ]
+}

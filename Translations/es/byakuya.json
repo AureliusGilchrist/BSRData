@@ -1,0 +1,68 @@
+{
+  "slug": "byakuya",
+  "lang": "es",
+  "source": {
+    "title": "Kuchiki Byakuya",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kuchiki_Byakuya",
+    "revision": 7428
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Byakuya corta al enemigo delante de el con Senbonsakura causando hasta 4 golpes, haciendo un daño equivalente al 388% del ATK. \n • Estado Bankai: Byakuya empuña una espada compuesta de flores de cerezo, causando hasta 5 golpes consecutivos, haciendo un daño equivalente al 820% del ATK y ganando energia espiritual cuando golpea. \n • Hoja perforante: Durante la pulsacion larga del boton de ataque, Byakuya controla a Senbonsakura para liberar un impacto sobre el enemigo, causando un daño igual al 1188% del ATK y consumiendo continuamente su propia energia espiritual, una vez completado el ataque, causara un daño adicional del 720% del ATK. \n • Durante el periodo de lanzamiento se suspenderan todas las cuentas regresivas del estado actual de Byakuya y el estado Bankai se liberará inmediatamente despues del lanzamiento."
+    },
+    "Technique": {
+      "description": "• Las hojas de senbonsakura se dispersan en innumerables fragmentos que golpean al enemigo causandoles un daño equivalente al 574% del ATK despues de 3,5 segundos. \n • Durante el lanzamiento, puedes cambiar de personaje en el campo y Byakuya permanecera en el campo hasta que se complete el ataque. \n • Cuando la habilidad de campo de batalla está activa, puedes ganar 4 puntos de habilidad de campo de batalla liberando esta técnica. \n • Absoluta desesperación [Estado Bankai]: Byakuya controla la oleada de flores de cerezo para atacar al enemigo hasta 3 veces causando un daño equivalente al 912% del ATK y ganando energia espiritual al golpear."
+    },
+    "Ultimate": {
+      "description": "• Despues de que Byakuya libere su espada en múltiples hojas golpeará al enemigo multiples veces más rápido que con su Shikai, causando un daño equivalente al 528% del ATK. Cuando entra en el estado Bankai. En este momento el ataque basico y las técnicas se fortaleceran. \n • El estado Bankai durara 15 segundos y no terminará cuando Byakuya sea cambiado."
+    },
+    "Counter": {
+      "description": "Despues de que Byakuya contrarreste el ataque del enemigo, inmediatamente libera un Bakudo para restringir el movimiento del enemigo y luego lanzar otro Kidoh para causar un daño igual al 694% del ATK."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Byakuya obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "• Funeral de las mil hojas: Cuando las habilidades de campo de batalla de Byakuya están activas, el daño de Corte de todos los personajes del equipo aumenta 30%. \n • Byakuya condensa los petalos que flotan en el aire en hojas de espada y apuñala al enemigo al mismo tiempo para inmovilizarlo en el suelo, causando un daño equivalente al 150% del ATK. \n • Si la energía de la habilidad del campo de batalla de Byakuya cae a cero, despues de liberar esta habilidad, puedes hacer pulsar en el boton de habilidad de campo nuevamente en este momento y Byakuya lanzara un ataque de seguimiento, cuyo efecto es equivalente al cuarto ataque del ataque basico. \n • Pasiva de la habilidad de campo: El boton de habilidad de campo de batalla de Byakuya se activara dentro de los 2 segundos posteriores a que cualquier personaje libere un ataque especial, técnica o contraataque y no se podrá lanzar de otra manera."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando Byakuya lanza su ultimate, gana 30% de presión espiritual instantaneamente."
+    },
+    "2": {
+      "description": "• Cuando está en estado Bankai, cada vez que lanza una técnica ganará Determinación basado en los golpes que realices con exito. \n • Cada Determinación aumenta todo el daño de Byakuya en 2% por 12 segundos y se puede stackear hasta 14 veces. \n • Cuando los stacks de Determinación son superiores a 8, Byakuya ganará 40% de daño crítico adicional."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Las técnicas hacen 100% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Cuando Byakuya lanza su técnica en estado Bankai, su presión espiritual se consumirá un 50% más lento."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Impecable",
+      "description": "Cada vez que se lanza la habilidad de campo de batalla de Byakuya, el tiempo de recuperación de la técnica de Byakuya se reduce en 1,5 segundos. Cada vez que Byakuya lanza una técnica, el daño causado por la siguiente habilidad del campo de batalla aumentara en 20%. Este efecto dura 3,5 segundos y se puede acumular hasta 4 veces."
+    },
+    {
+      "name": "Senka",
+      "description": "Lanzar una ultimate o ataque basico inflingira a todos los enemigos con Senka, que reducirá la resistencia al ataque de corte de todos los enemigos en un 30% durante 15 segundos."
+    },
+    {
+      "name": "Noble Dignidad",
+      "description": "Byakuya hace 30% más de daño de corte con todos sus ATK cuando no está en el campo."
+    },
+    {
+      "name": "Sacrificio",
+      "description": "Cuando la habilidad de campo de batalla de Byakuya golpea a un enemigo, aplicara 1 stack de Sacrificio. Cada stack de Sacrificio reducirá la resistencia al daño de corte del enemigo en 6% y durara 15 segundos y se puede acumular hasta 4 veces."
+    }
+  ]
+}

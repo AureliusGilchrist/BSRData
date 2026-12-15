@@ -1,0 +1,71 @@
+{
+  "slug": "uryu-vollstandig",
+  "lang": "es",
+  "source": {
+    "title": "Ishida Uryu (Vollstandig)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ishida_Uryu_(Vollstandig)",
+    "revision": 7441
+  },
+  "affiliation": "Quincy",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Flecha de plumas espiritual~~ Ishida controla la Flecha de Pluma Espiritual para bombardear a los enemigos, infligiendo 4 golpes con un daño total del 546% y acumulando Presión Espiritual. Dependiendo del estado actual de Ishida, obtiene energia de habilidad de campo o puntos de convergencia."
+    },
+    "Technique": {
+      "description": "~~¡Oleada de Reishi!~~ Ishida reúne partículas espirituales en un pentagrama y las dispara al enemigo, infligiendo un 1150% de daño y acumulando presión espiritual."
+    },
+    "Ultimate": {
+      "description": "~~¡Polvo estelar!~~ Ishida salta por los aires y dispara una poderosa flecha espiritual, infligiendo un 7150% de daño, luego libera su propia energia de habilidad de campo y entra en el estado Sklave Rai."
+    },
+    "Counter": {
+      "description": "Ishida condensa partículas espirituales en un escudo para bloquear ataques. Luego, crea una jaula de partículas espirituales para atrapar a los enemigos y la detona, infligiendo 1268% de daño de ataque."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque del enemigo esté a punto de impactar, puedes usar Hirenkyaku para esquivarlo. Al activar la esquiva extrema, el enemigo entrará en el efecto Parada del Tiempo Verdadera durante 1,5 segundos, y la velocidad de ataque de Ishida aumentará un 15%, su velocidad de movimiento un 25% durante 4 segundos."
+    },
+    "Battlefield Skill": {
+      "description": "~~Esta es mi resolucion~~ Cuando se activa la habilidad de campo de Ishida Uryu, el daño de Finesse de todos los personajes del equipo aumenta un 40%. \n La habilidad de campo de Ishida Uryu tiene dos tipos de energía: Energía de habilidad de campo y puntos de convergencia. \n En condiciones normales, se puede obtener energía de habilidad de campo pero en el estado Sklave Rai, se puede obtener puntos de convergencia. ~~Ataque combinado~~ Ishida controla Flechas de plumas espirituales para realizar un ataque coordinado, infligiendo un 164% de daño de ataque y, dependiendo de su estado actual, obtiene energía de habilidad de campo o puntos de convergencia. ~~Oleada de plumas~~ Ishida forma flechas de plumas en una jaula esférica que rodea al enemigo y luego la detona, infligiendo un 2380% de daño de ataque. ~~Torrente de plumas~~ Ishida manipula innumerables flechas de plumas espirituales para que converjan en un torrente masivo que ataca al enemigo, infligiendo 2856% de daño de ataque y eliminando el estado Sklave Rai."
+    },
+    "Entry Skill": {
+      "description": "~~Heilig Pfeil~~ En segundo plano, Ishida coordina una gran cantidad de Flechas de Plumas Espirituales en el campo de batalla para realizar ataques continuos. Luego, dispara una enorme flecha al enemigo, infligiendo un total de 3036% de daño de ataque y dependiendo del estado actual de Ishida, obtiene energía de Habilidad de Campo o consume puntos de convergencia."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Reduce el tiempo de reutilizacion de la habilidad en 5 segundos. \n • Aumenta todo el daño infligido en 25%"
+    },
+    "2": {
+      "description": "• Mientras está en segundo plano, obtiene un stack de Flujo Sanguíneo por segundo: la tasa crítica aumenta en 3.5%, hasta un máximo de 10 stacks. \n • El golpe final de los ataques basicos reduce la resistencia al daño Finesse del objetivo en 10% durante 35 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Cada vez que un personaje del equipo usa una habilidad de entrada, Ishida obtiene un stack de Voluntad determinada: el daño infligido por las habilidades de campo aumenta en 15%, hasta un máximo de 4 stacks."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "• Cuando Ishida está en estado Sklave Rai, obtiene los siguientes buffs secuencialmente según su etapa actual, con una duración de 30 segundos. \n • Etapa 1: Su eficiencia de reducción de presión espiritual aumenta un 30%. \n • Etapa 2: Su Finesse Mastery aumenta un 10%. \n • Etapa 3: El daño infligido por sus habilidades de campo aumenta un 30%. \n • Etapa 4: Todas sus especializaciones de habilidad aumentan un 10%. \n • Etapa 5: El daño que inflige ignora el 20% de la defensa del objetivo."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Schrift A",
+      "description": "Cuando la habilidad de campo de Ishida Uryū surte efecto, la resistencia a interrupciones de todo el equipo aumenta y toda la salud se restaura 10 segundos después de recibir daño. \n Cuando Uryū entra en el estado Sklave Rai, obtiene 100 puntos de convergencia. En este estado, el uso de tecnicas, habilidades de campo - Oleada de Plumas, contraataques o habilidades de entrada ya no está limitado por las condiciones de lanzamiento originales y, en su lugar, consume 50 puntos de convergencia. \n Los contraataques activos y las habilidades de entrada solo se pueden usar una vez. Durante este periodo, Uryū no puede obtener presión espiritual, energía de habilidad de campo de ni energía de ultimate por otros medios. \n Cada vez que se usa una de las habilidades mencionadas, Sklave Rai aumenta un nivel y el daño de las habilidades lanzadas posteriormente aumenta un 25%. Cuando Sklave Rai alcanza el nivel 5, no se puede obtener más puntos de convergencia y se activa la habilidad de campo - Torrente de Plumas. \n Tras lanzar la habilidad de campo - Torrente de Plumas, toda la energía de Uryū se agota y el estado Sklave Rai desaparece. \n Los puntos de convergencia se puede obtener de las siguientes maneras: \n 1. Mientras Uryū está en segundo plano, gana 5 puntos por segundo. \n 2. Activar la habilidad de campo Ataque Combinado otorga 10 puntos. \n 3. Se obtiene mediante ataques normales. \n Los puntos de convergencia máximos son de 100 puntos."
+    },
+    {
+      "name": "Despedida",
+      "description": "El daño de la habilidad de campo - ataque combinado aumenta un 50%."
+    },
+    {
+      "name": "Linaje",
+      "description": "Aumenta el daño Finesse en 40%"
+    },
+    {
+      "name": "Interrogatorio",
+      "description": "Aumenta la recarga de ultimate en 60% y aumenta el daño de la ultimate en 100%."
+    }
+  ]
+}

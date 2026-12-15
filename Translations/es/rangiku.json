@@ -1,0 +1,61 @@
+{
+  "slug": "rangiku",
+  "lang": "es",
+  "source": {
+    "title": "Matsumoto Rangiku",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Matsumoto_Rangiku",
+    "revision": 7464
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "Ataque básico: Rangiku usa a Haineko para atacar 5 veces al enemigo frente a ella e infligiendo un daño igual al 120% de su ATK. El último golpe inflinge 1 stack de Marca de Haineko al enemigo al impactar."
+    },
+    "Technique": {
+      "description": "Rangiku convierte su espada en ceniza, haciendo un golpe en area y atrayendo a los enemigos cercanos, inflingiendo un daño igual al 380% de su ATK e infligiendo 2 stacks adicionales de Marca de Haineko. ~~Ataque canalizado~~ Manten pulsado el boton de técnica para activarlo. Cuanto más tiempo mantengas el boton pulsado, más dura la técnica y mayor será el daño infligido, hasta un 180% de su ATK, a la vez que inflinge 3 stacks adicionales de Marca de Haineko al enemigo."
+    },
+    "Ultimate": {
+      "description": "Rangiku gira a Haineko rapidamente para crear un enorme tornado que atrae a los enemigos en un area extensa, infligiendo un daño igual al 640% de su ATK e infligiendo 4 stacks de Marca de Haineko al enemigo golpeado. \n Tras activar la habilidad, todos los compañeros de equipo harán un 30% más de daño de Estoque/Thrust por 20 segundos."
+    },
+    "Counter": {
+      "description": "Rangiku usa a Haineko para crear un muro defensivo para bloquear el ataque enemigo y contraatacar, infligiendo un daño igual al 564% de su ATK al mismo tiempo que inflinge 3 stacks de Marca de Haineko."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Rangiku obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cada vez que Hoja de cenizas golpea al enemigo, Rangiku gana 2.5% de energia de ultimate."
+    },
+    "2": {
+      "description": "La pasiva Aistencia de Haineko, le otorga a los compañeros del equipo un daño de estado/Ailment DMG extra igual al 30% del daño de estado de Rangiku."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Cada vez que Hoja de cenizas golpea al enemigo, las siguientes Hoja de cenizas aumentaran el daño en 20% por 15 segundos. Se puede stackear hasta 10 veces."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "El area de arrastre de la tecnica aumenta y el daño aumenta en 200%."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Asistencia de Haineko",
+      "description": "• Cuando un compañero golpea a un enemigo con su ataque especial o técnica, genera multiples hojas de ceniza según la cantidad de enemigos afectados por Marca de Haineko, al impactar, cada hoja de ceniza inflinge un daño igual al 200% del ATK del personaje en el campo y consumirá 1 stack de Marca de Haineko. \n Todos los compañeros de equipo reciben 10% menos de daño. \n • Todos los compañeros de equipo que no sean Rangiku ganan 40% de daño de estado extra."
+    },
+    {
+      "name": "Impregnación de ceniza",
+      "description": "Al mantener pulsado el botón de técnica al máximo, se infligen 3 stacks adicionales de Marca de Haineko al enemigo."
+    },
+    {
+      "name": "Rompe huesos",
+      "description": "Aumenta el daño de las hojas de ceniza en 90%."
+    }
+  ]
+}

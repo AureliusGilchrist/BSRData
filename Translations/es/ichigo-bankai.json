@@ -1,0 +1,65 @@
+{
+  "slug": "ichigo-bankai",
+  "lang": "es",
+  "source": {
+    "title": "Kurosaki Ichigo (Bankai)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurosaki_Ichigo_(Bankai)",
+    "revision": 7581
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Ichigo golpea 5 veces al enemigo haciendo un daño equivalente al 494% del ATK y ganando energía espiritual. Si paras el ataque despues del tercer ataque, Ichigo se cargará brevemente y luego aparecerá un brillo en su cuerpo, en ese momento pulsa en el boton de ataque basico para liberar un ataque especial. \n • Hollowficación: Despues de hollowficarse, la habilidad de Ichigo mejora enormemente. \n • El daño total del [Ataque básico] aumenta al 734%. \n • El daño total del Ataque especial aumenta al 532%. ~~·Ataque especial~~ Ichigo realiza 6 cortes continuos a alta velocidad, haciendo un daño equivalente al 358% del ATK."
+    },
+    "Technique": {
+      "description": "• Ichigo libera su energia espiritual para atacar desde la distancia en direccion al objetivo, causando un daño equivalente al 464% del ATK y aplicandole 1 stack de Getsuga durante 5 segundos. \n • Cuando la técnica golpee al enemigo, pulsa en el boton de ataque basico e Ichigo correra al frente e inmediatamente lanzará un ataque especial. \n • Hollowficación: Despues de Hollowficarse, Ichigo puede liberar Getsuga Tensho 2 veces seguidas, causando 696% de daño por primera vez y 696% de daño la segunda vez. \n • [Getsuga]: Las técnicas de Ichigo aplicarán Getsuga al objetivo. Los ataques especiales de Ichigo harán objetivo a los enemigos con esta marca primero."
+    },
+    "Ultimate": {
+      "description": "~~Hollowficación~~ Ichigo libera el poder de Hollow, reinicia inmediatamente el tiempo de reutilización de la técnica y entra en el estado Hollow, que dura 10 segundos. En el estado Hollow, Ichigo instantaneamente hará un contraataque y obtiene los siguientes efectos: es menos probable que sea interrumpido por los enemigos, el daño causado aumenta considerablemente, puede liberar técnicas 2 veces seguidas, su salud no caera por debajo de 1 y su Ultimate será reemplazada por Kuroi Getsuga Tensho. \n • El tiempo de reutilización será de 20 segundos. ~~Kuroi Getsuga Tensho~~ Ichigo libera un Kuroi Getsuga causando 994% de daño, y luego explota causando 3000% de daño a los enemigos dentro del alcance. \n • Esta habilidad solo se puede liberar en estado Hollow, si no se libera manualmente durante el estado Hollow, se liberará inmediatamente cuando finalize este estado."
+    },
+    "Counter": {
+      "description": "• Despues de que Ichigo esquive el ataque, empuña a Tensa Zangetsu para contraatacar a alta velocidad causando 1010% de daño y derribarlo. \n El golpe final del contraataque inflingira 1 stack de Getsuga, Pulsa el boton de ataque básico para hacer un ataque especial. \n • Mientras se libera esta habilidad, Ichigo será invencible."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Ichigo obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Despues de lanzar la técnica o el contraataque, el % Crítico del Ataque especial aumenta en 30% por 6 segundos, y se puede stackear hasta 2 veces. \n • Cada vez que un ataque especial hace un crítico, el CD de la técnica se reduce en 0,5 segundos, esto se activa 1 vez cada 0,5 segundos."
+    },
+    "2": {
+      "description": "• Aumenta la duración de la marca Getsuga en 3 segundos. Cada vez que Ichigo golpea a un enemigo que esté afectado por Getsuga, todo el daño hecho por el aumenta en 3% por 5 segundos, se puede stackear hasta 5 veces. \n • Cuando Ichigo esta en estado Hollowficación, se puede stackear hasta 10 veces."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El contraatque de Ichigo hace 100% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando lanzas un ataque especial, te otorgará una carga rápida si no la tienes ya, de lo contrario se consumirá al instante, aumentando el daño del ataque especial en 100% adicional."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Getsuga",
+      "description": "Los ataques especiales daran prioridad a los enemigos con la marca de Getsuga aplicado."
+    },
+    {
+      "name": "Máscara de Hollow",
+      "description": "En el estado Hollow, cada vez que se lanza un ataque especial, el daño de la siguiente Ultimate Kuroi Getsuga Tensho aumentara en 20%, Este efecto se puede acumular hasta 4 veces."
+    },
+    {
+      "name": "Ataque de seguimiento",
+      "description": "El daño de Ichigo a los enemigos afectados por Getsuga aumenta en 25%"
+    },
+    {
+      "name": "Oleada espiritual",
+      "description": "Cuando la tasa critica de Ichigo supere el 100% cada 1% de sobra se convertira en un 2% de daño critico adicional."
+    }
+  ]
+}

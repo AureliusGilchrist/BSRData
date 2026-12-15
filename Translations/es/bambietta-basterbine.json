@@ -1,0 +1,68 @@
+{
+  "slug": "bambietta-basterbine",
+  "lang": "es",
+  "source": {
+    "title": "Bambietta Basterbine",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Bambietta_Basterbine",
+    "revision": 7442
+  },
+  "affiliation": "Quincy",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - ¡No me subestimes!~~ Bambietta empuña el sable y lanza bombas espirituales para atacar al enemigo en múltiples fases, infligiendo un daño total del 616% de ATK y acumulando presión espiritual. ~~Ataque básico - Carga en Persecución~~ Bambietta se lanza frente al enemigo y le lanza una bomba espiritual, infligiendo un 536% de daño de ataque y acumulando presión espiritual. Tras usar esta habilidad, se puede conectar directamente con la tercera fase del ataque básico. ~~Ataque básico - Muchas Gracias~~ Bambietta consume toda la presión espiritual acumulada para explotar, transformándose en el estado Vollstandig. Si cambias a segunda plano durante Vollstandig, el estado Vollstandig se terminará antes. ~~Ataque básico - Bombardeo en serie~~ [En estado Vollstandig]: Bambietta lanza bombas de reishi más poderosas para atacar al enemigo, infligiendo un daño total equivalente al 1232% de su poder de ataque.Cuando el último golpe del ataque básico Bombardeo en serie impacta, si la presión espiritual propia es suficiente, se consumirá toda la presión espiritual y se lanzará un Bombardeo final adicional: inflige un daño equivalente al 1800% de su poder de ataque por cada 10 stacks que tenga el objetivo de Explosion, Bombardeo final ignora el 5% de la defensa. Tras resolverse el daño, se borrará el número de Explosion que tenga el objetivo y se reiniciará el récord histórico de Explosion."
+    },
+    "Technique": {
+      "description": "~~Bomba de Reishi~~ Bambietta lanza una bomba espiritual y la patea hacia el enemigo, causando un 440% de daño de ataque y acumulando presión espiritual. Tras usar esta habilidad y hara un ataque de Persecución. ~~Corte en picado~~ [En estado Vollstandig]: Bambietta se lanza hacia el enemigo y realiza un corte, infligiendo un daño equivalente al 520% de su poder de ataque. Tras usar esta técnica, se eliminará la presión espiritual y se liberará el estado Vollstandig. Cuando finaliza el estado de Vollstandig, las técnicas se liberarán automáticamente. Tras usar esta habilidad y hara un ataque de Persecución."
+    },
+    "Ultimate": {
+      "description": "~~Quincy Vollstandig~~ Bambietta desata una enorme presión espiritual, causando un daño del 800% del poder de ataque y transformándose en el estado Vollstandig. Si cambias a segundo plano durante Vollstandig, el estado Vollstandig se liberará antes. ~~Descarga desenfrenada~~ Bambietta derrama una gran cantidad de bombas espirituales sin control, causando un daño total del 1880% del poder de ataque. ~~Devastacion total~~ Bambietta libera una enorme bomba de reishi que impacta el suelo, causando un daño equivalente al 5920% del poder de ataque."
+    },
+    "Counter": {
+      "description": "Tras contrarrestar el ataque enemigo, Bambietta se mueve rápidamente detrás del enemigo y lanza bombas espirituales para contraatacar, \n infligiendo daño equivalente al 1280% de poder de ataque y acumulando presión espiritual para hacer un ataque de Persecución. ~~¿Qué hacer ahora?~~ [En estado Vollstandig]: Después de que Bambietta esquive los ataques enemigos hacia atrás, lanza continuamente bombas espirituales para atacar a los enemigos frente a él, infligiendo daño equivalente al 1280% de poder de ataque. En el estado Vollstandig y hacer una esquiva extrema, al hacer clic en el ataque básico se activará esta habilidad inmediatamente, infligiendo daño equivalente al 640% de poder de ataque. Tras activar esta habilidad, se puede conectar directamente con la tercera fase del ataque básico."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque del enemigo esté a punto de impactar, puedes usar Hirenkyaku para esquivarlo. Al activar la esquiva extrema, el enemigo entrará en el efecto Parada del Tiempo Verdadera durante 1,5 segundos, y la velocidad de ataque de Bambietta aumentará un 15%, su velocidad de movimiento un 25% durante 4 segundos y hara un ataque persecutorio. Este efecto tiene un tiempo de reutilización de 15 segundos."
+    },
+    "Entry Skill": {
+      "description": "~~Bombardeo Deslizante~~ [en segundo plano y con plena presión espiritual]: Bambietta, desde el segundo plano, entra al campo de batalla en la forma de Vollstandig y lanza bombas espirituales para bombardear al enemigo. causando daño igual al 1840% de poder de ataque.Después de lanzar esta habilidad, se puede conectar directamente a la tercera etapa del ataque básico."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Aumenta el Finesse DMG en 25%. \n • Al comenzar la batalla, tu presión espiritual aumentará inmediatamente al máximo."
+    },
+    "2": {
+      "description": "• El límite superior de Explosión aplicado al enemigo aumenta a 100. \n • Cuando la habilidad de entrada Bombardeo Deslizante impacta a un enemigo, puede infligirle hasta 30 niveles de Explosión."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• El multiplicador de daño de la habilidad de entrada Bombardeo Deslizante aumenta en 200%. \n • La Maestría de Todas las Habilidades aumenta en 25%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Al inicio de la batalla, se obtendrán 3 niveles de Carga de Detonación. \n • Cuando se convierte en Vollstandig, obtendrá 1 capa de Carga de Detonación, hasta un máximo de 4 capas. \n • Al lanzar la ultimate Descarga desenfrenada, si hay 3 capas de Carga de Detonación, se consumirán 3 capas de Carga de Detonación para potenciar la ultimate y convertirla en Devastacion total. \n • Al comenzar la batalla, aumenta la energia de ultimate en un 50%. \n • El daño de la ultimate aumenta en 50%."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Schrift \"E\"",
+      "description": "Bambietta almacena una presión espiritual desbordante. Al liberarse del estado Vollstandig, la presión espiritual almacenada se convierte en la presión espiritual del estado normal en una proporción de 1:0.5 Bambietta puede entrar en el estado Vollstandig mediante ataques especiales, habilidades de entrada, ultimates, etc. este estado dura 18 segundos, durante los cuales su capacidad para resistir interrupciones mejora. Vollstandig libera automáticamente la técnica Corte en Picado al finalizar el estado. \n En el estado de Cuerpo Sagrado, si su presión espiritual no es cero, al impactar con el ataque normal Bombardeo en Serie, infligirá Explosion al enemigo, con una duración de 10 segundos y un máximo de 70 stacks. Además, Bambietta seguirá registrando el mayor número histórico de Explosion aplicados por sí misma. Al aplicar Explosion al objetivo, si el Explosion del objetivo es menor que el número de stacks registrado, recibirá directamente el mismo número de stacks registradas de Explosion. Después de que el ataque básico Bombardeo en Serie cause daño adicional, el número máximo de stacks registrado se reiniciará."
+    },
+    {
+      "name": "Capitana del equipo Bambi",
+      "description": "Cuando un personaje que no sea Bambietta usa una habilidad de entrada, Bambietta acumula 30% de presión espiritual. \n Cuando un personaje que no sea Bambietta realiza un contraataque, Bambietta acumula 20% de presión espiritual."
+    },
+    {
+      "name": "Conviertete en una bomba",
+      "description": "Cuando Bambietta, en el estado Vollstandig, usa cualquier ultimate, ignora la defensa del enemigo en 50%."
+    },
+    {
+      "name": "Un resultado vergonzoso para la capitana",
+      "description": "Cuando Bambietta entra al campo de batalla activando su habilidad de entrada, su poder de ataque aumenta 25% durante 30 segundos."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "ulquiorra-resurreccion",
+  "lang": "es",
+  "source": {
+    "title": "Ulquiorra Cifer (Resurrección)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ulquiorra_Cifer_(Resurrecci%C3%B3n)",
+    "revision": 7431
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - ¡Inmovilízalo, Demonio Ala Negra!~~ Ulquiorra empuña una lanza de luz condensada a partir de particulas espirituales, infligiendo 4 niveles de daño al enemigo, equivalentes a un 366% de poder de ataque. ~~Ataque especial - Un mundo de diferencia~~ (Cuando la presión espiritual alcance el máximo, mantén pulsado para atacar) Ulquiorra vuela por los aires, luego se lanza en picado hacia la ubicación del objetivo y ataca, infligiendo un daño equivalente a un 2676% de poder de ataque y obtendrá 1 Marca de Cero. ~~Ataque básico - Presencia de la desesperación~~ (Segunda etapa) Ulquiorra carga un poderoso cero condensado a partir de particulas espirituales y lanza 6 ataques consecutivos contra el enemigo. La tercera fase libera un destello negro, causando un daño total equivalente a un 868% de poder de ataque."
+    },
+    "Technique": {
+      "description": "~~Gran Rey Cero~~ Ulquiorra lanza un poderoso cero, exclusivo de las diez Espadas que salen de sus dedos, causando daño equivalente al poder de ataque de 480% y obtiene 1 Marca de Cero. ~~Cero Oscuras~~ Ulquiorra consume 4 Marca de Cero para lanzar un poderoso destello negro, causando daño equivalente al poder de ataque de 648% al enemigo. ~~Lanza del Relámpago·I~~ (Segunda etapa) Durante un tiempo después de que Ulquiorra lance la tercera y quinta fase del ataque básico, puede hacer clic en el botón de técnica para lanzar Lanza del relampago·I, causando daño equivalente al poder de ataque de 216%, y obteniendo 1 Marca de Trueno. ~~Lanza del relampago·II~~ (Segunda etapa) Ulquiorra consume toda la Marca de Trueno para lanzar la Lanza del relampago·II, más poderosa, causando un daño del 1794% de poder de ataque y entrando en el estado Golpe del Trueno. Se consumirá una cierta cantidad de presión espiritual al lanzar las dos Lanza del relampago. Mientras estés en el estado Golpe del Trueno, puedes pulsar continuamente el botón de técnica para lanzar continuamente la \n Lanza del relampago·I a una frecuencia muy alta, pero no podrás obtener Marca de Trueno en este momento."
+    },
+    "Ultimate": {
+      "description": "~~Segunda Etapa~~ Ulquiorra llevó a cabo la segunda fase de liberación y se transforma en un estado de segunda etapa que ni siquiera Aizen había visto antes. No solo aumentó significativamente su velocidad de movimiento y resistencia a las interrupciones, sino que también obtuvo nuevos movimientos de ataque. Al activar esta habilidad, la presión espiritual de Ulquiorra aumenta inmediatamente al máximo, y su poder espiritual desbordante provoca que Lluvia espiritual caiga sobre el campo de batalla, infligiendo daño equivalente al 720% de su poder de ataque a todos los enemigos en el campo cada 0.5 segundos. ~~Caida del cielo~~ Ulquiorra concentra una enorme presión espiritual en el arma que empuña y luego lanza una poderosa Lanza del relampago·III contra el enemigo, infligiendo daño equivalente al 2890% de su poder de ataque y liberando el estado de segunda etapa. Al mismo tiempo, Lluvia espiritual caerá sobre el campo, causando daño equivalente al poder de ataque de 720% a todos los enemigos en el campo cada 0,5 segundos."
+    },
+    "Counter": {
+      "description": "Tras contrarrestar el ataque enemigo, Ulquiorra lanza varios contraataques y asestó un poderoso tajo aéreo, infligiendo un daño total del 800% de poder de ataque. ~~(Estado segunda etapa)~~ Ulquiorra aprovecha la debilidad del ataque enemigo, contraataca sin piedad y lo repele, infligiendo daño equivalente al 1280% de poder de ataque."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Ulquiorra obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Cuando se lanza la primera ultimate en la segunda etapa, la energía de eliminación especial no se consume y la segunda etapa \n no se terminara. \n Además, inmediatamente entrará en estado Golpe del Trueno y la presión espiritual aumenta al máximo. \n • La segunda ultimate se puede lanzar después de 5 segundos. \n • El tiempo de reutilización de la ultimate se reduce en 5 segundos."
+    },
+    "2": {
+      "description": "• Las técnicas mejoradas Cero Oscuras y Lanza del Relampago II ignoran la defensa del objetivo en un 100%. \n • Mientras se está en el estado Golpe del trueno, la velocidad de lanzamiento de Lanza del Relampago I aumenta en un 50% y la presión espiritual consumida se reduce en un 50%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• Lanzar cualquier tipo de Cero aumenta el poder de ataque en un 5%. \n • Al lanzar cualquier Lanza del Relampago, la resistencia espiritual del objetivo se reduce en un 2.5%. \n Estos efectos duran 30 segundos y se acumulan hasta 4 veces."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Al lanzar cualquier tipo de Cero y Lanza del Relampago, también se activará Lluvia espiritual. \n Este efecto tiene un tiempo de reutilización de 5 segundos. Lluvia espiritual aplica el estado Vacio al objetivo durante 8 segundos. \n Cualquier personaje activará un ataque violento al atacar a un enemigo en estado Vacio. \n • Si el objetivo acierta, infligirá inmediatamente un ataque adicional equivalente al daño del ataque 10%. \n • Ulquiorra inflige un daño del 20% al activar este efecto. Lluvia espiritual aumenta el daño infligido en un 66%."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Muerte de la nada",
+      "description": "Durante el estado de Resurrección, al ejecutar la cuarta fase de ataque básico o contraataque, el tiempo de reutilización de las técnicas se reiniciará. En el estado de Segunda Etapa, al ejecutar la tercera y sexta fase del ataque básico, el tiempo de reutilización de las técnicas se reiniciará, y ejecutar una técnica después de la tercera fase de ataque general no reiniciará el número de fases de ataque general. Cuando el valor de salud sea inferior al 50%, Ulquiorra activará su poderosa habilidad de superregeneración a supervelocidad,restaurando un 5% de su salud máxima cada segundo durante 10 segundos. Este efecto tiene un tiempo de reutilización de 30 segundos."
+    },
+    {
+      "name": "Completamente liberado",
+      "description": "Durante la batalla, la tasa crítica de Ulquiorra aumenta un 25%."
+    },
+    {
+      "name": "Presión espiritual densa",
+      "description": "Durante la batalla, por cada 1 % de tasa crítica que tenga Ulquiorra, su daño espiritual aumentará en un 0.5%, hasta un máximo de 50%."
+    },
+    {
+      "name": "Vacío infinito",
+      "description": "Cuando la tasa crítica supere el 100 % durante el combate, cada 1 % adicional se convertirá en un 2% de daño crítico adicional."
+    }
+  ]
+}
