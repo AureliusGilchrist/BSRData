@@ -1,0 +1,68 @@
+{
+  "slug": "ichigo-white",
+  "lang": "es",
+  "source": {
+    "title": "Kurosaki Ichigo (Hollow Interior)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurosaki_Ichigo_(Hollow_Interior)",
+    "revision": 7429
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - El verdadero poder de Zangetsu~~ El Hollow interior balancea continuamente su Zanpakutō para atacar al enemigo frente a él, infligiendo 4 niveles de daño que suman un 480% de poder de ataque, y acumula su propia presión espiritual. En el estado Explosión Instintiva, la cuarta fase del ataque básico también consume 1 Punto Instintivo y libera un Getsuga adicional, causando un 600% de daño de poder de ataque. ~~Ataque especial - Lanzamiento~~ El Hollow interior agarra la venda que envuelve a Zangetsu y la hace girar rápidamente, luego la lanza hacia el enemigo a distancia, causando un 790% de daño de poder de ataque. Al desenvainar el cuchillo, también libera un Getsuga, causando un daño equivalente al 200% y obteniendo 1 Punto Instintivo. Cuando la habilidad de campo entra en efecto, el contraataque del compañero se ejecutará automáticamente cuando este entre al campo de batalla por primera vez dentro de los 8 segundos después de que el ataque impacte. El contraataque del compañero se activará automáticamente. La efectividad de reducción de daño y presión espiritual del contraataque se reducirá en un 50%. ~~Ataque básico - Demente y violento (Estado Bankai)~~ El Hollow interior empuña a Zangetsu de una manera casi frenética, causando 6 fases de daño que suman un 716% de poder de ataque. Al liberar cada fase de ataque, la presión espiritual se consume automáticamente y se libera un Getsuga, causando un daño equivalente al 2400% de poder de ataque."
+    },
+    "Technique": {
+      "description": "~~¡Destrucción!~~ El Hollow interior asesta un tajo, luego salta y estrella la Zanpakutō contra el suelo, causando 2 puntos de daño, \n con un total del 1144% de poder de ataque, y acumulando su propia presión espiritual. En el estado Explosión Instintiva, soltar el segundo golpe descendente consumirá 1 Punto Instintivo y liberará tres Getsuga Tensho adicionales, causando un daño equivalente al 600% del poder de ataque."
+    },
+    "Ultimate": {
+      "description": "~~Bankai - Tensa Zangetsu~~ El Hollow interior libera el poder de la Zanpakutō y entra en el estado Bankai, luego ejecuta un Getsuga Tensho, causando un daño del 1176% de poder de ataque y aumentando su propia presión espiritual al máximo, entrando así en el estado Explosión Instintiva.Durante el estado Bankai, el ataque básico se fortalece enormemente y se pueden realizar ataques en cadena en segundo plano, pero las tecnicas y los ataques especiales no pueden ser liberados. ~~Luna creciente roja brillante (estado Bankai)~~ El poder del hollow interior se concentra en Tensa Zangetsu, y luego lanza un enorme Getsuga Tensho contra el enemigo, causando un daño equivalente al 4706% del poder de ataque. Tras liberarse, terminará el estado Bankai."
+    },
+    "Counter": {
+      "description": "Tras resistir el ataque del Hollow interior, este blande su Zanpakutō para contraatacar, infligiendo daño equivalente al 1152% de su poder \n de ataque. En el estado Explosión Instintiva, al ejecutar el Contraataque se consume 1 Punto Instintivo y se libera un Getsuga adicional, causando daño equivalente al 600% de su poder de ataque."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual El hollow interior obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos. \n Durante el Bankai, el hollow interior activará Sonido para evitar recibir daño del enemigo antes de ser golpeado."
+    },
+    "Battlefield Skill": {
+      "description": "~~Seré el rey~~ Cuando la habilidades de campo del hollow interno está activa, el daño Slash de todos los personajes del equipo aumenta un 40 %. \n Las habilidades del campo del Hollow interno incluyen dos tipos de energía: Cantidad de Habilidad de Campo y Puntos de Instinto, que corresponden a la activación de dos habilidades diferentes: Rondo Demoledor y Golpe Mortal. Los ataques normales, especiales y las técnicas de cualquier personaje del equipo aumentarán la Cantidad de Habilidad de Campo al impactar. Este efecto tiene un tiempo de reutilización de 0,9 segundos. Los Puntos de Instinto se obtienen al activar Rondo Demoledor o los ataques especiales del Hollow interior. Cuando se encuentre en el estado Explosión Instintiva, ya no se obtendrá Cantidad de Habilidad de Campo. ~~Danza Circular Devastadora~~ Cambia al Hollow interior al campo y gira la Zanpakutō en un amplio rango, arrastrando a una amplia gama de enemigos cercanos en su dirección, causando daño equivalente al 2148% de poder de ataque y obteniendo 1 Punto de Instinto. ~~Un golpe decisivo~~ El hollow interior salta alto y balancea el Zanpakutō en su mano para golpear al enemigo, causando un daño igual al poder de ataque de 3208%. Esta habilidad es Ataque de corte y finaliza el estado Explosión Instintiva después del lanzamiento."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "El daño causado por todas las habilidades de campo aumenta un 30%. \n En el estado Explosión Instintiva, la el daño de Slash del Hollow interior aumenta un 30%."
+    },
+    "2": {
+      "description": "El daño causado por los ataques especiales aumenta un 50%, y tras ejecutar ataques especiales, la maestria de slash del equipo aumenta un 20%, con una duración de 30 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Cada vez que el Hollow interior lanze un Getsuga, la maestria de todas las habilidades de todo el equipo aumentará un 20%, durante 20 segundos."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Cada vez que Getsuga es liberado, se lanzarán varias balas de fogueo adicionales para atacar al objetivo, causando un daño equivalente al 2100% de poder de ataque. Este efecto tiene un tiempo de reutilización de 2,5 segundos, y las balas de fogueo pueden activar todos los efectos de Getsuga."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "El instinto explota",
+      "description": "• Tras obtener 2 Puntos de Instinto, el hollow interior entrará en el estado Explosión Instintiva, lo que aumentará su poder de ataque en un 20% y activará la cuarta fase del ataque básico, la segunda fase de la técnica y el contraataque en el estado de activación inicial. Todo ello consumirá 1 Punto de Instinto para liberar un Getsuga Tensho. \n • Cuando el Hollow interior y el Bankai de Ichigo Kurosaki están en el mismo equipo, el poder de ataque de Ichigo aumenta 30% durante su ultimate Hollowficación."
+    },
+    {
+      "name": "Resonancia de combate",
+      "description": "El daño critico del Hollow interior aumenta en 60%."
+    },
+    {
+      "name": "Impacto vacio",
+      "description": "Cada vez que Getsuga Tensho golpea al enemigo, la resistencia al daño Slash del objetivo se reducirá 23% durante 20 segundos, con un máximo de 3 acumulaciones."
+    },
+    {
+      "name": "Despojamiento racional",
+      "description": "El poder de ataque del hollow interior aumenta 20%."
+    }
+  ]
+}

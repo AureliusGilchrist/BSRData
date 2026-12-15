@@ -1,0 +1,68 @@
+{
+  "slug": "tosen",
+  "lang": "es",
+  "source": {
+    "title": "Kaname Tōsen",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kaname_T%C5%8Dsen",
+    "revision": 7444
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Tosen corta consecutivamente a los enemigos frente a el, haciendo 5 golpes causando un daño igual al 392% del ATK, el cuarto ataque lanzará al aire a los enemigos que no tengan SUPER ARMOR y les lanzara 4 Agujas cortas Benihiko, con cada golpe que de se aplicara 1 stack de Herida."
+    },
+    "Technique": {
+      "description": "~~·Estocada de Suzumushi~~ Tosen y su propia imagen residual se retiran en diagonal hacia atras, despues de reunir al enemigo hasta cierto punto, Tosen y la imagen residual correran hacia el objetivo al mismo tiempo y lo lanzan al aire, causando un daño igual al 248% del ATK y aplicando 2 stacks de Herida. ~~Tsuishiki - Estocada de Suzumushi [Estado Bankai~~ Tosen hará un ataque de seguimiento despues de liberar la tecnica Estocada de Suzumushi causando un daño igual al 660% del ATK y dejando 4 imagenes residuales, luego las imagenes residuales y Tosen atacan al enemigo al mismo tiempo, causando un daño igual al 284% del ATK. Todos los golpes de las tecnicas aplicarán 3 stacks de Herida al enemigo."
+    },
+    "Ultimate": {
+      "description": "Tosen activa el bankai y 9 anillos se separan de la espada creando alrededor de Tosen y los enemigos un enorme campo que esta completamente envuelto. Los enemigos cercanos se reuniran en el centro y recibiran un daño igual al 1800% del ATK y aplicaran 5 stacks de Herida. El campo dura 10 segundos. Cuando se activa Tosen gana toda la energia de la habilidade de campo y resetea el tiempo de recuperación."
+    },
+    "Counter": {
+      "description": "Despues de que Tosen contrareste con exito el ataque del enemigo, puedes pulsar inmediatamente en el boton de ataque para correr detras del enemigo y lanzar un corte, causando un daño igual al 700% del ATK y aplica 8 stacks de Herida."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Tosen obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "~~Suzumushi Nishiki - Benihiko~~ (Cuando la habilidad de campo está activa, proporcionara un aumento de daño de Estoque del 30% a todo el equipo. Tosen aparece en el campo de batalla para realizar un ataque coordinado, su efecto es equivalente al cuarto ataque del ataque basico y tambien gana 25 puntos de energia de habilidad de campo. Esta habilidad solo se puede activar una vez cada 3 segundos y Tosen no se puede cambiar de nuevo mientras esté activa. Cuando la cantidad de habilidad de campo haya alcanzado el valor maximo, esta habilidad de campo no se activara. ~~Golpe relampago~~ Tosen se teletransporta al enemigo a una velocidad extrema y lo corta, causando un daño igual al 240% del ATK y aplicando 2 stacks de Herida. Despues de un breve retraso, una poderosa presion espiritual brotará de la trayectoria de teletransportacion de Tosen, causando un daño igual al 360% del ATK a todos los enemigos en la trayectoria y las Heridas aplicadas a todos los enemigos en la trayectoria se resolveran inmediatamente haciendo el daño por adelantado. Si el enemigo esta dentro del area de la ultimate en este momento, los stacks de Herida del enemigo no se eliminaran al calcular el daño."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando la habilidad de campo golpea al enemigo con más de 10 stacks de Herida, 10 stacks de Herida permanecerán despues de que acabe la habilidad."
+    },
+    "2": {
+      "description": "Aumenta el daño de Herida de la habilidad de campo en 100%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Tosen hace 100% más con daños de estado."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Despues de lanzar la ultimate, las siguientes 2 habilidades de campo, no consumirán energia de habilidad de campo."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Herida",
+      "description": "• Todos los ataques de Tosen aplicaran Herida al enemigo. Cada stack de Herida causará un daño equivalente al 2% del ATK cada segundo, con una duracion de 10 segundos y se puede acumular hasta 30 veces. Cuando la habilidad de campo Golpe relampago este activa, todos los stacks de Herida del enemigo se resolveran inmediatamente por adelantado y los stacks se eliminaran por adelantado. \n • Herida: Es un mecanismo de caracter universal, los stacks de Herida aplicadas por diferentes personajes se acumularan, pero el daño se calculara por separado en funcion del poder del atacante."
+    },
+    {
+      "name": "Onda Sonora desorientadora",
+      "description": "El daño causado por la tecnica Estocada de Suzumushi aumenta en 100% y en su forma Bankai 100%."
+    },
+    {
+      "name": "Privación Sensorial",
+      "description": "Cuando cualquiera de las habilidades de campo de Tosen golpea, la resistencia del enemigo al daño de Estoque se reducira en 12% durara 10 segundos y se puede acumular hasta 3 veces."
+    },
+    {
+      "name": "Justicia sangrienta",
+      "description": "Cuando Tosen ataca a un enemigo con efectos de Herida, cada stack de herida aumentará la tasa critica de Tosen en 4% hasta un maximo de 24%."
+    }
+  ]
+}

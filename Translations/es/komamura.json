@@ -1,0 +1,68 @@
+{
+  "slug": "komamura",
+  "lang": "es",
+  "source": {
+    "title": "Komamura Sajin",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Komamura_Sajin",
+    "revision": 7435
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "• Komamura golpea 5 veces con Tenken causando un daño igual al 468% del ATK, cuando se da el ultimo de los 5 golpes, Tengen Myo´o atacará junto a Komamura e inflingirá 1 stack de Karma. \n • Corte de Myo´o[Estado Bankai]: Tengen Myo´o completamente manifestado empuña una espada enorme y desata 2 barridos sobre todos los enemigos frente a el, causando un daño en area igual al 368% del ATK, cada corte inflinge 1 stack de Karma."
+    },
+    "Technique": {
+      "description": "• Komamura libera su propio poder espiritual, causando daño igual al 204% del ATK a los enemigos cercanos y derribandolos. Al mismo tiempo, obtiene un escudo que puede absorber el daño. El valor es equivalente al 30% del HP Max. de Komamura y dura 15 segundos. \n • El escudo se mantendrá incluso cuando cambies de personaje en el campo \n • Estado Bankai: Tengen Myo´o completamente manifestado balancea la espada gigante y aplasta al enemigo frente a el, causando 3 golpes con un daño igual al 816% del ATK e infligiendo 2 stacks de Karma."
+    },
+    "Ultimate": {
+      "description": "Komamura libera el Bankai y convoca a Kokujō Tengen Myō'ō, todos los ataques de Komamura se convierten en los de Kokujō Tengen Myō'ō. El poderoso movimiento sincronizado aumenta el daño de golpe de Komamura en 30% durante 20 segundos. Mientras el Kokujō Tengen Myō'ō esté presente, Shunpo (evasión) y contraataque no se pueden usar y el valor del HP no será inferior a 1."
+    },
+    "Counter": {
+      "description": "Despues de que Komamura contrarreste el ataque enemigo, libera su presion espiritual acumulada en sus palmas, causando un daño igual al 680% del ATK y derribandolo, en los siguientes 6 segundos, la barra de presión espiritual del enemigo alcanzado se reducirá un 30% más rápido."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Komamura obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "~~Liberación Tenken - Corte~~ Cuando se activa la habilidad de campo de batalla, el daño de golpe de todos los personajes del equipo aumenta en 30%. \n El boton de habilidad en el campo de batalla de Komamura se activara cuando el ultimo personaje en el campo que no sea el mismo lanze una tecnica o el golpe final de sus ataques basicos (Hay un tiempo de recuperacion de 3,5 segundos para que se active este efecto). Komamura coopera con el Tengen Myo´o para cortar con su espada, causando 206% de daño en area e infligir 1 stack de Karma. Despues de cada 2 lanzamientos de la habilidad de campo de batalla, la siguiente habilidad de campo de batalla se mejorará con un ataque en llamas más potente. ~~Liberación Tenken - Golpe~~ Cambia inmediatamente a Komamura y une fuerzas con Tengen Myo´o para barrer con la espada causando 410% de daño en area e infligiendo 1 stack de Karma. ~~Liberación Tenken - Golpe cargado [Estado Bankai~~ Kokujō Tengen Myō'ō consume todos los stacks de Karma para liberar un poderoso corte. Cada stack de Karma consumido hará un golpe adicional de daño. El valor de daño de cada golpe es de 102% del ATK, despues de liberar esta habilidad, Komamura termina su estado Bankai."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando el escudo de Komamura está activo, el personaje que tenga el escudo aumentará su daño crítico en 40%."
+    },
+    "2": {
+      "description": "Cada stack de Karma consumido cuando lanzas la habilidad de campo, aumentará su daño en 6% adicional."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Las técnicas hacen 66% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Dobla todo el Karma ganado con los ataques del estado Bankai e incrementa el máximo de stacks a 16."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Construyendo",
+      "description": "Todos los ataques de Kokujō Tengen Myō'ō dan Karma, hasta 10 stacks, Komamura inicialmente tiene 2 stacks de Karma, cada stack de Karma obtenido hará que la habilidad del campo de batalla Liberación Tenken - Golpe agrege un ataque adicional."
+    },
+    {
+      "name": "Lealtad",
+      "description": "Mientras el escudo de Komamura esté activo, la tasa critica del personaje con el escudo aumenta en 20%."
+    },
+    {
+      "name": "Castigo divino",
+      "description": "Cada vez que la habilidad de campo de batalla causa daño, la resistencia al daño de golpe del objetivo se reducirá en 5% durante 15 segundos, este efecto se puede acumular hasta 3 veces."
+    },
+    {
+      "name": "Armadura Fuerte",
+      "description": "La cantidad maxima de absorcion de daño del escudo aplicado por Komamura aumenta en 50%."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "chad",
+  "lang": "es",
+  "source": {
+    "title": "Yasutora Sado",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Yasutora_Sado",
+    "revision": 7460
+  },
+  "affiliation": "Humanos",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Sado mueve continuamente su puño hacia adelante para proteger a sus compañeros haciendo 5 golpes causando un daño igual al 482% del ATK, despues de cada golpe Sado acumula energia espiritual. ~~·Ataque especial - Carga aplastante~~ Sado continua avanzando causando daño continuo del 330% del ATK a los enemigos en el camino. Durante la colisión el HP de Sado se consumira hasta un 33% de su HP actual. Cuando el HP de Sado sea inferior al 25% de su HP Máx. la colisión no consumirá HP. Cuando el número de golpes alcanza el máximo o cuando se suelta el boton de ataque con anticipación, Sado lanzará un potente ataque que causará un daño igual al 382% del ATK."
+    },
+    "Technique": {
+      "description": "Sado derriba al enemigo causando un daño igual al 122% del ATK, luego arroja al enemigo caido con fuerza causando 182% de daño del ATK, despues puedes pulsar inmediatamente en el boton de ataque para dar un golpe más fuerte para causar 198% de daño del ATK y acumular mucha energia espiritual."
+    },
+    "Ultimate": {
+      "description": "Sado concentra la energia espiritual en el brazo derecho del gigante y lanza un enorme impacto causando un daño del 642% del ATK y restaurando inmediatamente 30% de tu HP Max."
+    },
+    "Counter": {
+      "description": "Despues de que Sado resista el golpe con su brazo izquierdo, concentra energia espiritual en su brazo derecho y asesta un golpe que causa un daño del 766% del ATK."
+    },
+    "Dodge": {
+      "description": "Usa esquiva para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos. \n Enfriamiento: 15 segundos."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando lanzas el ataque especial, cada golpe aumenta el multiplicador de daño del siguiente segundo golpe en 15% hasta 75%."
+    },
+    "2": {
+      "description": "Cuando aciertas un golpe con una técnica, Sado hace 30% más de daño de golpe por 12 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "La técnica hace 100% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando la pasiva Poder de transformación está activa, Sado hace 30% más de daño de golpe."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Poder de transformacion",
+      "description": "• Cuando el HP actual de Sado sea inferior al 75%, aumentá la tasa critica en 20% y su daño critico en 40%. \n • Cuando el HP de Sado sea inferior al 50%, el efecto de mejora se convierte en: aumento de tasa critica del 30% y de daño critico 60%."
+    },
+    {
+      "name": "Poder de transferir",
+      "description": "Cuando Sado activa un esquive perfecto, inmediatamente gana 100 de energia espiritual y hace que el siguiente ataque especial cause un daño de 52,5%."
+    },
+    {
+      "name": "Cuerpo de Hierro",
+      "description": "Sado gana un bonus de ATK adicional equivalente al 11,25% de su HP extra hasta un máximo de 480 puntos."
+    }
+  ]
+}

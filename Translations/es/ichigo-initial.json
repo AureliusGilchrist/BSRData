@@ -1,0 +1,61 @@
+{
+  "slug": "ichigo-initial",
+  "lang": "es",
+  "source": {
+    "title": "Kurosaki Ichigo",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kurosaki_Ichigo",
+    "revision": 7453
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Realiza 5 cortes al enemigo haciendo un daño igual al 470% del ATK y ganando energía espiritual. ~~·Ataque especial~~ (Con la energia espiritual al maximo, pulsa y dejalo presionado) Corta horizontalmente al enemigo causando un daño igual al300% del ATK. \n (Despúes de un ataque especial o esquiva perfecta pulsa rapido el boton de ataque): Ichigo salta en el aire lanzando con su zanpakutoh un corte que inflinge un daño igual al 230% del ATK."
+    },
+    "Technique": {
+      "description": "Ichigo corta giratoriamente hacia adelante causando un daño igual al288% del ATK, y el torbellino resultante arrasta a los enemigos cercanos hacia tu dirección."
+    },
+    "Ultimate": {
+      "description": "• Ichigo balancea su zanpakutoh a gran velocidad para realizar multiples cortes consecutivos, infligiendo un daño igual al 810% del ATK. \n • El último golpe, Ichigo salta y da un golpe final causando un daño igual al 554% del ATK y lanzando hacia adelante un corte de energía espiritual que desaparece despues de 4 cortes y inflingiendo un daño igual al 240% de ATK."
+    },
+    "Counter": {
+      "description": "Despúes de resistir el ataque salta sobre el enemigo causando un daño igual al 764% del ATK."
+    },
+    "Dodge": {
+      "description": "Usa esquiva para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Reunión de Reishi ahora se puede stackear hasta 5 veces en lugar de 2 veces."
+    },
+    "2": {
+      "description": "Cuando Ichigo lanza un ataque especial, Ichigo recibirá 50% menos de daño."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Aumenta el daño de los ataques básicos en 100%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Despues de lanzar la ultimate, el siguiente ataque especial hace 400% más de daño."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Reunión de Reishi",
+      "description": "Cada vez que Ichigo hace un ataque especial, obtiene 1 stack de Reunión de Reishi lo que aumentará el daño del siguiente ataque especial en 20% y se puede acumular hasta 2 stacks. (El efecto durará hasta que termine el nivel o Ichigo quede incapacitado)"
+    },
+    {
+      "name": "Determinación",
+      "description": "Todo el daño infligido por Ichigo aumenta 11,25%"
+    },
+    {
+      "name": "Coraje",
+      "description": "Cada vez que las habilidades de Ichigo golpean al enemigo, el daño del siguente ataque especial aumentará en 30% y el máximo no prodrá exceder el 150%"
+    }
+  ]
+}

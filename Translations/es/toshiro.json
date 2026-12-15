@@ -1,0 +1,65 @@
+{
+  "slug": "toshiro",
+  "lang": "es",
+  "source": {
+    "title": "Tōshirō Hitsugaya",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/T%C5%8Dshir%C5%8D_Hitsugaya",
+    "revision": 7434
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "• Ataque básico: Toshiro empuña a Hyorinmaru, causando 5 golpes haciendo un total de 430% de daño, y acumula energia espiritual. \n El 5º golpe será tratado como un contraataque activo y si el enemigo es contraatacado correctamente la presion espiritual se rellenara hasta el maximo. \n • Estocada del dragón de hielo: Toshiro condensa el vapor de agua en un dragón de hielo, causando 5 golpes por un total de 1136% de daño, cuando cada ataque golpea tambien recibirá Loto de hielo según la cantidad de golpes; al esquivar o contraatacar, el numero de ataques no se restablecera. Cuando se interrumpa el ataque continuo, el estadoTenso Jyurin se liberará por adelantado. \n • Estado Bankai: Toshiro condensa carambanos de hielo con los que puede atacar desde la distancia, causando hasta 5 golpes con un total de 604% de daño. Cada ataque agrega 1 punto de Filo de hielo a si mismo: Cuando el ataque golpea, tambien recibirá Loto de hielo según la cantidad de golpes, Toshiro puede realizar ataques normales mientras se mueve."
+    },
+    "Technique": {
+      "description": "• Toshiro crea instantaneamente una gran cantidad de hielo roto y lo arroja hacia adelante, causando un 210% de daño al enemigo y acumula energia espiritual; el enemigo golpeado por esta habilidad de combate estará sujeto a 5 puntos de Puntos de congelación, Despues de liberar esta habilidad de combate, se generara un area de carambanos frente a el. Los carambanos explotaran despues de 2,5 segundos, causando 134% de daño a los enemigos en esta area y se aplicaran 5 puntos de Puntos de congelación, y acumular energia espiritual. \n • Sōten Ni Zase, Hyōrinmaru (Cuando la energia espiritual esta al maximo): Toshiro salta en el aire, guiando al dragon de hielo para que se sumerja y se estrelle contra el enemigo que esta delante, causando un daño de 462% y aplicando 10 puntos de Puntos de congelacion. Luego Toshiro entrará en el estado Tenso Jyurin, y el ataque basico en este estado sera reemplazado por Estocada del dragón de hielo. \n • Tenso Jyurin: Despues de lanzar la tecnica, Toshiro entrara en este estado que reemplazara el ataque basico por estocada del dragon de hielo. que durará 10 segundos. \n • Estado Bankai: Toshiro agita sus alas de hielo, se lanza hacia el enemigo y lanza un corte con frio extremo, causando 514% de daño y aplicandole 10 puntos de Puntos de congelacion. Durante el periodo de liberacion de esta técnica, Toshiro entrará en un estado invencible y podrás hacer clic en el boton de bloqueo para liberar un ataque de bloqueo."
+    },
+    "Ultimate": {
+      "description": "• Toshiro cubre su cuerpo con hielo condensado y entra en el estado Bankai. En este estado, Toshiro puede volar por el aire y todos los movimientos de ataque seran reemplazados por movimientos mas fuertes. \n • Hyoten Hyakkaso: Toshiro guia el flujo de aire extremadamente frio para hacer florecer innumerables flores de hielo sobre el enemigo, causando un daño de 2208% y consumiendo todos los puntos de Loto de hielo cada punto de Loto de hielo consumido proporcionara un multiplicador de daño adicional del 6%. Despues de liberar esta habilidad, se liberara el estado Bankai."
+    },
+    "Counter": {
+      "description": "• Toshiro se distancia hacia atras y luego corre hacia el enemigo para contraatacar, causando un daño equivalente al 1000% de daño y aplicando 15 puntos de Puntos de congelacion al enemigo, mientras simultaneamente acumula energia espiritual. \n • Estado Bankai: Toshiro se lanza hacia adelante y envuelve al enemigo con una enorme cruz de hielo, causando 1200% de daño y agregando 15 puntos de Puntos de congelacion. \n Tambien ganaras 1 stack de Reunión y 2 stacks de Filo de hielo y se podrá encadenar directamente con el 3º golpe del ataque basico."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Toshiro obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Al entrar en estado Bankai, obtienes imediatamente 3 Lotos de hielo. Todo el daño hecho por Toshiro aumenta en 25%."
+    },
+    "2": {
+      "description": "Cada vez que se usa una técnica o contraataque, la tasa critica aumenta en 20% durante 8 segundos. \n Este efecto se puede stackear hasta 2 veces."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El daño infligido por las técnicas aumenta en 150%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Al inicio de la batalla se llena la barra de presión espiritual. \n • El daño crítico de la ultimate aumenta en 40% por cada acumulación de Reunión actuales. \n • Al gastar las acumulaciones de Reunión, cada acumulación consumida aumenta el daño del ataque normal en 60% durante 8 segundos."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Loto de hielo",
+      "description": "• Cuando Toshiro lanza el ataque normal Estocada del dragón de hielo, el ataque normal, técnica y contraataque, se cargan. Al alcanzar cierto nivel de carga, se puede obtener 1 Loto de hielo hasta un máximo de 8. \n • La cantidad de Loto de hielo se mostrará en el lado izquierdo del valor de salud en forma de un cristal de hielo en forma de cruz. \n • Cuando Toshiro lanza su ultimate, todos los Lotos de hielo se consumen. Por cada cristal de hielo consumido, el daño causado aumentará 6%."
+    },
+    {
+      "name": "Toda agua es mi arma",
+      "description": "Al entrar en el estado Bankai, cada Loto de hielo otorgará un 5% de la energia de ultimate. Al lanzar la ultimate dentro de los 20 segundos, aumenta el daño de esa ultimate en 80%."
+    },
+    {
+      "name": "Reunión",
+      "description": "• Estado Bankai: Cuando Toshiro lanza un ataque basico mientras se mueve, obtendrá 1 capa de Reunión cada stack aumenta el daño espiritual en 5%, hasta un máximo de 5 stacks. \n • Cuando Toshiro lanza su ultimate, todos los stacks Reunión se consume y la presión espiritual se acumula al máximo inmediatamente despues de que finalice el Estado Bankai."
+    },
+    {
+      "name": "El cielo esta a mi disposición",
+      "description": "Por cada 1% de tasa critica de Toshiro, el daño causado por el ataque basico Estocada del dragon de hielo aumenta en 3% hasta un maximo de 180%."
+    }
+  ]
+}

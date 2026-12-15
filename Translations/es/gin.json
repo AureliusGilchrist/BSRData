@@ -1,0 +1,65 @@
+{
+  "slug": "gin",
+  "lang": "es",
+  "source": {
+    "title": "Ichimaru Gin",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ichimaru_Gin",
+    "revision": 7445
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico~~ Gin ataca rapidamente al enemigo frente a el 5 veces con Shinso infligiendo un daño igual al 656% de su ATK y aplica 40 puntos de Empalamiento. Gin tambien acumulará presión espiritual si su ataque acierta al enemigo. \n • hacer click en el boton de ataque despues de hacer un esquiva perfecta lanzará una lluvia de estocadas al enemigo que hará un daño igual al 540% de su ATK y aplicando 30 stacks de Empalamiento y acumulando presion espiritual. ~~Ataque especial~~ Dejar presionado el boton de ataque con 50 o mas de presion espiritual dará una estocada al enemigo y hará un daño igual al 440% de su ATK e infligiendo 15 stacks de Empalamiento y el tiempo de recarga de los puntos de tecnica se reduce en 1 segundo al acertar al enemigo. \n • Clickar rapidamente el boton de ataque cuando la presion espiritual no es menor a 50 para que Gin alarge a Shinso haciendole un daño igual al 660% de su ATK e infligiendo 25 stacks de Empalamiento y el tiempo de recarga de los puntos de tecnica se reduce en 2 segundo al acertar al enemigo."
+    },
+    "Technique": {
+      "description": "Dejar presionado el boton de tecnica con 1 o mas puntos de tecnica, Gin entrará en modo carga, consumiendo 1 punto de técnica por carga para aumentar la potencia de su técnica. La técnica términara cuando se agoten todos los puntos de técnica lanzando un ataque correspondiente al total de puntos de tecnica consumidos, Gin entrará en modo invencible durante el lanzamiento de su técnica, Gin recuperará 1 punto de técnica automaticamente cada 10 segundos. ~~Lanza perforante~~ Consume 1 punto de tecnica, Gin extiende a Shinso para atacar al enemigo haciendole un daño igual al 460% de su ATK e infligiendo 12 stacks de Empalamiento. ~~Lanza Sombría serpenteante~~ Consume 2 puntos de tecnica, Gin extiende a Shinso para atacar a todos los enemigos con un area en forma de abanico haciendo un daño igual al 920% de su ATK e infligiendo 24 stacks de Empalamiento. ~~Lanza cortadora de cuchillas~~ Consume 3 puntos de tecnica, Gin rapidamente corta al enemigo multiples veces y se pondrá detras de el para lanzarlo al aire haciendole un daño igual al 1840% de su ATK e infligiendo 36 stacks de Empalamiento."
+    },
+    "Ultimate": {
+      "description": "Gin se acerca al enemigo rapidamente y realiza varias estocadas. Luego activa su Bankai y desata un ataque mucho más rapido que su Shikai infligiendo un daño igual al 3240% de su ATK y aplicando 60 puntos de Empalamiento."
+    },
+    "Counter": {
+      "description": "Gin aprovecha la oportunidad y contraataca con Shinso e inflinge un daño equivalente al 1280% de su ATK y aplica 50 puntos de Empalamiento, Gin gana 1 punto de técnica si contraataca con exito."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Gin obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos. \n Activar una esquiva perfecta otorga a Gin 1 Punto de Técnica."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Gana 3 puntos de técnica inmediatamente cuando entras en batalla \n • Despues de lanzar la ultimate, recupera los puntos de tecnica por completo."
+    },
+    "2": {
+      "description": "• Por cada 1 punto de Tecnica consumido, el daño critico de la siguiente ultimate aumenta en 35%, se puede stackear hasta 6 veces. \n • Golpear enemigos con el golpe final de los ataques básicos reduce el tiempo de recarga de los puntos de técnica en 2 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Aumenta el daño de Empalamiento en 100%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• La ultimate inflinge Veneno de serpiente en el enemigo y hará daño igual al 50% del ATK cada segundo. El veneno de serpiente explotará despues de 12 segundos haciendo un daño igual al 40% del daño total hecho en esos 12 segundos. \n Hasta 2500 del ATK actual de Gin. \n • Cuando cargas la tecnica, un ataque adicional en area será lanzado sin interrumpir la carga. El rango del ataque aumenta con el tiempo de carga, haciendo un daño igual al 600% de su ATK."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Cien espadas",
+      "description": "• Los ataques de Gin infligen Empalamiento. \n • Cuando los puntos de Empalamiento alcanzan 100 este se activará infligiendo un daño igual al 500% de su ATK al enemigo. \n • Los ataques especiales, técnicas, habilidades de campo, ultimates y contraataques de los aliados tambien aplicarán 35 puntos de Empalamiento y tendrá un tiempo de cooldown de 1 segundo, El Empalamiento activado por los ataques de los compañeros de equipo cuenta como si lo hubiera activado Gin."
+    },
+    {
+      "name": "Disfraz",
+      "description": "Aumenta la carga de presión espiritual en 100% cuando golpeas con un ataque básico."
+    },
+    {
+      "name": "Acecho",
+      "description": "Cuando el daño de Empalamiento se activa, el tiempo de recarga de los puntos de técnica se reduce en 5 segundos, tiene un cooldown de 4 segundos."
+    },
+    {
+      "name": "Atracción abisal",
+      "description": "Aumenta el daño de la técnica en 60% extra cuando Gin ataca a un enemigo afectado por debuffs."
+    }
+  ]
+}

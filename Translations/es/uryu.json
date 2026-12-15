@@ -1,0 +1,64 @@
+{
+  "slug": "uryu",
+  "lang": "es",
+  "source": {
+    "title": "Uryū Ishida",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ury%C5%AB_Ishida",
+    "revision": 7462
+  },
+  "affiliation": "Quincy",
+  "skills": {
+    "Basic Attack": {
+      "description": "• Uryu dispara continuamente flechas de luz hacia adelante, causando 4 golpes al enemigo haciendo un total de 348% de daño. \n • Cada golpe de un ataque normal proporciona: 1/1/2/6 puntos de enegia de tu propia habilidad de campo en cada golpe respectivamente. \n • Al lanzar el cuarto golpe del ataque, se acumulará un stack de Marca de Quincy."
+    },
+    "Technique": {
+      "description": "• Despues de apuntar brevemente, Ishida dispara continuamente multiples flechas espirituales hacia adelante, causando un daño equivalente al 360% del ATK y gana 1 stack de Marca de Quincy. \n • El impacto de esta habilidad proporciona hasta 6 puntos de tu habilidad de campo. \n • Marca de Quincy: Ishida puede obtener Marcas de Qunicy a traves de una variedad de metodos de ataque, con un maximo de 2 acumulaciones. Cuando otros personajes en el campo liberan técnicas, un stack de marca de quincy se consumirá automaticamente y se activaran los ataques vinculados de Ishida."
+    },
+    "Ultimate": {
+      "description": "Ishida dispara continuamente una lluvia de flechas espirituales al area frontal causando un daño AOE equivalente al 1008% del ATK y gana 1 stack de Marca de Qunicy"
+    },
+    "Counter": {
+      "description": "Ishida pisa al enemigo y salta hacia atras causando hasta 8 golpes, haciendo un daño del 518% del ATK al enemigo, Cuando la habilidade de campo de Ishida esta activa, el ataque aumentará la Energia de habilidad de campo de Ishida en 6 puntos."
+    },
+    "Dodge": {
+      "description": "Usa Hirenkyaku para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos e instantaneamente restaura 150 de energia de ultimate de Ishida. \n Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "• Convergencia de Reishi: Cuando la habilidad de campo de Ishida está activa, aumenta el daño de TODOS los tipos del equipo en 15%. Cambia inmediatamente a Ishida y dispara una poderosa flecha de energia espiritual, consumiendo toda la energia de la habilidad de campo de batalla y causando 796% de daño. \n • Disparo de apoyo: Cambia inmediatamente a Ishida y dispara rapidamente al objetivo causando un daño equivalente al 252% del ATK, esta habilidad no consume energia de la habilidad de campo de batalla acumuladas actualmente. \n • Convergencia de Reishi: Ishida entra al campo y lanza un Ataque combinado causando un daño de hasta 360% del ATK. Cuando Ishida activa Ataque combinado 2 veces o mas seguidas, el boton de habilidad del campo de batalla se activará. En este momento, liberar esta habilidad de campo no consume la energia de la habilidad del campo."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Por cada Ataque combinado que lanzes, reduce la resistencia al daño de estocada del objetivo en 6% por 15 segundos y se puede stackear hasta 3 veces."
+    },
+    "2": {
+      "description": "Cuando Ishida activa Ataque combinado 2 o mas veces, hace 10% más de daño por 5 segundos y se puede stackear hasta 3 veces."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "El daño critico de Ishida aumenta en 25%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Aumenta el % crítico de la habilidad de campo en 20%, al acertar un golpe reduce la resistencia del objetivo al daño de estocada en 15% por 5 segundos."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Tiro de apoyo",
+      "description": "Cuando la habilidad de campo de batalla de Ishida está activa, despues de que otros personajes en el campo liberen una técnica o ataque especial, Ishida entrará al campo y lanzará un Ataque combinado una vez, que puede activarse hasta 3 veces seguidas. Las técnicas que activan el Ataque combinado consumirán 1 punto de Marca de Qunicy."
+    },
+    {
+      "name": "Seeleschneider",
+      "description": "El daño crítico de la habilidade de campo aumenta en 112,5%"
+    },
+    {
+      "name": "Arma espiritual",
+      "description": "Cada vez que se lanza Ataque combinado, la tasa crítica de Ishida aumenta en 7,5% y dura 15 segundos, este efecto puede acumularse hasta 3 veces."
+    }
+  ]
+}

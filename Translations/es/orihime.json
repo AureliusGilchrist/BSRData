@@ -1,0 +1,61 @@
+{
+  "slug": "orihime",
+  "lang": "es",
+  "source": {
+    "title": "Inoue Orihime",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Inoue_Orihime",
+    "revision": 7457
+  },
+  "affiliation": "Humanos",
+  "skills": {
+    "Basic Attack": {
+      "description": "Orihime transforma a Tsubaki en una hoja afilada que ataca a distancia, causando 4 golpes con un daño igual al 174% del ATK."
+    },
+    "Technique": {
+      "description": "• Orihime tranforma a Hinagiku, Baigon y Lily en un escudo que absorbe daño. El valor máximo de absorción de daño es [12%] + 1440 del HP máximo de Orihime, que dura 20 segundos. \n • Mientras dura el escudo, Orihime gana el efecto SUPER ARMOR y el efecto persistirá cuando se cambie de personaje."
+    },
+    "Ultimate": {
+      "description": "Orihime crea una barrera con Shuno y Ayame que puede bloquear los debuffs y restaurar inmediatamente la salud de todos los aliados. \n La cantidad de recuperación es el [16%]+1800 del HP Máx. de Orihime"
+    },
+    "Counter": {
+      "description": "• Orihime se da la vuelta y se retira una corta distancia, ordenando a Tsubaki que ataque al objetivo causando un daño igual al 384% del ATK e inmediatamente restaurando el HP de todos los aliados. \n • La cantidad de recuperacón es el [8%]+900 del HP Máx de Orihime."
+    },
+    "Dodge": {
+      "description": "Usa esquiva para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Aumenta la duración de la Asistencia de Tsubaki en 20 segundos."
+    },
+    "2": {
+      "description": "Despues de lanzar la tecnica, instantaneamente cura a todo el equipo un 10% del HP MAX. de Orihime"
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "La curación de Orihime aumenta en 20%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Cuando un personaje en el campo recibe un daño letal, Inoue instantaneamente los ayuda, curandolo un 50% del HP Max. del personaje y dandole 3 segundos de invencibilidad. \n • Solo puede activarse 1 vez por stage."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Asistencia de Tsubaki",
+      "description": "• El primer personaje despues al que cambias despues de Orihime recibirá Asistencia de Tsubaki durante 10 segundos. \n • Asistencia de Tsubaki: El daño de todos los tipos aumenta en 25%."
+    },
+    {
+      "name": "El poder de repeler",
+      "description": "La Asistencia de Tsubaki adicionalmente tambien aumentará el poder del personaje actual en 18,75%."
+    },
+    {
+      "name": "Protección de Rikka",
+      "description": "El HP Máx de Orihime aumenta en 18,75%."
+    }
+  ]
+}

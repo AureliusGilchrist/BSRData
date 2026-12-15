@@ -1,0 +1,61 @@
+{
+  "slug": "ururu",
+  "lang": "es",
+  "source": {
+    "title": "Ururu Tsumugiya",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ururu_Tsumugiya",
+    "revision": 7458
+  },
+  "affiliation": "Humanos",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Ururu lleva a cabo un ataque cercano al objetivo causando 6 impactos al enemigo haciendo un daño igual al 430% del ATK. \n Todos los ataques normales pueden restaurar 1 stack de reserva de energía espiritual al golpear. ~~Ataque especial~~ Ururu entra en estado apuntar y disparar. Durante este periodo, cada vez que pulsas en el boton de ataque, puedes lanzar dos proyectiles al objetivo, causando un daño igual al 108% del ATK y puede alcanzar hasta 2 objetivos y el daño a los objetivos posteriores se reduce a la mitad, cada lanzamiento consume 1 stack de reserva de energia espiritual."
+    },
+    "Technique": {
+      "description": "• Ururu corre hacia adelante y empuja el cañon para derribar al enemigo, causando un daño igual al 154% del ATK. Luego salta hacia atras y dispara una bala de cañon al objetivo, causando un daño igual al 230% del ATK, despues de que la bala de cañon golpee al enemigo, explotará y creará un área en llamas que dura 10 segundos. \n • Golpear al objetivo con la tecnica puede restaurar 5 stacks de reserva de energia espiritual."
+    },
+    "Ultimate": {
+      "description": "Ururu arroja balas de cañon al enemigo causando un daño igual al 2040% del ATK, despues de golpear al enemigo se crea un área en llamas que dura 10 segundos. \n Zona de llamas]: Los enemigos dentro de la zona de llamas reciviran daño igual al [5% del ATK de Ururu y el efecto durara 5 segundos despues de dejar el area."
+    },
+    "Counter": {
+      "description": "• Ururu usa su cañon para repeler al enemigo, causando un daño igual al 306% del ATK y dispara una bala de cañon en su dirección, causando un daño igual al 458% del ATK lanzando al enemigo al aire y creando un Área en llamas bajo el. \n • Golpear al enemigo con un contraataque puede restaurar 5 stacks de reserva de energía espiritual."
+    },
+    "Dodge": {
+      "description": "Usa esquiva para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos. Enfriamiento: 15 segundos \n La esquiva perfecta restaura 5 stacks de la presion espiritual de Ururu."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Aumenta el limite de la reserva de energia espiritual en 20."
+    },
+    "2": {
+      "description": "Cuando estás acumulando energia espiritual, hay 50%/30%/20% de probabilidad de ganar adicionalmente 1/2/3 stacks de reserva de energia espiritual."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "La técnica hace 180% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando lanzas un ataque especial, el daño recibido se reduce en 25% y es más dificil que te interrumpan y tambien hay un 40% de probabilidad de que el ataque especial no consuma reserva de energia espiritual."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Listo para disparar",
+      "description": "Ururu puede acumular stacks de reserva de energia espiritual al lanzar ataques básicos, tecnicas, contraataques y esquives perfectos hasta 10 stacks de reserva de energia espiritual."
+    },
+    {
+      "name": "Fuego de supresion",
+      "description": "Cuando el enemigo está en el Área en llamas, el daño Espiritual de Ururu aumenta en 15%."
+    },
+    {
+      "name": "Quemarse",
+      "description": "Los enemigos dentro del área en llamas reducen su velocidad de movimiento y velocidad de ataque en 37,5%, Este efecto termina 2 segundos despues de que el enemigo abandone el Área en llamas."
+    }
+  ]
+}

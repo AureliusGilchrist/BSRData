@@ -1,0 +1,65 @@
+{
+  "slug": "grimmjow",
+  "lang": "es",
+  "source": {
+    "title": "Grimmjow Jaegerjaques",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Grimmjow_Jaegerjaques",
+    "revision": 7451
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Grimmjow lanza una serie de ataques a corta distancia, infligiendo 4 golpes con un daño total equivalente al 684% del ATK y obteniendo Presión Espiritual. \n Grimmjow salta por los aires y desenvaina su espada para atacar al enemigo que tiene delante, infligiéndole un daño equivalente al 660% de su ATK y obteniendo Presión Espiritual. Esta habilidad consume 2 puntos de Reserva de Presión Espiritual."
+    },
+    "Technique": {
+      "description": "Grimmjow se acerca instantáneamente al enemigo y lo ataca, infligiendo un daño equivalente al 320% de su ATK y aplicando 1 stack de Marca de Destrucción a los enemigos alcanzados. Tras su uso, puede encadenarse directamente con el cuarto golpe del ataque básico, detonando inmediatamente 1 stack de Marca de Destrucción y otorgando 1 acumulación de Reserva de Presión Espiritual."
+    },
+    "Ultimate": {
+      "description": "• Grimmjow usa su propia sangre como medio para liberar el poderoso Gran Rey Cero, infligiendo un daño equivalente al 536% del ATK del enemigo y entrando en la Forma de Destrucción. Durante este estado, los ataques básicos se potencian enormemente y la Energía de ultimate se consume continuamente. Cuando la Energía de ultimate llega a cero, la Forma de Destrucción finaliza. \n • Al usar esta habilidad, inflige inmediatamente 5 stacks de Marca de Destrucción al enemigo. ~~·Forma de Destrucción~~ Grimmjow desenvaina su Zanpakuto y ataca rápidamente al enemigo, infligiéndole 3 golpes con un daño total equivalente al 688% de su ATK. Al usar esta habilidad, cada golpe detona 1 stack de Marca de Destrucción sobre el enemigo."
+    },
+    "Counter": {
+      "description": "Grimmjow contrarresta el ataque del enemigo y dispara un Cero de corto alcance, infligiendo un daño equivalente al 1200% del ATK y aplicando 2 stacks de Marca de Destrucción."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Grimmjow obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• La técnica se puede liberar una vez más. \n • Después de que Grimmjow libere su ultimate y entre en Forma de Destrucción, si lo colocas en la retaguardia, se evitará que consuma Energía de ultimate. \n • Cada punto de Reserva de Presión Espiritual duplica la bonificación de daño de ataque de Grimmjow."
+    },
+    "2": {
+      "description": "La ultimate, Gran Rey Cero, y el ataque básico mejorado, Forma de Destrucción, ignoran el 60% de la DEF del enemigo."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• Aumenta el daño infligido por la ultimate de Grimmjow, Gran Rey Cero, y su ataque básico mejorado, Forma de Destrucción, en 50%. \n • Al usar la ultimate, Gran Rey Cero, inflige además 5 stacks de Marca de Destrucción al enemigo."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cada vez que se detona Marca de Destrucción, inflige 1 stack de Marca de Batalla al enemigo, aumentando el daño que recibe de la ultimate de Grimmjow, Gran Rey Cero, y del Ataque Básico Mejorado, Forma de Destrucción, en 7.5%. Dura 20 segundos y se puede stackear hasta 10 veces."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Presa Digna",
+      "description": "• La técnica, la ultimate y el contraataque de Grimmjow aplican la Marca de Destrucción a los enemigos. Esta marca puede detonarse con ataques básicos durante la ultimate, ataques básicos encadenados tras una técnica o un contraataque, otorgando 1 punto de Reserva de Presión Espiritual. Cada punto de Reserva de Presión Espiritual aumenta la Velocidad de Ataque Básico y el Daño de Strike de Grimmjow en un 3%, hasta un máximo de 5 puntos. \n • Durante el combate, la Presión Espiritual de Grimmjow se agota continuamente. Cuanta más Reserva de Presión Espiritual tenga, más rápido se agotará. Cuando la Presión Espiritual llega a cero, se deduce automáticamente 1 punto de Reserva de Presión Espiritual. \n • Grimmjow puede usar su ultimate una vez que su Energía Definitiva alcance el 50%."
+    },
+    {
+      "name": "Rapido y mortal",
+      "description": "Usar Sonido para embestir a los enemigos permite a Grimmjow activar la Esquiva Perfecta manualmente. Durante Forma de Destrucción, tras usar su ultimate, la Esquiva Perfecta también se activa automáticamente cada vez que es atacado. Cada activación aumenta el daño de Strike de Grimmjow en 20% durante 20 segundos."
+    },
+    {
+      "name": "Fervor",
+      "description": "Durante la batalla, el daño de Strike de Grimmjow aumenta en una cantidad equivalente al 15% de su carga de ultimate."
+    },
+    {
+      "name": "Impulso",
+      "description": "• Al usar su ultimate, si su Energía de ultimate supera el 50%, el excedente aumenta el daño de Gran Rey Cero y del Ataque Básico Mejorado, Forma de Destrucción, en una proporción determinada, hasta un máximo del 100%. \n • Cada vez que Grimmjow derrota a un enemigo en combate, obtiene Presión Espiritual y Energía de ultimate."
+    }
+  ]
+}

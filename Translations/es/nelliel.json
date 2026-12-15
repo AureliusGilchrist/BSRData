@@ -1,0 +1,68 @@
+{
+  "slug": "nelliel",
+  "lang": "es",
+  "source": {
+    "title": "Nelliel Tu Odelschwanck",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Nelliel_Tu_Odelschwanck",
+    "revision": 7446
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Nelliel blande su Zanpakutō, infligiendo 5 golpes con un total de 696% de daño de su ATK y activando 1 stack de Impulso verde, mientras acumula su propia Presión Espiritual y energía de Habilidad de Campo. ~~·Lo entenderás pronto~~ (Tras alcanzar el máximo de presión espiritual, realiza otro Ataque Normal tras el último golpe). Nelliel salta por encima del enemigo para atacar, infligiendo 888% de daño de su ATK y activando 1 stack de Impulso verde, a la vez que obtiene 1 punto de Voluntad de combate y 1 Punto de amistad, y cura a todo el equipo una cantidad igual al 40% + 800 de su ATK. Cuando su Habilidad de Campo está activa, al cambiar de compañero de combate dentro de los 8 segundos posteriores al golpe final se activara automáticamente su Contraataque, el daño y la Reducción de Presión Espiritual de este contraataque se reducen en 50%. ~~·Ataque básico~~ Nelliel blande su lanza, infligiendo 5 golpes con un total de 1040% de daño de su ATK y activando 1 stack de Impulso verde. Acertar el quinto golpe otorga 1 punto Voluntad de combate. ~~·Ejecución de Lanza~~ (Durante la Resurrección, mantén pulsado el Ataque Básico con al menos 2 stacks de Voluntad de Batalla.) Nelliel blande su lanza, salta, inmoviliza al enemigo y lo detona contra el suelo, infligiendo 1332% de daño de su ATK y activando 1 stack de Impulso verde, al activar esta habilidad consume 2 stacks de Voluntad de combate y puede encadenarse directamente con el cuarto golpe de su ataque basico."
+    },
+    "Technique": {
+      "description": "~~·Corte veloz~~ Nelliel realiza dos cortes seguidos de una patada fuerte, infligiendo 1438% de daño de su ATK y activando 1 stack de Impulso verde, mientras acumula su propia Presión Espiritual y energía de Habilidad de Campo. Al liberarla, obtiene 2 puntos de Voluntad de combate y 2 Puntos de amistad. ~~·Lanzamiento volador~~ Nelliel lanza su Lanza contra el enemigo, infligiendo 216% de daño de su ATK y aplicando 10 stacks de Impulso verde. ~~·Giro verde~~ (Tras usar Lanzamiento Volador, si Voluntad de combate es superior a 2, vuelve a pulsar el boton de tecnica). Nelliel se teletransporta junto al enemigo, desenvaina su Lanza y vuelve a arremeter, infligiendo 1934% de daño de su ATK y activando 1 stack de Impulso verde, arrastrando a los enemigos cercanos durante la tecnica. Esta tecnica consume 2 Voluntad de combate y aumenta el tiempo de reutilización de los Ataques Normales en 8 segundos y puede encadenarse directamente con el cuarto golpe del Ataque basico."
+    },
+    "Ultimate": {
+      "description": "Nelliel libera el poder de su Zanpakutō para transformarse en Caballero Antílope y embiste al objetivo, infligiendo 2658% de daño de su ATK y activando 1 stack de Impulso verde. Tras la transformación, todos sus ataques se potencian y obtiene Cuerpo de hierro y un escudo igual 80% + 1600 de su ATK. Las habilidades de campo Ataque Combinado y Cero sincretico no se pueden activar durante este estado. ~~·Lanzador verde~~ (Cuando la energia de ultimate este al maximo). Nelliel concentra su Presión Espiritual y lanza su Lanza contra el enemigo, infligiendo un 4438% de daño de su ATK. Al lanzar esta habilidad, se acabará el Estado Resurrección y se maximizara la energía de la Habilidad de Campo. Mientras la Habilidad de Campo de Nelliel esté activa, al cambiar de compañero dentro de los 8 segundos después de que este ataque impacte, se activara automáticamente su Contraataque. El daño y la reducción de presion espiritual del Contraataque se reducen un 50%."
+    },
+    "Counter": {
+      "description": "Nelliel golpea a los enemigos durante su contraataque, infligiendo 1116% de daño de su ATK y activando 1 stack de Impulso verde, al impactar acumulara presion espiritual y energía de Habilidad de Campo, y puede encadenarse directamente con el cuarto golpe de Ataque basico. Al tener éxito en el contraataque, obtienes 1 punto de Voluntad de combate y 1 Punto de amistad. ~~·Transformada~~ Nelliel pisotea al enemigo y lo inmoviliza con su Lanza. Luego, carga desde el aire, infligiendo un 1664% de daño de su ATK y activando 1 stack de Impulso verde. Tras impactar, puede encadenarse directamente con el cuarto golpe del Ataque basico. \n (Esta habilidad se puede activar manualmente manteniendo pulsado Contraataque, consumiendo 3 stacks de Voluntad de combate)."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Nelliel obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "~~·Para mi amigo~~ Cuando la Habilidad de Campo de Nelliel está activa, todos los aliados obtienen un 60% de Maestría de estados. Su Habilidad de Campo consume dos tipos de energía: Energía de Habilidad de Campo y Puntos de Amistad, correspondientes a Ataque Combinado y Cero sincretico. Ambos se obtienen mediante los ataques de Nelliel con un tiempo de reutilización de 1,2 s. ~~·Ataque combinado~~ Cuando los ataques de otros aliados impactan a enemigos, consumen automáticamente 10 de energía de la Habilidad de Campo y activan el Ataque Combinado de Nelliel, que inflige un 192% de daño de su ATK y aplica 10 stacks de Impulso verde. \n Si el enemigo vuelve a ser golpeado en 2 segundos por otro daño de estado, se activa un Ataque Combinado adicional sin consumir puntos de habilidad de campo (2 segundos de tiempo de reutilización). Cada activación otorga 1 Punto de Amistad. ~~·Cero sincretico~~ Cuando los puntos de amistad alcanzan los 15 Pesche y Dondochaka aparecen y realizan Cero sincretico frente a Nelliel, infligiendo un 2398% de daño de su ATK."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Al lanzar la ultimate Canta, Gamuza, obtienes inmediatamente 3 puntos de Voluntad de Combate. \n Cada vez que se lanza una Habilidad de Campo, Nelliel obtiene Juicio durante 8 segundos, lo que aumenta el daño de todas las Habilidades de Campo un 50%. \n • Todos los aliados infligen un 20% más de daño de estocada."
+    },
+    "2": {
+      "description": "En estado Resurreccion, lanzar la tecnica Giro verde, ataques especiales o el último golpe de Contraataque otorga 1 stack de Hostigamiento. Cada stack aumenta el daño crítico de todo el equipo un 20% durante 30 segundos, hasta un máximo de 4 stacks."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Cada vez que un aliado lanza Contraataque, la probabilidad crítica de Nelliel aumenta un 20% y el daño crítico un 40% durante 30 segundos. Este efecto no se acumula."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "• Al lanzar Cero sincretico activara inmediatamente el contraataque. \n • Al lanzar la primera ultimate Lanzador verde en estado Resurrección, este no terminará y Voluntad de Combate se restaurará inmediatamente al máximo."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Impulso verde",
+      "description": "La mayoría de los ataques de Nelliel activan Impulso verde, lo que inflige un daño de estado igual al 50% de su ATK y aplica 1 stack de Impulso verde. Cada stack reduce la resistencia a estados del enemigo un 2.5% durante 20 segundos, acumulándose hasta 10 veces."
+    },
+    {
+      "name": "Triunfo",
+      "description": "El daño directo de Impulso verde aumenta un 40%."
+    },
+    {
+      "name": "Sobrepresion",
+      "description": "Mientras el escudo del estado Resurreción esté activo, el ataque de Nelliel aumenta un 25%."
+    },
+    {
+      "name": "Precision",
+      "description": "Aumenta la probabilidad crítica de Nelliel un 25% mientras este en batalla."
+    }
+  ]
+}

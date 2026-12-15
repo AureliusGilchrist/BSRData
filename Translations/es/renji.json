@@ -1,0 +1,61 @@
+{
+  "slug": "renji",
+  "lang": "es",
+  "source": {
+    "title": "Abarai Renji",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Abarai_Renji",
+    "revision": 7463
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Renji empuña a Zabimaru para cortar al enemigo, causando 5 golpes haciendo un daño igual al 384% del ATK y acumulará energia espiritual. \n • Al golpear a un enemigo con Mordedura de serpiente, la energía espiritual se duplicará. \n • Mordedura de serpiente: Las tecnicas, contraataques y otros ataques de Renji que golpean al enemigo, infligiran al enemigo el estado Mordedura de serpiente. ~~·Baile frenetico - Ataque especial~~ Renji agita rapidamente a Zabimaru para golpear al enemigo continuamente, el cual consumirá tu propia energía espiritual y causa un daño al enemigo del 620%del ATK. Cuando se suelta el botón antes de tiempo o se agota la energia espiritual, Renji infligira un daño adicional del 108% del ATK. \n • Durante el lanzamiento del ataque especial, Puntos de laceracion se aplicara al enemigo continuamente. Cada vez que Puntos de laceracion llegue a 100 puntos, Laceracion se activará una vez causando un daño igual al 300% del ATK."
+    },
+    "Technique": {
+      "description": "• Renji clava a Zabimaru en el suelo y luego emergerá y atacará al enemigo, causando un daño igual al 228% del ATK y arrastrando al enemigo hacia Renji hasta cierto punto. \n • Cuando esta habilidad golpea, infligirá el estado Mordedura de serpiente al enemigo que durará 10 segundos."
+    },
+    "Ultimate": {
+      "description": "Renji separa a Zabimaru en varias cuchillas que volarán hacia el enemigo aplicando cortes continuamente, causando un daño igual al 1824% del ATK."
+    },
+    "Counter": {
+      "description": "• Despues de que Renji resista el ataque enemigo, agita a Zabimaru para causar un daño igual al 768% del ATK y arrastrarlo hacia el hasta cierto punto. \n • Cuando el contraataque se activa, infligirá 100 puntos de Laceracion al enemigo."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Renji obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando Renji lanza un ataque especial, aumenta el %crítico en 40%, si el objetivo esta bajo el estado Disipación de energia espiritual, el %critico aumenta en 60% en su lugar."
+    },
+    "2": {
+      "description": "Infligir Mordedura de serpiente a los enemigos que ya tienen Mordedura de serpiente inflinge Laceración, haciendole 300% de daño del ATK de Renji, este efecto se activa una vez cada 5 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Renji hace 100% más de daño de estados."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cada vez que Laceración se activa, haz un daño adicional basado en el HP Max. del enemigo: 3% a los enemigos con barra de energia espiritual y 20% a los otros enemigos. El daño esta capado al 300% del ATK de Renji."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Laceracion",
+      "description": "Cuando Renji hace su ataque especial, continuará aplicando Puntos de laceracion al enemigo. Cada vez que Puntos de laceracion se acumula hasta 100 puntos, Laceracion se activará una vez causando un daño igual al 300% del ATK."
+    },
+    {
+      "name": "Colmillos afilados",
+      "description": "La tasa de aplicación de Puntos de laceracion de Renji a los enemigos aumentará en 75%"
+    },
+    {
+      "name": "Heridas graves",
+      "description": "El daño causado por Laceracion aumenta en 45%."
+    }
+  ]
+}

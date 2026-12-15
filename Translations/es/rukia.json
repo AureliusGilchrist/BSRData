@@ -1,0 +1,64 @@
+{
+  "slug": "rukia",
+  "lang": "es",
+  "source": {
+    "title": "Kuchiki Rukia (Shikai)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Kuchiki_Rukia_(Shikai)",
+    "revision": 7456
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Rukia rápidamente balancea su Sode no Shirayuki, infligiendo 5 golpes causando un daño igual al 306% del ATK al enemigo frente a ella."
+    },
+    "Technique": {
+      "description": "Rukia apunta la punta de su espada hacia el enemigo, liberando una avalancha de aire frío causando un daño igual al 336% del ATK al enemigo frente a ella, congelando a enemigos NO ELITE por 2 segundos y también aplicando 50 puntos de puntos de congelación a enemigos ELITE y JEFES. \n [Puntos de congelación]: Algunos ataques inflingen puntos de congelacion al enemigo, cuando llegan a los 100 puntos el enemigo se congelara y no se podrá mover por 2 segundos. \n [Congelación]: El enmigo congelado no podra moverse o atacar por 2 segundos."
+    },
+    "Ultimate": {
+      "description": "Rukia gira su Sode no Shirayuki y dibuja un circulo frente a ella con la punta de la espada, formando un área de congelación. La temperatura en el área desciende bruscamente, causando un daño igual al 632%del ATK a los enemigos Congelación que dura 4 segundos."
+    },
+    "Counter": {
+      "description": "Despues de que Rukia resista el ataque del enemigo, agita su Sode no Shirayuki contraatacando causando un daño igual al 484% del ATK y congelando al enemigo."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Rukia obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "~~Nieve Pura~~ ·Cuando la habilidad de campo de Rukia está activa, el daño de todos los tipos de los personajes del equipo aumenta en 15%. \n • Las habilidades en el campo de batalla de Rukia incluyen 2 tipos de energía:Energia de habilidad de campo y Enfriamiento, correspondientes a la liberación de dos habilidades de campo diferentes Oleada de espada helada y Liberacion de enfriamiento, El ataque básico y las tecnicas de cualquier personaje del equipo aumentarán la energia de habilidad en el campo cuando golpeas, con un tiempo de reutilización de 0,2 segundos. Al lanzar Hielo rompedor aumentará 1 stack de Enfriamiento. ~~Hielo Rompedor~~ Cuando cualquier personaje del equipo ataca a un enemigo congelado por más de 1 segundo, lanzará Hielo Rompedor y causará un daño adicional igual al 260% del ATK de Rukia y liberará el estado congelado normal. \n Los enemigos congelados por la Ultimate pueden activar Hielo Rompedor varias veces durante el periodo de congelación, con un intervalo de 0,2 segundos, pero solo el primer activador puede obtener Enfriamiento ~~Oleada de espada fria~~ Rukia aparece en el campo de batalla y liberando una oleada de espada fria al enemigo actual causando un daño igual al 176% del ATK y aplicando 25 puntos de congelación. ~~Liberacion de enfriamiento~~ Rukia inserta a Sode no Shirayuki en el suelo y libera todo el enfriamiento causando un daño igual al 348% del ATK a todos los enemigos y aplicando un efecto de congelación durante 2 segundos, al mismo tiempo se generará un campo de hielo y nieve. Cuando cualquier personaje ataca a un enemigo en el campo, Rukia soltará un ataque Combo de estacas de hielo haciendo un daño igual al 104% del ATK. Puede activarse hasta 1 vez por segundo. \n • El campo de Hielo y nieve durará 10 segundos, tiempo durante el cual no se podrá generar ningún otro campo."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Aumenta los Puntos de congelación aplicados por la habilidad de campo en 25 puntos adicionales."
+    },
+    "2": {
+      "description": "• La habilidad de campo hace 30% más de daño a los enemigos. \n • Lanzar la habilidad de campo libera un ataque de combo que da un 66% de lanzar una segunda lanza de hielo y un 33% de lanzar la tercera."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Rukia hace 20% más de daño espiritual."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "• Lanza la habilidad de campo al iniciar el combate. \n • Cuando un enemigo activa Hielo rompedor o se mantiene dentro del area de la habilidad, su resistencia al daño espiritual se reduce en 15% por 20 segundos."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Congelar",
+      "description": "Algunos de los ataques de Rukia aplicarán puntos de congelación al enemigo. Cuando puntos de congelación alcance 100 puntos, el enemigo quedará congelado durante 2 segundos y no podrá moverse ni atacar durante ese tiempo."
+    },
+    {
+      "name": "Hielo sólido",
+      "description": "Durante la duración de la habilidad de campo Enfriamiento el daño recibido por los personajes en el campo se reduce 22,5% y recupera su HP en 3% de su HP Máx. por segundo."
+    },
+    {
+      "name": "Necrosis",
+      "description": "Cada vez que se activa Hielo Rompedor la resistencia del enemigo en todas los tipos de ATK se reducirá en 15% durante 20 segundos. (Este efecto no se puede stackear)."
+    }
+  ]
+}

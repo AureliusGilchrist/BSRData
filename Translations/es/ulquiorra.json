@@ -1,0 +1,65 @@
+{
+  "slug": "ulquiorra",
+  "lang": "es",
+  "source": {
+    "title": "Ulquiorra Cifer",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ulquiorra_Cifer",
+    "revision": 7452
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Desenvainar~~ Ulquiorra realiza 5 ataques consecutivos contra el enemigo frente a él, causando un daño total del 616% y acumulando su propia presión espiritual. La quinta fase del ataque básico consiste en liberar [Combo de Destello Vacio · Ataque General]. Liberar el dodge durante el ataque normal no interrumpirá la fase actual del ataque normal. ~~Ataque especial - Hoja Perseguidora~~ Ulquiorra desenvaina su espada y se acerca rápidamente al enemigo que tenía delante, asestándole un 252% de daño de poder de ataque y acumulando una gran cantidad de presión espiritual al impactar. Tras usar esta habilidad, puede conectar directamente con la tercera fase del ataque básico. Esta habilidad tiene un efecto de bloqueo y puede bloquear con éxito al enemigo si se usa en el momento preciso. ~~Ataque especial - Ataque Continuo de Destello Vacio~~ Activa Combinación de Destello Vacio · Ataque General, Combinación de Destello Vacio · Counter, Combinación de Destello Vacio · Tecnica y la Combinación de Destello Vacio · Especial mejorada en secuencia. La Combinación de Destello Vacio · Especial mejorada puede causar un daño del 320% de poder de ataque y se considera un ataque especial. ~~Ataque especial - Sin margen de error~~ Ulquiorra se lanza hacia adelante y realiza ataques físicos. Vuelve a hacer clic en el ataque básico o mantén pulsado para realizar una persecución continua. El último ataque te hará saltar por los aires y ejecutar Combinación de Destello Vacio · Especial, causando un daño total del 400% de poder de ataque. Tras ejecutar esta habilidad, puedes hacer clic en el ataque básico para ejecutar Hoja perseguidora durante un breve periodo de tiempo."
+    },
+    "Technique": {
+      "description": "~~Presión repentina~~ Ulquiorra se lanza al flanco del enemigo, apuñala continuamente y desata la Tecnica Combinación de Destello Vacio, causando un daño total del 560% de poder de ataque y acumulando su propia presión espiritual. ~~Destello de la nada~~ Ulquiorra consume toda la Marca de Destello Vacio y libera un Cero extremadamente poderoso que inflige daño equivalente al 924% del poder de ataque al enemigo."
+    },
+    "Ultimate": {
+      "description": "Ulquiorra se lanza frente al enemigo y alza la mano para atravesar su cuerpo, infligiéndole daño equivalente al 1920% de su poder de ataque y entrando en el estado Forma de la Nada, que dura 4,5 segundos. Durante este tiempo, el daño que inflige aumenta un 20%. Mientras dura este estado, puedes pulsar repetidamente o mantener pulsado el ataque básico para ejecutar el Ataque Continuo de Destello Vacio y lanzar diferentes tipos de Destello Vacio al enemigo en secuencia."
+    },
+    "Counter": {
+      "description": "Después de que Ulquiorra resista el ataque del enemigo, libera Combo de Destello Vacio · Counter para contraatacar, causando un daño equivalente al 680% de poder de ataque."
+    },
+    "Dodge": {
+      "description": "Usa Sonido para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Ulquiorra obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "La tasa crítica aumenta 15%, y el daño de la técnica mejorada Destello del vacio aumenta 20%."
+    },
+    "2": {
+      "description": "El efecto de mejora del daño del estado Forma de la nada aumenta adicionalmente 80%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El daño causado por todos los ataques especiales aumenta 50%, y el daño causado por la técnica aumenta 125%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Durante el estado Forma de la nada, todos los ataques ignoran la defensa del enemigo 85%."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Marca de Destello del Vacío",
+      "description": "Cuando Ulquiorra ejecuta ataques básicos, especiales, técnicas y contraataques, dispara cuatro tipos diferentes de destellos vacios al enemigo: Combinación de Destello Vacio · Ataque General, Combinación de Destello Vacio · Counter, Combinación de Destello Vacio · Tecnica y la Combinación de Destello Vacio · Especial. Cada destello vacio activa la Marca de Destello Vacio correspondiente. Al activarse los cuatro tipos de Marca de Destello Vacio, las técnicas se potencian. Cada vez que Ulquiorra ejecuta Combinación de Destello Vacio · Especial dos veces, puede realizar un contraataque, cuyo daño se reduce en un 50%. Si ejecuta en el momento preciso sus ataques básicos Desenvainar, Hoja Perseguidora y su técnica Presión Súbita, puede bloquear el ataque enemigo."
+    },
+    {
+      "name": "Nada",
+      "description": "Cada vez que Ulquiorra consume 1 Marca de Destello Vacio, su poder de ataque aumenta un 3.5%. Este efecto dura 25 segundos y se puede acumular hasta 4 veces."
+    },
+    {
+      "name": "Hollow",
+      "description": "Cada vez que Ulquiorra lanza un Destello Vacio, el daño de su siguiente ataque especial aumenta un 10%. Este efecto se puede acumular hasta 8 veces, y aumenta un 20% adicional al completarse la capa."
+    },
+    {
+      "name": "Borrar",
+      "description": "La presión espiritual que Ulquiorra obtiene a través del ataque básico Hoja Perseguidora aumenta 100%. Cuando el ataque y el bloqueo son activados por la pasiva principal Marca de Destello del Vacío, se ganarán 15% puntos adicionales\"."
+    }
+  ]
+}

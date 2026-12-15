@@ -1,0 +1,68 @@
+{
+  "slug": "candice-catnipp",
+  "lang": "es",
+  "source": {
+    "title": "Candice Catnipp",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Candice_Catnipp",
+    "revision": 7450
+  },
+  "affiliation": "Quincy",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Golpe de trueno~~ Candice ataca utilizando una técnica física imbuida del poder del rayo y asesta 4 golpes que infligen un daño total equivalente al 248% de su poder de ataque y acumula presión espiritual. \n El cuarto golpe otorga 1 punto de Carga. ~~Ataque especial - Bombardeo electrico~~ Candice salta por los aires y acumula electricidad antes de precipitarse sobre el enemigo, infligiendo un 480% de daño de ataque. Al ejecutarlo, obtienes 1 punto de Carga. ~~Ataque básico - Lanza Galvano~~ (En estado Vollstandig): Candice blande la lanza de Ganon y luego la lanza, infligiendo 4 golpes para un total de 312% de daño de ataque y acumulando presión espiritual. \n Al impactar el cuarto golpe, se obtiene 1 punto de Carga."
+    },
+    "Technique": {
+      "description": "~~¡Onda de choque de Galvano!~~ Candice salta hacia atrás y utiliza el Arco espiritual para disparar una potente onda de choque, infligiendo un 504% de daño de ataque y acumulando presión espiritual. \n Al lanzarla, se obtiene 1 punto de Carga. Tras el lanzamiento, pulsar el botón de ataque normal permite enlazar inmediatamente con el cuarto golpe del combo de ataque normal. ~~Golpe de Rayo~~ (En estado Vollstandig): Candice carga contra el enemigo empuñando la lanza de Ganon e inflige un daño de ataque del 128%. Al lanzarla, se obtiene 1 punto de Carga de Reishi. ~~Golpe de Rayo · Final~~ (En estado Vollstandig): Candice consume todo el Almacenamiento de Energía Espiritual, se desplaza continuamente hacia el enemigo envuelta en rayos y luego desata un golpe final que inflige un daño de ataque del 640%."
+    },
+    "Ultimate": {
+      "description": "~~¡Vollstandig!~~ Candice activa el Vollstandig, transformándose a dicho estado; inflige un daño de ataque del 720% y obtiene 1 punto de Carga. ~~Electrocución~~ (En estado Vollstandig): Candice libera una gran cantidad de rayos acumulados contra el enemigo, lanzando un golpe de ejecución devastador que inflige un daño de ataque del 1136% y otorga a ella misma y a los aliados de tipo Finesse el efecto Oleada iónica: aumenta el daño crítico según el número de aliados de tipo Finesse × 52% durante 45 segundos, tras esto, finaliza el estado Vollstandig."
+    },
+    "Counter": {
+      "description": "Tras contrarrestar el ataque enemigo, varios rayos impactan en la posición del adversario, infligiendo un daño de ataque del 528%. Al anular con éxito el ataque de presión espiritual del enemigo, se obtiene 1 punto de Carga. ~~En estado Vollstandig~~ Tras contrarrestar el ataque enemigo, Candice lanza una serie de golpes consecutivos contra el adversario, infligiendo un daño de ataque del 528%. Al anular con éxito el ataque de presión espiritual del enemigo, obtiene 1 punto de Carga."
+    },
+    "Dodge": {
+      "description": "Usa Hirenkyaku para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Candice obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos."
+    },
+    "Entry Skill": {
+      "description": "~~¡Alternancia de almacenamiento de energía!~~ Mientras está en reserva, Candice acumula electricidad antes de entrar al campo de batalla, al hacerlo, lanza un feroz ataque contra el enemigo, infligiendo un daño equivalente al 960% de su poder de ataque y obteniendo 1 punto de Carga. ~~Rayo doble~~ (Con la presión espiritual al máximo): Mientras está en reserva, Candice entra al campo de batalla empuñando la lanza de Galvano, infligiendo un daño equivalente al 960% de su poder de ataque y obteniendo 1 punto de Carga."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• Aumenta el propio HP máximos en un 10%. \n • Cuando la habilidad de entrada de cualquier compañero impacta, aplica una acumulación de Electrificado al enemigo: La resistencia a Finesse se reduce en un 5%, hasta un máximo de 2 acumulaciones, con una duración de 30 segundos."
+    },
+    "2": {
+      "description": "• Aumenta el daño de las tecnicas en un 50%. \n • Al lanzar Golpe de rayo · Final, otorga a todo el equipo una bonificación de daño de Finesse del 10% durante 45 segundos."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "La pasiva principal Schrift \"T\" recibe las siguientes mejoras: \n 1. El [Ataque fijo] de Candice se duplica y ya no tiene límite; \n 2. El aumento de daño que obtiene Candice según el número de compañeros Quincy se duplica. \n La All-Skill Mastery del equipo aumenta un 8%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Por cada 6600 de HP Máx. de Candice, la maestría de ultimate de todo el equipo aumenta un 4%, hasta un máximo del 20%. \n • Cuando Candice utiliza su ultimate Electrocución y se encuentra en segundo plano, cada vez que un personaje en primera línea ataca a un enemigo, Candice lanza un rayo contra dicho enemigo desde la retaguardia, infligiendo un daño equivalente al 350% de su ataque. Este ataque se considera una ultimate, tiene un tiempo de reutilización de 3 segundos y el efecto perdura hasta que Candice vuelva a activar el Vollstandig."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Schrift \"T\"",
+      "description": "Candice aumentará el Ataque Fijo de todo el equipo basándose en su propio HP máx. × 2,5% × el número de miembros del equipo del tipo Finesse, hasta un máximo de 500 × el número de compañeros del tipo Finesse. Por cada Quincy en el equipo a excepción de ella misma, el daño de las tecnicas y el daño de las ultimates de Candice aumentarán un 50%."
+    },
+    {
+      "name": "Barrera",
+      "description": "El HP máximo de Candice aumenta en 1800 puntos."
+    },
+    {
+      "name": "Campo electrico",
+      "description": "Cada vez que Candice utiliza una técnica, un ataque especial o una habilidad de entrada, otorga a todo el equipo una acumulación de Amplificación de campo eléctrico: el ataque aumenta un 2% x por el número de compañeros de equipo del tipo Finesse, hasta un máximo de 5 acumulaciones, con una duración de 40 segundos."
+    },
+    {
+      "name": "Alto Voltaje",
+      "description": "Durante el combate, por cada 3000 puntos de HP Maximo que tenga Candice, su tasa crítica aumenta un 5%, hasta un máximo del 80%."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "kisuke-bankai",
+  "lang": "es",
+  "source": {
+    "title": "Urahara Kisuke (Bankai)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Urahara_Kisuke_(Bankai)",
+    "revision": 7899
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Bankai: Kannonbiraki Benihime Aratame~~ Urahara blande a Benihime para ejecutar un tajo, infligiendo un total de 5 golpes con un daño equivalente al 168% de su poder de ataque. ~~Ataque especial - Automodificación~~ Urahara modifica sus propias manos, luego empuña su Zanpakutō con ambas manos y lanza un poderoso tajo, consumiendo 3 Marcas de modificación e infligiendo un daño equivalente al 194% de su poder de ataque."
+    },
+    "Technique": {
+      "description": "~~Transformación hostil~~ Urahara lanza rápidamente dos poderosos tajos imbuídos de un poder transformador, infligiendo un total de 160% de daño de ataque. ~~Reconstrucción ambiental~~ Urahara se lanza hacia el enemigo y modifica el terreno a su paso, arrastrando consigo a los enemigos que encuentra en el trayecto; luego, asesta un poderoso tajo que inflige un total del 282% de daño de su ataque. Tras esto, aplica 3 acumulaciones de Cicatriz modificada al objetivo y obtiene 3 puntos de Marcas de modificación."
+    },
+    "Ultimate": {
+      "description": "~~Porque ya ha sido renovado~~ Benihime, materializada por Urahara, se transforma y se lanza contra el enemigo para asestar un poderoso tajo, infligiendo un daño total equivalente al 340% del ataque, y entra en el estado de Mejora modificada durante 21 segundos. En este estado, a intervalos regulares, todos los enemigos reciben 1 acumulación de Cicatriz modificada y el usuario obtiene 1 punto de Marca de modificación. ~~Ya es demasiado tarde~~ Urahara utiliza las fisuras creadas al modificar el espacio para desplazarse con rapidez, desatando varios tajos sumamente poderosos que infligen un daño total equivalente al 422% de su ataque; tras esto, elimina el estado de Mejora modificada."
+    },
+    "Counter": {
+      "description": "Tras desviar el ataque del enemigo, Urahara se lanza rápidamente hacia él y asesta un tajo, infligiendo un daño equivalente al 640% de su poder de ataque."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque de un enemigo está a punto de impactar, puedes usar Shunpo para esquivarlo. Al activar una Esquiva extrema, el enemigo queda bajo el efecto de [Parada temporal absoluta] durante 1,5 segundos y la velocidad de ataque de Urahara aumenta un 15%, mientras que su velocidad de movimiento aumenta un 25% durante 4 segundos. Este efecto tiene un tiempo de reutilización de 15 segundos."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Al comienzo de la batalla, el Slash DMG de todo el equipo aumenta en un 10% y tu tasa crítica aumenta en un 75%."
+    },
+    "2": {
+      "description": "En el estado de Mejora modificada, la defensa de todos los enemigos disminuye en un 15%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• Aumenta el propio Crit DMG en función de tu recarga de ultimate; el valor equivale al 20% de dicha recarga, hasta un máximo del 40%. \n • Aumenta el daño crítico de todo el equipo en un 40%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Mientras te encuentres en el estado de Mejora modificada, al impactar con tu ataque especial, infligirás un daño adicional equivalente al 2000% de tu propio ATK y otorgarás a todo el equipo una bonificación del 10% de All-Skill mastery durante 25 segundos."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Modificación",
+      "description": "Al entrar en el estado de Mejora modificada, Urahara aplica Cicatriz modificada a los enemigos cada 4.5 segundos: cada acumulación reduce la resistencia al Slash DMG en un 3%, hasta un máximo de 3 acumulaciones por 12 segundos. Además, cuando los ataques especiales de Urahara impactan, por cada acumulación de Cicatriz modificada que tenga el enemigo, se aplica una capa de Expocisión de Cicatriz al objetivo: el daño recibido aumenta en un 1%, hasta un máximo de 3 acumulaciones por 25 segundos. Cuando el equipo incluye tres tipos de clases diferentes, todo el equipo obtiene una bonificación de daño crítico del 80%; asimismo, los efectos de la pasiva principal y de la pasiva potenciada de Urahara se multiplican por 2 respecto a sus valores originales."
+    },
+    {
+      "name": "Aclarar",
+      "description": "En combate, tu recarga de ultimate aumenta en 30%."
+    },
+    {
+      "name": "Construir",
+      "description": "Al comienzo de la batalla, si el poder de ATK de Urahara es superior a 3200, todo el equipo obtiene una bonificación de Slash DMG del 5%. Además, por cada 480 puntos que el poder de ATK supere dicha cifra, todo el equipo obtiene una bonificación adicional de daño del 2%, con un límite máximo para esta bonificación adicional del 10%."
+    },
+    {
+      "name": "Estrategia",
+      "description": "Bajo el estado Mejora modificada, el poder de ataque de todos los personajes de tipo Slash en el equipo aumenta en 10%."
+    }
+  ]
+}

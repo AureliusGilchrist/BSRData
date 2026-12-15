@@ -1,0 +1,61 @@
+{
+  "slug": "yachiru",
+  "lang": "es",
+  "source": {
+    "title": "Yachiru Kusajishi",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Yachiru_Kusajishi",
+    "revision": 7455
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "• Yachiru hace hasta 3 cortes al enemigo causando un 84% de daño. \n • Si cambias a Yachiru dentro de los 3 segundos posteriores al lanzar el último ataque básico, Yachiru entrará en modo espectador."
+    },
+    "Technique": {
+      "description": "• Yachiru lanza al enemigo en el aire, causando un daño equivalente al 332% del ATK. \n • Si cambias a Yachiru dentro de los 3 segundos siguientes, Yachiru entrará en modo espectador."
+    },
+    "Ultimate": {
+      "description": "• Yachiru desata todo su poder espiritual causando un daño equivalente al 414% del ATK a todos los enemigos cercanos. \n • Al mismo tiempo, proporciona un efecto Inspiración a todo el equipo, incrementando sus daño de Corte en 10% por 6 segundos. \n • Si cambias a Yachiru dentro de los 3 segundos siguientes, Yachiru entrará en modo espectador."
+    },
+    "Counter": {
+      "description": "• Yachiru lanza su zanpakutoh al enemigo causandole un daño igual al 394% del ATK. \n • Si cambias a Yachiru dentro de los 3 segundos posteriores, Yachiru entrará en modo espectador durante 18 segundos."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Yachiru obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Cuando Yachiru está Espectando, ella ganará 1% de energia de ultimate cada 1 segundo."
+    },
+    "2": {
+      "description": "Inspiración te dará 8% más de daño de corte."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Aumenta la recarga de energia de ultimate en 30%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando Yachiru está Espectando, el personaje que esté en campo en ese momento aumentará su ATK en 12%."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Animadora lateral",
+      "description": "• Espectador: Si la cambias a segundo plano dentro de los 3 segundos posteriores a que Yachiru libere sus habilidades ella entrará en modo Espectador paseandose por el campo de batalla y aumentará el ataque del personaje en campo en 20% y cuando un miembro del equipo lanze un ataque básico o ataque especial, Yachiru obtendrá energía espiritual [Solo se activará una vez por segundo]. \n • Inspiración: Cuando la energia espiritual de Yachiru alcanza el 50% o el 100%, todos los personajes del equipo obtendrán un efecto de [Inspiración]: El daño de corte causado aumenta en 10% durante 6 segundos. \n • Asiento exclusivo: Cuando Zaraki Kenpachi esta en el equipo, los bonus de Espectador e Inspiración en el aumentaran en 1.5."
+    },
+    {
+      "name": "Focus Absoluto",
+      "description": "Focus Absoluto: Cuando el personaje que recibe [Inspiración] es del tipo de daño: Corte, la duración de [Inspiración] aumentará en 3 segundos."
+    },
+    {
+      "name": "Regocijo",
+      "description": "Cuando Yachiru lanza su Ultimate, si otros personajes han recibido el efecto [Inspiración], la duración de este efecto se restablecerá y el daño de corte aumentará en 7,5% durante 15 segundos."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "soi-fon",
+  "lang": "es",
+  "source": {
+    "title": "Soi Fon",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Soi_Fon",
+    "revision": 7437
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico~~ Soi Fon ejecuta un ataque rapido que inflinge 5 golpes al enemigo, lo que equivale al 756% de su ATK y acumula presion espiritual. Al ejecutar el tercer y cuarto golpe, Soi Fon obtiene 1 punto de Marca de muerte. ~~Ataque especial - La muerte esta llegando~~ Soi Fon ataca al enemigo con Suzumebachi, infligiendo un daño equivalente al 372% de su ATK y aplicando Homonka, Si el enemigo ya está marcado con Homonka, el ataque inflige 93% de su ATK y consume la marca Homonka para ocasionar un daño adicional del 220% de su ATK como daño de Aguijon. \n El primer compañero que entre en combate en los próximos 8 segundos realizará automáticamente su contraataque. El daño del contraataque y la tasa de reducción de presión espiritual se reducen en un 50%. ~~Ataque especial - Ataque por la espalda~~ Soi Fon se teletransporta detrás del enemigo y ejecuta un combo rápido, infligiendo daño de 126% de su ATK y obteniendo 4 puntos de Marca de muerte. \n Tras ejecutar Golpe por la espalda, pulsa Ataque básico para ejecutar inmediatamente el quinto golpe del Ataque básico. ~~Ataque especial - Molino~~ Soi Fon se teletransporta frente al enemigo y le propina una serie de patadas, infligiendo un daño de 126% de su ATK y obteniendo 4 puntos de Marca de muerte."
+    },
+    "Technique": {
+      "description": "Soi Fon carga contra el enemigo y desata una deslumbrante ráfaga de ataques, infligiendo un daño equivalente al 1418% de su ATK y obteniendo 4 puntos de Marca de muerte. \n Tras ejecutar una técnica, pulsa Ataque Básico para ejecutar inmediatamente el quinto golpe del Ataque Básico."
+    },
+    "Ultimate": {
+      "description": "Soi Fon libera su Bankai y dispara el devastador Jakuho Raikoben contra el enemigo, infligiendo un daño equivalente al 4808% de su ATK."
+    },
+    "Counter": {
+      "description": "Tras lanzar Bakudo Número 30: Shitotsusansen para inmovilizar al enemigo, Soi Fon se teletransporta frente a él y ejecuta un combo rápido, infligiendo un daño equivalente al 1208% del ATK y obteniendo 4 puntos de Marca de muerte."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Soi Fon obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos"
+    },
+    "Battlefield Skill": {
+      "description": "• Mientras la Habilidad de Campo esté activa, todos los personajes del equipo obtienen un 40 % más de daño Strike. \n • La Habilidad de Campo de Soi Fon utiliza dos tipos de energía: Marca de muerte y Energia de habilidad de campo, que corresponden a las dos Habilidades de Campo de Batalla diferentes: Ataque combinado y Ejecucion de doble golpe. Soi Fon puede obtener Energía de Habilidad de Campo consumiendo Marca de muerte. \n Soi Fon entra al campo de batalla con la Energía de Habilidad de Campo al máximo. \n • Ataque combinado: Cuando otro compañero de equipo asesta un golpe, si la Energía de Habilidad de Campo no está al máximo, se consume automáticamente 1 punto de Marca de muerte para activar el ataque combinado de Soi Fon, que inflige daño equivalente al 76% del ATK de Soi Fon y otorga 1 punto de Energía de Habilidad de Campo. \n • Ejecucion de doble golpe: Soi Fon se teletransporta hacia el enemigo y lo ataca con Suzumebachi. Si el enemigo no está afectado por Homonka, recibe daño equivalente al 1510% de su ATK y aplica Homonka. Si el enemigo ya está afectado por Homonka, recibe daño equivalente al 1324% de su ATK y activa una instancia de daño de Aguijon equivalente al 220% de su ATK, consumiendo la marca de Homonka."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• El tiempo de reutilizacion de la ultimate se reduce en 10 segundos, y la eficiencia de la recarga de energia de ultimate aumenta en 100%. \n • La tasa critica aumenta en 15%."
+    },
+    "2": {
+      "description": "Aumenta la maestria de habilidades en 40%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "Los enemigos afectados por el estado Objetivo de ejecucion ven reducida su resistencia al daño Strike en 20% adicional y reciben 15% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "Cuando cualquier miembro del equipo asesta un golpe critico, se activa un efecto adicional de Aguijon mortal equivalente al 500% del ATK de Soi Fon. Este efecto tiene un tiempo de reutilizacion de 4 segundos."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Empieza la ejecución",
+      "description": "• Cuando Soi Fon usa el ~~Ataque especial - La muerte esta llegando~~ o la ~~Habilidad de campo - Ejecucion de doble golpe~~, inflige al enemigo el estado Objetivo de ejecucion durante 15 segundos. Durante este tiempo, cada vez que el enemigo es atacado por cualquier personaje, se activa un Aguijon mortal adicional equivalente al 55% del ATK de Soi Fon. \n • Al pulsar el Ataque Básico después de la Esquiva Perfecta de Soi Fon, o su icono después de la Esquiva Perfecta de un compañero, se activará ~~Ataque especial - Molino~~. Tiempo de reutilizacion: 14 segundos."
+    },
+    {
+      "name": "Ningún lugar para escapar",
+      "description": "Cuando un enemigo se ve afectado por el estado Objetivo de ejecucion, su resistencia al daño Strike se reduce en 20%."
+    },
+    {
+      "name": "Fugaz",
+      "description": "• Cuando cualquier personaje realiza una esquiva perfecta, el ATK de todo el equipo aumenta en 15%, este efecto dura 25 segundos y no se puede stackear. \n • Este efecto proporciona un aumento de 30% a Yoruichi."
+    },
+    {
+      "name": "Tecnicas de la Legión",
+      "description": "• Por cada punto de Marca de muerte consumido, el daño critico de todo el equipo aumenta en 4%. Este efecto dura 15 segundos y se puede stackear hasta 10 veces. \n • Este efecto proporciona un aumento del 8% a Yoruichi."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "yoruichi",
+  "lang": "es",
+  "source": {
+    "title": "Yoruichi Shihōin",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Yoruichi_Shih%C5%8Din",
+    "revision": 7436
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico~~ Yoruichi golpea 5 veces al enemigo con artes marciales causando un daño equivalente al 716% del ATK y ganando energia espiritual. ~~·Ataque especial Hakuda - Bombardeo aéreo~~ (Cuando la energia espiritual esta al maximo, manten presionado para atacar): Yoruichi salta a gran altura, carga brevemente y luego golpea al objetivo, causando un daño equivalente al 270% del ATK. ~~·Ataque especial Hakuda - Golpe pisoteador~~ (Despues de esquivar el ataque enemigo): Yoruichi se mueve rapidamente hacia la parte superior del enemigo, luego lo pisotea, causando un daño equivalente al 136% del ATK."
+    },
+    "Technique": {
+      "description": "• Yoruichi usa Shunpo para acercarse y pisotear al enemigo y luego usa shurikens para atacar al objetivo, causando un daño equivalente al 348% del ATK. \n • Haz clic en el ataque básico inmediatamente despues de liberar esta habilidad para lanzar un ataque especial adicional Hakuda - Golpe pisoteador."
+    },
+    "Ultimate": {
+      "description": "Yoruichi se envuelve con kidoh comprimido de alta concentracion, entra en estado Shunko e inmediatamente lanza un poderoso ataque al objetivo causando un daño igual al 988% del ATK. Shunko dura 8 segundos. Durante ese periodo el ATK de Yoruichi aumenta en 20%, la recarga de energia espiritual aumenta en 60% y un ataque especial se puede lanzar inmediatamente sin consumir energia espiritual."
+    },
+    "Counter": {
+      "description": "Yoruichi rapidamente se acerca y envuelve al objetivo con densos hilos de seda, causando un daño igual al 1004% del ATK."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Pulsa el boton de ataque básico despues de esquivar para lanzar el Ataque especial Hakuda - Golpe pisoteador. \n Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Yoruichi obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos \n Las esquivas perfectas restauran 20% de la presion espiritual de Yoruichi."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Yoruichi gana 20% de presión espiritual cada vez que esquiva un ataque."
+    },
+    "2": {
+      "description": "Aumenta los stacks máximos de Sello del trueno a 8."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "El ataque especial hace 100% más de daño."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Reduce el CD del esquive perfecto de Yoruichi a 8 segundos. Cada vez que se realize un esquive perfecto aumenta el daño crítico en 30% por 15 segundos y se puede stackear hasta 3 veces."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Relámpago",
+      "description": "Cuando Yoruichi esquiva con exito el ataque enemigo, puedes pulsar en el boton de ataque para lanzar el ataque de equiva Hakuda - Golpe pisoteador y gana 20% de energia espiritual, despues de lanzar el ataque de esquiva Hakuda - Golpe pisoteador, pulsa en el boton de ataque para realizar directamente el 5º golpe del ataque basico."
+    },
+    {
+      "name": "Paso de las sombras",
+      "description": "Cuando Yoruichi esquiva a un enemigo, puede activar una esquiva perfecta y aumentar el daño del siguiente ataque especial Hakuda - Bombardeo aéreo en 200%."
+    },
+    {
+      "name": "Tronido",
+      "description": "• Cada vez que Yoruichi libera una técnica, contraataque o ataque especial, Yoruichi ganará 1 stack de Sello del trueno, que dura 15 segundos y se puede acumular hasta 4 veces. \n • [Sello del trueno]: Todo el daño de Golpe de Yoruichi aumenta en10%."
+    },
+    {
+      "name": "Relámpago veloz",
+      "description": "En estado Shunko, el ataque de Yoruichi aumenta en 30% adicional."
+    }
+  ]
+}

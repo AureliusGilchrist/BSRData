@@ -1,0 +1,68 @@
+{
+  "slug": "stark",
+  "lang": "es",
+  "source": {
+    "title": "Coyote Stark",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Coyote_Stark",
+    "revision": 8202
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - ¡Mueve la hoja!~~ Stark dirige a su manada de lobos para atacar al enemigo, infligiendo 4 niveles de daño que suman un total de 392% de poder de ataque, a la vez que acumula su propia presión espiritual. Tras impactar con la última parte del ataque básico, obtendrás 1 Punto de Tecnica. ~~Ataque especial - Asalto Rapido~~ Stark adopta una postura, se acerca rápidamente al enemigo a una velocidad asombrosa y lanza múltiples cortes, infligiendo un daño equivalente al poder de ataque de 416%, tras lo cual obtiene Carga de Cero. ~~Ataque especial (Mejorado) - Cero~~ Stark dispara un potente cero desde la abertura, infligiendo un daño equivalente a 1144% de su poder de ataque, y obtiene 1 Punto de Tecnica. Si tanto esta tecnica como el Asalto Rapido están disponibles, Cero tiene prioridad."
+    },
+    "Technique": {
+      "description": "~~Perforacion Cargada~~ Tras una breve carga, Stark lanza una estocada directa contra el enemigo, infligiendo un daño equivalente a 428% de su poder de ataque y acumulando su propia presión espiritual; además, obtiene 1 Punto de Tecnica. ~~Técnica Mejorada - Asalto Relampago~~ Stark se acerca rápidamente al enemigo y lanza estocadas continuas, infligiendo un daño equivalente a 1536% de su poder de ataque."
+    },
+    "Ultimate": {
+      "description": "~~Lo siento, Soy el número 1~~ Stark exhibe su tatuaje de número 1, demostrando un poder digno de figurar entre las diez primeras Espadas, y luego lanza un potente cero desde su mano, infligiendo un daño equivalente a 5280% de su poder de ataque."
+    },
+    "Counter": {
+      "description": "Tras resistir el ataque del enemigo, Stark lanza un golpe potente que infligió un daño equivalente a 1076% de su poder de ataque."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque del enemigo esté a punto de impactar, puedes usar el sonido para esquivarlo. Al activar una esquiva perfecta, el enemigo quedará bajo el efecto de [Parada temporal absoluta] durante 1,5 segundos, y la velocidad de ataque de Stark aumentará un 15% durante 4 segundos. Este efecto tiene un tiempo de reutilización de 15 segundos."
+    },
+    "Entry Skill": {
+      "description": "~~Rotacion de Asalto~~ [en segundo plano y con plena presión espiritual]: Stark, desde la retaguardia, lanza un rapido asalto hacia el enemigo y luego entra en el campo de batalla, infligiendo un daño equivalente a 1400% de su poder de ataque; tras esto, obtiene 1 Punto de Tecnica."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• La tasa crítica aumenta en 20% \n • El daño infligido por los ataques especiales aumenta en 100%"
+    },
+    "2": {
+      "description": "Al ejecutar la tecnica Perforación cargada o la tecnica mejorada Asalto relampago, el daño ignora la defensa del objetivo en 70%"
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "• La pasiva principal Ver a través se ha reforzado: el número máximo de acumulaciones de Exponer debilidad que pueden aplicarse al enemigo aumenta a 6 \n • El daño infligido por la habilidad de entrada Cero alterno aumenta en 75%, y al impactar, se aplicará una acumulación adicional de Exponer debilidad al enemigo"
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "Cuando te encuentres en primera línea, obtendrás 1 acumulacion de Un solo corazón y un solo cuerpo cada segundo: el Finesse DMG aumenta un 10%, hasta un máximo de 8 acumulaciones; el efecto se reinicia si abandona el campo, si no hay otros compañeros de equipo capaces de combatir, el efecto de bonificación mencionado se duplica."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Ver a través",
+      "description": "Cuando el ataque especial mejorado de Stark Cero, la habilidad de entrada Rotacion de asalto o la ultimate Lo siento, soy el número 1 golpean al enemigo, aplican 1 acumulación de Debilidad Expuesta al enemigo: cada acumulación aumenta el daño recibido de Stark en 6%, con una duración de 25 segundos y un máximo de 3 acumulaciones."
+    },
+    {
+      "name": "Interes",
+      "description": "Por cada Punto de Tecnica consumido, obtendrás 1 acumulación de Entretenimiento: el poder de ataque aumenta en 6% durante 25 segundos, hasta un máximo de 3 acumulaciones."
+    },
+    {
+      "name": "Compañero de viaje",
+      "description": "Cuando un compañero de equipo distinto a Stark utiliza una habilidad de entrada, Stark obtiene 50 puntos de presión espiritual."
+    },
+    {
+      "name": "Indiferente",
+      "description": "Al activar la habilidad de entrada Rotacion de Asalto, obtendrás Forma de la Soledad: la tasa crítica aumentará en 20% durante 30 segundos."
+    }
+  ]
+}

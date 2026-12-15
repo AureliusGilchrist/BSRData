@@ -1,0 +1,65 @@
+{
+  "slug": "ikkaku",
+  "lang": "es",
+  "source": {
+    "title": "Ikkaku Madarame",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Ikkaku_Madarame",
+    "revision": 7443
+  },
+  "affiliation": "Shinigami",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~·Ataque básico - Extiendete Hozukimaru~~ Ikkaku balancea a Hozukimaru, haciendo 5 golpes con un daño igual al 528% del ATK, todos los ataques Ikkaku acumulan energia espiritual al golpear al enemigo. ~~·Ataque especial - No te equivoques~~ Ikkaku da un paso adelante y realiza una estocada, causando un daño igual al 302% del ATK, luego puedes inmediatamente pulsar en el boton de ataque nuevamente e Ikkaku balanceara a Hozukimaru en forma de palo de tres secciones para barrer a los enemigos, causando un daño igual al 452% del ATK. ~~Corte de espada larga [Estado Bankai~~ Ikkaku mueve su zanpakutoh de lado a lado, causando hasta 2 golpes haciendo un daño igual al 308% del ATK, cada ataque de Ikkaku que golpee al enemigo, acumulara energia espiritual. ~~Barrido torbellino [Estado Bankai~~ Ikkaku continua haciendo girar su Ryumon Hozumikaru, provocando un violento torbellino que causa un daño igual al 680% del ATK a los enemigos y los arrastra hacia Ikkaku hasta cierto punto. Cuando finaliza la rotación, inmediatamente puedes pulsar en el boton de ataque nuevamente para liberar un poderoso ataque de seguimiento con un daño igual al 680% del ATK."
+    },
+    "Technique": {
+      "description": "• Ikkaku corre rapidamente detras del objetivo y luego lo ataca continuamente con Hozukimaru en forma de palo de tres secciones, causando un daño igual al 378% del ATK. \n • Condensación de poder [Estado Bankai]: Ikkaku salta alto y lanza un ataque con un daño igual al 282% del ATK. Despues de aterrizar, inmediatamente puedes pulsar en el boton de habilidad de combate nuevamente para liberar un ataque de seguimiento con un daño igual al 282% del ATK e inflinge 1 stack de Herida al enemigo. \n • Herida]: Cada [Herida hara que el enemigo, sufra un daño equivalente al 2% del ataque cada segundo con una duracion de 10 segundos. se puede acumular hasta 30 veces."
+    },
+    "Ultimate": {
+      "description": "• Ikkaku balancea continuamente su zanpakutoh para causar un daño igual al 552% del ATK a los enemigos alrededor y luego libera por completo el poder de Hozukimaru y entra en Estado Bankai, que dura 14 segundos, en este momento todos los movimientos de ataque de Ikkaku se fortaleceran y su vida no podrá bajar por debajo de 1 HP. \n • Despacio, Hozukimaru: (En estado Bankai pulsa nuevamente el boton de ultimate) Ikkaku libera todo el poder acumulado por Ryumon Hozukimaru para lanzar un golpe explosivo y poderoso, causando un daño igual al 1584% del ATK y liberando el Estado Bankai."
+    },
+    "Counter": {
+      "description": "• Despues de que Ikkaku contrareste el ataque del enemigo, apuñala hacia adelante varias veces seguidas, causando un daño igual al 1000% del ATK y aumentando su propia energia espiritual al maximo. \n • Estado Bankai: Despues de que Ikkaku contrareste el ataque enemigo, automaticamente liberara una habilidad de combate y aumentara su energia espiritual al maximo."
+    },
+    "Dodge": {
+      "description": "Usa Shunpo para evitar ataques justo antes de que te alcancen. Las esquivas perfectas infligen Congelación del Tiempo Verdadera durante 1,5 segundos, \n durante la cual Ikkaku obtiene un 15 % de ASPD y un 25 % de MSPD durante 4 segundos. Enfriamiento: 15 segundos ~~Golpe relampago del sacrificio~~ [En estado Bankai] Las esquivas de Ikkaku ya no evitarán el daño del enemigo. En cambio, Ikkaku ataca al enemigo mientras se mueve. Los ataques hacia adelante infligen daño equivalente al 34% del ATK, mientras que los ataques hacia atrás infligen daño equivalente al 43% del ATK. Los efectos de Esquiva Perfecta también se pueden activar mientras se inflige daño."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Ikkaku gana 100% más de presión espiritual cuando ataca."
+    },
+    "2": {
+      "description": "• Todo el daño hecho por Ikkaku aumenta en 12%. \n • Cuando golpeas a enemigos afectados con Herida, este efecto aumenta a 24%."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "4": {
+      "description": "Aumenta el % crítico de la ultimate en 20%."
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque"
+    },
+    "6": {
+      "description": "• Cada ataque hecho por Ikkaku inflinge Desgracia. Cuando llega a 8 stacks, el ataque especial de Ikkaku un daño adicional equivalente al 500%de su ATK. \n • Esto consume todos los stacks de Desgracia y Desgracia entrará en CD por 3 segundos. \n • Este daño cuenta como ataque especial."
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Hoy es mi dia de suerte",
+      "description": "Por cada enemigo vivo alrededor de Ikkaku, el daño de Estoque causado por el mismo aumentara en 3%, hasta un maximo de 15%."
+    },
+    {
+      "name": "Cambio de hoja y funda",
+      "description": "El daño del ataque especial de Ikkaku aumenta en 50% y tambien puede infligir Herida al enemigo cuando lo golpea."
+    },
+    {
+      "name": "¿Es eso?",
+      "description": "Cada vez que Ikkaku derrote a un enemigo, acumulara 25 puntos de energia espiritual y ganará el estado Emocionado: El daño de Estoque causado aumentará en 30% durante 8 segundos."
+    },
+    {
+      "name": "Ryumon Carmesí",
+      "description": "Cada vez que se lanza un ataque especial en el estado Bankai, proporcionara una bonificacion de daño critico del 100% para el siguiente Despacio, Hozukimaru, este efecto se puede acumular hasta 2 veces."
+    }
+  ]
+}
