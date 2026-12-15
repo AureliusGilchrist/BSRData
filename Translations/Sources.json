@@ -1,5 +1,5 @@
 {
-  "_comment": "Where ScrapeTranslations.mjs reads each language's character text. 'pages' maps a character slug to its page title on that wiki. A slug with no entry is looked up by the wiki's own search and the match is logged: pin it here once it looks right. Japanese and Chinese have no text source yet (see Translations/README.md), only hand-written names in their Index.json.",
+  "_comment": "Where ScrapeTranslations.mjs reads each language's character text. 'pages' maps a character slug to its page title on that wiki. A slug with no entry is looked up by the wiki's own search and the match is logged: pin it here once it looks right. Japanese and Chinese have no text source here: their text is a labelled machine translation of the English, kept current with MachineTranslations.mjs, and their names are hand-written in their Index.json (see Translations/README.md).",
   "es": {
     "name": "Wiki Bleach Soul Resonance ESP (Fandom)",
     "wiki": "https://bleach-soul-resonance-esp.fandom.com/es",
