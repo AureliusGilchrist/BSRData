@@ -174,6 +174,10 @@ var slugToEspPage = map[string]string{
 	// Leaked as "Ichigo Kurosaki (Vasto Lorde)"; the ESP wiki calls the form
 	// "Hollow Completo" (Full Hollow). Brand-new slug — created on first scrape.
 	"ichigo-vasto-lorde": "Kurosaki Ichigo (Hollow Completo)",
+
+	// Added from AniGacha as plain "Stark"; the ESP page uses his full name,
+	// so auto-resolve never found it and he had no ability text or icons.
+	"stark": "Coyote Stark",
 }
 
 // Display names for slugs the scraper CREATES. The ESP page title is Spanish
