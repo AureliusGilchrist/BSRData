@@ -13,7 +13,7 @@
                     },
     "art":  "/Images/rukia/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: Spirit DMG \u003e ATK%  â€¢  2: Crit Rate  â€¢  3: Ult Charge Rate \u003e ATK%",
+                      "mainStats":  "1: Spirit DMG \u003e ATK%  •  2: Crit Rate  •  3: Ult Charge Rate \u003e ATK%",
                       "notes":  "SR Spirit Tactician.",
                       "setName":  "Hidden Wisdom (3)",
                       "subStatPriority":  "Ult Charge Rate \u003e Crit Rate \u003e Crit DMG \u003e ATK%"

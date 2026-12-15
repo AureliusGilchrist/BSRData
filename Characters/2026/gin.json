@@ -1,7 +1,7 @@
 {
     "art":  "/Images/gin/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: ATK% \u003e Thrust DMG â€¢  2: Crit Rate  â€¢  3: Ailment%",
+                      "mainStats":  "1: ATK% \u003e Thrust DMG •  2: Crit Rate  •  3: Ailment%",
                       "notes":  "Weapon ascension has massive impact, aim for Crit Rate ~70%.",
                       "setName":  "Mocking Visage (3)",
                       "subStatPriority":  "Crit Rate (70%) \u003e Ailment% \u003e ATK% \u003e Crit DMG \u003e Flat Atk \u003e Ult Charge Rate"
@@ -238,7 +238,7 @@
                    "weaponArt":  "/Images/gin/weapon-stamp.png",
                    "coreArt":  "/Images/gin/core-stamp.png",
                    "coreName":  "Kamishini no Yari",
-                   "weaponDescription":  "ShinsÅ â€” extends at blinding speed to stack lethal Thrust debuffs and burst down weakened foes."
+                   "weaponDescription":  "ShinsÅ — extends at blinding speed to stack lethal Thrust debuffs and burst down weakened foes."
                },
     "stats":  {
                   "atk":  "335",

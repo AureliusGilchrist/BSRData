@@ -1,8 +1,8 @@
 {
     "art":  "/Images/soi-fon/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: Strike DMG \u003e ATK%  â€¢  2: Crit DMG \u003e ATK%  â€¢  3: Ailment% \u003e ATK%",
-                      "notes":  "Two-rotation Tactician â€” the second leads into Ultimate.",
+                      "mainStats":  "1: Strike DMG \u003e ATK%  •  2: Crit DMG \u003e ATK%  •  3: Ailment% \u003e ATK%",
+                      "notes":  "Two-rotation Tactician — the second leads into Ultimate.",
                       "setName":  "Stealth Force (3)",
                       "subStatPriority":  "Ailment% \u003e Crit DMG \u003e Crit Rate (25%) \u003e ATK% \u003e Flat ATK"
                   },
@@ -289,7 +289,7 @@
                    "weaponArt":  "/Images/soi-fon/weapon-stamp.png",
                    "coreArt":  "/Images/soi-fon/core-stamp.png",
                    "coreName":  "Two-Hit Certain Kill",
-                   "weaponDescription":  "Suzumebachi â€” rewards high-tempo backstrikes, counters, and Detonate stacks with lethal Strike precision."
+                   "weaponDescription":  "Suzumebachi — rewards high-tempo backstrikes, counters, and Detonate stacks with lethal Strike precision."
                },
     "stats":  {
                   "atk":  "335",

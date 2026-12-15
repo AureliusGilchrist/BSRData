@@ -13,7 +13,7 @@
                     },
     "art":  "/Images/orihime/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: HP%  â€¢  2: HP%  â€¢  3: HP%",
+                      "mainStats":  "1: HP%  •  2: HP%  •  3: HP%",
                       "notes":  "Decent shield",
                       "setName":  "Hidden Wisdom (3)",
                       "subStatPriority":  "HP% \u003e Flat HP \u003e DEF% \u003e Flat DEF"
@@ -230,7 +230,7 @@
                    "weaponArt":  "/Images/orihime/weapon-stamp.png",
                    "coreArt":  "/Images/orihime/core-stamp.png",
                    "coreName":  "Santen Kesshun",
-                   "weaponDescription":  "Shun Shun Rikka\u0027s protective barrier â€” bolsters shield strength and reflects absorbed blows back at attackers."
+                   "weaponDescription":  "Shun Shun Rikka\u0027s protective barrier — bolsters shield strength and reflects absorbed blows back at attackers."
                },
     "tier":  "D",
     "rationale":  [

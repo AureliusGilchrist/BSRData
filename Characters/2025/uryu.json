@@ -13,7 +13,7 @@
                     },
     "art":  "/Images/uryu/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: Thrust DMG \u003e ATK%  â€¢  2: Crit DMG  â€¢  3: ATK%",
+                      "mainStats":  "1: Thrust DMG \u003e ATK%  •  2: Crit DMG  •  3: ATK%",
                       "notes":  "SR Thrust Tactician who does not benefit from Ailment",
                       "setName":  "Knight\u0027s Anthem (3)",
                       "subStatPriority":  "Crit Rate (35%) \u003e Crit DMG \u003e ATK% \u003e Flat ATK \u003e Ult Charge Rate"
@@ -268,7 +268,7 @@
                    "weaponArt":  "/Images/uryu/weapon-stamp.png",
                    "coreArt":  "/Images/uryu/core-stamp.png",
                    "coreName":  "Pride of the Quincy",
-                   "weaponDescription":  "Uryu\u0027s spirit bow â€” empowers high-cadence Heilig Pfeil volleys and Thrust critical precision.",
+                   "weaponDescription":  "Uryu\u0027s spirit bow — empowers high-cadence Heilig Pfeil volleys and Thrust critical precision.",
                    "unverifiedText":  true
                },
     "tier":  "D",

@@ -13,7 +13,7 @@
                     },
     "art":  "/Images/renji/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: ATK% \u003e Thrust DMG  â€¢  2: Crit Rate  â€¢  3: Ailment% \u003e ATK%",
+                      "mainStats":  "1: ATK% \u003e Thrust DMG  •  2: Crit Rate  •  3: Ailment% \u003e ATK%",
                       "notes":  "SR Thrust",
                       "setName":  "Becoming the King (3)",
                       "subStatPriority":  "Crit Rate \u003e ATK% \u003e Ailment% \u003e Crit DMG \u003e Ult Charge Rate"
@@ -230,7 +230,7 @@
                    "weaponArt":  "/Images/renji/weapon-stamp.png",
                    "coreArt":  "/Images/renji/core-stamp.png",
                    "coreName":  "Roar of the Baboon King",
-                   "weaponDescription":  "Zabimaru\u0027s segmented whip-blade â€” accelerates Renji\u0027s Special Attacks and inflicts Zabi Mark to refill Spiritual Pressure."
+                   "weaponDescription":  "Zabimaru\u0027s segmented whip-blade — accelerates Renji\u0027s Special Attacks and inflicts Zabi Mark to refill Spiritual Pressure."
                },
     "tier":  "D",
     "rationale":  [

@@ -1,8 +1,8 @@
 {
     "art":  "/Images/nelliel/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: ATK% \u003e Thrust DMG  â€¢  2: Crit Rate  â€¢  3: Ult Charge Rate",
-                      "notes":  "S-tier Tactician â€” applies vulnerability that amplifies the on-field DPS.",
+                      "mainStats":  "1: ATK% \u003e Thrust DMG  •  2: Crit Rate  •  3: Ult Charge Rate",
+                      "notes":  "S-tier Tactician — applies vulnerability that amplifies the on-field DPS.",
                       "setName":  "Knight\u0027s Anthem (3)",
                       "subStatPriority":  "Crit Rate (55%) \u003e Ult Charge Rate \u003e ATK% \u003e Crit DMG \u003e Ailment%"
                   },
@@ -122,7 +122,7 @@
     "rotations":  [
                       {
                           "name":  "55% Crit Rate / 168% Ult Charge",
-                          "notes":  "Her ultimate applies a typing shred â€” burst after using it.",
+                          "notes":  "Her ultimate applies a typing shred — burst after using it.",
                           "steps":  [
                                         "Open: Battlefield",
                                         "Technique",
@@ -257,7 +257,7 @@
                    "weaponArt":  "/Images/nelliel/weapon-stamp.png",
                    "coreArt":  "/Images/nelliel/core-stamp.png",
                    "coreName":  "Former Espada Tres",
-                   "weaponDescription":  "Gamuza â€” channels Nelliel\u0027s lance thrusts into fluid Ultimate cycles and high-crit Thrust devastation."
+                   "weaponDescription":  "Gamuza — channels Nelliel\u0027s lance thrusts into fluid Ultimate cycles and high-crit Thrust devastation."
                },
     "stats":  {
                   "atk":  "335",

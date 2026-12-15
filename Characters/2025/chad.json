@@ -1,7 +1,7 @@
 {
     "art":  "/Images/chad/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: Strike DMG Bonus \u003e ATK%  â€¢  2: Crit Rate  â€¢  3: ATK%",
+                      "mainStats":  "1: Strike DMG Bonus \u003e ATK%  •  2: Crit Rate  •  3: ATK%",
                       "notes":  "Starter Strike Full Assault",
                       "setName":  "Ready to Go (3)",
                       "subStatPriority":  "Crit Rate (50%) \u003e Crit DMG \u003e ATK% \u003e Ult Charge Rate"
@@ -226,7 +226,7 @@
                    "weaponArt":  "/Images/chad/weapon-stamp.png",
                    "coreArt":  "/Images/chad/core-stamp.png",
                    "coreName":  "Right Arm of the Giant",
-                   "weaponDescription":  "Chad\u0027s armored Fullbring right arm â€” amplifies heavy Strike impacts and charged guard-breaking blows.",
+                   "weaponDescription":  "Chad\u0027s armored Fullbring right arm — amplifies heavy Strike impacts and charged guard-breaking blows.",
                    "unverifiedText":  true
                },
     "tier":  "D",
