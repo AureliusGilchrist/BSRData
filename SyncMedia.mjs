@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * SyncMedia — publish the media folders (art, 3D models, voice lines, audio)
- * to the Cloudflare Worker the site serves them from, instead of keeping them
- * in git.
+ * SyncMedia — publish the Artwork folder (art now; 3D models, voice lines and
+ * audio later) to the Cloudflare Worker the site serves it from, instead of
+ * keeping it in git.
  *
  *   node --env-file=.cloudflare.env SyncMedia.mjs push   publish new + changed files
  *   node SyncMedia.mjs pull                              download files missing locally
@@ -11,11 +11,16 @@
  *   push --allow-deletes  publish even though some live files have no local copy
  *   push --stage-only=DIR build the folder that would be published, don't publish
  *
+ * Other people publish with the "Publish artwork" button on GitHub instead
+ * (PublishArtwork.mjs), which needs no key on their side.
+ *
  * The media site is an assets-only Worker ("adnyeus-media") on workers.dev:
  * no DNS, no bucket, and Cloudflare serves static-asset requests free and
- * without a request limit. A file's URL is its path from this folder, so
- * Images/aizen/art.png is served at <MEDIA_URL>/Images/aizen/art.png — the
- * same "/Images/…" path the character JSON already stores.
+ * without a request limit. Artwork/ holds one folder per character slug (plus
+ * _shared, bonds and sets) and is served under /Images/, so
+ * Artwork/aizen/art.png is at <MEDIA_URL>/Images/aizen/art.png — the same
+ * "/Images/…" path the character JSON stores. After a publish, LinkMedia.mjs
+ * (run by the Scrape workflow) fills each character's image paths from it.
  *
  * HOW A PUBLISH WORKS. Every deploy REPLACES the whole site with the folder it
  * uploads, so a push publishes all local media, not just the changes (Wrangler
@@ -36,7 +41,7 @@
  * Needs Node 20.6+ (for --env-file).
  */
 
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { cp, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
@@ -51,11 +56,14 @@ const WORKER_NAME = 'adnyeus-media';
 const DEFAULT_MEDIA_URL = 'https://adnyeus-media.adnyeus-archive.workers.dev';
 
 /**
- * The media folders. Keep in step with MEDIA_ROOTS in the site's
- * Web/Source/Lib/Data.ts, which sends exactly these paths to the media site.
- * A folder that doesn't exist yet is simply skipped.
+ * The local folder, and the path it's served under. /Images/ is one of the
+ * MEDIA_ROOTS the site's Web/Source/Lib/Data.ts sends to the media site.
  */
-const MEDIA_ROOTS = ['Images', 'Models', 'Voices', 'Audio'];
+const LOCAL_DIR = 'Artwork';
+const SITE_DIR = 'Images';
+
+/** Where the Scrape workflow (which runs LinkMedia.mjs) lives. */
+const GITHUB_REPO = 'AureliusGilchrist/BSRData';
 
 const MANIFEST = 'media-manifest.json';
 
@@ -76,7 +84,8 @@ const HEADERS_FILE = [
   '/*',
   '  Access-Control-Allow-Origin: *',
   '  X-Content-Type-Options: nosniff',
-  ...MEDIA_ROOTS.flatMap((root) => [`/${root}/*`, '  Cache-Control: public, max-age=86400']),
+  `/${SITE_DIR}/*`,
+  '  Cache-Control: public, max-age=86400',
   '',
 ].join('\n');
 
@@ -94,7 +103,7 @@ const USER_AGENT = 'AdnyeusArchive-SyncMedia/1.0';
 const md5 = (data) => createHash('md5').update(data).digest('hex');
 const mb = (bytes) => `${(bytes / 1024 / 1024).toFixed(1)} MB`;
 
-/** Every media file here: key → { md5, size, full }. */
+/** Every file in Artwork/, keyed by its site path: key → { md5, size, full }. */
 async function localFiles() {
   const files = new Map();
   async function walk(dir) {
@@ -111,11 +120,12 @@ async function localFiles() {
       if (e.isDirectory()) await walk(full);
       else if (e.isFile()) {
         const body = await readFile(full);
-        files.set(relative(ROOT, full).split(sep).join('/'), { md5: md5(body), size: body.length, full });
+        const key = `${SITE_DIR}/${relative(join(ROOT, LOCAL_DIR), full).split(sep).join('/')}`;
+        files.set(key, { md5: md5(body), size: body.length, full });
       }
     }
   }
-  for (const root of MEDIA_ROOTS) await walk(join(ROOT, root));
+  await walk(join(ROOT, LOCAL_DIR));
   return new Map([...files].sort(([a], [b]) => (a < b ? -1 : 1)));
 }
 
@@ -147,6 +157,31 @@ async function liveManifest(mediaUrl) {
   const doc = await res.json();
   if (!doc || typeof doc.files !== 'object') throw new Error(`${MANIFEST} on ${mediaUrl} is malformed`);
   return new Map(Object.entries(doc.files));
+}
+
+/** Where a site path lives locally: Images/aizen/art.png → Artwork/aizen/art.png. */
+function localPathOf(key) {
+  const [top, ...rest] = key.split('/');
+  if (top !== SITE_DIR || !rest.length) return null;
+  return join(ROOT, LOCAL_DIR, ...rest);
+}
+
+/**
+ * Ask GitHub to link the new files into the character JSON now, instead of at
+ * its next 10-minute check. Uses the GitHub CLI when it's installed and signed
+ * in; without it the scheduled check still picks the files up.
+ */
+function requestLink() {
+  if (process.env.GITHUB_ACTIONS) return; // the Publish artwork workflow asks itself
+  const run = spawnSync('gh', ['workflow', 'run', 'Scrape.yml', '-R', GITHUB_REPO, '-f', 'mode=media'], {
+    stdio: 'ignore',
+    timeout: 30000,
+  });
+  if (run.status === 0) {
+    console.log('Asked GitHub to add the new files to the character files now (BSRData → Actions → Scrape).');
+  } else {
+    console.log('GitHub will add the new files to the character files within about 10 minutes.');
+  }
 }
 
 /* -------------------------------------------------------------------------- */
@@ -274,6 +309,7 @@ async function push({ mediaUrl, dryRun, allowDeletes, stageOnly }) {
       const now = await liveManifest(mediaUrl).catch(() => null);
       if (now && JSON.stringify(Object.fromEntries(now)) === want) {
         console.log(`push done: ${local.size} files live at ${mediaUrl}`);
+        requestLink();
         return 0;
       }
       await new Promise((r) => setTimeout(r, 5000));
@@ -314,7 +350,8 @@ async function pull({ mediaUrl, dryRun }) {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const body = Buffer.from(await res.arrayBuffer());
         if (md5(body) !== w.md5) throw new Error('checksum mismatch');
-        const dest = join(ROOT, ...w.key.split('/'));
+        const dest = localPathOf(w.key);
+        if (!dest) throw new Error(`not under ${SITE_DIR}/, skipped`);
         await mkdir(dirname(dest), { recursive: true });
         await writeFile(dest, body);
         if (++done % 100 === 0) console.log(`  …${done}/${work.length}`);
@@ -339,6 +376,12 @@ async function main() {
     allowDeletes: args.includes('--allow-deletes'),
     stageOnly: args.find((a) => a.startsWith('--stage-only='))?.slice('--stage-only='.length),
   };
+  // The folder used to be Images/ (tracked in git). Catch an old copy before
+  // a push would read "no local files" and refuse, or a pull duplicate it.
+  if (existsSync(join(ROOT, 'Images')) && !existsSync(join(ROOT, LOCAL_DIR))) {
+    console.error(`Found BSRData/Images but no BSRData/${LOCAL_DIR}. Rename Images to ${LOCAL_DIR}, then run this again.`);
+    return 1;
+  }
   if (command !== 'push' && command !== 'pull') {
     console.error('Usage: node --env-file=.cloudflare.env SyncMedia.mjs push [--dry-run] [--allow-deletes]');
     console.error('       node SyncMedia.mjs pull [--dry-run]');

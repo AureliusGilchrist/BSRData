@@ -2,6 +2,13 @@
 // Skills, Weapon Stamps, Core Stamps, and Artwork from anigacha.com.
 // Runs automatically inside Build.ps1 whenever -SkipScrape is NOT set.
 // Strictly additive for characters: existing curated character JSONs are never overwritten.
+//
+// Text only: it no longer downloads images. Artwork is published to the media
+// site (see "Media hosting" in README.md) and LinkMedia.mjs fills character
+// image paths from it. New characters get blank art / stamp art for LinkMedia
+// to fill; bonds, set stamps and auto-created banners keep their conventional
+// /Images/... paths, which work once those files are published. Pass --images
+// to download into Artwork/ as a one-off, the way it used to.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,7 +19,8 @@ const BASE_URL = 'https://anigacha.com/bleach-soul-resonance';
 const CHARS_DIR = path.join(__dirname, 'Characters');
 const BANNERS_DIR = path.join(__dirname, 'Banners');
 const SETS_DIR = path.join(__dirname, 'StampSets');
-const IMAGES_DIR = path.join(__dirname, 'Images');
+const IMAGES_DIR = path.join(__dirname, 'Artwork'); // served at /Images/ on the site
+const DOWNLOAD_IMAGES = process.argv.includes('--images');
 const BONDS_FILE = path.join(__dirname, 'Data', 'Bonds.json');
 const WEB_BONDS_FILE = path.join(__dirname, '..', 'Web', 'Source', 'Data', 'Bonds.json');
 const HEADERS = { 'User-Agent': 'Mozilla/5.0 (compatible; BSRDataScraper/2.0)' };
@@ -44,7 +52,7 @@ async function fetchText(url) {
 }
 
 async function downloadIfChanged(url, outPath) {
-  if (!url) return false;
+  if (!url || !DOWNLOAD_IMAGES) return false;
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   try {
     const res = await fetch(url, { headers: HEADERS });
@@ -84,7 +92,7 @@ function collectExistingCharacters() {
 
 async function scrapeSetStamps() {
   const setsOutDir = path.join(IMAGES_DIR, 'sets');
-  fs.mkdirSync(setsOutDir, { recursive: true });
+  if (DOWNLOAD_IMAGES) fs.mkdirSync(setsOutDir, { recursive: true });
   fs.mkdirSync(SETS_DIR, { recursive: true });
 
   const html = await fetchText(`${BASE_URL}/set-stamps/`);
@@ -193,7 +201,7 @@ function parseCharacterPage(html, aniSlug, fallbackMeta) {
       rarity,
       role,
       damageType,
-      art: artMatch ? `/Images/${aniSlug}/art.png` : '',
+      art: artMatch && DOWNLOAD_IMAGES ? `/Images/${aniSlug}/art.png` : '',
       stats: {
         hp: rarity === 'SR' ? '1426' : '1623',
         atk: rarity === 'SR' ? '284' : '335',
@@ -207,8 +215,8 @@ function parseCharacterPage(html, aniSlug, fallbackMeta) {
       stamps: {
         weaponName: weaponNameMatch ? stripTags(weaponNameMatch[1]) : `${name} Weapon`,
         coreName: coreNameMatch ? stripTags(coreNameMatch[1]) : `${name} Core`,
-        weaponArt: weaponImgMatch ? `/Images/${aniSlug}/weapon-stamp.png` : undefined,
-        coreArt: coreImgMatch ? `/Images/${aniSlug}/core-stamp.png` : undefined,
+        weaponArt: weaponImgMatch && DOWNLOAD_IMAGES ? `/Images/${aniSlug}/weapon-stamp.png` : undefined,
+        coreArt: coreImgMatch && DOWNLOAD_IMAGES ? `/Images/${aniSlug}/core-stamp.png` : undefined,
         weapon: {
           ascend1: wLines,
           ascend2: wLines,

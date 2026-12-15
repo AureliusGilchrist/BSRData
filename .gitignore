@@ -2,9 +2,11 @@ cache/
 *.exe
 *.log
 
-# Media (art, 3D models, voice lines, audio) is published to a Cloudflare
-# Worker, not kept in git — see "Media hosting" in README.md. SyncMedia.mjs
-# publishes these folders; they only exist locally.
+# Media (art, 3D models, voice lines, audio) lives in Artwork/ and is
+# published to a Cloudflare Worker, not kept in git — see "Media hosting" in
+# README.md. SyncMedia.mjs and the "Publish artwork" button publish it.
+/Artwork/
+# The old folder names, in case an older copy is lying around.
 /Images/
 /Models/
 /Voices/

@@ -1,8 +1,15 @@
 // Bleach Soul Resonance data generator.
 //
-// Pulls character data from https://bleachsoulresonance.wiki.gg via the
-// MediaWiki API, parses the rendered HTML, downloads images, and writes a
-// per-character JSON file under ../Characters/<release-year>/.
+// Pulls character TEXT from https://bleachsoulresonance.wiki.gg via the
+// MediaWiki API, parses the rendered HTML, and writes a per-character JSON
+// file under ../Characters/<release-year>/.
+//
+// It does not download images. Artwork is published to the media site by
+// people (see "Media hosting" in ../README.md) and ../LinkMedia.mjs fills each
+// character's image paths from what is live there. This scraper still creates
+// the skill / boundary / passive entries a wiki page lists, with blank icons
+// for LinkMedia to fill. `go run . -images` downloads from the wikis into
+// ../Artwork as a one-off, the way it used to.
 //
 // Where a character's file lives is owned by internal/charstore, not by this
 // file: a character is addressed by slug, and charstore resolves that slug to
@@ -49,6 +56,12 @@ import (
 // of never touching existing characters.
 var backfillAll bool
 
+// downloadImages, set via -images, turns the old wiki image downloads back on.
+// Off by default: with it off, every download is skipped and every image path
+// the scraper would have written is left blank (see linkedPath), so entries
+// are still created and LinkMedia.mjs fills their icons from the media site.
+var downloadImages bool
+
 const (
 	apiBase   = "https://bleachsoulresonance.wiki.gg/api.php"
 	fileBase  = "https://bleachsoulresonance.wiki.gg/wiki/Special:FilePath/"
@@ -81,7 +94,9 @@ var (
 	bsrRoot   = filepath.FromSlash("..")
 	dataDir   = filepath.FromSlash("../Data")
 	bannerDir = filepath.FromSlash("../Banners")
-	imagesDir = filepath.FromSlash("../Images")
+	// Local artwork folder; only used with -images. Served at /Images/ on the
+	// site (toWebPath maps it).
+	imagesDir = filepath.FromSlash("../Artwork")
 )
 
 // Slugs to wiki page titles. Only characters with a wiki page are listed.
@@ -256,10 +271,13 @@ type WikiData struct {
 
 func main() {
 	flag.BoolVar(&backfillAll, "backfill", false, "re-run the ESP pass on existing characters to additively backfill missing images/skills")
+	flag.BoolVar(&downloadImages, "images", false, "also download art and icons from the wikis into ../Artwork (off: artwork comes from the media site)")
 	flag.Parse()
 
 	mustMk(cacheDir)
-	mustMk(imagesDir)
+	if downloadImages {
+		mustMk(imagesDir)
+	}
 
 	// Guard against roster drift. First try to close the gap automatically —
 	// a new character whose JSON exists but who nobody has mapped yet gets its
@@ -299,18 +317,26 @@ func main() {
 		page := slugToEspPage[slug]
 		if existing[slug] {
 			// JSON already exists — normally we leave it untouched. But re-run
-			// the ESP pass (additively) when its images are INCOMPLETE — no art,
-			// a blank icon, or an icon path pointing at no file (the wiki often
-			// publishes a new character's icons in stages, so a first scrape can
-			// land half of them) — OR -backfill was passed. Downloads skip files
-			// that exist and mergeEspIntoJSON preserves all curated text, so this
-			// just picks up whatever the wiki has published since.
-			missing := missingImages(slug)
-			if missing == "" && !backfillAll {
-				log.Printf("[%s] esp-fandom skip — existing character with images", slug)
+			// the ESP pass (additively) when it has no ability TEXT yet — no
+			// boundaries, no skills besides Dodge, or no passives: a character
+			// LinkMedia started from a new artwork folder, or one the wiki hadn't
+			// finished on its first scrape — OR -backfill was passed. With
+			// -images, incomplete images count too. mergeEspIntoJSON preserves
+			// all curated text, so this only fills in what is missing.
+			var gaps []string
+			if t := missingText(slug); t != "" {
+				gaps = append(gaps, "text: "+t)
+			}
+			if downloadImages {
+				if im := missingImages(slug); im != "" {
+					gaps = append(gaps, "images: "+im)
+				}
+			}
+			if len(gaps) == 0 && !backfillAll {
+				log.Printf("[%s] esp-fandom skip — existing character with text", slug)
 				continue
 			}
-			reason := "missing images: " + missing
+			reason := "missing " + strings.Join(gaps, "; ")
 			if backfillAll {
 				reason = "-backfill"
 			}
@@ -355,6 +381,37 @@ func hasImages(slug string) bool {
 		}
 	}
 	return false
+}
+
+// missingText names the ability lists still empty in a character's JSON — no
+// boundaries, no skills other than Dodge, no core passives — or "" when each
+// has at least one entry.
+func missingText(slug string) string {
+	doc, _ := charstore.Load(bsrRoot, slug)
+	if doc == nil {
+		return ""
+	}
+	var gaps []string
+	if list, _ := doc["boundaries"].([]interface{}); len(list) == 0 {
+		gaps = append(gaps, "boundaries")
+	}
+	hasSkill := false
+	list, _ := doc["skills"].([]interface{})
+	for _, item := range list {
+		if m, _ := item.(map[string]interface{}); m != nil {
+			if kind, _ := m["kind"].(string); !strings.EqualFold(kind, "dodge") {
+				hasSkill = true
+				break
+			}
+		}
+	}
+	if !hasSkill {
+		gaps = append(gaps, "skills")
+	}
+	if list, _ := doc["corePassives"].([]interface{}); len(list) == 0 {
+		gaps = append(gaps, "passives")
+	}
+	return strings.Join(gaps, ", ")
 }
 
 // missingImages describes what is missing from a character's images, or ""
@@ -711,13 +768,15 @@ func processRawURLArt(slug, rawURL string) error {
 	if err := downloadRawURL(rawURL, local); err != nil {
 		return err
 	}
-	webPath := toWebPath(local)
+	webPath := linkedPath(local)
 
 	doc, _ := charstore.Load(bsrRoot, slug)
 	if doc["slug"] == nil {
 		doc["slug"] = slug
 	}
-	doc["art"] = webPath
+	if webPath != "" {
+		doc["art"] = webPath
+	}
 	for _, k := range []string{"skills", "boundaries", "corePassives", "builds", "bondPriority"} {
 		if _, ok := doc[k]; !ok {
 			doc[k] = []interface{}{}
@@ -734,6 +793,9 @@ func processRawURLArt(slug, rawURL string) error {
 
 // downloadRawURL fetches any image URL (Fandom CDN, etc.) with retries.
 func downloadRawURL(rawURL, localPath string) error {
+	if !downloadImages {
+		return nil // artwork comes from the media site (see -images)
+	}
 	if _, err := os.Stat(localPath); err == nil {
 		return nil
 	}
@@ -1164,10 +1226,10 @@ func extractEspCellText(htmlStr, label string) string {
 	return ""
 }
 
-// processEspFandomCharacter scrapes one ESP page, downloads all classified
-// images into Web/Public/Images/<slug>/, and merges the image paths plus raw
-// Spanish ability text into the slug's JSON (without overwriting existing
-// populated English fields).
+// processEspFandomCharacter scrapes one ESP page, notes which icons it has
+// (downloading them into ../Artwork/<slug>/ only with -images), and merges
+// the entries plus raw Spanish ability text into the slug's JSON (without
+// overwriting existing populated English fields).
 func processEspFandomCharacter(slug, page string) error {
 	htmlStr, err := fetchEspFandom(page)
 	if err != nil {
@@ -1196,7 +1258,7 @@ func processEspFandomCharacter(slug, page string) error {
 		if err := downloadRawURL(ep.Portrait.URL, local); err != nil {
 			log.Printf("[%s] esp art download failed: %v", slug, err)
 		} else {
-			artWebPath = toWebPath(local)
+			artWebPath = linkedPath(local)
 		}
 	}
 
@@ -1216,7 +1278,7 @@ func processEspFandomCharacter(slug, page string) error {
 			log.Printf("[%s] esp boundary-%d failed: %v", slug, lvl, err)
 			continue
 		}
-		boundaryPaths[lvl] = toWebPath(local)
+		boundaryPaths[lvl] = linkedPath(local)
 	}
 
 	// Download skill icons.
@@ -1234,7 +1296,7 @@ func processEspFandomCharacter(slug, page string) error {
 			log.Printf("[%s] esp skill-%s failed: %v", slug, s.Kind, err)
 			continue
 		}
-		skillPaths[s.Kind] = toWebPath(local)
+		skillPaths[s.Kind] = linkedPath(local)
 	}
 
 	// Additionally save every EXTRA technique / ultimate / battlefield icon
@@ -1284,7 +1346,7 @@ func processEspFandomCharacter(slug, page string) error {
 			log.Printf("[%s] esp passive-%d failed: %v", slug, i+1, err)
 			continue
 		}
-		passivePaths = append(passivePaths, toWebPath(local))
+		passivePaths = append(passivePaths, linkedPath(local))
 	}
 
 	return mergeEspIntoJSON(slug, page, artWebPath, boundaryPaths, skillPaths, passivePaths, ep.SpanishText, releaseDate)
@@ -1441,7 +1503,8 @@ func mergeEspIntoJSON(slug, page, artPath string, boundaryPaths map[int]string, 
 	// battlefield icon and the JSON has no such skill at all. (Battlefield
 	// Skill deliberately isn't a canonical kind — curated entries flow through
 	// extraSkills untouched — so the icon merge happens here.)
-	if bfsIcon, ok := skillPaths["bfs"]; ok && bfsIcon != "" {
+	// (A blank bfsIcon means the page has the icon but -images is off.)
+	if bfsIcon, ok := skillPaths["bfs"]; ok {
 		found := false
 		for _, e := range extraSkills {
 			if em, ok := e.(map[string]interface{}); ok {
@@ -1475,7 +1538,9 @@ func mergeEspIntoJSON(slug, page, artPath string, boundaryPaths map[int]string, 
 		}
 		hasIcon := sm["icon"] != nil && sm["icon"] != ""
 		hasDesc := (sm["description"] != nil && sm["description"] != "") || sm["descriptionES"] != nil
-		if kind == "dodge" || hasIcon || hasDesc {
+		// On the wiki page but with its icon left for LinkMedia (no -images).
+		_, onPage := skillPaths[kind]
+		if kind == "dodge" || hasIcon || hasDesc || onPage {
 			skillsOut = append(skillsOut, sm)
 		}
 	}
@@ -1554,7 +1619,7 @@ func processCharacter(slug, page string) error {
 		if err := downloadImage(wd.ArtFile, local); err != nil {
 			log.Printf("[%s] art download failed: %v", slug, err)
 		} else {
-			artPath = toWebPath(local)
+			artPath = linkedPath(local)
 		}
 	}
 
@@ -1568,7 +1633,7 @@ func processCharacter(slug, page string) error {
 			log.Printf("[%s] boundary icon B%d failed: %v", slug, b.Level, err)
 			continue
 		}
-		wd.Boundaries[i].Icon = toWebPath(local)
+		wd.Boundaries[i].Icon = linkedPath(local)
 	}
 
 	// Download skill icons.
@@ -1581,7 +1646,7 @@ func processCharacter(slug, page string) error {
 			log.Printf("[%s] skill icon %d failed: %v", slug, i, err)
 			continue
 		}
-		wd.Skills[i].Icon = toWebPath(local)
+		wd.Skills[i].Icon = linkedPath(local)
 	}
 
 	// Download passive icons.
@@ -1594,7 +1659,7 @@ func processCharacter(slug, page string) error {
 			log.Printf("[%s] passive icon %d failed: %v", slug, i, err)
 			continue
 		}
-		wd.Passives[i].Icon = toWebPath(local)
+		wd.Passives[i].Icon = linkedPath(local)
 	}
 
 	return mergeIntoJSON(slug, page, wd, artPath)
@@ -1644,6 +1709,9 @@ func fetchWiki(page string) (string, error) {
 // ---------- image download ----------
 
 func downloadImage(wikiFile, localPath string) error {
+	if !downloadImages {
+		return nil // artwork comes from the media site (see -images)
+	}
 	if _, err := os.Stat(localPath); err == nil {
 		return nil // already downloaded
 	}
@@ -1689,10 +1757,25 @@ func downloadImage(wikiFile, localPath string) error {
 	return lastErr
 }
 
-// toWebPath converts a local image path (under Web/Public/) into a browser
-// path rooted at "/Images/...".
+// linkedPath is the web path to record for an image "downloaded" to
+// localPath: its /Images/ path when -images is on, and "" when it is off. The
+// caller still creates the skill / boundary / passive entry; LinkMedia.mjs
+// fills the blank icon from the media site.
+func linkedPath(localPath string) string {
+	if !downloadImages {
+		return ""
+	}
+	return toWebPath(localPath)
+}
+
+// toWebPath converts a local image path into a browser path rooted at
+// "/Images/...". The local folder is ../Artwork, which the media site serves
+// at /Images/.
 func toWebPath(localPath string) string {
 	p := filepath.ToSlash(localPath)
+	if i := strings.Index(p, "Artwork/"); i >= 0 {
+		return "/Images/" + p[i+len("Artwork/"):]
+	}
 	idx := strings.Index(p, "/Images/")
 	if idx < 0 {
 		// try without leading slash

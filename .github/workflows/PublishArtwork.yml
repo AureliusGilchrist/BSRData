@@ -1,0 +1,80 @@
+# "Publish artwork": the button for adding art (and later 3D models and voice
+# lines) to the media site. Anyone with write access to this repo can use it,
+# with no Cloudflare key of their own. Nothing is committed to git.
+#
+#   1. Zip the files. Put each character's files in a folder named after its
+#      slug, named by role: starrk/art.png, starrk/boundary-1.png, ... (the
+#      full list of names is at the top of LinkMedia.mjs). Or zip ONE
+#      character's files loose and type its slug in the "character" box.
+#   2. Upload the zip anywhere that gives a link: a Discord attachment, Google
+#      Drive ("Anyone with the link"), Dropbox, or any direct https download.
+#   3. Actions → Publish artwork → Run workflow → paste the link → Run.
+#
+# Files are added or replaced, never deleted. If anything in the zip is wrong
+# (a bad name, an unsupported file type, a file over 25 MiB), nothing is
+# published and the run's summary says why. Afterwards the Scrape workflow
+# links the new files into the character JSON and the beta site rebuilds.
+# The live site picks them up at the next Promote.
+
+name: Publish artwork
+
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: 'Link to a .zip (Discord, Google Drive, Dropbox, or any direct download)'
+        required: true
+        type: string
+      character:
+        description: "Only if the zip holds ONE character's files loose: that character's slug (e.g. stark)"
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  actions: write # to start the Scrape workflow afterwards
+
+# One publish at a time: each publish replaces the whole media site, so two
+# at once could drop each other's new files.
+concurrency:
+  group: publish-artwork
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Publishing replaces the whole site, so start from everything live.
+      - name: Get the live artwork
+        run: node SyncMedia.mjs pull
+
+      # The zip comes from whoever ran the button, so this step gets no
+      # secrets, and inputs reach it only as environment variables.
+      - name: Unpack the zip into Artwork/
+        env:
+          LINK: ${{ inputs.link }}
+          CHARACTER: ${{ inputs.character }}
+        run: node PublishArtwork.mjs "$LINK" --character "$CHARACTER"
+
+      - name: Publish to the media site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node SyncMedia.mjs push
+
+      - name: Link the new files into the character files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run Scrape.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=media
+          echo "Started the Scrape workflow (media mode). It updates the character files and rebuilds the beta site." >> "$GITHUB_STEP_SUMMARY"

@@ -1,5 +1,9 @@
 // Scrapes official Set Stamp I/II/III artwork from anigacha.com into
-// BSRData/Images/sets/<set-id>-{1,2,3}.webp so Build.ps1 syncs them every run.
+// BSRData/Artwork/sets/<set-id>-{1,2,3}.webp.
+//
+// Off unless run with --images: artwork now comes from the media site (see
+// "Media hosting" in README.md), not from scraping. As a one-off, run
+// `node ScrapeSetStamps.mjs --images`, then publish with SyncMedia.mjs push.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -7,10 +11,14 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PAGE_URL = 'https://anigacha.com/bleach-soul-resonance/set-stamps/';
-const OUT_DIR = path.join(__dirname, 'Images', 'sets');
+const OUT_DIR = path.join(__dirname, 'Artwork', 'sets');
 const HEADERS = { 'User-Agent': 'Mozilla/5.0 (compatible; BSRDataScraper/1.0)' };
 
 async function main() {
+  if (!process.argv.includes('--images')) {
+    console.log('ScrapeSetStamps: off — artwork comes from the media site now. Run with --images to download set stamps into Artwork/sets.');
+    return;
+  }
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const res = await fetch(PAGE_URL, { headers: HEADERS });
   if (!res.ok) {
