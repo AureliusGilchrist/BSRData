@@ -2,7 +2,7 @@
     "affiliation":  "Shinigami",
     "art":  "/Images/ichigo-bankai/art.png",
     "bestStamp":  {
-                      "mainStats":  "1: Slash DMG Bonus \u003e ATK%  â€¢  2: Crit Rate  â€¢  3: ATK%",
+                      "mainStats":  "1: Slash DMG Bonus \u003e ATK%  •  2: Crit Rate  •  3: ATK%",
                       "notes":  "First limited SSR banner character",
                       "setName":  "Rising Black Moon (3)",
                       "subStatPriority":  "Crit Rate \u003e Crit DMG \u003e Atk% \u003e Flat ATK"
@@ -142,7 +142,7 @@
                                                                 },
                                                                 {
                                                                     "kind":  "Basic Attack",
-                                                                    "label":  "Ã—3"
+                                                                    "label":  "×3"
                                                                 },
                                                                 {
                                                                     "kind":  "Special Attack"
@@ -194,7 +194,7 @@
                                                 "actions":  [
                                                                 {
                                                                     "kind":  "Basic Attack",
-                                                                    "label":  "Ã—3"
+                                                                    "label":  "×3"
                                                                 },
                                                                 {
                                                                     "kind":  "Technique"
@@ -227,19 +227,19 @@
     "skills":  [
                    {
                        "description":  "Ichigo strikes 5 times with Tensa Zangetsu, dealing damage equal to 617.5% of ATK and gaining Spiritual Pressure. \n Stop attacking after the 3rd strike, and Ichigo will charge briefly. When a glow appears, tap the Basic Attack button to release a special attack. ~~Tenbu Renjin~~ Ichigo slashes 6 times in rapid succession, dealing damage equal to 447.5% of ATK. ~~Hollowfication - Super High-speed Slash~~ Hollowfied \n Increases the total DMG of the 5 basic attacks to 917.5%. Increase the total DMG of the special attack Tenbu Renjin to 665%.",
-                       "icon":  "/Images/ichigo-bankai/skill-1.png",
+                       "icon":  "/Images/ichigo-bankai/skill-basic.png",
                        "kind":  "Basic Attack",
                        "name":  "Super High-speed Slash"
                    },
                    {
                        "description":  "Ichigo release a dark sword wave that strikes the target from afar, dealing DMG equal to 580% of ATK and inflicting 1 stack of Getsuga Mark for 5s. \n Tap the basic attack button when the technique hits the enemy, and Ichigo will dash to them and release a special attack. ~~Hollowfication - Getsuga Tensho~~ Hollowfied \n After Hollowfication, Ichigo releases a Getsuga Tensho twice in a row, dealing DMG equal to 870% of ATK with the first attack and 870% of ATK with the second.",
-                       "icon":  "/Images/ichigo-bankai/skill-2.png",
+                       "icon":  "/Images/ichigo-bankai/skill-technique.png",
                        "kind":  "Technique",
                        "name":  "Getsuga Tensho"
                    },
                    {
                        "description":  "Ichigo releases his Hollow powers to immediately release a counterattack, reset his technique cooldown, and get Hollowfied for 10s. \n During this time, Ichigo gains the following effects: he is harder to interrupt, has greatly increased DMG, is able to release techniques twice in a row, his HP won\u0027t drop below 1, and his Ultimate is replaced with Deathblow. ~~Deathblow~~ Release again while Hollowfied \n Ichigo releases dark Getsuga Tensho infused with the Force of Hollow, dealing 1242.5% damage to the target. Getsuga Tensho then explodes, dealing 3750% damage to all enemies in range. This skill can only be released once while under the Hollowfied state. If not manually released during the Hollowfied state, it will automatically trigger when the Hollowfied state ends.",
-                       "icon":  "/Images/ichigo-bankai/skill-3.png",
+                       "icon":  "/Images/ichigo-bankai/skill-ultimate.png",
                        "kind":  "Ultimate",
                        "name":  "Hollowfication"
                    },
@@ -334,7 +334,7 @@
                    "weaponArt":  "/Images/ichigo-bankai/weapon-stamp.png",
                    "coreArt":  "/Images/ichigo-bankai/core-stamp.png",
                    "coreName":  "Black Moon Rising",
-                   "weaponDescription":  "Tensa Zangetsu â€” compresses Ichigo\u0027s immense spiritual pressure into blistering Bankai speed and relentless Slash bursts."
+                   "weaponDescription":  "Tensa Zangetsu — compresses Ichigo\u0027s immense spiritual pressure into blistering Bankai speed and relentless Slash bursts."
                },
     "stats":  {
                   "atk":  "335",
@@ -363,6 +363,9 @@
                    "coreHero":  "/Images/ichigo-bankai/core-hero.png",
                    "boundarySplash":  "/Images/ichigo-bankai/boundary-splash.png",
                    "victorySplash":  "/Images/ichigo-bankai/victory-splash.png",
+                   "gachaBanner":  "/Images/ichigo-bankai/gacha-banner.png",
+                   "weaponGachaBanner":  "/Images/ichigo-bankai/weapon-gacha-banner.png",
+                   "showcaseArt":  "/Images/ichigo-bankai/showcase-art.png",
                    "weaponBanner":  "/Images/ichigo-bankai/weapon-banner.png",
                    "coreBanner":  "/Images/ichigo-bankai/core-banner.png",
                    "foilCard":  "/Images/ichigo-bankai/foil-card.png",
