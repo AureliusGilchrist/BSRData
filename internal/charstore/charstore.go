@@ -46,13 +46,14 @@ func ValidSlug(slug string) bool { return slugRe.MatchString(slug) }
 // Entry is one row of the generated Characters/Index.json. `Path` is the
 // index-relative location of the full record ("2026/ichigo-ts.json") — the web
 // app fetches it verbatim rather than guessing a year.
+//
+// There is no tier: tiers live in Data/TierList.json, not in character files.
 type Entry struct {
 	Slug        string `json:"slug"`
 	Path        string `json:"path"`
 	Year        int    `json:"year,omitempty"`
 	Name        string `json:"name,omitempty"`
 	Role        string `json:"role,omitempty"`
-	Tier        string `json:"tier,omitempty"`
 	DamageType  string `json:"damageType,omitempty"`
 	Rarity      string `json:"rarity,omitempty"`
 	Art         string `json:"art,omitempty"`
@@ -276,7 +277,6 @@ func BuildIndex(root string, prev map[string]Entry, onWarn func(string)) ([]Entr
 			Year:        year,
 			Name:        get("name"),
 			Role:        get("role"),
-			Tier:        get("tier"),
 			DamageType:  get("damageType"),
 			Rarity:      get("rarity"),
 			Art:         get("art"),
