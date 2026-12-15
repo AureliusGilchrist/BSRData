@@ -67,7 +67,19 @@
         "Gacha System",
         "Bleach SR /"
       ]
-    }
+    },
+    "weaponArt": "/Images/stark/weapon-stamp.png"
   },
-  "perfectStamps": []
+  "perfectStamps": [],
+  "assets": {
+    "portrait": "/Images/stark/portrait.png",
+    "nameplate": "/Images/stark/nameplate.png",
+    "titlePlate": "/Images/stark/title-plate.png",
+    "coreHero": "/Images/stark/core-hero.png",
+    "boundarySplash": "/Images/stark/boundary-splash.png",
+    "victorySplash": "/Images/stark/victory-splash.png",
+    "weaponBanner": "/Images/stark/weapon-banner.png",
+    "coreBanner": "/Images/stark/core-banner.png",
+    "foilCard": "/Images/stark/foil-card.png"
+  }
 }
