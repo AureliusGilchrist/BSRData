@@ -1,3 +1,14 @@
 cache/
 *.exe
 *.log
+
+# Media (art, 3D models, voice lines, audio) is published to a Cloudflare
+# Worker, not kept in git — see "Media hosting" in README.md. SyncMedia.mjs
+# publishes these folders; they only exist locally.
+/Images/
+/Models/
+/Voices/
+/Audio/
+
+# Cloudflare API token for SyncMedia.mjs. .cloudflare.env.example is the template.
+.cloudflare.env

@@ -1,6 +1,16 @@
-# Scheduled scrape + curate (every 2 hours). Commits fresh Characters/, Data/
-# and Images/ back to main. Runs on the schedule below whenever there isn't
-# already a manual push driving an update.
+# Scheduled scrape + curate (every 2 hours). Publishes new art to the media
+# site and commits fresh Characters/ and Data/ back to main. Runs on the
+# schedule below whenever there isn't already a manual push driving an update.
+#
+# Media is NOT in git (see "Media hosting" in README.md), so the job first
+# pulls the media site's copy into Images/: the scraper decides what to
+# re-fetch by looking at which image files exist, and with an empty Images/ it
+# would re-download every character's art from the wiki on every run. That
+# pull is public and needs no secret.
+#
+# Publishing new art needs repository secrets CLOUDFLARE_API_TOKEN ("Edit
+# Cloudflare Workers" template) and CLOUDFLARE_ACCOUNT_ID. A run with no new
+# art never uses them.
 
 name: Scrape
 
@@ -29,6 +39,16 @@ jobs:
         with:
           go-version: '1.22'
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Fails the job (rather than scraping blind) if the media site can't be
+      # read — see the header comment for why an empty Images/ is costly.
+      - name: Pull media
+        run: node SyncMedia.mjs pull
+
       - name: Run scraper
         working-directory: ./Scraper
         run: go run .
@@ -37,17 +57,27 @@ jobs:
         working-directory: ./Curate
         run: go run .
 
+      # Before the commit, so the JSON that points at new art never lands
+      # ahead of the art itself. If publishing fails, nothing is committed.
+      # Exits early, without the token, when there's no new art.
+      - name: Publish new media
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node SyncMedia.mjs push
+
       - name: Commit refreshed data
         id: commit
         run: |
           git config user.name "bsrdata-bot"
           git config user.email "bsrdata-bot@users.noreply.github.com"
           # Characters/ is where the scraper writes per-character JSON and where
-          # curate writes Index.json — without it the run pushes freshly
+          # curate writes Index.json — without it the run uploads freshly
           # downloaded art but drops the `art`/icon paths that point at it, so
-          # the images land in the repo and nothing on the site references them.
-          # Data/ is the hand-maintained aggregates, Images/ the downloads.
-          git add Characters Data Images
+          # the images go live and nothing on the site references
+          # them. Data/ is the hand-maintained aggregates. Images/ is NOT added:
+          # it was published in the step above and is git-ignored.
+          git add Characters Data
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"

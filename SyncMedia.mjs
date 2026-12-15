@@ -1,0 +1,355 @@
+#!/usr/bin/env node
+/**
+ * SyncMedia — publish the media folders (art, 3D models, voice lines, audio)
+ * to the Cloudflare Worker the site serves them from, instead of keeping them
+ * in git.
+ *
+ *   node --env-file=.cloudflare.env SyncMedia.mjs push   publish new + changed files
+ *   node SyncMedia.mjs pull                              download files missing locally
+ *
+ *   push --dry-run        only report what would change
+ *   push --allow-deletes  publish even though some live files have no local copy
+ *   push --stage-only=DIR build the folder that would be published, don't publish
+ *
+ * The media site is an assets-only Worker ("adnyeus-media") on workers.dev:
+ * no DNS, no bucket, and Cloudflare serves static-asset requests free and
+ * without a request limit. A file's URL is its path from this folder, so
+ * Images/aizen/art.png is served at <MEDIA_URL>/Images/aizen/art.png — the
+ * same "/Images/…" path the character JSON already stores.
+ *
+ * HOW A PUBLISH WORKS. Every deploy REPLACES the whole site with the folder it
+ * uploads, so a push publishes all local media, not just the changes (Wrangler
+ * only transfers files Cloudflare doesn't already have). That makes a partial
+ * local copy dangerous: it would delete everything it lacks. So the live site
+ * carries media-manifest.json — every file's path, size and MD5 — and push
+ * refuses to publish when a live file is missing locally (run `pull` first).
+ * The same manifest lets `pull` restore a fresh clone, or a CI runner, with no
+ * credentials at all: it's all public.
+ *
+ * Credentials (push only, and only when there's something to publish):
+ *   CLOUDFLARE_API_TOKEN   an API token made from the "Edit Cloudflare Workers"
+ *                          template. Locally from the git-ignored
+ *                          .cloudflare.env; in Actions from a repo secret.
+ *   CLOUDFLARE_ACCOUNT_ID  optional locally (Wrangler finds it), set in Actions.
+ *
+ * No dependencies; Wrangler is fetched with npx when a publish runs.
+ * Needs Node 20.6+ (for --env-file).
+ */
+
+import { spawn } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
+import { cp, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { dirname, join, relative, resolve, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = dirname(fileURLToPath(import.meta.url));
+
+/** The Worker's name, and the address it's served at. */
+const WORKER_NAME = 'adnyeus-media';
+const DEFAULT_MEDIA_URL = 'https://adnyeus-media.adnyeus-archive.workers.dev';
+
+/**
+ * The media folders. Keep in step with MEDIA_ROOTS in the site's
+ * Web/Source/Lib/Data.ts, which sends exactly these paths to the media site.
+ * A folder that doesn't exist yet is simply skipped.
+ */
+const MEDIA_ROOTS = ['Images', 'Models', 'Voices', 'Audio'];
+
+const MANIFEST = 'media-manifest.json';
+
+/** Junk that OSes and editors drop into folders — never published. */
+const IGNORED_NAMES = new Set(['.DS_Store', 'Thumbs.db', 'desktop.ini']);
+
+/**
+ * Response headers, applied by Cloudflare from this `_headers` file (which is
+ * read at deploy time, never served).
+ *  - CORS on everything: the build-card exporter draws art onto a canvas and
+ *    3D-model loaders fetch() their files, and both need it.
+ *  - Media is cached by browsers for a day. Art can change (a re-scrape, a
+ *    fixed crop) and the site doesn't cache-bust media URLs, so not longer.
+ *    The manifest keeps Cloudflare's default (always revalidate) so `pull`
+ *    and `push` never compare against a stale copy.
+ */
+const HEADERS_FILE = [
+  '/*',
+  '  Access-Control-Allow-Origin: *',
+  '  X-Content-Type-Options: nosniff',
+  ...MEDIA_ROOTS.flatMap((root) => [`/${root}/*`, '  Cache-Control: public, max-age=86400']),
+  '',
+].join('\n');
+
+/** Cloudflare's free-plan limits for a static-files Worker. */
+const MAX_FILES = 20000;
+const MAX_FILE_BYTES = 25 * 1024 * 1024;
+
+const CONCURRENCY = 8;
+const USER_AGENT = 'AdnyeusArchive-SyncMedia/1.0';
+
+/* -------------------------------------------------------------------------- */
+/* Manifests                                                                   */
+/* -------------------------------------------------------------------------- */
+
+const md5 = (data) => createHash('md5').update(data).digest('hex');
+const mb = (bytes) => `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+
+/** Every media file here: key → { md5, size, full }. */
+async function localFiles() {
+  const files = new Map();
+  async function walk(dir) {
+    let entries;
+    try {
+      entries = await readdir(dir, { withFileTypes: true });
+    } catch (err) {
+      if (err.code === 'ENOENT') return;
+      throw err;
+    }
+    for (const e of entries) {
+      if (IGNORED_NAMES.has(e.name) || e.name.startsWith('.')) continue;
+      const full = join(dir, e.name);
+      if (e.isDirectory()) await walk(full);
+      else if (e.isFile()) {
+        const body = await readFile(full);
+        files.set(relative(ROOT, full).split(sep).join('/'), { md5: md5(body), size: body.length, full });
+      }
+    }
+  }
+  for (const root of MEDIA_ROOTS) await walk(join(ROOT, root));
+  return new Map([...files].sort(([a], [b]) => (a < b ? -1 : 1)));
+}
+
+/** Build the manifest document for a set of local files. */
+function manifestOf(files) {
+  return {
+    note: 'GENERATED by BSRData/SyncMedia.mjs on every publish — the list of media files on this site.',
+    files: Object.fromEntries([...files].map(([key, f]) => [key, { md5: f.md5, size: f.size }])),
+  };
+}
+
+/**
+ * The live site's manifest as key → { md5, size }, or null when the site has
+ * no manifest yet (never published). Any other failure throws: guessing
+ * "empty" there could let a push delete everything.
+ */
+async function liveManifest(mediaUrl) {
+  let res;
+  try {
+    res = await fetch(`${mediaUrl}/${MANIFEST}`, {
+      headers: { 'user-agent': USER_AGENT },
+      cache: 'no-store',
+    });
+  } catch (err) {
+    throw new Error(`Couldn't reach ${mediaUrl}: ${err.cause?.code || err.message}`);
+  }
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Couldn't read ${mediaUrl}/${MANIFEST}: HTTP ${res.status}`);
+  const doc = await res.json();
+  if (!doc || typeof doc.files !== 'object') throw new Error(`${MANIFEST} on ${mediaUrl} is malformed`);
+  return new Map(Object.entries(doc.files));
+}
+
+/* -------------------------------------------------------------------------- */
+/* Wrangler                                                                    */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * Run `npx wrangler@4 …`. On Windows npx is a .cmd shim, which Node won't
+ * spawn without a shell, so npm's own npx-cli.js is run with this Node instead
+ * (no shell, so paths with spaces need no quoting).
+ */
+function wrangler(args, env) {
+  let cmd = 'npx';
+  let argv = ['--yes', 'wrangler@4', ...args];
+  if (process.platform === 'win32') {
+    const npxCli = join(dirname(process.execPath), 'node_modules', 'npm', 'bin', 'npx-cli.js');
+    if (!existsSync(npxCli)) throw new Error(`Can't find npx at ${npxCli}`);
+    cmd = process.execPath;
+    argv = [npxCli, ...argv];
+  }
+  return new Promise((resolveRun, reject) => {
+    const child = spawn(cmd, argv, { stdio: 'inherit', env: { ...process.env, ...env } });
+    child.on('error', reject);
+    child.on('exit', (code) => (code === 0 ? resolveRun() : reject(new Error(`wrangler exited with code ${code}`))));
+  });
+}
+
+/* -------------------------------------------------------------------------- */
+/* Commands                                                                    */
+/* -------------------------------------------------------------------------- */
+
+async function push({ mediaUrl, dryRun, allowDeletes, stageOnly }) {
+  const [local, live] = await Promise.all([localFiles(), liveManifest(mediaUrl)]);
+  const added = [];
+  const changed = [];
+  for (const [key, f] of local) {
+    const have = live?.get(key);
+    if (!have) added.push(key);
+    else if (have.md5 !== f.md5 || have.size !== f.size) changed.push(key);
+  }
+  const removed = live ? [...live.keys()].filter((key) => !local.has(key)) : [];
+  const total = [...local.values()].reduce((n, f) => n + f.size, 0);
+
+  console.log(
+    `push → ${mediaUrl}: ${local.size} local files (${mb(total)}) — ${added.length} new, ${changed.length} changed, ${removed.length} only on the live site${live ? '' : ' (site not published yet)'}`,
+  );
+  if (dryRun) {
+    for (const key of added) console.log(`  + ${key}`);
+    for (const key of changed) console.log(`  ~ ${key}`);
+    for (const key of removed) console.log(`  - ${key}`);
+    return 0;
+  }
+  if (removed.length && !allowDeletes) {
+    console.error(
+      `\nRefusing to publish: ${removed.length} file(s) on the live site have no local copy, and publishing replaces the whole site, so they'd be deleted. For example:`,
+    );
+    for (const key of removed.slice(0, 5)) console.error(`  - ${key}`);
+    console.error('Run `node SyncMedia.mjs pull` first. If deleting them IS the intent, add --allow-deletes.');
+    return 1;
+  }
+  if (live && !added.length && !changed.length && !removed.length && !stageOnly) {
+    console.log('Live site is up to date — nothing to publish.');
+    return 0;
+  }
+  if (local.size === 0) {
+    console.error('No media files found locally — refusing to publish an empty site.');
+    return 1;
+  }
+  // Cloudflare's free-plan limits for a static-files Worker. Caught here so a
+  // too-big 3D model fails with its name, not halfway through an upload.
+  const tooBig = [...local].filter(([, f]) => f.size > MAX_FILE_BYTES);
+  if (tooBig.length || local.size > MAX_FILES) {
+    if (local.size > MAX_FILES) console.error(`${local.size} files is over Cloudflare's ${MAX_FILES}-file limit.`);
+    for (const [key, f] of tooBig) console.error(`${key} is ${mb(f.size)}, over Cloudflare's 25 MiB per-file limit.`);
+    console.error('Nothing was published. Shrink or split those files (e.g. compress 3D models), then push again.');
+    return 1;
+  }
+  if (!stageOnly && !process.env.CLOUDFLARE_API_TOKEN?.trim()) {
+    console.error('\nMissing CLOUDFLARE_API_TOKEN, so nothing was published.');
+    console.error('Locally: put it in .cloudflare.env and run with --env-file=.cloudflare.env.');
+    return 2;
+  }
+
+  // The folder that gets published: the media, the manifest, the headers. It's
+  // built outside the repo so nothing else here (JSON, code, .git) can leak in,
+  // and wrangler.jsonc sits beside it, not in it, so it isn't served either.
+  const work = stageOnly ? resolve(stageOnly) : await mkdtemp(join(tmpdir(), 'syncmedia-'));
+  const site = join(work, 'site');
+  try {
+    await rm(site, { recursive: true, force: true });
+    await mkdir(site, { recursive: true });
+    for (const [key, f] of local) {
+      const dest = join(site, ...key.split('/'));
+      await mkdir(dirname(dest), { recursive: true });
+      await cp(f.full, dest);
+    }
+    await writeFile(join(site, MANIFEST), `${JSON.stringify(manifestOf(local), null, 1)}\n`);
+    await writeFile(join(site, '_headers'), HEADERS_FILE);
+    await writeFile(
+      join(work, 'wrangler.jsonc'),
+      `${JSON.stringify(
+        {
+          name: WORKER_NAME,
+          compatibility_date: '2026-12-01',
+          workers_dev: true,
+          assets: { directory: './site' },
+        },
+        null,
+        2,
+      )}\n`,
+    );
+    if (stageOnly) {
+      console.log(`Staged in ${site} — not published (--stage-only).`);
+      return 0;
+    }
+    console.log(`Publishing ${WORKER_NAME}…`);
+    await wrangler(['deploy', '--config', join(work, 'wrangler.jsonc')], {
+      WRANGLER_SEND_METRICS: 'false',
+      WRANGLER_HIDE_BANNER: 'true',
+    });
+
+    // Confirm the new manifest is what's being served before reporting success.
+    const want = JSON.stringify(manifestOf(local).files);
+    for (let i = 0; i < 12; i++) {
+      const now = await liveManifest(mediaUrl).catch(() => null);
+      if (now && JSON.stringify(Object.fromEntries(now)) === want) {
+        console.log(`push done: ${local.size} files live at ${mediaUrl}`);
+        return 0;
+      }
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+    console.error(`Published, but ${mediaUrl}/${MANIFEST} doesn't show the new files yet. Check it in a minute.`);
+    return 1;
+  } finally {
+    if (!stageOnly) await rm(work, { recursive: true, force: true });
+  }
+}
+
+async function pull({ mediaUrl, dryRun }) {
+  const [local, live] = await Promise.all([localFiles(), liveManifest(mediaUrl)]);
+  if (!live) {
+    console.error(`${mediaUrl} has no ${MANIFEST} — the media site hasn't been published yet.`);
+    return 1;
+  }
+  const work = [...live].filter(([key]) => !local.has(key)).map(([key, meta]) => ({ key, ...meta }));
+  const differ = [...live].filter(([key, meta]) => local.has(key) && local.get(key).md5 !== meta.md5).length;
+  const bytes = work.reduce((n, w) => n + (w.size || 0), 0);
+  console.log(
+    `pull ← ${mediaUrl}: ${live.size} live files — ${work.length} missing locally (${mb(bytes)} to fetch), ${live.size - work.length} already present${differ ? `, ${differ} different locally (left alone)` : ''}`,
+  );
+  if (dryRun) {
+    for (const w of work) console.log(`  + ${w.key}`);
+    return 0;
+  }
+
+  let done = 0;
+  const errors = [];
+  let next = 0;
+  async function worker() {
+    while (next < work.length) {
+      const w = work[next++];
+      try {
+        const url = `${mediaUrl}/${w.key.split('/').map(encodeURIComponent).join('/')}`;
+        const res = await fetch(url, { headers: { 'user-agent': USER_AGENT } });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const body = Buffer.from(await res.arrayBuffer());
+        if (md5(body) !== w.md5) throw new Error('checksum mismatch');
+        const dest = join(ROOT, ...w.key.split('/'));
+        await mkdir(dirname(dest), { recursive: true });
+        await writeFile(dest, body);
+        if (++done % 100 === 0) console.log(`  …${done}/${work.length}`);
+      } catch (err) {
+        errors.push(w.key);
+        console.error(`  ✗ ${w.key}: ${err.message}`);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, work.length) }, worker));
+  console.log(`pull done: ${done} downloaded${errors.length ? `, ${errors.length} FAILED` : ''}.`);
+  return errors.length ? 1 : 0;
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const command = args.find((a) => !a.startsWith('--'));
+  const opts = {
+    // MEDIA_URL is only for pointing the script at a test copy of the site.
+    mediaUrl: (process.env.MEDIA_URL?.trim() || DEFAULT_MEDIA_URL).replace(/\/+$/, ''),
+    dryRun: args.includes('--dry-run'),
+    allowDeletes: args.includes('--allow-deletes'),
+    stageOnly: args.find((a) => a.startsWith('--stage-only='))?.slice('--stage-only='.length),
+  };
+  if (command !== 'push' && command !== 'pull') {
+    console.error('Usage: node --env-file=.cloudflare.env SyncMedia.mjs push [--dry-run] [--allow-deletes]');
+    console.error('       node SyncMedia.mjs pull [--dry-run]');
+    return 2;
+  }
+  try {
+    return command === 'push' ? await push(opts) : await pull(opts);
+  } catch (err) {
+    console.error(err.message);
+    return 1;
+  }
+}
+
+process.exitCode = await main();
