@@ -2,7 +2,7 @@
   "slug": "kabser",
   "displayName": "Kabser",
   "role": "Damage Formula & Stat Math Architect",
-  "bio": "Provided the Bleach: Soul Resonance stat growth curves, weapon breakthrough math, stamp calculations, and calibrated damage formulas powering the calculator.",
+  "bio": "Provided the Bleach: Soul Resonance stat growth curves, weapon breakthrough math, stamp calculations, and calibrated damage formulas powering the calculator. Also built the Luck Calculator and the Damage Calculator's team mode.",
   "pfp": "",
   "banner": "",
   "links": {
@@ -11,8 +11,47 @@
     "discord": "akbir"
   },
   "contributions": [
-    "Character & Weapon Stat Growth Formulas",
-    "Calibrated Damage Equation & Dissipation Math",
-    "Stamp & Boundary Scaling Models"
+    {
+      "title": "Luck Calculator",
+      "detail": "Free limited-banner odds planner for up to three target units, with real pull costs",
+      "to": "/luck"
+    },
+    {
+      "title": "Damage Calculator team mode",
+      "detail": "Every team member's move damage with teammates' buffs applied",
+      "to": "/damage"
+    },
+    {
+      "title": "Ichigo Kurosaki (Full Hollowfication)",
+      "detail": "Hollow Levels, stance states and the Hollowfication damage fix",
+      "to": "/characters/ichigo-vasto-lorde/damage"
+    },
+    {
+      "title": "Stamp Creator save menu",
+      "detail": "Save, edit and reload stamp loadouts",
+      "to": "/stamp-creator"
+    },
+    {
+      "title": "Bond names and descriptions",
+      "detail": "Readable bond labels in the Stamp Creator and My Roster",
+      "to": "/my-roster"
+    },
+    {
+      "title": "Upcoming summon planner",
+      "detail": "Removed the 50/50 toggle",
+      "to": "/upcoming"
+    },
+    {
+      "title": "Character & Weapon Stat Growth Formulas",
+      "to": "/damage"
+    },
+    {
+      "title": "Calibrated Damage Equation & Dissipation Math",
+      "to": "/damage"
+    },
+    {
+      "title": "Stamp & Boundary Scaling Models",
+      "to": "/stamp-creator"
+    }
   ]
 }
