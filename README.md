@@ -123,7 +123,8 @@ node GenerateTeamIndex.mjs    # rebuild + validate Teams/Index.json
 ## Automated refresh
 
 `.github/workflows/Scrape.yml` has two modes. Every 2 hours (**full**) it
-runs the text scraper, `LinkMedia.mjs` and curate. Every 10 minutes, and
+runs the text scraper, `LinkMedia.mjs`, curate and `ScrapeTranslations.mjs`
+(the language switcher's Spanish text, see `Translations/README.md`). Every 10 minutes, and
 right after artwork is published (**media**), it runs only `LinkMedia.mjs`
 (and curate if anything changed). Either way it commits changes back to
 `main` and asks the site to rebuild its beta build. The site fetches the

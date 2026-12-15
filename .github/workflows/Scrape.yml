@@ -2,7 +2,8 @@
 #
 #   full   every 2 hours: the wiki scraper (TEXT only: new characters'
 #          skill / boundary / passive text; it downloads no images), then the
-#          artwork linking below, then curate.
+#          artwork linking below, then curate, then the language switcher's
+#          Spanish text (ScrapeTranslations.mjs -> Translations/es/).
 #   media  every 10 minutes, and right after anyone publishes artwork
 #          (SyncMedia.mjs push or the "Publish artwork" button): only the
 #          artwork linking, plus curate when something changed.
@@ -84,6 +85,14 @@ jobs:
         working-directory: ./Curate
         run: go run .
 
+      # After curate: it reads the roster from Characters/Index.json. Text only,
+      # and a character it can't fetch keeps its old file. If the whole step
+      # fails, the character data above still gets committed.
+      - name: Scrape translations (Spanish wiki text)
+        if: env.MODE == 'full'
+        continue-on-error: true
+        run: node ScrapeTranslations.mjs
+
       - name: Commit refreshed data
         id: commit
         if: env.MODE == 'full' || steps.link.outputs.changed == 'true'
@@ -92,8 +101,9 @@ jobs:
           git config user.email "bsrdata-bot@users.noreply.github.com"
           # Characters/ holds the per-character JSON (text from the scraper,
           # image paths from LinkMedia) and Index.json from curate. Data/ is
-          # the hand-maintained aggregates. Artwork/ is git-ignored.
-          git add Characters Data
+          # the hand-maintained aggregates. Translations/ is the language
+          # switcher's text. Artwork/ is git-ignored.
+          git add Characters Data Translations
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
