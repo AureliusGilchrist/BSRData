@@ -170,11 +170,11 @@
                           "name":  "Getsuga Opener",
                           "notes":  "This character will require a lot of quickswaps",
                           "steps":  [
-                                        "Ichigo Technique â†’ Special Attack",
-                                        "Kisuke Technique â†’ White Special Attack â†’ Technique",
-                                        "Ichigo Counter â†’ Special Attack â†’ Kisuke Special Attack (2x) â†’ White Basic Attacks (1-2)",
-                                        "Ichigo Technique â†’ Special Attack â†’ Kisuke Ultimate â†’ White Basic Attacks (1-2) â†’ Battlefield",
-                                        "Finish Battlefield combo â†’ Kisuke Technique â†’ Ichigo Ultimate"
+                                        "Ichigo Technique → Special Attack",
+                                        "Kisuke Technique → White Special Attack → Technique",
+                                        "Ichigo Counter → Special Attack → Kisuke Special Attack (2x) → White Basic Attacks (1-2)",
+                                        "Ichigo Technique → Special Attack → Kisuke Ultimate → White Basic Attacks (1-2) → Battlefield",
+                                        "Finish Battlefield combo → Kisuke Technique → Ichigo Ultimate"
                                     ],
                           "tags":  [
                                        "Opener"
@@ -214,10 +214,10 @@
                                         ],
                           "name":  "Burst in Ultimate",
                           "steps":  [
-                                        "After activating Ultimate â†’ Special Attack (cancel it immediately) â†’ Manual Counter â†’ Special Attack",
-                                        "White Special Attack â†’ Manual Counter â†’ Technique â†’ Ichigo Counter â†’ Special Attack",
-                                        "Battlefield â†’ White Ultimate â†’ Kisuke Special Attack (1-2)",
-                                        "Ichigo Technique â†’ Special Attack â†’ Technique â†’ Special Attack â†’ Ultimate â†’ Basic Attack (x3) â†’ Special Attack â†’ Kisuke Ultimate â†’ White Ultimate"
+                                        "After activating Ultimate → Special Attack (cancel it immediately) → Manual Counter → Special Attack",
+                                        "White Special Attack → Manual Counter → Technique → Ichigo Counter → Special Attack",
+                                        "Battlefield → White Ultimate → Kisuke Special Attack (1-2)",
+                                        "Ichigo Technique → Special Attack → Technique → Special Attack → Ultimate → Basic Attack (x3) → Special Attack → Kisuke Ultimate → White Ultimate"
                                     ],
                           "tags":  [
                                        "Burst"

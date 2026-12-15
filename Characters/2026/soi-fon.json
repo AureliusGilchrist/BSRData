@@ -163,9 +163,9 @@
                           "name":  "Nigeki Kessatsu",
                           "notes":  "Soi Fon swaps must be done at intervals of 10 Battlefield Skill Energy.",
                           "steps":  [
-                                        "Battlefield â†’ Manual Counter â†’ Technique",
+                                        "Battlefield → Manual Counter → Technique",
                                         "Use Strike Full Assault to trigger Perfect Dodge",
-                                        "Swap back using Windmill â†’ Ultimate"
+                                        "Swap back using Windmill → Ultimate"
                                     ],
                           "tags":  [
                                        "Burst",

@@ -135,13 +135,21 @@ async function scrapeSetStamps() {
   console.log(`ScrapeAniGacha [Sets]: ${imgUrls.length} icon(s) checked (${imgUpdated} updated), ${setsCreated} new set(s) created`);
 }
 
-function parseCharacterPage(html, aniSlug, fallbackMeta) {
+// Just the article: the site menu also says "Core Stamps", "Set Stamps", etc.,
+// and its links were once saved as a character's stamp effects.
+function pageContent(html) {
+  const main = html.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? html;
+  return main.replace(/<(nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
+}
+
+function parseCharacterPage(pageHtml, aniSlug, fallbackMeta) {
+  const html = pageContent(pageHtml);
   const titleMatch = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
   const name = (titleMatch ? stripTags(titleMatch[1]) : '') || fallbackMeta.name || aniSlug;
 
   // Map role & damageType from metadata or page text
-  const roleMap = { assault: 'Full Assault', tactic: 'Tactic', support: 'Support' };
-  const role = roleMap[(fallbackMeta.cls || '').toLowerCase()] || 'Full Assault';
+  const roleMap = { assault: 'Assault', tactic: 'Tactician', support: 'Support' }; // the site's labels
+  const role = roleMap[(fallbackMeta.cls || '').toLowerCase()] || 'Assault';
   const dtRaw = (fallbackMeta.type || 'slash').toLowerCase();
   const damageType = dtRaw.charAt(0).toUpperCase() + dtRaw.slice(1);
   const rarity = fallbackMeta.rarity || 'SSR';
@@ -149,12 +157,17 @@ function parseCharacterPage(html, aniSlug, fallbackMeta) {
   // Extract main art URL
   const artMatch = html.match(new RegExp(`https://img\\.anigacha\\.com/bleach-soul-resonance/characters/${aniSlug}[^"'\\s>]*\\.webp`, 'i'));
 
-  // Extract weapon & core stamp blocks if present
-  const weaponBlock = html.match(/Weapon Stamp([\s\S]*?)(?:Core Stamp|<h2[^>]*>\s*(?:Skills|Boundaries|Recommended))/i)?.[1] || '';
-  const coreBlock = html.match(/Core Stamp([\s\S]*?)(?:<h2[^>]*>\s*(?:Skills|Boundaries|Recommended|Set Stamps))/i)?.[1] || '';
+  // The recommended stamp cards. The first in each group is the character's own.
+  // Matched by their group, not by the words "Core Stamp", which the menu and
+  // the review text use too.
+  const stampGroup = (label) =>
+    html.match(new RegExp(`aria-label="${label} stamps"([\\s\\S]*?)(?=class="stamp-group"|</section>|$)`, 'i'))?.[1] || '';
+  const weaponBlock = stampGroup('Weapon');
+  const coreBlock = stampGroup('Core');
 
-  const weaponNameMatch = weaponBlock.match(/<h[34][^>]*>([\s\S]*?)<\/h[34]>/i);
-  const coreNameMatch = coreBlock.match(/<h[34][^>]*>([\s\S]*?)<\/h[34]>/i);
+  const stampName = (block) => block.match(/class="stamp-name"[^>]*>([\s\S]*?)<\/span>/i);
+  const weaponNameMatch = stampName(weaponBlock);
+  const coreNameMatch = stampName(coreBlock);
   const weaponImgMatch = weaponBlock.match(/https:\/\/img\.anigacha\.com\/bleach-soul-resonance\/[^"'\s>]+\.webp/i);
   const coreImgMatch = coreBlock.match(/https:\/\/img\.anigacha\.com\/bleach-soul-resonance\/[^"'\s>]+\.webp/i);
 
