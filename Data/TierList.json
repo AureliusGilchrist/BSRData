@@ -1,0 +1,79 @@
+{
+  "note": "Hand-maintained. The fan site's tier list: tiers in display order (S, A, B, C, D, E, TBD), each listing character slugs in the order they appear in that row. A character that is not listed shows as TBD. This file replaces the per-character \"tier\" field, which the site no longer reads; it was generated from those fields once, in December 2026.",
+  "tiers": [
+    {
+      "tier": "S",
+      "characters": [
+        "ichigo-vasto-lorde",
+        "kisuke-bankai",
+        "kensei-bankai",
+        "candice-catnipp",
+        "uryu-vollstandig",
+        "bambietta-basterbine",
+        "ichigo-ts",
+        "ulquiorra-resurreccion",
+        "ichigo-white",
+        "grimmjow-pantera",
+        "szayelaporro",
+        "soi-fon",
+        "mayuri",
+        "nelliel",
+        "kenpachi",
+        "aizen"
+      ]
+    },
+    {
+      "tier": "A",
+      "characters": [
+        "gin",
+        "toshiro",
+        "ichigo-bankai",
+        "kisuke",
+        "ulquiorra"
+      ]
+    },
+    {
+      "tier": "B",
+      "characters": [
+        "tosen",
+        "grimmjow",
+        "rangiku",
+        "momo",
+        "yachiru"
+      ]
+    },
+    {
+      "tier": "C",
+      "characters": [
+        "byakuya",
+        "ikkaku",
+        "komamura",
+        "yoruichi",
+        "ichigo-shikai",
+        "nemu",
+        "rukia"
+      ]
+    },
+    {
+      "tier": "D",
+      "characters": [
+        "ichigo-initial",
+        "orihime",
+        "renji",
+        "ururu",
+        "uryu",
+        "chad"
+      ]
+    },
+    {
+      "tier": "E",
+      "characters": []
+    },
+    {
+      "tier": "TBD",
+      "characters": [
+        "stark"
+      ]
+    }
+  ]
+}
