@@ -212,6 +212,8 @@ function parseCharacterPage(html, aniSlug, fallbackMeta) {
       skills,
       corePassives: [],
       boundaries: [],
+      // The site's build page reads bondPriority.length, so it must exist.
+      bondPriority: [],
       stamps: {
         weaponName: weaponNameMatch ? stripTags(weaponNameMatch[1]) : `${name} Weapon`,
         coreName: coreNameMatch ? stripTags(coreNameMatch[1]) : `${name} Core`,
