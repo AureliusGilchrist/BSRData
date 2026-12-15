@@ -1,18 +1,20 @@
-# Keeps Characters/ and Data/ fresh and commits them back to main. Two modes:
+# Keeps Characters/ and Data/ fresh and commits them back to main, every 2
+# hours:
 #
-#   full   every 2 hours: the wiki scraper (TEXT only: new characters'
-#          skill / boundary / passive text; it downloads no images), then the
-#          artwork linking below, then curate, then the language switcher's
-#          Spanish text (ScrapeTranslations.mjs -> Translations/es/).
-#   media  every 10 minutes, and right after anyone publishes artwork
-#          (SyncMedia.mjs push or the "Publish artwork" button): only the
-#          artwork linking, plus curate when something changed.
+#   1. the wiki scraper (TEXT only: new characters' skill / boundary / passive
+#      text; it downloads no images),
+#   2. curate (rebuilds Characters/Index.json),
+#   3. the banner schedule (ScrapeBanners.mjs: each limited character's
+#      banner, dated from the Spanish wiki's Global release date, and the
+#      current banner's end date from AniGacha; then GenerateBannerIndex.mjs),
+#   4. the language switcher's Spanish text (ScrapeTranslations.mjs ->
+#      Translations/es/).
 #
-# "Artwork linking" is LinkMedia.mjs. It reads the media site's file list
-# (media-manifest.json, public) and fills each character's image paths from
-# the files there. It also starts a character file for a new artwork folder
-# once that folder has its art.* file. Artwork itself is never in git; see
-# "Media hosting" in README.md. Neither mode needs a Cloudflare key.
+# Artwork links are not made here and never committed (the owner's choice,
+# 2026-12-15). The site repo's Deploy workflow runs LinkMedia.mjs on its own
+# copy of this data for every build, and its Reconcile workflow rebuilds the
+# beta site within about 10 minutes of new artwork reaching the media site.
+# See "Media hosting" in README.md.
 #
 # A run that changes nothing commits nothing. A run that does commit asks the
 # site to rebuild its beta (staging) build; the live site only changes when
@@ -22,23 +24,16 @@ name: Scrape
 
 on:
   schedule:
-    # full: every 2 hours, on the hour (00:00, 02:00, … UTC).
+    # Every 2 hours, on the hour (00:00, 02:00, … UTC). GitHub usually starts
+    # it about 12 minutes late.
     - cron: '0 */2 * * *'
-    # media: every 10 minutes, offset so it never lands on a full run.
-    - cron: '5-55/10 * * * *'
   workflow_dispatch:
-    inputs:
-      mode:
-        description: 'full = wiki text + artwork links; media = artwork links only'
-        type: choice
-        options: [full, media]
-        default: full
 
 permissions:
   contents: write
 
-# Runs queue instead of cancelling each other: a 10-minute check must never
-# cut short a 2-hourly scrape halfway through.
+# Runs queue instead of cancelling each other, so a manual run never cuts a
+# scheduled one short halfway through.
 concurrency:
   group: scrape
   cancel-in-progress: false
@@ -47,8 +42,6 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '0 */2 * * *' && 'full' || 'media') }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -59,61 +52,55 @@ jobs:
           node-version: '22'
 
       - name: Setup Go
-        if: env.MODE == 'full'
         uses: actions/setup-go@v5
         with:
           go-version: '1.22'
 
       - name: Run scraper (text only)
-        if: env.MODE == 'full'
         working-directory: ./Scraper
         run: go run .
 
-      # Fails without changing anything if the media site can't be read.
-      - name: Link artwork
-        id: link
-        run: node LinkMedia.mjs
-
-      - name: Setup Go (to rebuild the index)
-        if: env.MODE != 'full' && steps.link.outputs.changed == 'true'
-        uses: actions/setup-go@v5
-        with:
-          go-version: '1.22'
-
       - name: Run curate
-        if: env.MODE == 'full' || steps.link.outputs.changed == 'true'
         working-directory: ./Curate
         run: go run .
+
+      # After curate: it reads the roster from Characters/Index.json. Text only.
+      # If anything fails, Banners/ is put back as it was and the character
+      # data still gets committed.
+      - name: Update the banner schedule
+        continue-on-error: true
+        run: |
+          if ! { node ScrapeBanners.mjs && node GenerateBannerIndex.mjs; }; then
+            echo "::warning::The banner schedule couldn't be updated; Banners/ is left as it was."
+            git checkout -- Banners
+            git clean -fdq -- Banners
+            exit 1
+          fi
 
       # After curate: it reads the roster from Characters/Index.json. Text only,
       # and a character it can't fetch keeps its old file. If the whole step
       # fails, the character data above still gets committed.
       - name: Scrape translations (Spanish wiki text)
-        if: env.MODE == 'full'
         continue-on-error: true
         run: node ScrapeTranslations.mjs
 
       - name: Commit refreshed data
         id: commit
-        if: env.MODE == 'full' || steps.link.outputs.changed == 'true'
         run: |
           git config user.name "bsrdata-bot"
           git config user.email "bsrdata-bot@users.noreply.github.com"
-          # Characters/ holds the per-character JSON (text from the scraper,
-          # image paths from LinkMedia) and Index.json from curate. Data/ is
-          # the hand-maintained aggregates. Translations/ is the language
-          # switcher's text. Artwork/ is git-ignored.
-          git add Characters Data Translations
+          # Characters/ holds the per-character JSON (text from the scraper)
+          # and Index.json from curate. Data/ is the hand-maintained
+          # aggregates. Translations/ is the language switcher's text.
+          # Banners/ is the banner schedule. Artwork/ is git-ignored, and
+          # artwork links are added by the site's build, not here.
+          git add Characters Data Translations Banners
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          if [ "$MODE" = "full" ]; then
-            git commit -m "chore(data): scheduled refresh"
-          else
-            git commit -m "chore(data): link new artwork"
-          fi
+          git commit -m "chore(data): scheduled refresh"
           # Someone may have pushed while this ran; replay on top once.
           git push || { git pull --rebase && git push; }
           echo "changed=true" >> "$GITHUB_OUTPUT"

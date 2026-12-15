@@ -19,8 +19,9 @@
  * without a request limit. Artwork/ holds one folder per character slug (plus
  * _shared, bonds and sets) and is served under /Images/, so
  * Artwork/aizen/art.png is at <MEDIA_URL>/Images/aizen/art.png — the same
- * "/Images/…" path the character JSON stores. After a publish, LinkMedia.mjs
- * (run by the Scrape workflow) fills each character's image paths from it.
+ * "/Images/…" path the character JSON stores. After a publish, the site's
+ * build runs LinkMedia.mjs to fill each character's image paths from it, in
+ * its own copy of the data (nothing is committed).
  *
  * HOW A PUBLISH WORKS. Every deploy REPLACES the whole site with the folder it
  * uploads, so a push publishes all local media, not just the changes (Wrangler
@@ -62,8 +63,8 @@ const DEFAULT_MEDIA_URL = 'https://adnyeus-media.adnyeus-archive.workers.dev';
 const LOCAL_DIR = 'Artwork';
 const SITE_DIR = 'Images';
 
-/** Where the Scrape workflow (which runs LinkMedia.mjs) lives. */
-const GITHUB_REPO = 'AureliusGilchrist/BSRData';
+/** The site repo, whose "Update beta" workflow links new artwork into the beta site. */
+const SITE_REPO = 'AureliusGilchrist/TheAdnyeusArchive';
 
 const MANIFEST = 'media-manifest.json';
 
@@ -167,20 +168,21 @@ function localPathOf(key) {
 }
 
 /**
- * Ask GitHub to link the new files into the character JSON now, instead of at
- * its next 10-minute check. Uses the GitHub CLI when it's installed and signed
- * in; without it the scheduled check still picks the files up.
+ * Ask GitHub to rebuild the beta site with the new files now, instead of at
+ * the site's next 10-minute check (its Reconcile workflow). Uses the GitHub
+ * CLI when it's installed and signed in with access to the site repo; without
+ * it the scheduled check still picks the files up.
  */
 function requestLink() {
   if (process.env.GITHUB_ACTIONS) return; // the Publish artwork workflow asks itself
-  const run = spawnSync('gh', ['workflow', 'run', 'Scrape.yml', '-R', GITHUB_REPO, '-f', 'mode=media'], {
+  const run = spawnSync('gh', ['workflow', 'run', 'UpdateBeta.yml', '-R', SITE_REPO, '--ref', 'main'], {
     stdio: 'ignore',
     timeout: 30000,
   });
   if (run.status === 0) {
-    console.log('Asked GitHub to add the new files to the character files now (BSRData → Actions → Scrape).');
+    console.log('Asked GitHub to rebuild the beta site with the new files now (TheAdnyeusArchive → Actions → Update beta).');
   } else {
-    console.log('GitHub will add the new files to the character files within about 10 minutes.');
+    console.log('The beta site will show the new files within about 10 minutes.');
   }
 }
 

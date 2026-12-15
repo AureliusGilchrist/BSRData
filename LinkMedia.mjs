@@ -3,12 +3,21 @@
  * LinkMedia — keep every character's image paths in step with the artwork on
  * the media site, so nothing has to scrape images from the web.
  *
- *   node LinkMedia.mjs            read the live site's file list, update Characters/
- *   node LinkMedia.mjs --dry-run  only report what would change
- *   node LinkMedia.mjs --local    use the local Artwork/ folder instead of the live list
+ *   node LinkMedia.mjs                 read the live site's file list, update Characters/ and Banners/
+ *   node LinkMedia.mjs --dry-run       only report what would change
+ *   node LinkMedia.mjs --local         use the local Artwork/ folder instead of the live list
+ *   node LinkMedia.mjs --files <list>  use a saved file list: one path per line
+ *                                      ("Images/aizen/art.png"), or a copy of
+ *                                      media-manifest.json
+ *   node LinkMedia.mjs --data <folder> update the Characters/ and Banners/ in that
+ *                                      folder instead of the ones next to this file
  *
- * The Scrape workflow runs this every 10 minutes and right after anyone
- * publishes artwork (SyncMedia.mjs push, or the "Publish artwork" button).
+ * WHO RUNS IT. The links are NOT committed to this repo (the owner's choice,
+ * 2026-12-15). The site repo's Deploy workflow runs this on its own copy of
+ * the data for every build: the beta site with the media site's file list as
+ * it is at that moment, the main site with the list saved when it was last
+ * promoted (Web/STABLE_MEDIA_FILES in the site repo). So new artwork shows on
+ * beta within minutes and reaches the main site only when someone promotes.
  *
  * WHAT IT FILLS. A character's files live in Artwork/<slug>/ (served at
  * /Images/<slug>/) and are named by role, the same names the roster already
@@ -40,14 +49,31 @@
  * matches the slug, else from the slug itself; edit it freely. A folder whose
  * name is one letter off an existing character's slug (starrk vs stark) is
  * reported instead of becoming a second copy of that character.
+ *
+ * BANNERS. A banner file in Banners/<year>/ whose `image` is blank, or points
+ * at a file the media site doesn't have, gets its first featured character's
+ * gacha-banner.* (Images/<slug>/gacha-banner.png). A full https:// address is
+ * left alone.
  */
 
 import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { dirname, extname, join } from 'node:path';
+import { dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
-const CHAR_DIR = join(ROOT, 'Characters');
+const ARGS = process.argv.slice(2);
+/** The value after a `--name value` option, or undefined. */
+function option(name) {
+  const i = ARGS.indexOf(name);
+  if (i < 0) return undefined;
+  const value = ARGS[i + 1];
+  if (!value || value.startsWith('--')) throw new Error(`${name} needs a value`);
+  return value;
+}
+/** The folder holding Characters/ and Banners/: this one, or --data <folder>. */
+const DATA_ROOT = resolve(option('--data') || ROOT);
+const CHAR_DIR = join(DATA_ROOT, 'Characters');
+const BANNER_DIR = join(DATA_ROOT, 'Banners');
 const LOCAL_DIR = 'Artwork';
 const SITE_DIR = 'Images';
 const DEFAULT_MEDIA_URL = 'https://adnyeus-media.adnyeus-archive.workers.dev';
@@ -95,6 +121,22 @@ async function liveKeys(mediaUrl) {
   const doc = await res.json();
   if (!doc || typeof doc.files !== 'object') throw new Error(`${MANIFEST} on ${mediaUrl} is malformed`);
   return Object.keys(doc.files);
+}
+
+/** A saved file list: one "Images/…" path per line, or a media-manifest.json copy. */
+function savedKeys(file) {
+  const text = readFileSync(file, 'utf8');
+  let keys;
+  if (text.trimStart().startsWith('{')) {
+    const doc = JSON.parse(text);
+    if (!doc || typeof doc.files !== 'object') throw new Error(`${file} is malformed`);
+    keys = Object.keys(doc.files);
+  } else {
+    keys = text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+  }
+  // An empty list would look like every file had vanished.
+  if (!keys.length) throw new Error(`${file} lists no files`);
+  return keys;
 }
 
 function localKeys() {
@@ -368,6 +410,46 @@ function linkCharacter(doc, slug, files, problems) {
 }
 
 /* -------------------------------------------------------------------------- */
+/* Banners                                                                     */
+/* -------------------------------------------------------------------------- */
+
+function bannerFiles() {
+  const out = [];
+  if (!existsSync(BANNER_DIR)) return out;
+  for (const e of readdirSync(BANNER_DIR, { withFileTypes: true })) {
+    if (!e.isDirectory() || !/^\d{4}$/.test(e.name)) continue;
+    for (const f of readdirSync(join(BANNER_DIR, e.name))) {
+      if (f.endsWith('.json')) out.push(join(BANNER_DIR, e.name, f));
+    }
+  }
+  return out.sort();
+}
+
+/**
+ * A banner's `image`, when it's blank or broken: its first featured
+ * character's gacha-banner.*. Returns the edits (none or one), like
+ * linkCharacter.
+ */
+function linkBanner(doc, files, problems) {
+  const cur = doc.image;
+  if (typeof cur === 'string' && /^https?:\/\//i.test(cur)) return [];
+  const curOk = typeof cur === 'string' && cur !== '' && (!cur.startsWith('/Images/') || files.paths.has(cur));
+  if (curOk) return [];
+  const slug = (Array.isArray(doc.slugs) ? doc.slugs : []).find((s) => typeof s === 'string' && SLUG_RE.test(s));
+  const names = slug ? files.folders.get(slug)?.get('gacha-banner') : null;
+  if (!names) {
+    if (typeof cur === 'string' && cur !== '') {
+      problems.push(`banner ${doc.slug}: image points at ${cur}, which isn't on the media site`);
+    }
+    return [];
+  }
+  const rank = (n) => IMAGE_EXTS.indexOf(extname(n).toLowerCase());
+  const value = `/${SITE_DIR}/${slug}/${[...names].sort((a, b) => rank(a) - rank(b))[0]}`;
+  doc.image = value;
+  return [{ path: ['image'], value, inPlace: typeof cur === 'string', note: `image: ${cur || '(blank)'} → ${value}` }];
+}
+
+/* -------------------------------------------------------------------------- */
 /* New folders                                                                 */
 /* -------------------------------------------------------------------------- */
 
@@ -390,7 +472,7 @@ const slugify = (name) =>
 
 function starterName(slug) {
   try {
-    const leaks = JSON.parse(readFileSync(join(ROOT, 'Banners', 'Leaks.json'), 'utf8'));
+    const leaks = JSON.parse(readFileSync(join(BANNER_DIR, 'Leaks.json'), 'utf8'));
     for (const leak of Array.isArray(leaks) ? leaks : []) {
       if (leak?.name && slugify(leak.name) === slug) return String(leak.name).trim();
     }
@@ -403,16 +485,19 @@ function starterName(slug) {
 /* -------------------------------------------------------------------------- */
 
 async function main() {
-  const args = process.argv.slice(2);
-  const dryRun = args.includes('--dry-run');
-  const useLocal = args.includes('--local');
+  const dryRun = ARGS.includes('--dry-run');
+  const useLocal = ARGS.includes('--local');
+  const savedList = option('--files');
   const mediaUrl = (process.env.MEDIA_URL?.trim() || DEFAULT_MEDIA_URL).replace(/\/+$/, '');
+  if (!existsSync(CHAR_DIR)) throw new Error(`No Characters/ folder in ${DATA_ROOT}`);
 
   // If the file list can't be read, change nothing: an empty list would look
   // like every file had vanished.
-  const keys = useLocal ? localKeys() : await liveKeys(mediaUrl);
+  const keys = savedList ? savedKeys(savedList) : useLocal ? localKeys() : await liveKeys(mediaUrl);
   const files = indexFiles(keys);
-  console.log(`LinkMedia ← ${useLocal ? `${LOCAL_DIR}/` : mediaUrl}: ${keys.length} files in ${files.folders.size} folders`);
+  const from = savedList ? savedList : useLocal ? `${LOCAL_DIR}/` : mediaUrl;
+  console.log(`LinkMedia ← ${from}: ${keys.length} files in ${files.folders.size} folders`);
+  if (DATA_ROOT !== ROOT) console.log(`  data: ${DATA_ROOT}`);
 
   const chars = characterFiles();
   const problems = [];
@@ -475,15 +560,33 @@ async function main() {
     }
   }
 
+  let bannersEdited = 0;
+  for (const file of bannerFiles()) {
+    const raw = readFileSync(file, 'utf8');
+    let doc;
+    try {
+      doc = JSON.parse(raw);
+    } catch (err) {
+      problems.push(`${file} isn't valid JSON (${err.message}) — skipped`);
+      continue;
+    }
+    if (!doc || typeof doc !== 'object') continue;
+    const edits = linkBanner(doc, files, problems);
+    if (!edits.length) continue;
+    bannersEdited++;
+    console.log(`  banner ${doc.slug}: ${edits[0].note}`);
+    if (!dryRun) writeFileSync(file, applyEdits(raw, doc, edits));
+  }
+
   for (const n of notes) console.log(`  note: ${n}`);
   if (problems.length) {
     console.log(`  ${problems.length} path(s) point at files the media site doesn't have (left as they are):`);
     for (const p of problems.slice(0, 20)) console.log(`    ${p}`);
     if (problems.length > 20) console.log(`    …and ${problems.length - 20} more`);
   }
-  const changed = edited + created > 0;
+  const changed = edited + created + bannersEdited > 0;
   console.log(
-    `LinkMedia done: ${edited} character(s) updated, ${created} added${dryRun ? ' (dry run — nothing written)' : ''}.`,
+    `LinkMedia done: ${edited} character(s) updated, ${created} added, ${bannersEdited} banner(s) updated${dryRun ? ' (dry run — nothing written)' : ''}.`,
   );
   if (process.env.GITHUB_OUTPUT && !dryRun) appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changed}\n`);
   return 0;

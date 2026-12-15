@@ -12,9 +12,9 @@
 #
 # Files are added or replaced, never deleted. If anything in the zip is wrong
 # (a bad name, an unsupported file type, a file over 25 MiB), nothing is
-# published and the run's summary says why. Afterwards the Scrape workflow
-# links the new files into the character JSON and the beta site rebuilds.
-# The live site picks them up at the next Promote.
+# published and the run's summary says why. Afterwards the beta site
+# rebuilds and links the new files into its own copy of the character data
+# (nothing is committed). The live site picks them up at the next Promote.
 
 name: Publish artwork
 
@@ -33,7 +33,6 @@ on:
 
 permissions:
   contents: read
-  actions: write # to start the Scrape workflow afterwards
 
 # One publish at a time: each publish replaces the whole media site, so two
 # at once could drop each other's new files.
@@ -72,9 +71,23 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node SyncMedia.mjs push
 
-      - name: Link the new files into the character files
+      # The site's build links the new files into its own copy of the data. If
+      # this call fails, the site's Reconcile check notices the new files
+      # within about 10 minutes and rebuilds beta anyway.
+      - name: Rebuild the beta site
         env:
-          GH_TOKEN: ${{ github.token }}
+          SITE_DISPATCH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
         run: |
-          gh workflow run Scrape.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=media
-          echo "Started the Scrape workflow (media mode). It updates the character files and rebuilds the beta site." >> "$GITHUB_STEP_SUMMARY"
+          if [ -z "$SITE_DISPATCH_TOKEN" ]; then
+            echo "Published. The beta site shows the new files within about 10 minutes." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          curl -fsSL -X POST \
+            --retry 5 --retry-all-errors --retry-delay 10 --connect-timeout 15 \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $SITE_DISPATCH_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/AureliusGilchrist/TheAdnyeusArchive/dispatches" \
+            -d '{"event_type":"bsrdata-updated"}' \
+            || echo "::warning::Couldn't ask the site to rebuild; its Reconcile check will within about 10 minutes."
+          echo "Published, and asked the beta site to rebuild with the new files (a few minutes). Nothing was committed." >> "$GITHUB_STEP_SUMMARY"

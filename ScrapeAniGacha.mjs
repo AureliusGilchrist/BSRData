@@ -6,8 +6,9 @@
 // Text only: it no longer downloads images. Artwork is published to the media
 // site (see "Media hosting" in README.md) and LinkMedia.mjs fills character
 // image paths from it. New characters get blank art / stamp art for LinkMedia
-// to fill; bonds, set stamps and auto-created banners keep their conventional
-// /Images/... paths, which work once those files are published. Pass --images
+// to fill; bonds and set stamps keep their conventional /Images/... paths,
+// which work once those files are published. Banners come from
+// ScrapeBanners.mjs. Pass --images
 // to download into Artwork/ as a one-off, the way it used to.
 
 import fs from 'node:fs';
@@ -17,7 +18,6 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const BASE_URL = 'https://anigacha.com/bleach-soul-resonance';
 const CHARS_DIR = path.join(__dirname, 'Characters');
-const BANNERS_DIR = path.join(__dirname, 'Banners');
 const SETS_DIR = path.join(__dirname, 'StampSets');
 const IMAGES_DIR = path.join(__dirname, 'Artwork'); // served at /Images/ on the site
 const DOWNLOAD_IMAGES = process.argv.includes('--images');
@@ -310,23 +310,9 @@ async function scrapeNewCharacters(bondMap = new Map()) {
       fs.mkdirSync(yearDir, { recursive: true });
       fs.writeFileSync(path.join(yearDir, `${aniSlug}.json`), JSON.stringify(parsed.record, null, 2) + '\n', 'utf8');
 
-      // Automatically create an upcoming banner entry for newly scraped units
-      const bannerYearDir = path.join(BANNERS_DIR, String(year));
-      const bannerSlug = `${aniSlug}-rate-up`;
-      const bannerPath = path.join(bannerYearDir, `${bannerSlug}.json`);
-      if (!fs.existsSync(bannerPath)) {
-        fs.mkdirSync(bannerYearDir, { recursive: true });
-        const bannerRecord = {
-          slug: bannerSlug,
-          year: Number(year),
-          name: `${parsed.name} Rate-Up`,
-          slugs: [aniSlug],
-          note: 'Auto-discovered from anigacha',
-          image: `/Images/${aniSlug}/art.png`,
-        };
-        fs.writeFileSync(bannerPath, JSON.stringify(bannerRecord, null, 2) + '\n', 'utf8');
-        console.log(`ScrapeAniGacha [Banners]: added ${bannerSlug}.json`);
-      }
+      // Banners are not made here: ScrapeBanners.mjs adds one for each limited
+      // character, dated from the wiki (an undated "rate-up" for a standard
+      // unit, as this used to make for Stark, is wrong).
 
       created++;
       console.log(`ScrapeAniGacha [Characters]: added new character ${parsed.name} (${aniSlug})`);

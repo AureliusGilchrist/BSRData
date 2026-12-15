@@ -58,7 +58,11 @@ whole and get folded into the banner index.
 
 - `Scraper/` — Go program that pulls character TEXT from the wikis + writes
   JSON. It downloads no images (`go run . -images` does, as a one-off).
-- `LinkMedia.mjs` — fills character image paths from the media site.
+- `LinkMedia.mjs` — fills character and banner image paths from the media
+  site. The site's build runs it on its own copy of the data; nothing it
+  fills is committed here.
+- `ScrapeBanners.mjs` — dates and adds banners from the Spanish wiki and
+  AniGacha (text only).
 - `SyncMedia.mjs` — publishes `Artwork/` to the media site / fetches it back.
 - `PublishArtwork.mjs` — unpacks a zip from a link into `Artwork/` (the
   "Publish artwork" button).
@@ -112,7 +116,8 @@ players can wear them but never save, edit or delete them.
 cd Scraper; go run .          # new characters only — never rewrites existing JSON
 cd ../Curate; go run .        # rebuild Characters/Index.json
 cd ..
-node LinkMedia.mjs            # fill image paths from the media site
+node LinkMedia.mjs --dry-run  # which image paths the site's build will fill
+node ScrapeBanners.mjs        # add / date banners from the wiki and AniGacha
 node GenerateBannerIndex.mjs  # rebuild + validate Banners/Index.json
 node GenerateTeamIndex.mjs    # rebuild + validate Teams/Index.json
 ```
@@ -122,13 +127,23 @@ node GenerateTeamIndex.mjs    # rebuild + validate Teams/Index.json
 
 ## Automated refresh
 
-`.github/workflows/Scrape.yml` has two modes. Every 2 hours (**full**) it
-runs the text scraper, `LinkMedia.mjs`, curate and `ScrapeTranslations.mjs`
-(the language switcher's Spanish text, see `Translations/README.md`). Every 10 minutes, and
-right after artwork is published (**media**), it runs only `LinkMedia.mjs`
-(and curate if anything changed). Either way it commits changes back to
-`main` and asks the site to rebuild its beta build. The site fetches the
-JSON at runtime through jsDelivr and the media straight from the media site.
+`.github/workflows/Scrape.yml` runs every 2 hours: the text scraper, curate,
+the banner schedule (`ScrapeBanners.mjs`, then `GenerateBannerIndex.mjs`) and
+`ScrapeTranslations.mjs` (the language switcher's Spanish text, see
+`Translations/README.md`).
+
+**The banner schedule fills itself in.** `ScrapeBanners.mjs` reads each
+character's Global release date and banner kind from the Spanish wiki: a
+limited or collaboration character with no banner gets one
+(`Banners/<year>/<slug>-rate-up.json`), and a banner with no start date gets
+the wiki's. The banner on right now gets its end date from AniGacha's
+"current banner" box. It never changes a date that's already there and never
+deletes a banner; disagreements are printed in the run's log. Its picture is
+the character's `gacha-banner.*`, linked at build time. It commits changes back to `main` and asks the
+site to rebuild its beta build. The site fetches the JSON at runtime through
+jsDelivr and the media straight from the media site.
+
+Artwork links are not part of it: see "Linking files" below.
 
 ## Media hosting
 
@@ -198,10 +213,22 @@ Limits on Cloudflare's free plan: 20,000 files and 25 MiB per file.
 
 ### Linking files into the character JSON
 
-`LinkMedia.mjs` reads the live file list and fills each character's image
-paths. The Scrape workflow runs it every 10 minutes and right after any
-publish (a local push asks GitHub to run it at once if the GitHub CLI is
-installed and signed in), then commits and rebuilds the beta site.
+`LinkMedia.mjs` reads the media site's file list and fills each character's
+image paths, and each banner's `image`. **None of this is committed to this
+repo** (the owner's choice, 2026-12-15). Instead the site repo's Deploy
+workflow runs it on its own copy of the data for every build:
+
+- **Beta** uses the file list as it is at build time. Every publish asks the
+  site to rebuild beta (the button always; a local push when the GitHub CLI
+  is installed and signed in), and the site's Reconcile workflow checks every
+  10 minutes and rebuilds beta when the media site has files it hasn't
+  linked. So new artwork shows on beta within minutes, whoever uploads it.
+- **The live site** uses the list saved by the site's Promote workflow
+  (`Web/STABLE_MEDIA_FILES` in the site repo, saved with the data box). New
+  artwork reaches it only when someone promotes, and then all of it does.
+
+The desktop and Android apps read this repo directly, so they show only
+image paths that are committed here.
 
 - It only fills a path that is **blank or points at a missing file**. A path
   to a real file is never changed, so hand-picked icons stay.
@@ -211,9 +238,15 @@ installed and signed in), then commits and rebuilds the beta site.
   has its `art.*` file; until then it's reported as waiting. A folder one
   letter off an existing slug (`starrk` vs `stark`) is reported instead of
   becoming a second character.
+- A banner whose `image` is blank or missing gets its first featured
+  character's `gacha-banner.*`.
 
 `node LinkMedia.mjs --dry-run` shows what it would change; `--local` reads
-`Artwork/` instead of the live site.
+`Artwork/` instead of the live site; `--files <list>` reads a saved list;
+`--data <folder>` works on a copy of the data in another folder (the site's
+build and `Build.ps1` use this, so this repo's files are never touched).
+Run without `--dry-run` or `--data` it edits the files here: don't commit
+that.
 
 ### One-time setup (done; kept for reference)
 
