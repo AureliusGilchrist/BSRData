@@ -23,6 +23,13 @@
  * build runs LinkMedia.mjs to fill each character's image paths from it, in
  * its own copy of the data (nothing is committed).
  *
+ * GAME NAMES. Art can arrive under the game's own file names
+ * (ui_pic_hero_xyhd_1450_h.png, …; see Lib/GameArt.mjs). Before it compares
+ * anything, push gives each one a copy under its role name (art.png, …) when
+ * the folder has none, so both names are published (NameArtwork.mjs; with
+ * --dry-run the copies are only listed). The "name #123456.png" duplicates a
+ * game archive adds are left out.
+ *
  * HOW A PUBLISH WORKS. Every deploy REPLACES the whole site with the folder it
  * uploads, so a push publishes all local media, not just the changes (Wrangler
  * only transfers files Cloudflare doesn't already have). That makes a partial
@@ -47,8 +54,10 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { cp, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { dirname, join, relative, resolve, sep } from 'node:path';
+import { basename, dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isArchiveCopy } from './Lib/GameArt.mjs';
+import { applyRoleCopies, describePlan, planRoleCopies } from './NameArtwork.mjs';
 
 /** The BSRData folder (this script lives in its Tools/). */
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -216,8 +225,39 @@ function wrangler(args, env) {
 /* Commands                                                                    */
 /* -------------------------------------------------------------------------- */
 
+/**
+ * The local files as push publishes them: with a role-named copy of every
+ * game-named file that has none (written to Artwork/ when `write`, else only
+ * added to the list), and without a game archive's "name #123456.png"
+ * duplicates unless the live site already has them.
+ */
+async function publishableFiles({ write, live }) {
+  const { plan } = planRoleCopies(join(ROOT, LOCAL_DIR));
+  if (plan.length) {
+    const made = write ? applyRoleCopies(plan) : 0;
+    console.log(
+      write
+        ? `Made ${made} role-named cop${made === 1 ? 'y' : 'ies'} of the game's files (the game's files stay too):`
+        : `${plan.length} role-named cop${plan.length === 1 ? 'y' : 'ies'} of the game's files would be made first:`,
+    );
+    for (const line of describePlan(plan)) console.log(`  ${line}`);
+  }
+  const local = await localFiles();
+  const keyOf = (full) => `${SITE_DIR}/${relative(join(ROOT, LOCAL_DIR), full).split(sep).join('/')}`;
+  for (const c of plan) {
+    const key = keyOf(c.to);
+    const src = local.get(keyOf(c.from));
+    if (!local.has(key) && src) local.set(key, { ...src, full: c.from });
+  }
+  const skipped = [...local.keys()].filter((key) => isArchiveCopy(basename(key)) && !live?.has(key));
+  for (const key of skipped) local.delete(key);
+  if (skipped.length) console.log(`Leaving out ${skipped.length} archive duplicate(s): ${skipped.join(', ')}`);
+  return new Map([...local].sort(([a], [b]) => (a < b ? -1 : 1)));
+}
+
 async function push({ mediaUrl, dryRun, allowDeletes, stageOnly }) {
-  const [local, live] = await Promise.all([localFiles(), liveManifest(mediaUrl)]);
+  const live = await liveManifest(mediaUrl);
+  const local = await publishableFiles({ write: !dryRun && !stageOnly, live });
   const added = [];
   const changed = [];
   for (const [key, f] of local) {

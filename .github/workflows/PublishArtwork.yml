@@ -4,8 +4,12 @@
 #
 #   1. Zip the files. Put each character's files in a folder named after its
 #      slug, named by role: starrk/art.png, starrk/boundary-1.png, ... (the
-#      full list of names is at the top of Tools/LinkMedia.mjs). Or zip ONE
-#      character's files loose and type its slug in the "character" box.
+#      full list of names is at the top of Tools/LinkMedia.mjs), or with the
+#      game's own names straight from its archive:
+#      stark-resurreccion/ui_pic_hero_xyhd_1450_h.png, ... (both are kept: each
+#      game file also gets a copy under its role name; Tools/Lib/GameArt.mjs).
+#      Or zip ONE character's files loose and type its slug in the
+#      "character" box.
 #   2. Upload the zip anywhere that gives a link: a Discord attachment, Google
 #      Drive ("Anyone with the link"), Dropbox, or any direct https download.
 #   3. Actions → Publish artwork → Run workflow → paste the link → Run.

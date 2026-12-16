@@ -38,6 +38,13 @@
  *                                → the icon of the skill of that kind; a second
  *                                  skill of the same kind uses skill-<kind>-2.png
  *
+ * GAME NAMES. Art can also arrive under the game's own file names
+ * (ui_pic_hero_xyhd_1450_h.png, ui_mingzuo_suipian1_1450.png, …; the list
+ * and the role each stands for are in Lib/GameArt.mjs). Both kinds of name
+ * work: a game-named file fills its role's field when the folder has no file
+ * under the role name. Publishing also adds a role-named copy of each one
+ * (NameArtwork.mjs), so normally the role name is what gets linked.
+ *
  * It only ever fills a path that is blank or points at a file the media site
  * doesn't have. A path that points at a real file is never changed, so
  * hand-picked icons (an Entry Skill showing skill-ultimate-3.png, say) stay.
@@ -45,8 +52,8 @@
  * their icons, it doesn't invent entries.
  *
  * NEW FOLDERS. A folder with no character file gets a starter
- * Characters/<slug>.json once it has its art.* file (until then it's
- * reported as waiting). Its name comes from Data/Leaks.json when a leak
+ * Characters/<slug>.json once it has its art.* file, or the game's
+ * ui_pic_hero_xyhd_<number>_h.* (until then it's reported as waiting). Its name comes from Data/Leaks.json when a leak
  * matches the slug, else from the slug itself; edit it freely. A folder whose
  * name is one letter off an existing character's slug (starrk vs stark) is
  * reported instead of becoming a second copy of that character.
@@ -60,6 +67,7 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { IMAGE_EXTS, roleCopies } from './Lib/GameArt.mjs';
 
 /** The BSRData folder (this script lives in its Tools/). */
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -86,8 +94,6 @@ const DODGE_PLACEHOLDER = '/Images/_shared/skill-dodge.svg';
 /** Folders that hold shared art rather than one character's. */
 const NOT_CHARACTERS = new Set(['bonds', 'sets']);
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-/** Image extensions, most preferred first when a role has more than one. */
-const IMAGE_EXTS = ['.png', '.webp', '.jpg', '.jpeg', '.avif', '.gif', '.svg'];
 
 /** CharacterAssets in Web/Source/Lib/Types.ts (skins handled separately). */
 const ASSET_KEYS = [
@@ -159,11 +165,14 @@ function localKeys() {
 
 /**
  * Index the file list: every "/Images/…" path, and for each top folder a map
- * of role (file name without extension) → its file names.
+ * of role (file name without extension) → its file names. A role with no file
+ * of its own name gets the game-named file that stands for it
+ * (ui_pic_hero_xyhd_1450_h.png for art, …: Lib/GameArt.mjs).
  */
 function indexFiles(keys) {
   const paths = new Set();
   const folders = new Map();
+  const names = new Map();
   for (const key of keys) {
     const parts = key.split('/');
     if (parts[0] !== SITE_DIR || parts.length < 3) continue;
@@ -177,6 +186,12 @@ function indexFiles(keys) {
     const stems = folders.get(folder);
     if (!stems.has(stem)) stems.set(stem, []);
     stems.get(stem).push(name);
+    if (!names.has(folder)) names.set(folder, []);
+    names.get(folder).push(name);
+  }
+  for (const [folder, list] of names) {
+    const stems = folders.get(folder);
+    for (const { from, role } of roleCopies(list).copies) if (!stems.has(role)) stems.set(role, [from]);
   }
   return { paths, folders };
 }
@@ -554,7 +569,9 @@ async function main() {
       continue;
     }
     if (!stems.has('art')) {
-      notes.push(`${SITE_DIR}/${folder}/ is new — waiting for its art.* file before adding the character`);
+      notes.push(
+        `${SITE_DIR}/${folder}/ is new — waiting for its art.* (or the game's ui_pic_hero_xyhd_<number>_h.*) file before adding the character`,
+      );
       continue;
     }
     const doc = {

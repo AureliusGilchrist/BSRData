@@ -322,12 +322,22 @@
     "slug": "stark",
     "path": "stark.json",
     "year": 2026,
-    "name": "Stark",
+    "name": "Stark Coyote",
     "role": "Assault",
     "damageType": "Finesse",
     "rarity": "SR+",
     "art": "/Images/stark/art.png",
     "releaseDate": "9 Dec 2026"
+  },
+  {
+    "slug": "stark-resurreccion",
+    "path": "stark-resurreccion.json",
+    "year": 2026,
+    "name": "Coyote Stark (Resurrección)",
+    "role": "Tactician",
+    "damageType": "Thrust",
+    "rarity": "SSR",
+    "releaseDate": "16 Dec 2026"
   },
   {
     "slug": "szayelaporro",

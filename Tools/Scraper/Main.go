@@ -178,6 +178,9 @@ var slugToEspPage = map[string]string{
 	// Added from AniGacha as plain "Stark"; the ESP page uses his full name,
 	// so auto-resolve never found it and he had no ability text or icons.
 	"stark": "Coyote Stark",
+	// Started from its artwork folder (the game's 1450 files); the ESP title
+	// has no accent.
+	"stark-resurreccion": "Coyote Stark (Resurreccion)",
 }
 
 // Display names for slugs the scraper CREATES. The ESP page title is Spanish

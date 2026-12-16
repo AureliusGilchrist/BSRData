@@ -111,6 +111,8 @@ All in `Tools/`:
 - `ScrapeTranslations.mjs`, `MachineTranslations.mjs`: the language switcher's
   text, see `Translations/README.md`.
 - `SyncMedia.mjs`: publishes `Artwork/` to the media site / fetches it back.
+- `NameArtwork.mjs`: gives art in the game's own file names its role names too
+  (copies; see "The game's own file names"). Publishing does this by itself.
 - `PublishArtwork.mjs`: unpacks a zip from a link into `Artwork/` (the
   "Publish artwork" button).
 - `internal/charstore/` and `Lib/Characters.mjs`: where character files live,
@@ -225,6 +227,46 @@ Name each file by its role; any image extension works. These are the names
 | `passive-1`, `passive-2`, … | each core passive's `icon` |
 | `skill-basic`, `skill-technique`, `skill-ultimate`, `skill-counter`, `skill-dodge`, `skill-entry`, `skill-bfs` | that skill's `icon` (a second skill of a kind: `skill-<kind>-2`) |
 
+### The game's own file names
+
+Art can also go in exactly as the game ships it, e.g. `Artwork/stark-resurreccion/ui_pic_hero_xyhd_1450_h.png`
+(`1450` is the character's number in the game). Drop the whole archive into the
+character's folder: nothing needs renaming. Both kinds of name are kept:
+
+- **Publishing adds the role name.** `SyncMedia.mjs push`, `Upload.ps1` and the
+  Publish artwork button copy each game file below to its role name (`art.png`,
+  …) when the folder has no file by that name, and publish both. The game's
+  files are never renamed, and a role file that's already there is never
+  replaced. `node Tools/NameArtwork.mjs` makes the copies locally without
+  publishing (`--dry-run` lists them).
+- **Linking reads either.** `LinkMedia.mjs` uses the game file when there's no
+  role file, and a new folder becomes a character once it has `art.*` or the
+  game's `ui_pic_hero_xyhd_<n>_h.*`.
+- The `name #123456.png` duplicates that game archives contain are left out.
+
+| game file (`<n>` = the character's number) | role |
+| --- | --- |
+| `ui_pic_hero_xyhd_<n>_h` | `art` |
+| `ui_hero_tujian_<n>` | `portrait` |
+| `ui_pic_mp_<n>` | `nameplate` |
+| `ui_pic_ch_<n>` | `title-plate` |
+| `ui_hero_jqk_<n>_h` | `core-hero` |
+| `ui_jqk_<n>` / `ui_jqk_<n>a` | `core-banner` / `core-stamp` |
+| `ui_daka_kamian_<n>` | `foil-card` |
+| `ui_pic_mingzhuo_<n>_h` | `boundary-splash` |
+| `ui_mingzuo_suipian1_<n>` … `ui_mingzuo_suipian6_<n>` | `boundary-1` … `boundary-6` |
+| `ui_pic_hero_zdjs_<n>_h` | `victory-splash` |
+| `ui_bg_chouka_<n>_juese01_h` | `gacha-banner` |
+| `ui_chouka_<n>_wuqi01_h` | `weapon-gacha-banner` |
+| `ui_weaponcard_<n>` / `ui_weaponcard_<n>a` | `weapon-banner` / `weapon-stamp` |
+| `ui_icon_jnpy_beidong_<n>` | `passive-1` |
+| `ui_skill_<n>_atk01` | `skill-basic` |
+
+Other game files (`ui_skill_<n>_skill01`…`04`, the `ui_skill_<n>_mz*`
+boundary icons, `ui_head_*`, `ui_pic_hero_couka_*`, …) are published under
+their game names but fill nothing yet: no role for them has been confirmed.
+Give one a role in `Tools/Lib/GameArt.mjs`, or point a field at it by hand.
+
 ### Publishing
 
 **The button (anyone with write access to this repo, no key needed).** Zip
@@ -282,7 +324,8 @@ The desktop and Android apps open the live site, so they show what it shows.
 - It adds icons to skill / boundary / passive entries; it doesn't create
   entries. The text scraper does that.
 - A **new folder** gets a starter `Characters/<slug>.json` once it
-  has its `art.*` file; until then it's reported as waiting. A folder one
+  has its `art.*` file (or the game's `ui_pic_hero_xyhd_<n>_h.*`); until then
+  it's reported as waiting. A folder one
   letter off an existing slug (`starrk` vs `stark`) is reported instead of
   becoming a second character.
 - A banner whose `image` is blank or missing gets its first featured

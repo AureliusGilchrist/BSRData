@@ -1,0 +1,27 @@
+{
+  "slug": "stark-resurreccion",
+  "name": "Coyote Stark (Resurrección)",
+  "role": "Tactician",
+  "damageType": "Thrust",
+  "rarity": "SSR",
+  "limited": "Limited",
+  "affiliation": "Hollow",
+  "releaseDate": "16 Dec 2026",
+  "art": "",
+  "skills": [],
+  "boundaries": [],
+  "corePassives": [],
+  "builds": [],
+  "bondPriority": [],
+  "stamps": {
+    "weapon": {
+      "ascend1": [],
+      "ascend5": []
+    },
+    "core": {
+      "ascend1": [],
+      "ascend5": []
+    }
+  },
+  "perfectStamps": []
+}

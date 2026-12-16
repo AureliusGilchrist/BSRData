@@ -19,6 +19,12 @@
  *   starrk/boundary-1.png
  *   aizen/skin-3.webp
  *
+ * The game's own file names work too, straight out of its archive
+ * (stark-resurreccion/ui_pic_hero_xyhd_1450_h.png, …): each is kept, and
+ * gets a copy under its role name when the folder has none (the list is in
+ * Lib/GameArt.mjs). The "name #123456.png" duplicates an archive repeats are
+ * skipped.
+ *
  * A wrapping folder (Artwork/, Images/, or any single folder around them all)
  * is fine. For one character's files with no folder, give --character.
  * Names are lowercased and spaces become dashes ("Boundary 1.PNG" →
@@ -38,6 +44,8 @@ import { createHash } from 'node:crypto';
 import { dirname, extname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import zlib from 'node:zlib';
+import { gameId, isArchiveCopy, roleCopies } from './Lib/GameArt.mjs';
+import { applyRoleCopies, describePlan, planRoleCopies } from './NameArtwork.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const LOCAL_DIR = 'Artwork';
@@ -240,6 +248,7 @@ function knownSlugs() {
 function plan(entries, character) {
   const problems = [];
   const renamed = [];
+  const duplicates = [];
   let files = [];
   for (const e of entries) {
     const rawName = e.name.replace(/\\/g, '/');
@@ -251,6 +260,11 @@ function plan(entries, character) {
       continue;
     }
     if (rawParts[0] === '__MACOSX' || rawParts.some((x) => x.startsWith('.')) || JUNK.has(rawParts.at(-1).toLowerCase())) continue;
+    // "ui_pic_mingzhuo_1450_h #560710.png": a game archive's repeat of a file it also has.
+    if (isArchiveCopy(rawParts.at(-1))) {
+      duplicates.push(rawName);
+      continue;
+    }
     if (e.flags & 1) {
       problems.push(`${e.name}: password-protected zips aren't supported`);
       continue;
@@ -314,7 +328,7 @@ function plan(entries, character) {
   if (problems.length) {
     throw new UserError(`Nothing was published — the zip has ${problems.length} problem(s):\n${problems.map((x) => `  • ${x}`).join('\n')}`);
   }
-  return { files, renamed };
+  return { files, renamed, duplicates };
 }
 
 /* -------------------------------------------------------------------------- */
@@ -336,6 +350,27 @@ function parseArgs(argv) {
   return opts;
 }
 
+/**
+ * The role-named copies a real run would make: for each folder, from what it
+ * would hold once the zip is unpacked (its files now plus the zip's).
+ */
+function dryRunCopies(folders, out) {
+  const copies = [];
+  for (const folder of folders) {
+    const dir = join(ROOT, LOCAL_DIR, folder);
+    const names = new Set(existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).filter((e) => e.isFile()).map((e) => e.name) : []);
+    for (const { path } of out) {
+      const parts = path.split('/');
+      if (parts.length === 2 && parts[0] === folder) names.add(parts[1]);
+    }
+    const id = gameId([...names]);
+    for (const c of roleCopies([...names]).copies) {
+      copies.push({ folder, from: join(dir, c.from), to: join(dir, c.to), role: c.role, id, fromName: c.from, toName: c.to });
+    }
+  }
+  return copies;
+}
+
 function summarize(lines) {
   console.log(lines.join('\n'));
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join('\n')}\n`);
@@ -345,7 +380,7 @@ async function main() {
   const opts = parseArgs(process.argv.slice(2));
   const zip = opts.file ? readFileSync(opts.file) : await download(opts.link);
   console.log(`Got the zip: ${mb(zip.length)}`);
-  const { files, renamed } = plan(readZip(zip), opts.character);
+  const { files, renamed, duplicates } = plan(readZip(zip), opts.character);
 
   // Unpack everything (checking every checksum) before writing anything.
   const out = files.map((f) => ({ path: f.parts.join('/'), data: entryData(zip, f.entry) }));
@@ -367,6 +402,10 @@ async function main() {
   }
 
   const folders = [...new Set(out.map((o) => o.path.split('/')[0]))].sort();
+  // The game's file names: add a role-named copy of each (art.png for
+  // ui_pic_hero_xyhd_<n>_h.png, …) where the folder has none.
+  const copies = opts.dryRun ? dryRunCopies(folders, out) : planRoleCopies(join(ROOT, LOCAL_DIR), folders).plan;
+  if (!opts.dryRun) applyRoleCopies(copies);
   const lines = [
     `### Artwork from the zip${opts.dryRun ? ' (dry run — nothing written)' : ''}`,
     '',
@@ -375,11 +414,18 @@ async function main() {
   if (added.length) lines.push('', '**New:**', ...added.map((p) => `- ${p}`));
   if (replaced.length) lines.push('', '**Replaced:**', ...replaced.map((p) => `- ${p}`));
   if (renamed.length) lines.push('', '**Renamed to the naming rules:**', ...renamed.map((r) => `- ${r}`));
+  if (copies.length) {
+    lines.push('', `**Role-named copies of the game's files** (the game's names are kept too):`, ...describePlan(copies).map((l) => `- ${l}`));
+  }
+  if (duplicates.length) lines.push('', `**Skipped, archive duplicates:** ${duplicates.join(', ')}`);
   const characters = join(ROOT, 'Characters');
   const hasFile = (slug) => existsSync(join(characters, `${slug}.json`));
   const fresh = folders.filter((f) => !f.startsWith('_') && !['bonds', 'sets'].includes(f) && !hasFile(f));
   if (fresh.length) {
-    lines.push('', `**No character file yet:** ${fresh.join(', ')} — one is started automatically once the folder has an art.* file.`);
+    lines.push(
+      '',
+      `**No character file yet:** ${fresh.join(', ')} — one is started automatically once the folder has an art.* file (or the game's ui_pic_hero_xyhd_<number>_h.*).`,
+    );
   }
   summarize(lines);
   return 0;
