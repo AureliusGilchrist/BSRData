@@ -1,0 +1,17 @@
+{
+  "character": "kisuke",
+  "rotations": [
+    {
+      "name": "Technique Setup",
+      "tags": ["Setup"],
+      "steps": [
+        "Technique",
+        "Special Attack (2x)",
+        "Ultimate",
+        "Swap to main DPS",
+        "Swap back on cooldown to refresh"
+      ],
+      "notes": "His Ult DMG passive only affects himself"
+    }
+  ]
+}

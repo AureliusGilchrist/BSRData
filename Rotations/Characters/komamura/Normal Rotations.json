@@ -1,0 +1,10 @@
+{
+  "character": "komamura",
+  "rotations": [
+    {
+      "name": "Giant Slam",
+      "tags": ["Standard"],
+      "steps": ["Technique", "Battlefield", "Ultimate", "Technique then Battlefield"]
+    }
+  ]
+}

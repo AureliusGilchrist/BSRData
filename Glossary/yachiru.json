@@ -1,0 +1,9 @@
+{
+  "slug": "yachiru",
+  "terms": {
+    "Inspiration": "When releasing the Ultimate or having a certain amount of Ultimate energy, Yachiru will provide a 10% Slash DMG boost to her teammates for 6s.",
+    "Spectate": "Increases the on-field character's ATK by 20%, while basic and special attacks grant Yachiru Ultimate Energy.",
+    "Spectating": "Increases the on-field character's ATK by 20%, while basic and special attacks grant Yachiru Ultimate Energy.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

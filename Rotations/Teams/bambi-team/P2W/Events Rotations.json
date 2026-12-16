@@ -1,0 +1,13 @@
+{
+  "team": "bambi-team",
+  "route": "P2W",
+  "rotations": [
+    {
+      "name": "Bambietta Team",
+      "tags": ["Burst"],
+      "video": "https://www.youtube.com/watch?v=C0CrPZuvkFA",
+      "steps": [""],
+      "footnote": ""
+    }
+  ]
+}

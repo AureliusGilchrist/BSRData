@@ -1,0 +1,15 @@
+{
+  "character": "aizen",
+  "rotations": [
+    {
+      "name": "Opener",
+      "tags": ["Opener"],
+      "steps": [
+        "Start with support to apply buffs",
+        "Aizen battlefield → Technique (2x) → Battlefield",
+        "Counter with another unit"
+      ],
+      "notes": "Open with the support Technique then Aizen Battlefield"
+    }
+  ]
+}

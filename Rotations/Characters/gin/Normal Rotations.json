@@ -1,0 +1,15 @@
+{
+  "character": "gin",
+  "rotations": [
+    {
+      "name": "Shinso Shinso Shinso",
+      "tags": ["Standard"],
+      "steps": [
+        "Tactician opener",
+        "Gin Technique (1x) → Manual Counter → Technique (2x) → Technique (1x)",
+        "Ultimate to trigger Impale whenever it's available"
+      ],
+      "notes": "Gin's Weapon Ascension 3 is crucial to the unit's overall damage. Prioritize upgrading the weapon over boundaries after B2."
+    }
+  ]
+}

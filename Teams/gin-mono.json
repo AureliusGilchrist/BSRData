@@ -1,0 +1,35 @@
+{
+  "id": "gin-mono",
+  "name": "Gin Mono Thrust",
+  "group": "general",
+  "rank": 11,
+  "tier": "S",
+  "difficulty": "Easy",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "gin",
+      "name": "Gin Ichimaru",
+      "role": "Assault",
+      "damageType": "Thrust",
+      "notes": ["Ailment DMG off-field. 70% of DMG comes from Ailment."],
+      "swappable": []
+    },
+    {
+      "slug": "nelliel",
+      "name": "Nelliel Tu Odelschwanck",
+      "role": "Tactician",
+      "damageType": "Thrust",
+      "notes": ["Her most important kit is locked behind B6"],
+      "swappable": []
+    },
+    {
+      "slug": "mayuri",
+      "name": "Kurotsuchi Mayuri",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Low field time support"],
+      "swappable": ["rangiku"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "character": "mayuri",
+  "rotations": [
+    {
+      "name": "228% Ult Charge Rate",
+      "tags": ["Sustain", "Boss"],
+      "steps": ["Ultimate", "Technique", "Swap out"],
+      "notes": "His best damage comes off-field — apply poison and rotate."
+    }
+  ]
+}

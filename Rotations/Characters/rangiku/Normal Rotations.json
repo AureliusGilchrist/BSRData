@@ -1,0 +1,10 @@
+{
+  "character": "rangiku",
+  "rotations": [
+    {
+      "name": "2 buttons",
+      "tags": ["Standard"],
+      "steps": ["Technique", "Stays off-field until Ultimate is available", "Ultimate", "Swap"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "character": "ichigo-shikai",
+  "rotations": [
+    {
+      "name": "Basic Combo",
+      "tags": ["Standard"],
+      "steps": [
+        "Technique",
+        "Special Attack",
+        "Basic Attack until Max Spiritual Pressure",
+        "Technique then Ultimate on cooldown"
+      ]
+    }
+  ]
+}

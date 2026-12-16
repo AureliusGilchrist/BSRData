@@ -1,0 +1,7 @@
+{
+  "slug": "tosen",
+  "terms": {
+    "Wound": "Deals DMG equal to 2% of the character's ATK every second. The more stacks, the higher the DMG. Lasts for 10s and can be stacked up to 30 times.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

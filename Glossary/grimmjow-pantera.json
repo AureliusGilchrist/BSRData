@@ -1,0 +1,9 @@
+{
+  "slug": "grimmjow-pantera",
+  "terms": {
+    "Rush": "With sufficient Spiritual Pressure, tap and hold Basic Attack to enter continuous Rush, boosting MSPD and gaining Super Armor. Deals 30% ATK as damage to the current target every 0.5s. When the Basic Attack button is released, Grimmjow instantly releases Pounce at the current target.",
+    "Lacerate": "When Grimmjow attacks a target affected by Prey Mark, he continuously applies Lacerate Points. Triggers Lacerate once for every 100 Lacerate Points accumulated, dealing 240% Ailment DMG based on Grimmjow's ATK.",
+    "Hunting Point": "Grimmjow gains Hunting Points when releasing Pounce Pursuit, Counterattack, Violent Clutch, or triggering Perfect Dodge. After releasing Pounce Pursuit, he can consume Hunting Points to follow up with an Enhanced Technique.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

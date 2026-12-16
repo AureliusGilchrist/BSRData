@@ -1,0 +1,19 @@
+{
+  "character": "kisuke-bankai",
+  "rotations": [
+    {
+      "name": "215% Ult Charge",
+      "tags": ["Sustain", "Boss"],
+      "steps": [
+        "Technique",
+        "Swap out",
+        "Ultimate",
+        "Technique",
+        "Special Attack or Backline Special",
+        "Repeat Special Attack or use Basic Attacks to fill Ult",
+        "Ultimate"
+      ],
+      "notes": "Use Technique then swap out immediately for Kenny team."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "team": "standard-thrust",
+  "route": "F2P",
+  "video": "",
+  "summary": "",
+  "rotations": [
+    {
+      "name": "Standard Banner Thrust",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "Tosen Battlefield → Rangiku Technique → Ikkaku Technique → Basic Attack spam → Special Attack (Whenever it's available) → Rangiku Ultimate"
+      ],
+      "footnote": ""
+    }
+  ]
+}

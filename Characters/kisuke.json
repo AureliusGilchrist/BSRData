@@ -1,0 +1,289 @@
+{
+  "slug": "kisuke",
+  "name": "Kisuke Urahara",
+  "role": "Support",
+  "damageType": "Slash",
+  "rarity": "SSR",
+  "releaseDate": "21 Nov 2025",
+  "art": "/Images/kisuke/art.png",
+  "assets": {
+    "portrait": "/Images/kisuke/portrait.png",
+    "nameplate": "/Images/kisuke/nameplate.png",
+    "titlePlate": "/Images/kisuke/title-plate.png",
+    "coreHero": "/Images/kisuke/core-hero.png",
+    "boundarySplash": "/Images/kisuke/boundary-splash.png",
+    "victorySplash": "/Images/kisuke/victory-splash.png",
+    "gachaBanner": "/Images/kisuke/gacha-banner.png",
+    "weaponBanner": "/Images/kisuke/weapon-banner.png",
+    "coreBanner": "/Images/kisuke/core-banner.png",
+    "showcaseArt": "/Images/kisuke/showcase-art.png",
+    "bossBanner": "/Images/kisuke/boss-banner.png",
+    "combatBust": "/Images/kisuke/combat-bust.png",
+    "awakening": "/Images/kisuke/awakening.png",
+    "avatar": "/Images/kisuke/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "327",
+    "hp": "1623"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "119",
+    "hp": "581"
+  },
+  "skills": [
+    {
+      "description": "Urahara wields Benihime to strike 5 times, dealing damage equal to 180% of ATK and gaining Spiritual Pressure. ~~Cry Out! Benihime!~~ At Max Spiritual Pressure, press and hold basic attack \n Urahara releases a long-ranged sword wave, dealing damage equal to 425% of ATK. \n For special attacks, reserves once at Max Spiritual Pressure.",
+      "icon": "/Images/kisuke/skill-basic.png",
+      "kind": "Basic Attack",
+      "name": "Awaken, Benihime",
+      "variant": null
+    },
+    {
+      "description": "Urahara throws a Portable Giga forward and immediately falls back, gaining a stack of Spiritual Pressure Reserve. The Portable Giga taunts nearby enemies within a large area and explodes in 6s, dealing damage equal to 237.5% of ATK.",
+      "icon": "/Images/kisuke/skill-technique.png",
+      "kind": "Technique",
+      "name": "Portable Gigai",
+      "variant": null
+    },
+    {
+      "description": "Urahara fires a Spiritual Bullet at the enemy, dealing DMG equal to 750% of ATK. The team's Crit DMG then increases by a fixed 50% + 50% of Urahara's Crit DMG for 25s.",
+      "icon": "/Images/kisuke/skill-ultimate.png",
+      "kind": "Ultimate",
+      "name": "Hado Number 91: Senjukotentaiho",
+      "variant": null
+    },
+    {
+      "description": "Urahara releases Spiritual Pressure in the form of a net from Benihime's blade, which restrains the enemy and explodes, dealing damage equal to 625% of ATK, immediately raising his Spiritual Pressure to the maximum, and gaining 1 stack of Reishi Analysis.",
+      "icon": "/Images/kisuke/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter",
+      "variant": null
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Urahara gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Whenever Urahara releases his special attack, technique, Ultimate, or counterattack, grants 1 stack of Reishi Analysis to the team. Each stack increases the team's ATK by 10% for 25 seconds, up to 3 stacks.",
+      "icon": "/Images/kisuke/passive-1.png",
+      "name": "Reishi Analysis"
+    },
+    {
+      "description": "Urahara gains an extra 100% Spiritual Pressure when releasing a technique.",
+      "icon": "/Images/kisuke/passive-2.png",
+      "name": "Battlefield Observation"
+    },
+    {
+      "description": "Urahara's Ultimate Energy Charge Rate increases by 20%.",
+      "icon": "/Images/kisuke/passive-3.png",
+      "name": "Kido Master"
+    },
+    {
+      "description": "Whenever Urahara releases a special attack, increases the next Ultimate DMG by 20%, stacking up to 4 times.",
+      "icon": "/Images/kisuke/passive-4.png",
+      "name": "Spiritual Power Up"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "Upon gaining Reishi Analysis, gains 10% extra Slash DMG Bonus.",
+      "icon": "/Images/kisuke/boundary-1.png",
+      "level": 1,
+      "name": "Vanished Mystery"
+    },
+    {
+      "description": "Enemies near Portable Gigai receive 15% more DMG for 6s. Taking Explosion DMG from Portable Gigai refreshes the duration.",
+      "icon": "/Images/kisuke/boundary-2.png",
+      "level": 2,
+      "name": "Sinless Sin"
+    },
+    {
+      "description": "",
+      "icon": "/Images/kisuke/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Reduces the cooldown of the Ultimate by 5s.",
+      "icon": "/Images/kisuke/boundary-4.png",
+      "level": 4,
+      "name": "Carefree"
+    },
+    {
+      "description": "",
+      "icon": "/Images/kisuke/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "Each stack of Reishi Analysis increases Urahara's Crit Rate by an extra 10% and Crit DMG by an extra 10%.",
+      "icon": "/Images/kisuke/boundary-6.png",
+      "level": 6,
+      "name": "Benihime's Scream"
+    }
+  ],
+  "recommendedStopBoundary": 6,
+  "recommendedStopBoundaryF2P": 2,
+  "recommendedStopBoundaryP2W": 6,
+  "bondPriority": [
+    {
+      "description": "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
+      "name": "Mayuri Bond"
+    },
+    {
+      "description": "Increases ATK of all team characters during battle by 6%.",
+      "name": "ATK Bond"
+    },
+    {
+      "description": "Increase Crit DMG during battle by 30%.",
+      "name": "Crit DMG Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: ATK% > Slash DMG •  2: Crit DMG  •  3: Ult Charge Rate",
+    "notes": "Only stats that matter are Crit DMG and Ult Charge.",
+    "setName": "Hidden Wisdom (3)",
+    "subStatPriority": "Crit DMG > Ult Charge Rate > ATK%"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Hidden Wisdom (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Slash DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit DMG !ONLY!",
+          "slot": 2
+        },
+        {
+          "mainStat": "Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit DMG >>> Ult Charge Rate > ATK%",
+      "targets": {
+        "ultChargeRate": "Main stat on 3rd stamp"
+      }
+    },
+    {
+      "label": "Kenpachi Set",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Ready to Go (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Slash DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit DMG !ONLY!",
+          "slot": 2
+        },
+        {
+          "mainStat": "Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit DMG >>> Ult Charge Rate > ATK%",
+      "targets": {
+        "ultChargeRate": "Main stat on 3rd stamp"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 560% ATK, then 25% of DMG received (up to Base ATK x20,000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend5": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 1120% ATK, then 50% of DMG received (up to Base ATK x40,000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend2": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 700% ATK, then 31.25% of DMG received (up to Base ATK x25000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend3": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 840% ATK, then 37.5% of DMG received (up to Base ATK x30000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "ascend4": [
+        "After Ultimate: enter stealth 5s, technique replaced with Bakudo No.4: Hainawa",
+        "Hainawa: pulls enemies for 6s, 980% ATK, then 43.75% of DMG received (up to Base ATK x35000%)",
+        "Releasing Hainawa also grants 1 Reishi Analysis to team"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "team",
+    "weapon": {
+      "ascend1": [
+        "Releasing special attacks generates an additional sword wave which also grants 1 stack of Reishi Analysis to the entire team",
+        "Increases maximum Reishi Analysis stacks to 6",
+        "Increases special attack DMG by 15%"
+      ],
+      "ascend5": [
+        "Releasing special attacks generates an additional sword wave which also grants 1 stack of Reishi Analysis to the entire team",
+        "Increases maximum Reishi Analysis stacks to 6",
+        "Increases special attack DMG by 40%"
+      ],
+      "ascend2": [
+        "Releasing special attacks generates an additional sword wave which also grants 1 stack of Reishi Analysis to the entire team",
+        "Increases maximum Reishi Analysis stacks to 6",
+        "Increases special attack DMG by 21.25%"
+      ],
+      "ascend3": [
+        "Releasing special attacks generates an additional sword wave which also grants 1 stack of Reishi Analysis to the entire team",
+        "Increases maximum Reishi Analysis stacks to 6",
+        "Increases special attack DMG by 27.5%"
+      ],
+      "ascend4": [
+        "Releasing special attacks generates an additional sword wave which also grants 1 stack of Reishi Analysis to the entire team",
+        "Increases maximum Reishi Analysis stacks to 6",
+        "Increases special attack DMG by 33.75%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "team",
+    "weaponName": "Ten Thousand Means",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/kisuke/weapon-stamp.png",
+    "coreArt": "/Images/kisuke/core-stamp.png",
+    "coreName": "Awake, Benihime",
+    "weaponDescription": "Benihime — versatile tactical Slash support amplifying team damage and seamless counter-weaving."
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "If Kisuke is the only support on your team, Kenpachi stamp set is better for him. If used in a double support team, then Kisuke's own set is superior. The differences are small though. Pick whichever set has the best substats and passives."
+  ],
+  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/kisuke"
+}

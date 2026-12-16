@@ -1,0 +1,37 @@
+{
+  "id": "kenpachi-team",
+  "name": "Kenpachi Team",
+  "group": "general",
+  "rank": 6,
+  "tier": "S",
+  "difficulty": "Easy",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "kenpachi",
+      "name": "Kenpachi Zaraki",
+      "role": "Assault",
+      "damageType": "Slash",
+      "notes": ["Quickswap everything"],
+      "swappable": []
+    },
+    {
+      "slug": "ichigo-white",
+      "name": "Ichigo Kurosaki (Inner Hollow)",
+      "role": "Tactician",
+      "damageType": "Slash",
+      "notes": [
+        "Slash damage amplification. We use Mayuri just to hyperbuff Kenpachi. White's damage is negligible in this team."
+      ],
+      "swappable": []
+    },
+    {
+      "slug": "mayuri",
+      "name": "Mayuri Kurotsuchi",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Ailment buffer to boost Kenpachi further"],
+      "swappable": []
+    }
+  ]
+}

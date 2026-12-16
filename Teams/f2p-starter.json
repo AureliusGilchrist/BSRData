@@ -1,0 +1,35 @@
+{
+  "id": "f2p-starter",
+  "name": "F2P Starter — Story Friendly",
+  "group": "story",
+  "rank": 100,
+  "tier": "D",
+  "difficulty": "Easy",
+  "content": "Story Mode",
+  "members": [
+    {
+      "slug": "ichigo-initial",
+      "name": "Ichigo Kurosaki (Initial)",
+      "role": "Assault",
+      "damageType": "Slash",
+      "notes": ["Story-given starter"],
+      "swappable": ["ichigo-shikai"]
+    },
+    {
+      "slug": "uryu",
+      "name": "Uryu Ishida",
+      "role": "Tactician",
+      "damageType": "Thrust",
+      "notes": ["Story-given starter"],
+      "swappable": []
+    },
+    {
+      "slug": "orihime",
+      "name": "Inoue Orihime",
+      "role": "Support",
+      "damageType": "Spirit",
+      "notes": ["Story-given starter"],
+      "swappable": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "pantera-nel",
+  "name": "Pantera Nel Team",
+  "group": "general",
+  "rank": 16,
+  "tier": "A",
+  "difficulty": "Easy",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "grimmjow-pantera",
+      "name": "Grimmjow (Pantera)",
+      "role": "Assault",
+      "damageType": "Strike",
+      "notes": ["As Pantera is an ailment unit, he will benefit fully from Mayuri's buffs"],
+      "swappable": []
+    },
+    {
+      "slug": "nelliel",
+      "name": "Nelliel Tu Odelschwanck",
+      "role": "Tactician",
+      "damageType": "Thrust",
+      "notes": [
+        "Any Tactician who can provide counters and also have ailment can be used in tandem with Pantera"
+      ],
+      "swappable": []
+    },
+    {
+      "slug": "mayuri",
+      "name": "Kurotsuchi Mayuri",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Low field time support"],
+      "swappable": []
+    }
+  ]
+}

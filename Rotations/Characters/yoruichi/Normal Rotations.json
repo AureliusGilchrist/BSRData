@@ -1,0 +1,17 @@
+{
+  "character": "yoruichi",
+  "rotations": [
+    {
+      "name": "Shunko Burst",
+      "tags": ["Standard"],
+      "steps": [
+        "Use Support buffs and Tactician Setup",
+        "Ultimate",
+        "Counter",
+        "Special Attack",
+        "Perfect Dodge into another Special Attack"
+      ],
+      "notes": "Burst window is short — pre-buff with Urahara before opening."
+    }
+  ]
+}

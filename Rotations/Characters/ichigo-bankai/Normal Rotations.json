@@ -1,0 +1,82 @@
+{
+  "character": "ichigo-bankai",
+  "rotations": [
+    {
+      "name": "Getsuga Opener",
+      "tags": ["Opener"],
+      "steps": [
+        "Ichigo Technique → Special Attack",
+        "Kisuke Technique → White Special Attack → Technique",
+        "Ichigo Counter → Special Attack → Kisuke Special Attack (2x) → White Basic Attacks (1-2)",
+        "Ichigo Technique → Special Attack → Kisuke Ultimate → White Basic Attacks (1-2) → Battlefield",
+        "Finish Battlefield combo → Kisuke Technique → Ichigo Ultimate"
+      ],
+      "notes": "This character will require a lot of quickswaps",
+      "iconSteps": [
+        {
+          "actions": [
+            { "kind": "Technique", "label": "Buffs" }
+          ],
+          "slug": "kisuke"
+        },
+        {
+          "actions": [
+            { "label": "Swap In", "slug": "ichigo-bankai" }
+          ],
+          "slug": "kisuke"
+        },
+        {
+          "actions": [
+            { "kind": "Technique" },
+            { "kind": "Basic Attack", "label": "×3" },
+            { "kind": "Special Attack" }
+          ],
+          "slug": "ichigo-bankai"
+        },
+        {
+          "actions": [
+            { "kind": "Ultimate" }
+          ],
+          "slug": "ichigo-bankai"
+        },
+        {
+          "actions": [
+            { "kind": "Battlefield Skill" }
+          ],
+          "slug": "kisuke"
+        }
+      ]
+    },
+    {
+      "name": "Burst in Ultimate",
+      "tags": ["Burst"],
+      "steps": [
+        "After activating Ultimate → Special Attack (cancel it immediately) → Manual Counter → Special Attack",
+        "White Special Attack → Manual Counter → Technique → Ichigo Counter → Special Attack",
+        "Battlefield → White Ultimate → Kisuke Special Attack (1-2)",
+        "Ichigo Technique → Special Attack → Technique → Special Attack → Ultimate → Basic Attack (x3) → Special Attack → Kisuke Ultimate → White Ultimate"
+      ],
+      "iconSteps": [
+        {
+          "actions": [
+            { "kind": "Counter" }
+          ],
+          "slug": "ichigo-bankai"
+        },
+        {
+          "actions": [
+            { "kind": "Basic Attack", "label": "×3" },
+            { "kind": "Technique" }
+          ],
+          "slug": "ichigo-bankai"
+        },
+        {
+          "actions": [
+            { "kind": "Repeat", "label": "Step 1" }
+          ],
+          "slug": "ichigo-bankai"
+        }
+      ]
+    }
+  ]
+}

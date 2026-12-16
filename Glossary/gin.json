@@ -1,0 +1,9 @@
+{
+  "slug": "gin",
+  "terms": {
+    "Impale Scale": "Every time 100 Impale Scale are applied to an enemy, Impale is triggered once, dealing damage equal to 500% of Gin's ATK.",
+    "Technique Points": "When Gin charges and releases his Technique, he constantly consumes Technique Points to boost its power. Recovers 1 Technique Point every 10 seconds. Can be stacked up to 3 points.",
+    "affected by debuffs": "Ongoing debuffs include Freeze, Wound, Cleave, and Verde Rush.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

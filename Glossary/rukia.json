@@ -1,0 +1,11 @@
+{
+  "slug": "rukia",
+  "terms": {
+    "Freeze": "The Frozen enemy cannot move or attack for 2s.",
+    "Freeze Point": "Some attacks will inflict Freeze Points on the enemy. At 100 Freeze Points, the enemy will be frozen and become immovable for 2s.",
+    "Breaking Ice": "Attack on an enemy who has been frozen for more than 1s will trigger Breaking Ice: Deals extra damage once based on Rukia's ATK and removed the Normal Frozen state.",
+    "Freezing": "The Frozen enemy cannot move or attack for 2s.",
+    "Chill": "The energy Rukia requires to release Battlefield Skill Chill Release. Can be obtained by triggering Breaking Ice.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

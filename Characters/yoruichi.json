@@ -1,0 +1,253 @@
+{
+  "slug": "yoruichi",
+  "name": "Yoruichi Shihoin",
+  "role": "Assault",
+  "damageType": "Strike",
+  "rarity": "SSR",
+  "releaseDate": "21 Nov 2025",
+  "art": "/Images/yoruichi/art.png",
+  "assets": {
+    "portrait": "/Images/yoruichi/portrait.png",
+    "nameplate": "/Images/yoruichi/nameplate.png",
+    "titlePlate": "/Images/yoruichi/title-plate.png",
+    "coreHero": "/Images/yoruichi/core-hero.png",
+    "boundarySplash": "/Images/yoruichi/boundary-splash.png",
+    "victorySplash": "/Images/yoruichi/victory-splash.png",
+    "gachaBanner": "/Images/yoruichi/gacha-banner.png",
+    "weaponBanner": "/Images/yoruichi/weapon-banner.png",
+    "coreBanner": "/Images/yoruichi/core-banner.png",
+    "showcaseArt": "/Images/yoruichi/showcase-art.png",
+    "combatBust": "/Images/yoruichi/combat-bust.png",
+    "awakening": "/Images/yoruichi/awakening.png",
+    "avatar": "/Images/yoruichi/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "327",
+    "hp": "1623"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "119",
+    "hp": "581"
+  },
+  "skills": [
+    {
+      "description": "Yoruichi strikes the enemy 5 times with martial arts, dealing damage equal to 716% of ATK and gaining Spiritual Pressure. ~~Hakuda - Blitz~~ Press and hold basic attack at max Spiritual Pressure \n Yoruichi leaps high into the air and charges briefly to smash the target, dealing damage equal to 270% of ATK. ~~Hakuda - Stomping Strike~~ Tap basic attack after dodging an enemy attack \n Yoruichi quickly leaps above the target and stomps down, dealing damage equal to 136% of ATK.",
+      "icon": "/Images/yoruichi/skill-basic.png",
+      "kind": "Basic Attack",
+      "name": "Hakuda - Combo",
+      "variant": null
+    },
+    {
+      "description": "Yoruichi approaches the target with Flash Step, stomps on them, and attacks with a shuriken, dealing damage equal to 348% of ATK. \n After releasing this skill, immediately tap basic attack to follow up with the special attack, Hakuda - Stomping Strike.",
+      "icon": "/Images/yoruichi/skill-technique.png",
+      "kind": "Technique",
+      "name": "Anken, Dark Sword",
+      "variant": null
+    },
+    {
+      "description": "Yoruichi wraps herself in highly compressed Kido and enters Shunko, instantly launching a powerful strike on the target, which deals DMG equal to 988% of ATK. Shunko lasts for 10s, during which Yoruichi's ATK increases by 20% and her Spiritual Pressure Charge Rate increases by 60%. She can also instantly release a special attack without consuming Spiritual Pressure.",
+      "icon": "/Images/yoruichi/skill-ultimate.png",
+      "kind": "Ultimate",
+      "name": "Shunko",
+      "variant": "State"
+    },
+    {
+      "description": "Yoruichi rapidly approaches the enemy and launches countless attacks instantly, dealing damage equal to 1500.25% of ATK.",
+      "icon": "/Images/yoruichi/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter",
+      "variant": null
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Yoruichi gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s. Perfect Dodges also restore 20% of Yoruichi's Spiritual Pressure.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "After Yoruichi successfully dodges an enemy attack, tap the basic attack button to release the dodge attack Hakuda - Stomping Strike and gain 20% Spiritual Pressure. This counts as a special attack. \n After releasing Hakuda Stomping Strike, tap the basic attack button again to instantly perform the 5th strike of her basic attack.",
+      "icon": "/Images/yoruichi/passive-1.png",
+      "name": "Lightning Flash"
+    },
+    {
+      "description": "Yoruichi gains 1 stack of Lightning Seal for 15 seconds each time she releases a technique, counterattack, or special attack. Stacks up to 4 times. \n Lightning Seal: Increases Yoruichi's Strike DMG by 10%.",
+      "icon": "/Images/yoruichi/passive-2.png",
+      "name": "Thunderclap"
+    },
+    {
+      "description": "By dodging into an enemy, Yoruichi can trigger Perfect Dodge and increase the damage of her next special attack, Hakuda Blitz, by 200%.",
+      "icon": "/Images/yoruichi/passive-3.png",
+      "name": "Shadow Step"
+    },
+    {
+      "description": "While in the Shunko form, Yoruichi gains an extra 30% increase in ATK.",
+      "icon": "/Images/yoruichi/passive-4.png",
+      "name": "Swift Lightning"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "Yoruichi gains 20% Spiritual Pressure whenever she dodges an attack.",
+      "icon": "/Images/yoruichi/boundary-1.png",
+      "level": 1,
+      "name": "Hidden in Night"
+    },
+    {
+      "description": "Increases the Lightning Seal stack limit to 8.",
+      "icon": "/Images/yoruichi/boundary-2.png",
+      "level": 2,
+      "name": "Tenshiheiso"
+    },
+    {
+      "description": "",
+      "icon": "/Images/yoruichi/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases DMG dealt by the special attack Hakuda - Stomping Strike by 100%.",
+      "icon": "/Images/yoruichi/boundary-4.png",
+      "level": 4,
+      "name": "Disguise"
+    },
+    {
+      "description": "",
+      "icon": "/Images/yoruichi/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "Reduces Yoruichi's Perfect Dodge cooldown to 8s. Every Perfect Dodge increases Crit DMG by 30% for 15s, stacking up to 3 times.",
+      "icon": "/Images/yoruichi/boundary-6.png",
+      "level": 6,
+      "name": "Pose of Flash Goddess"
+    }
+  ],
+  "recommendedStopBoundary": 0,
+  "recommendedStopBoundaryF2P": 0,
+  "recommendedStopBoundaryP2W": 0,
+  "bondPriority": [
+    {
+      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+      "name": "Toshiro Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: Strike DMG > ATK%  •  2: Crit Rate  •  3: ATK%",
+    "notes": "She requires no Ult Charge",
+    "setName": "Ready to Go (3)",
+    "subStatPriority": "Crit Rate > Crit DMG > ATK% > Flat ATK"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "All DMG",
+        "Ult DMG"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Ready to Go (3)",
+      "setPieces": [
+        {
+          "mainStat": "Strike DMG Bonus > ATK%",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK%",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit Rate > Crit DMG > ATK% > Flat ATK",
+      "targets": {
+        "ultChargeRate": "Any"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 200%"
+      ],
+      "ascend5": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Shunko duration +5s, Spiritual Pressure Charge Rate +40%, Ultimate DMG +400%"
+      ],
+      "ascend2": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 250%"
+      ],
+      "ascend3": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 300%"
+      ],
+      "ascend4": [
+        "Upon entering battle, immediately gain full Ultimate Energy",
+        "Increases duration of Shunko by 5s. Increases Spiritual Pressure Charge Rate of Shunko by an extra 40%. Increases Ultimate DMG by 350%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "self",
+    "weapon": {
+      "ascend1": [
+        "Using counterattack instantly maxes out your Spiritual Pressure. After each Ultimate, you can actively release a counterattack once",
+        "When Shunko is active, you gain half of the max stacks of Lightning Seal instantly",
+        "Each stack of Lightning Seal increases Yoruichi's Crit Rate by an extra 5%, up to 20%",
+        "Increases the DMG of the special attack Hakuda - Blitz by 60%"
+      ],
+      "ascend5": [
+        "Counterattack instantly maxes Spiritual Pressure. After each Ultimate, can actively release counterattack once",
+        "When Shunko activates: gain half max Lightning Seal stacks",
+        "Each Lightning Seal stack: Crit Rate +12%, up to 48%",
+        "Hakuda Blitz DMG +100%"
+      ],
+      "ascend2": [
+        "Using counterattack instantly maxes out your Spiritual Pressure. After each Ultimate, you can actively release a counterattack once",
+        "When Shunko is active, you gain half of the max stacks of Lightning Seal instantly",
+        "Each stack of Lightning Seal increases Yoruichi's Crit Rate by an extra 6.75%, up to 27%",
+        "Increases the DMG of the special attack Hakuda - Blitz by 70%"
+      ],
+      "ascend3": [
+        "Using counterattack instantly maxes out your Spiritual Pressure. After each Ultimate, you can actively release a counterattack once",
+        "When Shunko is active, you gain half of the max stacks of Lightning Seal instantly",
+        "Each stack of Lightning Seal increases Yoruichi's Crit Rate by an extra 8.5%, up to 34%",
+        "Increases the DMG of the special attack Hakuda - Blitz by 80%"
+      ],
+      "ascend4": [
+        "Using counterattack instantly maxes out your Spiritual Pressure. After each Ultimate, you can actively release a counterattack once",
+        "When Shunko is active, you gain half of the max stacks of Lightning Seal instantly",
+        "Each stack of Lightning Seal increases Yoruichi's Crit Rate by an extra 10.25%, up to 41%",
+        "Increases the DMG of the special attack Hakuda - Blitz by 90%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Hakuda and Kido",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/yoruichi/weapon-stamp.png",
+    "coreArt": "/Images/yoruichi/core-stamp.png",
+    "coreName": "Flash Goddess",
+    "weaponDescription": "Shunkō — lightning-fast hand-to-hand Strike combos that surge Special Attack and Ultimate output."
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "TBD."
+  ],
+  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/yoruichi"
+}

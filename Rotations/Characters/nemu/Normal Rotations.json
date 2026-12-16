@@ -1,0 +1,10 @@
+{
+  "character": "nemu",
+  "rotations": [
+    {
+      "name": "Basic Loop",
+      "tags": ["Standard"],
+      "steps": ["Ultimate", "Basic Attack", "Special Attack"]
+    }
+  ]
+}

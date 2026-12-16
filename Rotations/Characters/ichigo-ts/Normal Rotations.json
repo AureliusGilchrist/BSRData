@@ -1,0 +1,15 @@
+{
+  "character": "ichigo-ts",
+  "rotations": [
+    {
+      "name": "24% Crit Rate (64% on stats page) / 215% Ailment / No Ult Charge",
+      "tags": ["Standard"],
+      "steps": [
+        "Initial Technique increases Spiritual Pressure gained from the next 2 techniques.",
+        "Technique → Basic Attack → Technique → Basic Attack → Technique",
+        "Ultimate",
+        "Repeat when Technique is off cooldown, hold Dodge to enter Transcendent State and keep spamming Basic Attack until Ultimate is charged."
+      ]
+    }
+  ]
+}

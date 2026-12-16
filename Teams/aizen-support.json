@@ -1,0 +1,34 @@
+{
+  "id": "aizen-support",
+  "name": "Aizen Double Support",
+  "group": "general",
+  "rank": 10,
+  "tier": "S",
+  "difficulty": "Medium",
+  "content": "Co-op / Guild Boss / Events / Frenzy Feast",
+  "members": [
+    {
+      "slug": "aizen",
+      "name": "Sosuke Aizen",
+      "role": "Tactician",
+      "damageType": "Spirit",
+      "notes": ["Tactician whose basic attack, technique and counter ignore defense"]
+    },
+    {
+      "slug": "szayelaporro",
+      "name": "Szayelaporro Granz",
+      "role": "Support",
+      "damageType": "Spirit",
+      "notes": ["Low field time support"],
+      "swappable": []
+    },
+    {
+      "slug": "kisuke",
+      "name": "Kisuke Urahara",
+      "role": "Support",
+      "damageType": "Slash",
+      "notes": ["A Spirit Support — Santen Kesshun shield + heal"],
+      "swappable": ["momo", "orihime"]
+    }
+  ]
+}

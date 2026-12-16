@@ -1,0 +1,35 @@
+{
+  "id": "ts-mono",
+  "name": "True Shikai Mono Thrust",
+  "group": "general",
+  "rank": 3,
+  "tier": "S",
+  "difficulty": "Easy",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "ichigo-ts",
+      "name": "Ichigo Kurosaki (Dual Zangetsu)",
+      "role": "Assault",
+      "damageType": "Thrust",
+      "notes": ["Current strongest team and Full Assault."],
+      "swappable": []
+    },
+    {
+      "slug": "nelliel",
+      "name": "Nelliel Tu Odelschwanck",
+      "role": "Tactician",
+      "damageType": "Thrust",
+      "notes": ["Her most important kit is locked behind B6."],
+      "swappable": []
+    },
+    {
+      "slug": "mayuri",
+      "name": "Mayuri Kurotsuchi",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Low field time support."],
+      "swappable": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "character": "ichigo-initial",
+  "rotations": [
+    {
+      "name": "Basic Combo",
+      "tags": ["Standard"],
+      "steps": ["Technique", "Special Attack", "Basic Attack into Special Attack", "Ultimate"]
+    }
+  ]
+}

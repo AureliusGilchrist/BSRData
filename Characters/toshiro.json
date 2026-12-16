@@ -1,0 +1,280 @@
+{
+  "slug": "toshiro",
+  "name": "Toshiro Hitsugaya",
+  "role": "Assault",
+  "damageType": "Spirit",
+  "rarity": "SSR",
+  "color": "Blue",
+  "affiliation": "Shinigami",
+  "releaseDate": "5 Dec 2025",
+  "limited": "Limited",
+  "art": "/Images/toshiro/art.png",
+  "assets": {
+    "portrait": "/Images/toshiro/portrait.png",
+    "nameplate": "/Images/toshiro/nameplate.png",
+    "titlePlate": "/Images/toshiro/title-plate.png",
+    "coreHero": "/Images/toshiro/core-hero.png",
+    "boundarySplash": "/Images/toshiro/boundary-splash.png",
+    "victorySplash": "/Images/toshiro/victory-splash.png",
+    "gachaBanner": "/Images/toshiro/gacha-banner.png",
+    "weaponGachaBanner": "/Images/toshiro/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/toshiro/weapon-banner.png",
+    "coreBanner": "/Images/toshiro/core-banner.png",
+    "foilCard": "/Images/toshiro/foil-card.png",
+    "showcaseArt": "/Images/toshiro/showcase-art.png",
+    "combatBust": "/Images/toshiro/combat-bust.png",
+    "awakening": "/Images/toshiro/awakening.png",
+    "avatar": "/Images/toshiro/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "327",
+    "hp": "1623"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "119",
+    "hp": "581"
+  },
+  "skills": [
+    {
+      "description": "Toshiro wields Hyorinmaru to strike 5 times, dealing damage equal to 215%~537.5% of ATK and accumulating Spiritual Pressure. ~~Ice Dragon Lunge~~ Tenso Jyurin \n Toshiro condenses water vapor into an ice dragon which hits 5 times, dealing total DMG equal to 568%~1420% of ATK. Each hit landed charges Ice Blossom by the number of successful hits. \n Dodging or countering does not reset the attack streak. If the attack is Interrupted, Tenso Jyurin will be prematurely removed. ~~Daiguren - Flock of Ice Pillars~~ Bankai State \n Toshiro condenses long-ranged ice spikes which hit up to 5 times, dealing total DMG equal to 755% of ATK. Each hit adds a stack of Ice Edge. Each hit landed charges Ice Blossom by the number of successful hits. \n Toshiro can perform basic attacks while moving.",
+      "icon": "/Images/toshiro/skill-1.png",
+      "kind": "Basic Attack",
+      "name": "Frost unto the heavens, Hyorinmaru"
+    },
+    {
+      "description": "Toshiro instantly creates massive ice crystals and fires them forward, dealing damage equal to 105%~262.5% of ATK and accumulating Spiritual Pressure. Enemies hit by the technique are inflicted with 5 Freeze Points. After releasing the technique, creates an area filled with ice pillars ahead. The ice pillars explode in 2.5 seconds, dealing damage equal to 67%~167.5% of ATK to the enemies in the area, inflicting 5 Freeze Points on them, and granting Spiritual Pressure to Toshiro. ~~Ice Dragon Dive~~ Requires max Spiritual Pressure \n Toshiro leaps into the air, leading an ice dragon to dive and slam into the enemy in front. This deals DMG equal to 577.5% of ATK and inflicts 10 Freeze Points. Toshiro then enters Tenso Jyurin, during which his basic attacks are replaced by Ice Dragon Lunge. This lasts for 2 sets of Ice Dragon Lunge or 10 seconds. ~~Daiguren - Hyoryu Senbi~~ In Bankai state with 5 stacks of Ice Edge \n Toshiro flaps his ice wings and dives toward the enemy, launching a Freeze-up slash that deals damage equal to 642.5% of ATK and inflicting 10 Freeze Points on the enemy. While releasing the technique, Toshiro enters the Invincibility state, and you can tap the counterattack button to release Ryusenka.",
+      "icon": "/Images/toshiro/skill-2.png",
+      "kind": "Technique",
+      "name": "Ice Wall"
+    },
+    {
+      "description": "Toshiro covers his body with ice and enters Bankai state. In this state, Toshiro can fly above the ground and all his moves will be replaced by more powerful ones. ~~Hyoten Hyakkaso~~ In Bankai state with max Ultimate Energy \n Toshiro channels freezing air currents, causing myriad ice flowers to bloom on the enemy's body. This deals DMG equal to 2760% of ATK and consumes all Ice Blossoms. Each Ice Blossom consumed grants an extra 6% DMG multiplier. Releasing this skill removes Bankai State.",
+      "icon": "/Images/toshiro/skill-3.png",
+      "kind": "Ultimate",
+      "name": "Bankai - Daiguren Hyorinmaru"
+    },
+    {
+      "description": "Toshiro falls back to create distance and then lunges at the enemy to counterattack, dealing damage equal to 1250% of ATK, inflicting 15 Freeze Points on them, and gaining Spiritual Pressure. ~~Ryusenka~~ Bankai State \n Toshiro thrusts forward and envelops the enemy in a huge ice cross, dealing damage equal to 1500% of ATK and inflicting 15 Freeze Points while applying 2 stacks of Ice Edge on himself. Counterattack DMG dealt by actively tapping the counter button is reduced to 25%.",
+      "icon": "/Images/toshiro/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter"
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Toshiro gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Toshiro charges up when releasing his basic attacks, Ice Dragon Lunge and Daiguren - Flock of Ice Pillars, his Technique, Daiguren - Hyoryu Senbi, and his Counterattack, Ryuusenka. Charging to a certain level generates 1 Ice Blossom, up to a maximum of 8. The number of Ice Blossoms is displayed in cross-shaped ice crystals to the left of HP. \n When Toshiro releases his Ultimate Hyoten Hyakkaso, all Ice Blossoms are consumed to deal 6% additional DMG for each one consumed.",
+      "icon": "/Images/toshiro/passive-1.png",
+      "name": "Ice Blossom"
+    },
+    {
+      "description": "When releasing a basic attack while moving in Bankai state, Toshiro gains 1 stack of Build Up, up to 5 stacks. \n When Toshiro releases his Ultimate Hyoten Hyakkaso, all stacks of Build Up are consumed to deal 5% additional Spirit DMG for each stack consumed. If 5 stacks of Build Up are consumed, Toshiro's Spiritual Pressure is instantly filled to maximum at the end of Bankai state.",
+      "icon": "/Images/toshiro/passive-2.png",
+      "name": "Build Up"
+    },
+    {
+      "description": "When Toshiro enters Bankai State, each Ice Blossom grants 6% Ultimate Energy. if Toshiro releases Ultimate, Hyoten Hyakkaso, within 20 seconds, raises the Ultimate's damage by 80%.",
+      "icon": "/Images/toshiro/passive-3.png",
+      "name": "All Water is My Weapon"
+    },
+    {
+      "description": "For each 1% Critical Rate Toshiro has, his basic attack, Ice Dragon Lunge, deals 3% more damage, up to 180%.",
+      "icon": "/Images/toshiro/passive-4.png",
+      "name": "The Sky is at My Disposal"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "When entering Bankai state, immediately gains 3 Ice Blossoms. All damage dealt by Toshiro increases by 25%.",
+      "icon": "/Images/toshiro/boundary-1.png",
+      "level": 1,
+      "name": "In the Name of Snow"
+    },
+    {
+      "description": "Increases Critical Rate by 20% for 8 seconds after releasing a technique or counterattack. Stacks up to 2 times.",
+      "icon": "/Images/toshiro/boundary-2.png",
+      "level": 2,
+      "name": "Dive"
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
+      "icon": "/Images/toshiro/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases all technique damage by 150%.",
+      "icon": "/Images/toshiro/boundary-4.png",
+      "level": 4,
+      "name": "Talent"
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
+      "icon": "/Images/toshiro/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "Instantly fills Spiritual Pressure to maximum at the start of battle. The Ultimate Hyoten Hyakkaso gains extra Critical DMG equal to current Build Up stacks x40%. Each Build Up stack consumed increases basic attack damage by 60% for 8 seconds.",
+      "icon": "/Images/toshiro/boundary-6.png",
+      "level": 6,
+      "name": "Throne of Frost"
+    }
+  ],
+  "recommendedStopBoundary": 6,
+  "recommendedStopBoundaryF2P": 2,
+  "recommendedStopBoundaryP2W": 6,
+  "bondPriority": [
+    {
+      "description": "Increases Spirit Mastery by 8% and Crit Rate by 10% during battle. When equipped by a Full Assault character, these effects are further increased by 100%.",
+      "name": "Ulquiorra Bond"
+    },
+    {
+      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+      "name": "Toshiro Bond"
+    },
+    {
+      "description": "Increase Crit DMG during battle by 30%.",
+      "name": "Crit DMG Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: Spirit DMG > ATK%  •  2: Crit DMG  •  3: ATK%",
+    "notes": "First Limited SSR Spirit Full Assault",
+    "setName": "World Conquest (3)",
+    "subStatPriority": "Crit DMG > ATK% > Flat ATK > Ult Charge Rate"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Basic Attack",
+        "Ult DMG"
+      ],
+      "range": "B2W5C5 - B6W5C5",
+      "setName": "World Conquest (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Spirit DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit DMG > ATK%",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit DMG > ATK% > Flat ATK > Ult Charge Rate",
+      "targets": {
+        "ultChargeRate": "114%+"
+      }
+    },
+    {
+      "label": "Kenpachi Set",
+      "passiveSkills": [
+        "Basic Attack",
+        "Ult DMG"
+      ],
+      "range": "B6W5C5",
+      "setName": "Ready to Go (3)",
+      "setPieces": [
+        {
+          "mainStat": "Spirit DMG > ATK%",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit DMG",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK%",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit DMG > ATK% > Flat ATK > Ult Charge Rate",
+      "targets": {
+        "ultChargeRate": "114%+"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 2% and 5%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 20% of Ultimate Mastery",
+        "Basic attacks deal 20% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "ascend5": [
+        "Ice Blossom cap to 12; each +6% DMG and +15% Crit DMG. At 12: extra bonus = 50% of Ultimate Mastery",
+        "Basic attacks deal 80% more DMG to frozen targets, and hitting targets charges Ice Blossom"
+      ],
+      "ascend2": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 3% and 7.5%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 27.5% of Ultimate Mastery",
+        "Basic attacks deal 35% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "ascend3": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 4% and 10%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 35% of Ultimate Mastery",
+        "Basic attacks deal 50% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "ascend4": [
+        "Increases the cap of Ice Blossoms to 12, with each Ice Blossom increasing the DMG and Crit DMG of the Ultimate Hyoten Hyakkaso by 5% and 12.5%. Releasing Hyoten Hyakkaso with 12 Ice Blossoms grants an extra damage bonus by 42.5% of Ultimate Mastery",
+        "Basic attacks deal 65% more DMG to targets affected by Freeze Points, and hitting targets charges Ice Blossom"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "self",
+    "weapon": {
+      "ascend1": [
+        "Crit Rate increases by 30%",
+        "During Tenso Jyurin, basic attack damage is increased by 50%, damage taken is reduced by 25% while using basic attacks, and they cannot be interrupted"
+      ],
+      "ascend5": [
+        "Crit Rate increases by 60%",
+        "During Tenso Jyurin, basic attack damage is increased by 100%, damage taken is reduced by 50% while using basic attacks, and they cannot be interrupted"
+      ],
+      "ascend2": [
+        "Crit Rate increases by 37.5%",
+        "During Tenso Jyurin, basic attack damage is increased by 62.5%, damage taken is reduced by 31.25% while using basic attacks, and they cannot be interrupted"
+      ],
+      "ascend3": [
+        "Crit Rate increases by 45%",
+        "During Tenso Jyurin, basic attack damage is increased by 75%, damage taken is reduced by 37.5% while using basic attacks, and they cannot be interrupted"
+      ],
+      "ascend4": [
+        "Crit Rate increases by 52.5%",
+        "During Tenso Jyurin, basic attack damage is increased by 87.5%, damage taken is reduced by 43.75% while using basic attacks, and they cannot be interrupted"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Crimson Ice Dragon",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/toshiro/weapon-stamp.png",
+    "coreArt": "/Images/toshiro/core-stamp.png",
+    "coreName": "Daiguren Hyōrinmaru",
+    "weaponDescription": "Hyōrinmaru — freezes the battlefield in glacial Spirit energy, empowering Ultimate and Technique loops."
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "TBD."
+  ],
+  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/toshiro",
+  "wikiSource": "https://bleachsoulresonance.wiki.gg/wiki/Toshiro_Hitsugaya"
+}

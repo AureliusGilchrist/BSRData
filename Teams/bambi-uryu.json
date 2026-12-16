@@ -1,0 +1,37 @@
+{
+  "id": "bambi-uryu",
+  "name": "Bambietta Uryu",
+  "group": "general",
+  "rank": 5,
+  "tier": "S",
+  "difficulty": "Medium",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "bambietta-basterbine",
+      "name": "Bambietta Basterbine",
+      "role": "Assault",
+      "damageType": "Finesse",
+      "notes": [""],
+      "swappable": []
+    },
+    {
+      "slug": "uryu-vollstandig",
+      "name": "Uryu Ishida (Vollstandig)",
+      "role": "Tactician",
+      "damageType": "Finesse",
+      "notes": [""],
+      "swappable": []
+    },
+    {
+      "slug": "kisuke",
+      "name": "Kisuke Urahara",
+      "role": "Support",
+      "damageType": "Slash",
+      "notes": [
+        "Needs enough Ult Charge to gain Ultimate after using Technique and one Special Attack."
+      ],
+      "swappable": []
+    }
+  ]
+}

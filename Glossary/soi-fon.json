@@ -1,0 +1,8 @@
+{
+  "slug": "soi-fon",
+  "terms": {
+    "Deathmark": "When another character in the team lands an attack, Deathmark is automatically consumed to trigger the combo attack, which is one of the Battlefield Skills.",
+    "Sting": "Deals Ailment DMG based on Soi Fon's ATK.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

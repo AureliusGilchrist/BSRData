@@ -1,0 +1,18 @@
+{
+  "character": "toshiro",
+  "rotations": [
+    {
+      "name": "Frost Burst",
+      "tags": ["Burst", "Boss"],
+      "steps": [
+        "Support Technique",
+        "Swap Toshiro in → Technique",
+        "Battlefield → Aizen rotation",
+        "Counter with Support then Toshiro",
+        "Technique",
+        "Spam basic attacks"
+      ],
+      "notes": "Toshiro wants to accumulate 5 stacks of Build Up before using Ultimate in Bankai state (obtained by using basic attacks while moving)"
+    }
+  ]
+}

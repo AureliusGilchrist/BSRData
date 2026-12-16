@@ -1,0 +1,236 @@
+{
+  "slug": "ururu",
+  "name": "Ururu Tsumugiya",
+  "role": "Support",
+  "damageType": "Spirit",
+  "rarity": "SR",
+  "releaseDate": "21 Nov 2025",
+  "art": "/Images/ururu/art.png",
+  "assets": {
+    "portrait": "/Images/ururu/portrait.png",
+    "nameplate": "/Images/ururu/nameplate.png",
+    "titlePlate": "/Images/ururu/title-plate.png",
+    "coreHero": "/Images/ururu/core-hero.png",
+    "boundarySplash": "/Images/ururu/boundary-splash.png",
+    "victorySplash": "/Images/ururu/victory-splash.png",
+    "weaponBanner": "/Images/ururu/weapon-banner.png",
+    "coreBanner": "/Images/ururu/core-banner.png",
+    "combatBust": "/Images/ururu/combat-bust.png",
+    "awakening": "/Images/ururu/awakening.png",
+    "avatar": "/Images/ururu/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "325",
+    "hp": "1628"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "118",
+    "hp": "583"
+  },
+  "skills": [
+    {
+      "description": "Ururu launches a melee attack at the target to strike 6 times, dealing damage equal to 322.5% of ATK. \n Landing each basic attack restores 1 stack of Spiritual Pressure Reserve. ~~Target Sighted! Fire!~~ Press and hold basic attack with 1 or more stacks of Spiritual Pressure Reserve \n Ururu enters the aimed firing state, during which each tap on the Basic Attack fires two cannonballs at the target, dealing up to 81% of ATK and Penetrating up to 2 targets, which halves the damage to subsequent targets. Each cannonball fired consumes 1 stack of Spiritual Pressure Reserve.",
+      "icon": "/Images/ururu/skill-basic.png",
+      "kind": "Basic Attack",
+      "name": "Nice to Meet You"
+    },
+    {
+      "description": "Ururu dashes forward and wields the cannon to knock back the enemy, dealing damage equal to 115.5% of ATK. Then, she leaps backward and fires a cannonball at the enemy, dealing damage equal to 172.5% of ATK. On hit or upon landing, the cannonball explodes and creates a 10s Burning Area. \n If the technique hits the target, restores 5 stacks of Spiritual Pressure Reserve.",
+      "icon": "/Images/ururu/skill-technique.png",
+      "kind": "Technique",
+      "name": "Maintain Safe Distance"
+    },
+    {
+      "description": "Ururu fires a barrage of cannonballs at the enemy, dealing damage equal to 1530% of ATK. On hit, the cannonballs create a 10s Burning Area under the enemy's feet.",
+      "icon": "/Images/ururu/skill-ultimate.png",
+      "kind": "Ultimate",
+      "name": "Threat Neutralized!"
+    },
+    {
+      "description": "Ururu knocks back the enemy with the cannon, dealing damage equal to 321% of ATK. Meanwhile, she also fires a cannonball at the enemy, dealing damage equal to 481.5% of ATK, launching the enemy into the air, and creating a Burning Area under the enemy's feet. \n If the counterattack hits the target, restores 5 stacks of Spiritual Pressure Reserve.",
+      "icon": "/Images/ururu/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter"
+    },
+    {
+      "description": "Dodge to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5s. Cooldown: 15s. Perfect Dodges restores 5 stacks of Ururu's Spiritual Pressure Reserve.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Dodge"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Ururu gains Spiritual Pressure Reserve when she uses basic attacks, Techniques, and counterattack, as well as when she triggers Perfect Dodge, up to 10 stacks. Spiritual Pressure Reserve can be used to launch special attacks.",
+      "icon": "/Images/ururu/passive-1.png",
+      "name": "Ready to Fire"
+    },
+    {
+      "description": "Enemies within the Burning Area lose 50% Movement Speed and SPD. The effect ends 2s after they leave the Burning Area.",
+      "icon": "/Images/ururu/passive-2.png",
+      "name": "Scorch"
+    },
+    {
+      "description": "When there is an enemy in the Burning Area, Ururu deals 30% more Spirit DMG.",
+      "icon": "/Images/ururu/passive-3.png",
+      "name": "Suppressing Fire"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "Increases the limit of Spiritual Pressure Reserve to 20.",
+      "icon": "/Images/ururu/boundary-1.png",
+      "level": 1,
+      "name": "Born From Nowhere"
+    },
+    {
+      "description": "When building up Spiritual Pressure, there's a 50%/30%/20% chance to gain 1/2/3 extra stacks of Spiritual Pressure Reserve.",
+      "icon": "/Images/ururu/boundary-2.png",
+      "level": 2,
+      "name": "You Shall Perish"
+    },
+    {
+      "description": "",
+      "icon": "/Images/ururu/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases DMG dealt by the technique Maintain Safe Distance by 180%.",
+      "icon": "/Images/ururu/boundary-4.png",
+      "level": 4,
+      "name": "Gentle"
+    },
+    {
+      "description": "",
+      "icon": "/Images/ururu/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "When releasing a special attack, DMG received is reduced by 25%, and it's harder to interrupt. There's also a 40% chance the special attack will not consume any Spiritual Pressure Reserve.",
+      "icon": "/Images/ururu/boundary-6.png",
+      "level": 6,
+      "name": "Threat Neutralized"
+    }
+  ],
+  "recommendedStopBoundary": 0,
+  "recommendedStopBoundaryF2P": 2,
+  "recommendedStopBoundaryP2W": 6,
+  "bondPriority": [
+    {
+      "description": "Increases Spirit Mastery by 8% and Crit Rate by 10% during battle. When equipped by a Full Assault character, these effects are further increased by 100%.",
+      "name": "Ulquiorra Bond"
+    },
+    {
+      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+      "name": "Toshiro Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: ATK% > Spirit DMG  •  2: Crit Rate  •  3: ATK%",
+    "notes": "Pew Pew",
+    "setName": "Ready to Go (3)",
+    "subStatPriority": "Crit Rate > Crit DMG > ATK% > Ult Charge Rate > Flat ATK"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "All DMG",
+        "Special Attack",
+        "Ult DMG"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Ready to Go (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Spirit DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK%",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit Rate > Crit DMG > ATK% > Ult Charge Rate > Flat ATK"
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 8% for 15 seconds.",
+        "Increases Ultimate DMG by 20%."
+      ],
+      "ascend5": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 16% for 15 seconds.",
+        "Increases Ultimate DMG by 40%."
+      ],
+      "ascend2": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 10% for 15 seconds.",
+        "Increases Ultimate DMG by 25%."
+      ],
+      "ascend3": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 12% for 15 seconds.",
+        "Increases Ultimate DMG by 30%."
+      ],
+      "ascend4": [
+        "Releasing Ultimate increases all teammates' Spirit DMG by 14% for 15 seconds.",
+        "Increases Ultimate DMG by 35%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "self",
+    "weapon": {
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 12% and Technique AoE DMG by 18%."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 24% and Technique AoE DMG by 36%."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 15% and Technique AoE DMG by 22.5%."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 18% and Technique AoE DMG by 27%."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Spirit DMG by 21% and Technique AoE DMG by 31.5%."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Anti-Hollow Cannon",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/ururu/weapon-stamp.png",
+    "coreArt": "/Images/ururu/core-stamp.png",
+    "coreName": "Hidden Combat Mode",
+    "weaponDescription": "Ururu's heavy artillery launcher — boosts Spirit barrage output and supportive team bursts.",
+    "unverifiedText": true
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "TBD"
+  ],
+  "note": "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
+  "source": null
+}

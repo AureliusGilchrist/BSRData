@@ -1,0 +1,7 @@
+{
+  "slug": "ururu",
+  "terms": {
+    "Burning Area": "Enemies within the Burning Area take DMG equal to 5% of Ururu's ATK every second. Each effect lingers for 5s even after leaving the area.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

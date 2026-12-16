@@ -1,0 +1,8 @@
+{
+  "slug": "momo",
+  "terms": {
+    "Insight": "Each stack of Insight grants a 5% ATK Bonus for 30s. Acquiring a certain number of stacks grants an extra Spirit DMG Boost.",
+    "Kido Snare": "After releasing her technique, Hinamori spreads a net-like Kido at the target location. This  can be ignited by other attacks.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

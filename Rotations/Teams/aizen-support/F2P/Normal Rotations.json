@@ -1,0 +1,18 @@
+{
+  "team": "aizen-support",
+  "route": "F2P",
+  "video": "",
+  "summary": "Using Momo or Orihime will cause difficulty in increasing Aizen's Suppression Gauge. Would recommend entering Aizen Ultimate with his Battlefield already half full. Damage will also be much lower without B4 Aizen.",
+  "rotations": [
+    {
+      "name": "Aizen Double Support",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "Aizen Technique (2x) → Battlefield → Ultimate → Basic Attack (until lightning) → Kisuke Counter → Special Attack (2x) → Szayelaporro Counter → Ultimate → Technique → Basic Attack → Hado 90",
+        "Szayelaporro Counter → Kisuke Counter → Technique → Special Attack (2x) → Kisuke Ultimate → Aizen Battlefield"
+      ],
+      "footnote": ""
+    }
+  ]
+}

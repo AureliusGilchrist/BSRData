@@ -1,0 +1,36 @@
+{
+  "id": "bichigo-mono",
+  "name": "Bankai Ichigo Mono Slash",
+  "group": "general",
+  "rank": 12,
+  "tier": "S",
+  "difficulty": "Hard",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "ichigo-bankai",
+      "name": "Ichigo Kurosaki (Bankai)",
+      "role": "Assault",
+      "damageType": "Slash",
+      "notes": ["With the release of White, Bankai Ichigo has become a useable unit."],
+      "swappable": []
+    },
+    {
+      "slug": "ichigo-white",
+      "name": "Ichigo Kurosaki (Inner Hollow)",
+      "role": "Tactician",
+      "damageType": "Slash",
+      "notes": [
+        "Slash damage buffs while also dealing a fair bit himself (almost as much as Bichigo)."
+      ]
+    },
+    {
+      "slug": "kisuke",
+      "name": "Kisuke Urahara",
+      "role": "Support",
+      "damageType": "Slash",
+      "notes": ["Best standard banner support in the game"],
+      "swappable": []
+    }
+  ]
+}

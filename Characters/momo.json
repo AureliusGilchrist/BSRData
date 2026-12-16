@@ -1,0 +1,266 @@
+{
+  "slug": "momo",
+  "name": "Momo Hinamori",
+  "role": "Support",
+  "damageType": "Spirit",
+  "rarity": "SR",
+  "color": "Blue",
+  "affiliation": "Shinigami",
+  "releaseDate": "5 Dec 2025",
+  "limited": "Permanent",
+  "art": "/Images/momo/art.png",
+  "assets": {
+    "portrait": "/Images/momo/portrait.png",
+    "nameplate": "/Images/momo/nameplate.png",
+    "titlePlate": "/Images/momo/title-plate.png",
+    "coreHero": "/Images/momo/core-hero.png",
+    "boundarySplash": "/Images/momo/boundary-splash.png",
+    "victorySplash": "/Images/momo/victory-splash.png",
+    "weaponBanner": "/Images/momo/weapon-banner.png",
+    "coreBanner": "/Images/momo/core-banner.png",
+    "combatBust": "/Images/momo/combat-bust.png",
+    "awakening": "/Images/momo/awakening.png",
+    "avatar": "/Images/momo/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "325",
+    "hp": "1628"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "118",
+    "hp": "583"
+  },
+  "skills": [
+    {
+      "description": "Hinamori wields Tobiume continuously to ignite a distant flame per slash, dealing damage equal to 30%~75% of ATK over 4 strikes. If the enemy is near Hinamori when the attack is launched, also deals melee damage equal to 15%~37.5% of ATK to them. ~~Bombardment~~ At Max Spiritual Pressure, press and hold basic attack \n Hinamori releases a more powerful flame attack, dealing 47%~117.5% AoE damage. The skill can ignite Kido Snare and grant 1 stack of Insight to the team. \n \n Hinamori has her Spiritual Pressure immediately filled to the maximum at the beginning of the battle and automatically gains Spiritual Pressure during the battle.",
+      "icon": "/Images/momo/skill-1.png",
+      "kind": "Basic Attack",
+      "name": "Snap, Tobiume"
+    },
+    {
+      "description": "Hinamori expands a 15-second Kido Snare woven through Hado at the target location. When Hinamori's special attack, counterattack, or Ultimate hits the Kido Snare, the snare will be ignited and deal damage equal to 53%~132.5% of ATK. \n \n The snare will be expanded in front of Hinamori if the target is too far away. There can only be 1 Kido Snare on the battlefield.",
+      "icon": "/Images/momo/skill-2.png",
+      "kind": "Technique",
+      "name": "Combo Spell - Crimson Fire Net"
+    },
+    {
+      "description": "Hinamori wields Tobiume with full force, launching a huge, explosive flame at the enemy, which deals DMG equal to 150%~375% of ATK. If the attacks hits a Kido Snare, it ignites the snare and grants 2 stacks of Insight to the team.",
+      "icon": "/Images/momo/skill-3.png",
+      "kind": "Ultimate",
+      "name": "Tobiume Spurt"
+    },
+    {
+      "description": "Upon blocking an enemy attack with Bakudo, Hinamori counterattacks the enemy with Hado, dealing damage equal to 477.5% of ATK. If the counterattack hits the enemy successfully, it will grant a(n) 18.75% Spirit Damage Boost to the team for 20s. If the counterattack hits the Kido Snare, the snare will be ignited and grant 1 stack of Insight to the team.",
+      "icon": "/Images/momo/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter"
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Hinamori gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Upon hitting the Kido Snare, Hinamori's special attack, Ultimate, and counterattack will ignite it, deal damage to nearby enemies, and grant the Insight state to the team. \n Each ignition of the Kido Snare will extend the effect's duration by 5 seconds.",
+      "icon": "/Images/momo/passive-1.png",
+      "name": "Conflagration"
+    },
+    {
+      "description": "When there are 3 or more stacks of Insight, the team's Spirit DMG increases by an extra 13.5%~18%.",
+      "icon": "/Images/momo/passive-2.png",
+      "name": "Tactic"
+    },
+    {
+      "description": "Increases Ultimate Energy Charge Rate by 15%~20%.",
+      "icon": "/Images/momo/passive-3.png",
+      "name": "Full Bloom"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "The maximum number of Insight stacks increases to 6.",
+      "icon": "/Images/momo/boundary-1.png",
+      "level": 1,
+      "name": "Distant Feelings"
+    },
+    {
+      "description": "When Hinamori takes fatal DMG, she immediately heals 50% of max HP instead of becoming incapacitated, and gains 3 stacks of Insight. Triggers once every 180 seconds.",
+      "icon": "/Images/momo/boundary-2.png",
+      "level": 2,
+      "name": "Blade of Truth"
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
+      "icon": "/Images/momo/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases DMG dealt by the special attack Bombardment by 100%.",
+      "icon": "/Images/momo/boundary-4.png",
+      "level": 4,
+      "name": "Steadfast"
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate and Counterattack by 2.",
+      "icon": "/Images/momo/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "The explosion damage from igniting a Kido Snare increases to the number of Insight stacks x10%. Reaching maximum Insight stacks increases Explosion DMG by an extra 30%.",
+      "icon": "/Images/momo/boundary-6.png",
+      "level": 6,
+      "name": "Dancing Plum Blossoms"
+    }
+  ],
+  "recommendedStopBoundary": 1,
+  "recommendedStopBoundaryF2P": 1,
+  "recommendedStopBoundaryP2W": 1,
+  "bondPriority": [
+    {
+      "description": "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
+      "name": "Mayuri Bond"
+    },
+    {
+      "description": "Increase ATK of all team characters during battle by 6%.",
+      "name": "ATK Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: ATK% > Spirit DMG  •  2: Crit Rate  •  3: Ult Charge Rate",
+    "notes": "Only SR Support that hits S — Ult Charge Rate is non-negotiable to keep her buff up.",
+    "setName": "Hidden Wisdom (3)",
+    "subStatPriority": "Ult Charge Rate > Crit Rate > ATK% > Crit DMG"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Hidden Wisdom (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Spirit DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Ult Charge Rate > Crit Rate > ATK% > Crit DMG",
+      "targets": {
+        "ultChargeRate": "~170%"
+      }
+    },
+    {
+      "label": "Szayelaporro Replacement",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Curtain Falls (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Spirit DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Ult Charge Rate > Crit Rate > ATK% > Crit DMG",
+      "targets": {
+        "ultChargeRate": "~170%"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "Increases the damage dealt by Ultimate by 35%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 2.5% for 15s"
+      ],
+      "ascend5": [
+        "Increases the damage dealt by Ultimate by 70%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 5% for 15s"
+      ],
+      "ascend2": [
+        "Increases the damage dealt by Ultimate by 43.75%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 3.13% for 15s"
+      ],
+      "ascend3": [
+        "Increases the damage dealt by Ultimate by 52.5%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 3.75% for 15s"
+      ],
+      "ascend4": [
+        "Increases the damage dealt by Ultimate by 61.25%",
+        "When releasing Ultimate, the entire team gains a Crit Rate boost equal to Insight stacks × 4.38% for 15s"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "team",
+    "weapon": {
+      "ascend1": [
+        "Momo Hinamori gains double the number of stacks when receiving Insight",
+        "Each stack of Insight grants an extra 1% Spirit DMG Bonus"
+      ],
+      "ascend5": [
+        "Momo Hinamori gains double the number of stacks when receiving Insight",
+        "Each stack of Insight grants an extra 3% Spirit DMG Bonus"
+      ],
+      "ascend2": [
+        "Momo Hinamori gains double the number of stacks when receiving Insight",
+        "Each stack of Insight grants an extra 1.5% Spirit DMG Bonus"
+      ],
+      "ascend3": [
+        "Momo Hinamori gains double the number of stacks when receiving Insight",
+        "Each stack of Insight grants an extra 2% Spirit DMG Bonus"
+      ],
+      "ascend4": [
+        "Momo Hinamori gains double the number of stacks when receiving Insight",
+        "Each stack of Insight grants an extra 2.5% Spirit DMG Bonus"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Blazing Blossoms",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/momo/weapon-stamp.png",
+    "coreArt": "/Images/momo/core-stamp.png",
+    "coreName": "Snap, Tobiume"
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "TBD."
+  ],
+  "source": null,
+  "wikiSource": "https://bleachsoulresonance.wiki.gg/wiki/Momo_Hinamori"
+}

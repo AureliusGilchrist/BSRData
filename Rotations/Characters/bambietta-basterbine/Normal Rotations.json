@@ -1,0 +1,17 @@
+{
+  "character": "bambietta-basterbine",
+  "rotations": [
+    {
+      "name": "100% Crit Rate on stats page / 0% Ult Charge",
+      "tags": ["Opener", "Boss"],
+      "steps": [
+        "Followup",
+        "Swap to support setup and battlefield",
+        "Entry skill",
+        "Basic Attack x10",
+        "Ultimate"
+      ],
+      "notes": ""
+    }
+  ]
+}

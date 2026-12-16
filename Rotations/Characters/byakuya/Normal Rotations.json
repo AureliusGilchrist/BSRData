@@ -1,0 +1,11 @@
+{
+  "character": "byakuya",
+  "rotations": [
+    {
+      "name": "Opener",
+      "tags": ["Setup"],
+      "steps": ["Technique", "Battlefield (x6)", "Ultimate", "Technique", "Piercing Blade"],
+      "notes": "Use Battlefield on cooldown"
+    }
+  ]
+}

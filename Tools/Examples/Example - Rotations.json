@@ -1,0 +1,60 @@
+{
+  "team": "example-team",
+  "route": "P2W",
+  "video": "",
+  "summary": "",
+  "rotations": [
+    {
+      "name": "Example Team",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "Kenpachi Technique → Mayuri Ultimate",
+        "White Technique → Kenpachi Counter"
+      ],
+      "notes": "What this rotation is for and when to pick it.",
+      "footnote": "",
+      "iconSteps": [
+        {
+          "slug": "kenpachi",
+          "actions": [
+            { "kind": "Technique" },
+            { "kind": "Basic Attack", "label": "x2" },
+            { "kind": "Swap", "slug": "mayuri" }
+          ]
+        },
+        {
+          "slug": "mayuri",
+          "actions": [
+            { "kind": "Ultimate" },
+            { "kind": "Swap", "slug": "ichigo-white" }
+          ]
+        },
+        {
+          "slug": "ichigo-white",
+          "actions": [
+            { "kind": "Enhanced Technique" },
+            { "kind": "Swap", "slug": "kenpachi" }
+          ]
+        },
+        {
+          "slug": "kenpachi",
+          "actions": [
+            { "kind": "Counter" },
+            { "kind": "Repeat", "label": "Step 01" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Example Team (Rangiku)",
+      "lineup": ["rangiku"],
+      "unverified": true,
+      "tags": ["Sustain"],
+      "video": "",
+      "steps": ["A draft for when Rangiku replaces Mayuri."],
+      "notes": "",
+      "footnote": "Not play-tested yet."
+    }
+  ]
+}

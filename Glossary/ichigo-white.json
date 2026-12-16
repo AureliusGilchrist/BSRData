@@ -1,0 +1,8 @@
+{
+  "slug": "ichigo-white",
+  "terms": {
+    "Instinct Burst": "After gaining 2 Instinct Points, enters Instinct Burst, increasing ATK.",
+    "Instinct Point": "Releasing the Battlefield Skill Crushing Rondo or a Special Attack grants 1 Instinct Point. During Instinct Burst, certain attacks can consume Instinct Points to release an extra Getsuga Tensho.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

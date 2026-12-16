@@ -1,0 +1,228 @@
+{
+  "slug": "yachiru",
+  "name": "Yachiru Kusajishi",
+  "role": "Support",
+  "damageType": "Slash",
+  "rarity": "SR",
+  "releaseDate": "21 Nov 2025",
+  "art": "/Images/yachiru/art.png",
+  "assets": {
+    "portrait": "/Images/yachiru/portrait.png",
+    "nameplate": "/Images/yachiru/nameplate.png",
+    "titlePlate": "/Images/yachiru/title-plate.png",
+    "coreHero": "/Images/yachiru/core-hero.png",
+    "boundarySplash": "/Images/yachiru/boundary-splash.png",
+    "victorySplash": "/Images/yachiru/victory-splash.png",
+    "weaponBanner": "/Images/yachiru/weapon-banner.png",
+    "coreBanner": "/Images/yachiru/core-banner.png",
+    "combatBust": "/Images/yachiru/combat-bust.png",
+    "awakening": "/Images/yachiru/awakening.png",
+    "avatar": "/Images/yachiru/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "325",
+    "hp": "1628"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "118",
+    "hp": "583"
+  },
+  "skills": [
+    {
+      "description": "Yachiru freely wields her Zanpakuto, striking the enemy up to 3 times for 73.5% total DMG. If switched out within 3s of her basic attack's final strike, she will immediately Spectate.",
+      "icon": "/Images/yachiru/skill-basic.png",
+      "kind": "Basic Attack",
+      "name": "Leave the Tough One to Me"
+    },
+    {
+      "description": "Yachiru launches the enemy into mid-air dealing DMG equal to 352.75% of ATK. If switched out within the next 3s, she will immediately Spectate.",
+      "icon": "/Images/yachiru/skill-technique.png",
+      "kind": "Technique",
+      "name": "Time to Spectate",
+      "variant": null
+    },
+    {
+      "description": "Yachiru takes things seriously for once and unleashes all her Spiritual Power, dealing DMG equal to 517.5% of ATK to all nearby enemies. She also grants Inspiration to all teammates, increasing their Slash DMG by 10% for 6s. If switched out within the next 3s, she will immediately Spectate.",
+      "icon": "/Images/yachiru/skill-ultimate.png",
+      "kind": "Ultimate",
+      "name": "Yachiru is Angry!",
+      "variant": null
+    },
+    {
+      "description": "Yachiru hurls her Zanpakuto at the enemy, dealing DMG equal to 467.87% of ATK. If switched out within the next 3s, she will immediately Spectate for 18s.",
+      "icon": "/Images/yachiru/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter",
+      "variant": null
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Yachiru gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Spectate: Within 3s after Yachiru releases her technique or successfully counters, switch her to the backline to have her Spectate. On-field characters increase their ATK by 20%, while their basic and special attacks grant Ultimate Energy to Yachiru (once per second). Switching Yachiru back in will stop her from Spectating. ~~Inspiration~~ \n When Yachiru's Ultimate Energy reaches 50% or 100%, all her teammates gain Inspiration, increasing their Slash DMG by 10% for 6s. ~~Exclusive Seat~~ \n When Kenpachi Zaraki is in the team, the bonuses from Spectate and Inspiration on him are increased by 1.5 times.",
+      "icon": "/Images/yachiru/passive-1.png",
+      "name": "Sideline Cheer"
+    },
+    {
+      "description": "If other characters already have Inspiration when Yachiru releases her Ultimate, its duration resets and Slash DMG increases by 10% for 15s.",
+      "icon": "/Images/yachiru/passive-2.png",
+      "name": "Exhilaration"
+    },
+    {
+      "description": "The duration of Inspiration increases by 4s when granted to deployed Slash characters.",
+      "icon": "/Images/yachiru/passive-3.png",
+      "name": "Absolute Focus"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "Yachiru gains 1% Ultimate Energy every second while Spectating.",
+      "icon": "/Images/yachiru/boundary-1.png",
+      "level": 1,
+      "name": "Innocent Smile"
+    },
+    {
+      "description": "Inspiration grants an extra 8% Slash DMG Bonus.",
+      "icon": "/Images/yachiru/boundary-2.png",
+      "level": 2,
+      "name": "Ever With the Blade"
+    },
+    {
+      "description": "",
+      "icon": "/Images/yachiru/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Yachiru's Ultimate Energy Charge Rate increases by 30%.",
+      "icon": "/Images/yachiru/boundary-4.png",
+      "level": 4,
+      "name": "Bloodstain"
+    },
+    {
+      "description": "",
+      "icon": "/Images/yachiru/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "When Yachiru is Spectating, the on-field character's ATK increases by an extra 12%.",
+      "icon": "/Images/yachiru/boundary-6.png",
+      "level": 6,
+      "name": "Distant Name"
+    }
+  ],
+  "recommendedStopBoundary": 0,
+  "recommendedStopBoundaryF2P": 2,
+  "recommendedStopBoundaryP2W": 6,
+  "bondPriority": [
+    {
+      "description": "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
+      "name": "Mayuri Bond"
+    },
+    {
+      "description": "Increase ATK of all team characters during battle by 6%.",
+      "name": "ATK Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: ATK% > Slash DMG  •  2: Crit Rate  •  3: Ult Charge Rate",
+    "notes": "Has stronger buffs when paired with Kenpachi",
+    "setName": "Hidden Wisdom (3)",
+    "subStatPriority": "Ult Charge Rate > Crit Rate > Crit DMG > ATK%"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Hidden Wisdom",
+      "setPieces": [
+        {
+          "mainStat": "ATK% > Slash DMG",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Ult Charge Rate > Crit Rate > Crit DMG > ATK%",
+      "targets": {
+        "ultChargeRate": "More = Better"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 15% Crit Rate Bonus for 15s"
+      ],
+      "ascend5": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 30% Crit Rate Bonus for 15s"
+      ],
+      "ascend2": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 18.75% Crit Rate Bonus for 15s"
+      ],
+      "ascend3": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 22.5% Crit Rate Bonus for 15s"
+      ],
+      "ascend4": [
+        "When Yachiru is Spectating, releasing her Ultimate does not replace the current on-field character. Instead, all characters in the team gain 26.25% Crit Rate Bonus for 15s"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "self",
+    "weapon": {
+      "ascend1": [
+        "When Yachiru is Spectating, reaching 25% or 75% of her Ultimate Energy grants teammates Inspiration, which also provides an extra 10% Crit DMG Bonus"
+      ],
+      "ascend5": [
+        "When Yachiru is Spectating, reaching 25% or 75% of her Ultimate Energy grants teammates Inspiration, which also provides an extra 30% Crit DMG Bonus"
+      ],
+      "ascend2": [
+        "When Yachiru is Spectating, reaching 25% or 75% of her Ultimate Energy grants teammates Inspiration, which also provides an extra 15% Crit DMG Bonus"
+      ],
+      "ascend3": [
+        "When Yachiru is Spectating, reaching 25% or 75% of her Ultimate Energy grants teammates Inspiration, which also provides an extra 20% Crit DMG Bonus"
+      ],
+      "ascend4": [
+        "When Yachiru is Spectating, reaching 25% or 75% of her Ultimate Energy grants teammates Inspiration, which also provides an extra 25% Crit DMG Bonus"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Playtime's Over",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/yachiru/weapon-stamp.png",
+    "coreArt": "/Images/yachiru/core-stamp.png",
+    "coreName": "Sanpo Kenjū"
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "TBD."
+  ],
+  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/yachiru"
+}

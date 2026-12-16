@@ -1,0 +1,15 @@
+{
+  "character": "ulquiorra-resurreccion",
+  "rotations": [
+    {
+      "name": "Standard Opener",
+      "tags": ["Opener", "Boss"],
+      "steps": [
+        "Support Technique → Ulquiorra Technique → Battlefield",
+        "Aizen Manual Counter → Technique (2x) → Battlefield",
+        "Support Counter → Ulquiorra Counter → Technique → Basic Attack → Technique → Special Attack → Cero Oscuras → Ultimate"
+      ],
+      "notes": "Ulquiorra Basic Attacks refresh Technique cooldown once completed"
+    }
+  ]
+}

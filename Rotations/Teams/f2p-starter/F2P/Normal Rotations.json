@@ -1,0 +1,17 @@
+{
+  "team": "f2p-starter",
+  "route": "F2P",
+  "video": "",
+  "summary": "Story friendly team.",
+  "rotations": [
+    {
+      "name": "F2P Starter — Story Friendly",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "Orihime Technique → Ichigo Technique → Special Attack → Battlefield → Technique → Ichigo Basic Attacks"
+      ],
+      "footnote": ""
+    }
+  ]
+}

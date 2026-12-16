@@ -1,0 +1,17 @@
+{
+  "team": "f2p-starter",
+  "route": "P2W",
+  "video": "",
+  "summary": "This comp is intentionally SR-only — the P2W path is to retire it and run any of #1–#5 as you pull SSRs.",
+  "rotations": [
+    {
+      "name": "F2P Starter — Story Friendly",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "Orihime Technique → Ichigo Technique → Special Attack → Battlefield → Technique → Ichigo Basic Attacks"
+      ],
+      "footnote": ""
+    }
+  ]
+}

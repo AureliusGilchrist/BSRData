@@ -1,0 +1,15 @@
+{
+  "character": "soi-fon",
+  "rotations": [
+    {
+      "name": "Nigeki Kessatsu",
+      "tags": ["Burst", "Boss"],
+      "steps": [
+        "Battlefield → Manual Counter → Technique",
+        "Use Strike Full Assault to trigger Perfect Dodge",
+        "Swap back using Windmill → Ultimate"
+      ],
+      "notes": "Soi Fon swaps must be done at intervals of 10 Battlefield Skill Energy."
+    }
+  ]
+}

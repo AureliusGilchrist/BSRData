@@ -1,0 +1,285 @@
+{
+  "slug": "szayelaporro",
+  "name": "Szayelaporro Granz",
+  "role": "Support",
+  "damageType": "Spirit",
+  "rarity": "SSR",
+  "releaseDate": "24 Apr 2026",
+  "art": "/Images/szayelaporro/art.png",
+  "assets": {
+    "portrait": "/Images/szayelaporro/portrait.png",
+    "nameplate": "/Images/szayelaporro/nameplate.png",
+    "titlePlate": "/Images/szayelaporro/title-plate.png",
+    "coreHero": "/Images/szayelaporro/core-hero.png",
+    "boundarySplash": "/Images/szayelaporro/boundary-splash.png",
+    "victorySplash": "/Images/szayelaporro/victory-splash.png",
+    "gachaBanner": "/Images/szayelaporro/gacha-banner.png",
+    "weaponGachaBanner": "/Images/szayelaporro/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/szayelaporro/weapon-banner.png",
+    "coreBanner": "/Images/szayelaporro/core-banner.png",
+    "foilCard": "/Images/szayelaporro/foil-card.png",
+    "showcaseArt": "/Images/szayelaporro/showcase-art.png",
+    "combatBust": "/Images/szayelaporro/combat-bust.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "327",
+    "hp": "1623"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "119",
+    "hp": "581"
+  },
+  "skills": [
+    {
+      "description": "Szayelaporro swings his Zanpakuto, dealing 5 hits for a total damage of 285% of ATK. The 3rd to 5th hits each summon a Fraccion to assist, leaving behind 1 Sacrificial Material at the original location.  ~~Master  Szayelaporro!~~ Tap and hold Basic Attack while Sacrificial Material exists on the field \n Detonates all Sacrificial Materials on the field, with each one dealing equal to 80% of ATK. During Resurreccion, whenever Intel Control is gained, the same number of Brutal Modification stacks is also gained, up to 6 stacks. ~~Don't Make Me Do It Myself~~ Resurreccion \n Szayelaporro commands his Fracciones to continuously attack enemies, dealing 3 hits for a total of 415% of ATK as damage. Each hit leaves behind 1 Sacrificial Material at the original location.",
+      "icon": "/Images/szayelaporro/skill-basic.png",
+      "kind": "Basic Attack",
+      "name": "Modification Research",
+      "variant": null
+    },
+    {
+      "description": "Szayelaporro activates a trap beneath the enemy, pulling nearby enemies slightly and dealing damage equal to 265% of ATK. After release, it can directly chain into the 3rd hit of basic attack.",
+      "icon": "/Images/szayelaporro/skill-technique.png",
+      "kind": "Technique",
+      "name": "Trap Activation",
+      "variant": null
+    },
+    {
+      "description": "Szayelaporro releases the power within his Zanpakuto to enter Resurreccion. In this state, his basic attacks and Special Attacks are enhanced, but he cannot move, dodge, or counter. During Resurreccion, even while off-field, Szayelaporro commands his Fracciones to perform combo attacks whenever the on-field teammate deals Spirit DMG. Each round of combo attacks has 3 hits, dealing a total damage equal to 420% of his ATK, and each hit leaves behind 1 Sacrificial Material at the original location. ~~Control of the Five Senses~~ During Resurreccion, release it again at Max Ultimate Energy \n Szayelaporro creates a doll of the enemy and crushes its internal organs, dealing Base DMG equal to 1047.5% of ATK and consuming all Brutal Modification stacks. Each stack of Brutal Modification increases this skill's damage by 10%. If 6 stacks are consumed at once, this skill is guaranteed to trigger a critical hit. During Resurreccion, if Szayelaporro is the only remaining character in the team, he immediately gains full Ultimate Energy.",
+      "icon": "/Images/szayelaporro/skill-ultimate.png",
+      "kind": "Ultimate",
+      "name": "Slip, Fornicaras",
+      "variant": null
+    },
+    {
+      "description": "After Szayelaporro neutralizes an enemy attack, he summons two Fracciones to rapidly strike the enemy, dealing damage equal to 625% of ATK and leaving behind 3 Sacrificial Materials, then automatically releases a Special Attack. \n During Resurreccion, Szayelaporro cannot actively counter, and the counterattack released when switching onto the field will be replaced with a Special Attack.",
+      "icon": "/Images/szayelaporro/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter",
+      "variant": null
+    },
+    {
+      "description": "Use Sonido to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Szayelaporro gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Sonido"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Many of Szayelaporro's attacks summon his Fracciones to attack. After attacking, these Fracciones turn into Sacrificial Materials on the field. Szayelaporro can detonate them using a Special Attack to grant teammates stacks of Intel Control. Each stack increases Spirit Mastery by 0.4% for 20 seconds, up to 6 stacks. \n When entering Resurreccion, Szayelaporro grants all Spirit characters 1 stack of Sample Analysis. Whenever an on-field character with Sample Analysis deals damage, all Spirit characters gain 1 additional stack of Sample Analysis. Each stack increases their Crit DMG by 0.5% for 30 seconds, stacking up to 30 times. \n When the team includes 1/2 Spirit characters other than Szayelaporro, the buff effects provided by Intel Control, Sample Analysis, and the passives Research Expert, Backstage Monitoring, and Corridor Modification are increased to 2/4 times their original values.",
+      "icon": "/Images/szayelaporro/passive-1.png",
+      "name": "Miserable End"
+    },
+    {
+      "description": "Each time Szayelaporro releases a technique or counterattack, the entire team's ATK increases by 10% for 20 seconds.",
+      "icon": "/Images/szayelaporro/passive-2.png",
+      "name": "Research Expert"
+    },
+    {
+      "description": "At the start of battle, if Szayelaporro's ATK is higher than 3280, every additional 500 ATK increases the effect of Intel Control by 0.15%, up to 0.6%.",
+      "icon": "/Images/szayelaporro/passive-3.png",
+      "name": "Backstage Monitoring"
+    },
+    {
+      "description": "At the start of battle, if Szayelaporro's Crit DMG is higher than 75, every additional 25 Crit DMG increases the effect of Sample Analysis by 0.25%, up to 1%.",
+      "icon": "/Images/szayelaporro/passive-4.png",
+      "name": "Corridor Modification"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "When releasing a Special Attack, if there are 6 stacks of Intel Control, the entire team gains an additional 10% Spirit DMG Bonus for 20 seconds. Increases Ultimate Charge Rate by 40%.",
+      "icon": "/Images/szayelaporro/boundary-1.png",
+      "level": 1,
+      "name": "Aligned Interests"
+    },
+    {
+      "description": "Each time a Special Attack is released, enemies hit have their Spirit Resistance reduced by 10% for 20 seconds.",
+      "icon": "/Images/szayelaporro/boundary-2.png",
+      "level": 2,
+      "name": "A Guest of Honor"
+    },
+    {
+      "description": "",
+      "icon": "/Images/szayelaporro/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases Ultimate DMG by 600%, up to 1800 times of Szayelaporro's ATK. The buff provided by the passive, Research Expert, is increased by an extra 5%.",
+      "icon": "/Images/szayelaporro/boundary-4.png",
+      "level": 4,
+      "name": "Grand Entrance"
+    },
+    {
+      "description": "",
+      "icon": "/Images/szayelaporro/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "Increases the Crit Rate of all Special Attacks and counterattacks by 80% and their damage dealt by 50%. Each release also increases the entire team's counterattack damage by 200% for 20 seconds.",
+      "icon": "/Images/szayelaporro/boundary-6.png",
+      "level": 6,
+      "name": "How Unfortunate"
+    }
+  ],
+  "recommendedStopBoundary": 6,
+  "recommendedStopBoundaryF2P": 1,
+  "recommendedStopBoundaryP2W": 6,
+  "bondPriority": [
+    {
+      "description": "During battle, teammates other than yourself gain 40% Crit DMG. Unstackable.",
+      "name": "Mayuri Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: ATK%  •  2: Crit DMG > ATK%  •  3: ATK%",
+    "notes": "Easiest unit to build. Minimum stats required: 5280 ATK and 175% Crit DMG.",
+    "setName": "Curtain Falls (3)",
+    "subStatPriority": "ATK% > Flat ATK > Crit DMG > Ultimate Charge Rate > Crit Rate"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Curtain Falls (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK%",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit DMG",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK% > Ultimate Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "ATK% > Crit DMG > Flat ATK > Ultimate Charge Rate > Crit Rate",
+      "targets": {
+        "ultChargeRate": "any%"
+      }
+    },
+    {
+      "label": "188% Ult Charge",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Curtain Falls (3)",
+      "setPieces": [
+        {
+          "mainStat": "ATK%",
+          "slot": 1
+        },
+        {
+          "mainStat": "ATK%",
+          "slot": 2
+        },
+        {
+          "mainStat": "Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "ATK% (5280) > Crit DMG (175%) > Ult Charge Rate (188%) > Flat ATK",
+      "targets": {
+        "ultChargeRate": "188%"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 40% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend5": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 80% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend2": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 50% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend3": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 60% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "ascend4": [
+        "At the start of battle, the entire team gains 3 stacks of Intel Control",
+        "When Resurreccion is released, immediately grants all Spirit characters Sample Analysis equal to the current number of Intel Control stacks",
+        "Within 20 seconds after using a Special Attack, all Spirit characters gain 70% increased Crit DMG, and the on-field character gains 15% increased Ultimate Charge Rate"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "team",
+    "weapon": {
+      "ascend1": [
+        "Using a technique immediately generates 3 Sacrificial Materials",
+        "Releasing Control of the Five Senses increases the entire team's ATK by 15% for 35 seconds",
+        "Increases Crit DMG by 22.5%"
+      ],
+      "ascend5": [
+        "Using a technique immediately generates 3 Sacrificial Materials",
+        "Releasing Control of the Five Senses increases the entire team's ATK by 30% for 35 seconds",
+        "Increases Crit DMG by 45%"
+      ],
+      "ascend2": [
+        "Using a technique immediately generates 3 Sacrificial Materials",
+        "Releasing Control of the Five Senses increases the entire team's ATK by 18.75% for 35 seconds",
+        "Increases Crit DMG by 28.13%"
+      ],
+      "ascend3": [
+        "Using a technique immediately generates 3 Sacrificial Materials",
+        "Releasing Control of the Five Senses increases the entire team's ATK by 22.5% for 35 seconds",
+        "Increases Crit DMG by 33.75%"
+      ],
+      "ascend4": [
+        "Using a technique immediately generates 3 Sacrificial Materials",
+        "Releasing Control of the Five Senses increases the entire team's ATK by 26.25% for 35 seconds",
+        "Increases Crit DMG by 39.38%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "team",
+    "weaponName": "Where the Wreck Next",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/szayelaporro/weapon-stamp.png",
+    "coreArt": "/Images/szayelaporro/core-stamp.png",
+    "coreName": "Gabriel Rebirth",
+    "weaponDescription": "Fornicarás — manipulates Spirit vulnerability and team buffs through calculated counterattacks."
+  },
+  "perfectStamps": [],
+  "tips": [
+    "For the Konjiki Ashisogijizo coop fight, Szayelaporro can dodge the One Hit KO grab while sitting on his chair in Resurreccion."
+  ],
+  "rationale": [
+    "A certain chinese rotation supposedly requires 188% Ult Charge Rate.",
+    "The Crit DMG bonus from his Weapon Stamp is included on the stats page. In reality, only 80% more Crit DMG is needed to benefit fully from Szayelaporro's third passive, Corridor Modification. Stats page will need to display 175% Crit DMG for maximum buffs.",
+    "Szayelaporro's passives, Miserable End and Corridor Modification provide 45% Crit DMG (only to himself) when there are no other Spirit units in the team. This gets doubled to 90% with 1 other Spirit unit, then doubled again to 180% with another. At C5, Spirit characters will gain an additional 80% Crit DMG, for a total of 260% (which is the exact same amount as Mayuri's). The Mayuri Bond is recommended for an extra 40% Crit DMG."
+  ],
+  "source": "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-builds/szayelaporro"
+}

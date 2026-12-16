@@ -1,0 +1,11 @@
+{
+  "character": "yachiru",
+  "rotations": [
+    {
+      "name": "Buff Hop",
+      "tags": ["Sustain"],
+      "steps": ["Technique off cooldown", "Ultimate off cooldown", "Swap to another unit"],
+      "notes": "2 buttons"
+    }
+  ]
+}

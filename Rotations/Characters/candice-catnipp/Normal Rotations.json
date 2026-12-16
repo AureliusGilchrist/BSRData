@@ -1,0 +1,10 @@
+{
+  "character": "candice-catnipp",
+  "rotations": [
+    {
+      "name": "33,000 HP / 193% Ult Charge",
+      "tags": ["Sustain", "Boss"],
+      "steps": ["Technique", "Swap out", "Entry into Ultimate"]
+    }
+  ]
+}

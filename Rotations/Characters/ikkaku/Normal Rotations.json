@@ -1,0 +1,11 @@
+{
+  "character": "ikkaku",
+  "rotations": [
+    {
+      "name": "Setup",
+      "tags": ["Setup"],
+      "steps": ["Technique", "Basic Attack", "Special Attack", "Ultimate"],
+      "notes": "Not much to say, setup while building Ikkaku's Ultimate"
+    }
+  ]
+}

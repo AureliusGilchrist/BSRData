@@ -1,0 +1,240 @@
+{
+  "slug": "ichigo-shikai",
+  "name": "Ichigo Kurosaki (Shikai)",
+  "role": "Assault",
+  "damageType": "Slash",
+  "rarity": "SR",
+  "releaseDate": "21 Nov 2025",
+  "art": "/Images/ichigo-shikai/art.png",
+  "assets": {
+    "portrait": "/Images/ichigo-shikai/portrait.png",
+    "nameplate": "/Images/ichigo-shikai/nameplate.png",
+    "titlePlate": "/Images/ichigo-shikai/title-plate.png",
+    "coreHero": "/Images/ichigo-shikai/core-hero.png",
+    "boundarySplash": "/Images/ichigo-shikai/boundary-splash.png",
+    "victorySplash": "/Images/ichigo-shikai/victory-splash.png",
+    "weaponBanner": "/Images/ichigo-shikai/weapon-banner.png",
+    "coreBanner": "/Images/ichigo-shikai/core-banner.png",
+    "combatBust": "/Images/ichigo-shikai/combat-bust.png",
+    "awakening": "/Images/ichigo-shikai/awakening.png",
+    "avatar": "/Images/ichigo-shikai/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "325",
+    "hp": "1628"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "118",
+    "hp": "583"
+  },
+  "skills": [
+    {
+      "description": "Ichigo wields Zangetsu and attacks the enemy 4 times with powerful Sword Pressure, dealing damage equal to 567.5% of ATK and accumulating Spiritual Pressure. ~~Follow-up Attack~~ Tap basic attack immediately after releasing the Collapse Strike technique \n Ichigo instantly performs a follow-up slash, dealing damage equal to 170% of ATK.",
+      "icon": "/Images/ichigo-shikai/skill-basic.png",
+      "kind": "Basic Attack",
+      "name": "Sword Pressure"
+    },
+    {
+      "description": "Ichigo leaps toward the enemy and performs a swirling slash, dealing damage equal to 297.5% of ATK. He then launches the enemy into the air, dealing damage equal to 102.5% of ATK. During the attack, Ichigo accumulates Spiritual Pressure. ~~Spiritual Pressure Burst~~ Requires max Spiritual Pressure \n Ichigo launches the enemy into the air, slams them into the ground, and releases all accumulated Spiritual Pressure upon their landing, dealing damage equal to 627.5% of ATK.",
+      "icon": "/Images/ichigo-shikai/skill-technique.png",
+      "kind": "Technique",
+      "name": "Collapse Strike"
+    },
+    {
+      "description": "Ichigo condenses Spiritual Power into a crescent wave and releases it forward, penetrating all enemies in its path and dealing damage equal to 867.5% of ATK.",
+      "icon": "/Images/ichigo-shikai/skill-ultimate.png",
+      "kind": "Ultimate",
+      "name": "Getsuga Tensho"
+    },
+    {
+      "description": "Ichigo impales an enemy with Zangetsu and wrenches it out, dealing DMG equal to 1352.5% of ATK and increasing their received Slash DMG by 20% for 8s.",
+      "icon": "/Images/ichigo-shikai/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter"
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Upon releasing the Spiritual Pressure Burst technique, Ichigo enters the Spiritual Power Release state for 5s. During this time, basic attacks release sword waves instead of dealing direct damage. Each wave Penetrates all enemies in its path, dealing damage equal to 55% of ATK. (Each basic attack level increases Sword Wave DMG by 6%.)",
+      "icon": "/Images/ichigo-shikai/passive-1.png",
+      "name": "Spiritual Power Release"
+    },
+    {
+      "description": "While under the Spiritual Power Release state, Ichigo's basic attacks gain a(n) 25% increase in ASPD.",
+      "icon": "/Images/ichigo-shikai/passive-2.png",
+      "name": "Fierce Sword Waves"
+    },
+    {
+      "description": "While under the Spiritual Power Release state, has a(n) 50% chance to double the damage dealt by all sword waves.",
+      "icon": "/Images/ichigo-shikai/passive-3.png",
+      "name": "Battle Resolve"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "Increases DMG dealt to enemies with less than 50% HP by 40%.",
+      "icon": "/Images/ichigo-shikai/boundary-1.png",
+      "level": 1,
+      "name": "Reclaim Soul Reaper Power"
+    },
+    {
+      "description": "While in Spiritual Power Release, all DMG dealt by Ichigo increases by 35%.",
+      "icon": "/Images/ichigo-shikai/boundary-2.png",
+      "level": 2,
+      "name": "Back From the Darkness"
+    },
+    {
+      "description": "",
+      "icon": "/Images/ichigo-shikai/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases the DMG of the Ultimate Getsuga Tensho by 100%.",
+      "icon": "/Images/ichigo-shikai/boundary-4.png",
+      "level": 4,
+      "name": "Unwavering Resolve"
+    },
+    {
+      "description": "",
+      "icon": "/Images/ichigo-shikai/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "While in Spiritual Power Release, basic attacks have a 35% chance to release an extra sword wave.",
+      "icon": "/Images/ichigo-shikai/boundary-6.png",
+      "level": 6,
+      "name": "Oath of the Soul"
+    }
+  ],
+  "recommendedStopBoundary": 0,
+  "recommendedStopBoundaryF2P": 0,
+  "recommendedStopBoundaryP2W": 6,
+  "bondPriority": [
+    {
+      "description": "Increases Slash DMG by 12% and All-Skill Mastery by 5% during battle. When Crit Rate is equal or higher than 60%, these effects are further increased by 100%.",
+      "name": "White Bond"
+    },
+    {
+      "description": "During battle, DMG dealt increases by 8%. This increases to 12% / 16% / 20%, if Crit Rate reaches 20% / 40% / 60%.",
+      "name": "Toshiro Bond"
+    }
+  ],
+  "bestStamp": {
+    "mainStats": "1: Slash DMG > ATK% •  2: Crit Rate  •  3: ATK%",
+    "notes": "Upgrade to Initial Ichigo.",
+    "setName": "Ready to Go (3)",
+    "subStatPriority": "Crit Rate > ATK% > Crit DMG > Flat ATK > Ult Charge Rate"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Basic Attack",
+        "All DMG"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Ready to Go (3)",
+      "setPieces": [
+        {
+          "mainStat": "Slash DMG > ATK%",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK%",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit Rate > ATK% > Crit DMG > Flat ATK > Ult Charge Rate"
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 15% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 12% for 8 seconds."
+      ],
+      "ascend5": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 30% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 24% for 8 seconds."
+      ],
+      "ascend2": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 18.75% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 15% for 8 seconds."
+      ],
+      "ascend3": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 22.5% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 18% for 8 seconds."
+      ],
+      "ascend4": [
+        "After unleashing Ultimate, Ichigo's Basic Attack and Special Attack DMG increase by 26.25% for 12 seconds.",
+        "Critical hits with Getsuga Tenshō increase Crit DMG by 21% for 8 seconds."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "self",
+    "weapon": {
+      "ascend1": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 12% and boosts Getsuga Tenshō Special Attack DMG by 20%.",
+        "Releasing Technique restores 15% Spiritual Pressure immediately."
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 24% and boosts Getsuga Tenshō Special Attack DMG by 40%.",
+        "Releasing Technique restores 30% Spiritual Pressure immediately."
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 15% and boosts Getsuga Tenshō Special Attack DMG by 25%.",
+        "Releasing Technique restores 18.75% Spiritual Pressure immediately."
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 18% and boosts Getsuga Tenshō Special Attack DMG by 30%.",
+        "Releasing Technique restores 22.5% Spiritual Pressure immediately."
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +25%.",
+        "Increases Slash DMG by 21% and boosts Getsuga Tenshō Special Attack DMG by 35%.",
+        "Releasing Technique restores 26.25% Spiritual Pressure immediately."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Shattering Resolve",
+    "weaponRarity": "SR",
+    "weaponArt": "/Images/ichigo-shikai/weapon-stamp.png",
+    "coreArt": "/Images/ichigo-shikai/core-stamp.png",
+    "coreName": "To Reach Higher Places",
+    "weaponDescription": "Ichigo's awakened Shikai cleaver — amplifies Getsuga Tenshō wave scaling and rapid Slash pressure.",
+    "unverifiedText": true
+  },
+  "perfectStamps": [],
+  "rationale": [
+    "TBD."
+  ],
+  "note": "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
+  "source": null
+}

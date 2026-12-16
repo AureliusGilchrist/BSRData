@@ -1,0 +1,18 @@
+{
+  "character": "ichigo-white",
+  "rotations": [
+    {
+      "name": "Opener (Cleaving Throw)",
+      "tags": ["Burst", "Boss"],
+      "steps": [
+        "Start with Slash Full Assault's Technique",
+        "Swap to White → Special Attack",
+        "Technique",
+        "Enter Ultimate whenever available",
+        "Swap to another character (White will continuously shoot Getsuga Tensho whenever you hit the enemy)",
+        "Use the Ultimate Finisher whenever it's charged"
+      ],
+      "notes": "White's Special Attack provides a manual counter. "
+    }
+  ]
+}

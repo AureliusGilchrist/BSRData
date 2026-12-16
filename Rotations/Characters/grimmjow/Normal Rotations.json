@@ -1,0 +1,10 @@
+{
+  "character": "grimmjow",
+  "rotations": [
+    {
+      "name": "Basic Spam",
+      "tags": ["Standard"],
+      "steps": ["Technique (x2)", "Basic Attack (x2)", "Counter", "Ultimate"]
+    }
+  ]
+}

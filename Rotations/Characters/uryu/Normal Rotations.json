@@ -1,0 +1,15 @@
+{
+  "character": "uryu",
+  "rotations": [
+    {
+      "name": "Battlefield Spam",
+      "tags": ["Standard"],
+      "steps": [
+        "Build Battlefield off-field using Special Attacks and Techniques",
+        "Battlefield when available",
+        "Technique on cooldown",
+        "Ultimate on cooldown"
+      ]
+    }
+  ]
+}

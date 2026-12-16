@@ -1,0 +1,10 @@
+{
+  "character": "uryu-vollstandig",
+  "rotations": [
+    {
+      "name": "20% Crit Rate on stats page",
+      "tags": ["Sustain", "Boss"],
+      "steps": ["Technique into basic attack", "Swap out", "Repeat", "Ultimate"]
+    }
+  ]
+}

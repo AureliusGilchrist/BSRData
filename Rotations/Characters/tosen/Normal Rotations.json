@@ -1,0 +1,17 @@
+{
+  "character": "tosen",
+  "rotations": [
+    {
+      "name": "Setup",
+      "tags": ["Setup"],
+      "steps": [
+        "Technique",
+        "Battlefield",
+        "Support Setup",
+        "Battlefield whenever available",
+        "Ultimate"
+      ],
+      "notes": "Just spam battlefield when it's up"
+    }
+  ]
+}

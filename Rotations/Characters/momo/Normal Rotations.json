@@ -1,0 +1,11 @@
+{
+  "character": "momo",
+  "rotations": [
+    {
+      "name": "Special Attack spam",
+      "tags": ["Sustain"],
+      "steps": ["Technique", "Special Attack (x2)", "Ultimate", "Swap out"],
+      "notes": "Slower Kisuke"
+    }
+  ]
+}

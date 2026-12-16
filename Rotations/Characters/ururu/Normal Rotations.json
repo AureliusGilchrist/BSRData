@@ -1,0 +1,10 @@
+{
+  "character": "ururu",
+  "rotations": [
+    {
+      "name": "Cannon Cycle",
+      "tags": ["Standard"],
+      "steps": ["Technique on cooldown", "Special Attack at max stacks", "Ultimate on cooldown"]
+    }
+  ]
+}

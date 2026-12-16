@@ -1,0 +1,8 @@
+{
+  "slug": "kenpachi",
+  "terms": {
+    "Frenzy": "Some of Kenpachi's attacks generate Frenzy. When Frenzy reaches 2 points, tap and hold Basic Attack to release a Special Attack.",
+    "Cleave": "Sever Attacks apply Sever Points to the enemy. Upon reaching 100 Sever Points, the enemy is inflicted with the debuff, Cleave. Applying Sever Attacks to enemies affected by Cleave deals extra Ailment DMG.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

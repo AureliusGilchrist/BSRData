@@ -1,0 +1,8 @@
+{
+  "slug": "chad",
+  "terms": {
+    "Transformation Power": "When Chad's HP drops below 75%, increases his Crit rate by 20% and Crit DMG by 40%. When his HP drops below 50%, increases his Crit Rate by 30% and Crit DMG by 60%.",
+    "2nd Follow-up Attack": "At the highest Bump DMG stage or when you release the basic attack button in advance, Chad will immediately launch a follow-up attack.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

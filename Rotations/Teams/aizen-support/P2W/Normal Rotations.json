@@ -1,0 +1,18 @@
+{
+  "team": "aizen-support",
+  "route": "P2W",
+  "video": "",
+  "summary": "Szayelaporro Technique → Battlefield → Aizen Manual Counter → Technique (2x) → Battlefield → Szayelaporro Counter → Ultimate → Kisuke Counter → Special Attack (2x) → Ultimate → Aizen Basic Attack (until Battlefield is available) → Swap out → Battlefield",
+  "rotations": [
+    {
+      "name": "Aizen Double Support",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "Aizen Technique (2x) → Battlefield → Ultimate → Basic Attack (until lightning) → Kisuke Counter → Special Attack (2x) → Szayelaporro Counter → Ultimate → Technique → Basic Attack → Hado 90",
+        "Szayelaporro Counter → Kisuke Counter → Technique → Special Attack (2x) → Kisuke Ultimate → Aizen Battlefield"
+      ],
+      "footnote": ""
+    }
+  ]
+}

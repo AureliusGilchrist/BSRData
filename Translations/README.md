@@ -8,11 +8,13 @@ the English data in `Characters/`.
 
 ```
 Translations/
-  Sources.json          where each language's text comes from
-  <lang>/Index.json     the language's source and credit, character names, and
+  !index.json           the languages
+  <lang>/!index.json    the language's source and credit, character names, and
                         which slugs have a text file
   <lang>/<slug>.json    one character's skills, boundaries and core passives
 ```
+
+Where each language's text comes from is in `Tools/TranslationSources.json`.
 
 A field that is missing or empty falls back to English, so a partial file is fine.
 
@@ -57,8 +59,8 @@ calculators quote `machine` rather than the wiki.
 ## Updating the machine translations (ja, zh, pt and es `machine`)
 
 ```
-node MachineTranslations.mjs status [dir]      # list missing or outdated entries
-node MachineTranslations.mjs apply <file.tsv|dir> ...
+node Tools/MachineTranslations.mjs status [dir]      # list missing or outdated entries
+node Tools/MachineTranslations.mjs apply <file.tsv|dir> ...
 ```
 
 `status` compares every character's English text with the fingerprints in
@@ -74,19 +76,18 @@ file; leave a column empty to leave that language alone. It writes an entry only
 and it rejects any translation whose numbers or `~~headings~~` differ from the
 English, so write words such as "twice" or "first" in words, not digits. It
 stamps the fingerprint, marks the file as machine-translated, and rebuilds the
-language's `Index.json` (keeping the hand-written names).
+language's `!index.json` (keeping the hand-written names).
 
 ## Updating the Spanish wiki text
 
 ```
-node ScrapeTranslations.mjs            # every character in Sources.json
-node ScrapeTranslations.mjs gin aizen  # just these
-node ScrapeTranslations.mjs --dry-run  # report, write nothing
+node Tools/ScrapeTranslations.mjs            # every character
+node Tools/ScrapeTranslations.mjs gin aizen  # just these
+node Tools/ScrapeTranslations.mjs --dry-run  # report, write nothing
 ```
 
 It reads the wiki's pages through the MediaWiki API, writes
 `Translations/es/<slug>.json` (keeping its `machine` group), and rebuilds
-`Translations/es/Index.json`. A
-character without an entry in `Sources.json` → `es.pages` is looked up through
-the wiki's search and the match is logged; pin it in `Sources.json` once it
-looks right.
+`Translations/es/!index.json`. A
+character without an entry in `Tools/TranslationSources.json` → `es.pages` is looked up through
+the wiki's search and the match is logged; pin it there once it looks right.

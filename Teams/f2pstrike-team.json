@@ -1,0 +1,35 @@
+{
+  "id": "f2pstrike-team",
+  "name": "F2P Strike Team",
+  "group": "frenzy-feast",
+  "rank": 50,
+  "tier": "B",
+  "difficulty": "Easy",
+  "content": "Frenzy Feast",
+  "members": [
+    {
+      "slug": "yoruichi",
+      "name": "Yoruichi Shihoin",
+      "role": "Assault",
+      "damageType": "Strike",
+      "notes": ["Her only purpose is to buff Soi Fon's Ultimate."],
+      "swappable": ["grimmjow", "chad"]
+    },
+    {
+      "slug": "soi-fon",
+      "name": "Soi Fon",
+      "role": "Tactician",
+      "damageType": "Strike",
+      "notes": ["B1 minimum."],
+      "swappable": ["komamura"]
+    },
+    {
+      "slug": "mayuri",
+      "name": "Mayuri Kurotsuchi",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Low field time support."],
+      "swappable": ["kisuke", "nemu"]
+    }
+  ]
+}

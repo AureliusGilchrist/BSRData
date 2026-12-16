@@ -1,0 +1,9 @@
+{
+  "slug": "mayuri",
+  "terms": {
+    "Poison Scale": "Whenever Poison Scale reaches 100, Poison is triggered once on the enemy, dealing Ailment DMG based on Mayuri Kurotsuchi's ATK.",
+    "Excitement": "Each time Poison is triggered, the entire team gains Excitement, which increases Ailment Mastery.",
+    "All-Skill Mastery": "Increases all skill damage by a certain percentage, including damage dealt by Basic Attacks, Special Attacks, Techniques, Battlefield Skills, Ultimates, and Counters.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

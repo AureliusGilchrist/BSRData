@@ -1,0 +1,23 @@
+{
+  "character": "grimmjow-pantera",
+  "rotations": [
+    {
+      "name": "Pounce Setup",
+      "tags": ["Opener", "Boss"],
+      "steps": [
+        "Start with Soi Fon → Swap to another unit → Battlefield → Manual Counter → Technique → Homonka",
+        "Pantera Counter → Technique (1x) → Mayuri Ultimate → Technique → Pantera Pounce (Max Stacks) → Enhanced Technique",
+        "Pantera Quickswap Pounce → Soi Fon Windmill → Basic Attack → Soi Fon Ultimate",
+        "Pantera Counter → Pounce → Enhanced Technique → Pantera Ultimate"
+      ]
+    },
+    {
+      "name": "Soi Fon Windmill Prio",
+      "tags": ["Opener", "Boss"],
+      "steps": [
+        "Start with Soi Fon → Mayuri Ultimate → Technique → Pantera Technique → Soi Fon Windmill → Basic Attack → Homonka",
+        "Pantera Counter → Pounce (Max Stacks) → Quickswap Pounce → Battlefield → Manual Counter → Technique → Homonka → Ultimate → Pantera Counter → Pounce → Enhanced Technique → Ultimate"
+      ]
+    }
+  ]
+}

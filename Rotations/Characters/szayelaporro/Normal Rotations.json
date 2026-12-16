@@ -1,0 +1,16 @@
+{
+  "character": "szayelaporro",
+  "rotations": [
+    {
+      "name": "5280 ATK / 175% Crit DMG",
+      "tags": ["Sustain", "Boss"],
+      "steps": [
+        "Technique",
+        "Swap to Tactical unit (Aizen)",
+        "Get a manual counter",
+        "Counter with Szayelaporro",
+        "Use Ultimate"
+      ]
+    }
+  ]
+}

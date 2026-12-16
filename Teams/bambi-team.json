@@ -1,0 +1,41 @@
+{
+  "id": "bambi-team",
+  "name": "Bambietta Team",
+  "group": "general",
+  "rank": 15,
+  "tier": "A",
+  "difficulty": "Medium",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "bambietta-basterbine",
+      "name": "Bambietta Basterbine",
+      "role": "Assault",
+      "damageType": "Finesse",
+      "notes": [
+        "Without a proper team, she will unfortunately do very little damage. Her coop dmg is currently superior to Gin's B6 Thrust team as Finesse DMG is being boosted significantly."
+      ],
+      "swappable": []
+    },
+    {
+      "slug": "aizen",
+      "name": "Sosuke Aizen",
+      "role": "Tactician",
+      "damageType": "Spirit",
+      "notes": [
+        "To fully benefit Bambi, Aizen needs enough Ult Charge to minimize his field time. Tester uses 173% but lower might be possible."
+      ],
+      "swappable": []
+    },
+    {
+      "slug": "kisuke",
+      "name": "Kisuke Urahara",
+      "role": "Support",
+      "damageType": "Slash",
+      "notes": [
+        "Needs enough Ult Charge to gain Ultimate after using Technique and one Special Attack."
+      ],
+      "swappable": []
+    }
+  ]
+}

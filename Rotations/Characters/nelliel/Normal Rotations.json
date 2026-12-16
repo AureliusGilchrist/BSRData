@@ -1,0 +1,16 @@
+{
+  "character": "nelliel",
+  "rotations": [
+    {
+      "name": "55% Crit Rate / 168% Ult Charge",
+      "tags": ["Burst", "Boss"],
+      "steps": [
+        "Open: Battlefield",
+        "Technique",
+        "Swap to support (Mayuri Ultimate then technique)",
+        "Swap to DPS for the setup phase"
+      ],
+      "notes": "Her ultimate applies a typing shred — burst after using it."
+    }
+  ]
+}

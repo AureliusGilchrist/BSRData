@@ -1,0 +1,7 @@
+{
+  "slug": "ichigo-initial",
+  "terms": {
+    "Reishi Gathering": "Gains 1 stack of Reishi Gathering every time after releasing the special attack. Each stack can increase the special attack DMG. The effect will last until the character is severely wounded or the end of the stage.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

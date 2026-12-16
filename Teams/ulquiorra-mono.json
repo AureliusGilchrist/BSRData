@@ -1,0 +1,35 @@
+{
+  "id": "ulquiorra-mono",
+  "name": "Ulquiorra Mono Spirit",
+  "group": "general",
+  "rank": 4,
+  "tier": "S",
+  "difficulty": "Medium",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "ulquiorra-resurreccion",
+      "name": "Ulquiorra Shifar",
+      "role": "Assault",
+      "damageType": "Spirit",
+      "notes": ["Prep part of Segunda Etapa before using Aizen's Ultimate"],
+      "swappable": []
+    },
+    {
+      "slug": "aizen",
+      "name": "Sosuke Aizen",
+      "role": "Tactician",
+      "damageType": "Spirit",
+      "notes": ["Maintain Ravage stacks while giving Ulquiorra as much field time as possible"],
+      "swappable": []
+    },
+    {
+      "slug": "szayelaporro",
+      "name": "Szayelaporro Granz",
+      "role": "Support",
+      "damageType": "Spirit",
+      "notes": ["The only limited SSR Spirit support as of now"],
+      "swappable": ["momo", "kisuke", "orihime"]
+    }
+  ]
+}

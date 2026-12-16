@@ -1,0 +1,11 @@
+{
+  "character": "kensei-bankai",
+  "rotations": [
+    {
+      "name": "No Ult Charge",
+      "tags": ["Sustain", "Boss"],
+      "steps": ["Technique", "Swap out", "Ultimate off cooldown"],
+      "notes": "Use Technique then swap out immediately."
+    }
+  ]
+}

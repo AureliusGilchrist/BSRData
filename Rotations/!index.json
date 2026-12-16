@@ -1,0 +1,311 @@
+{
+  "characters": {
+    "aizen": [
+      "Normal Rotations.json"
+    ],
+    "bambietta-basterbine": [
+      "Normal Rotations.json"
+    ],
+    "byakuya": [
+      "Normal Rotations.json"
+    ],
+    "candice-catnipp": [
+      "Normal Rotations.json"
+    ],
+    "chad": [
+      "Normal Rotations.json"
+    ],
+    "gin": [
+      "Normal Rotations.json"
+    ],
+    "grimmjow": [
+      "Normal Rotations.json"
+    ],
+    "grimmjow-pantera": [
+      "Normal Rotations.json"
+    ],
+    "ichigo-bankai": [
+      "Normal Rotations.json"
+    ],
+    "ichigo-initial": [
+      "Normal Rotations.json"
+    ],
+    "ichigo-shikai": [
+      "Normal Rotations.json"
+    ],
+    "ichigo-ts": [
+      "Normal Rotations.json"
+    ],
+    "ichigo-vasto-lorde": [
+      "Normal Rotations.json"
+    ],
+    "ichigo-white": [
+      "Normal Rotations.json"
+    ],
+    "ikkaku": [
+      "Normal Rotations.json"
+    ],
+    "kenpachi": [
+      "Normal Rotations.json"
+    ],
+    "kensei-bankai": [
+      "Normal Rotations.json"
+    ],
+    "kisuke": [
+      "Normal Rotations.json"
+    ],
+    "kisuke-bankai": [
+      "Normal Rotations.json"
+    ],
+    "komamura": [
+      "Normal Rotations.json"
+    ],
+    "mayuri": [
+      "Normal Rotations.json"
+    ],
+    "momo": [
+      "Normal Rotations.json"
+    ],
+    "nelliel": [
+      "Normal Rotations.json"
+    ],
+    "nemu": [
+      "Normal Rotations.json"
+    ],
+    "orihime": [
+      "Normal Rotations.json"
+    ],
+    "rangiku": [
+      "Normal Rotations.json"
+    ],
+    "renji": [
+      "Normal Rotations.json"
+    ],
+    "rukia": [
+      "Normal Rotations.json"
+    ],
+    "soi-fon": [
+      "Normal Rotations.json"
+    ],
+    "szayelaporro": [
+      "Normal Rotations.json"
+    ],
+    "tosen": [
+      "Normal Rotations.json"
+    ],
+    "toshiro": [
+      "Normal Rotations.json"
+    ],
+    "ulquiorra-resurreccion": [
+      "Normal Rotations.json"
+    ],
+    "ururu": [
+      "Normal Rotations.json"
+    ],
+    "uryu": [
+      "Normal Rotations.json"
+    ],
+    "uryu-vollstandig": [
+      "Normal Rotations.json"
+    ],
+    "yachiru": [
+      "Normal Rotations.json"
+    ],
+    "yoruichi": [
+      "Normal Rotations.json"
+    ]
+  },
+  "teams": {
+    "aizen-support": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "bambi-team": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json",
+        "Boss 2 - Rotations.json",
+        "Events Rotations.json"
+      ]
+    },
+    "bambi-uryu": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "bambi-uryu-candice": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "base-ulquiorra": {
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "bichigo-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "f2p-starter": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "f2pspirit-team": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "f2pstrike-team": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "f2pthrust-team": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "f2pts-team": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "gin-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "kenny-f2p": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "kenpachi-team": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "nel-support": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "pantera-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "pantera-nel": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "standard-thrust": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "toshiro-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "ts-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "ulquiorra-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "vasto-lorde-mono": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "vl-slash": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    },
+    "white-support": {
+      "F2P": [
+        "Normal Rotations.json"
+      ],
+      "P2W": [
+        "Normal Rotations.json"
+      ]
+    }
+  }
+}

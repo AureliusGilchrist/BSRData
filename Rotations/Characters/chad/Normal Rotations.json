@@ -1,0 +1,10 @@
+{
+  "character": "chad",
+  "rotations": [
+    {
+      "name": "Standard",
+      "tags": ["Standard"],
+      "steps": ["Technique", "Basic Attack Spam", "Special Attack", "Ultimate"]
+    }
+  ]
+}

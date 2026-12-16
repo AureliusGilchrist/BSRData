@@ -1,0 +1,9 @@
+{
+  "slug": "uryu",
+  "terms": {
+    "Combo Attack": "When another on-field character releases a technique or special attack, Uryu will automatically enter the battlefield and release a combo attack. This can be triggered up to 3 times in a row.",
+    "Combo Attacks": "When another on-field character releases a technique or special attack, Uryu will automatically enter the battlefield and release a combo attack. This can be triggered up to 3 times in a row.",
+    "Quincy Mark": "Uryu can obtain up to 2 stacks of Quincy Mark through multiple types of attack. When another on-field character releases a technique, it will automatically consume 1 stack of Quincy Mark and trigger Uryu's combo attack.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "team": "ulquiorra-mono",
+  "route": "P2W",
+  "video": "https://youtu.be/9E93c3KL934",
+  "summary": "Szayelaporro technique → Ulquiorra technique → Battlefield → Manual counter → Aizen technique → Battlefield → Szayelaporro counter → Ultimate → Ulquiorra counter → Ulquiorra technique → Dodge → Basic attacks → Ulquiorra technique → Dodge → Ulquiorra Special Attack → Cero Oscuras → Ultimate",
+  "rotations": [
+    {
+      "name": "B6W5C5",
+      "tags": ["Burst"],
+      "video": "",
+      "steps": [
+        "In Segunda Etapa, use technique into basic attack to refresh, then technique once again before swapping out to Aizen using battlefield",
+        "Aizen Technique combo (finish it completely) → Battlefield (3 Pressure Stacks before using) → Ultimate",
+        "Counter with Szayelaporro → Ultimate → Technique → Counter with Ulquiorra → Technique → 1 basic attack → Swap to Aizen",
+        "Aizen basic attack OR technique (if it's available) → Hado 90: Kurohitsugi → Szayelaporro counter → Ulquiorra counter",
+        "Ulquiorra technique → Enhanced technique → Technique 2-4 → Ultimate → Technique spam → Ultimate → Aizen Battlefield"
+      ],
+      "notes": "This is only one way to start the rotation. There are many others, find the one that suits you best.",
+      "footnote": "",
+      "iconSteps": [
+        {
+          "slug": "szayelaporro",
+          "actions": [
+            { "kind": "Technique" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Technique" }
+          ]
+        },
+        {
+          "slug": "aizen",
+          "actions": [
+            { "kind": "Technique 3" },
+            { "kind": "Counter" },
+            { "kind": "Technique", "label": "x2" },
+            { "kind": "BFS" }
+          ]
+        },
+        {
+          "slug": "szayelaporro",
+          "actions": [
+            { "kind": "Counter" },
+            { "kind": "Ultimate" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" },
+            { "kind": "Counter" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Technique" },
+            { "kind": "Dodge" },
+            { "kind": "Basic Attack", "label": "x4" },
+            { "kind": "Technique" },
+            { "kind": "Dodge" },
+            { "kind": "Enhanced Basic Attack" },
+            { "kind": "Enhanced Technique" },
+            { "kind": "Ultimate" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Technique 2" },
+            { "kind": "Basic Attack 2", "label": "x3" },
+            { "kind": "Technique 2" }
+          ]
+        },
+        {
+          "slug": "aizen",
+          "actions": [
+            { "kind": "Technique 2" },
+            { "kind": "Technique", "label": "x2" },
+            { "kind": "Basic Attack" },
+            { "kind": "BFS" },
+            { "kind": "Ultimate" }
+          ]
+        },
+        {
+          "slug": "szayelaporro",
+          "actions": [
+            { "kind": "Counter" },
+            { "kind": "Ultimate 2" },
+            { "kind": "Technique" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" },
+            { "kind": "Counter" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Technique 2" },
+            { "kind": "Basic Attack 2" },
+            { "kind": "Swap", "slug": "aizen" }
+          ]
+        },
+        {
+          "slug": "aizen",
+          "actions": [
+            { "kind": "Basic Attack" },
+            { "kind": "Dodge" },
+            { "kind": "Basic Attack" },
+            { "kind": "Dodge" },
+            { "kind": "Basic Attack" },
+            { "kind": "BFS" },
+            { "kind": "Swap", "slug": "szayelaporro" },
+            { "kind": "Counter" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" },
+            { "kind": "Counter" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Technique 2" },
+            { "kind": "Enhanced Technique 2" },
+            { "kind": "Technique 2", "label": "x2" },
+            { "kind": "Ultimate 2" },
+            { "kind": "Technique 2", "label": "x12" },
+            { "kind": "Ultimate 2" },
+            { "kind": "Technique" }
+          ]
+        },
+        {
+          "slug": "aizen",
+          "actions": [
+            { "kind": "Technique 4" },
+            { "kind": "BFS" },
+            { "kind": "Counter" },
+            { "kind": "Technique", "label": "2x" },
+            { "kind": "Swap", "slug": "szayelaporro" },
+            { "kind": "Counter" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" },
+            { "kind": "Counter" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Momo Swap",
+      "tags": ["Burst", "F2P"],
+      "lineup": ["momo"],
+      "video": "",
+      "steps": [
+        "Momo Technique → Special attack x2 → Ulquiorra technique",
+        "Battlefield → Technique (complete combo) → Battlefield → Momo counter → Momo Ultimate",
+        "Ulquiorra counter → Technique → Dodge → Basic attack to refresh Technique → Technique → Dodge → Special Attack → Cero Oscuras",
+        "Ulquiorra Ultimate → Technique → Basic attack to refresh Technique → Technique → Battlefield"
+      ],
+      "notes": "Momo as a SR unit can replace Szayelaporro. Ulquiorra and Aizen remain required SSRs.",
+      "footnote": "",
+      "iconSteps": [
+        {
+          "slug": "momo",
+          "actions": [
+            { "kind": "Technique" },
+            { "kind": "SpcAtk", "label": "x2" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Technique" }
+          ]
+        },
+        {
+          "slug": "aizen",
+          "actions": [
+            { "kind": "BFS" },
+            { "kind": "Technique" },
+            { "kind": "BFS" },
+            { "kind": "Swap", "slug": "momo" }
+          ]
+        },
+        {
+          "slug": "momo",
+          "actions": [
+            { "kind": "Ultimate" },
+            { "kind": "SpcAtk", "label": "x2" },
+            { "kind": "Swap", "slug": "ulquiorra-resurreccion" }
+          ]
+        },
+        {
+          "slug": "ulquiorra-resurreccion",
+          "actions": [
+            { "kind": "Counter" },
+            { "kind": "Technique" },
+            { "kind": "Dodge" },
+            { "kind": "Basic Attack" },
+            { "kind": "Technique" },
+            { "kind": "Dodge" },
+            { "kind": "SpcAtk" },
+            { "kind": "Cero Oscuras" },
+            { "kind": "Ultimate" },
+            { "kind": "Technique" },
+            { "kind": "Basic Attack" },
+            { "kind": "Technique" },
+            { "kind": "Battlefield Skill" },
+            { "kind": "Repeat" }
+          ]
+        }
+      ]
+    }
+  ]
+}

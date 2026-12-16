@@ -1,0 +1,10 @@
+{
+  "character": "orihime",
+  "rotations": [
+    {
+      "name": "Shield Loop",
+      "tags": ["Sustain"],
+      "steps": ["Technique on cooldown", "Swap out", "Ultimate to heal as needed"]
+    }
+  ]
+}

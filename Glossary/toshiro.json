@@ -1,0 +1,11 @@
+{
+  "slug": "toshiro",
+  "terms": {
+    "Ice Blossom": "Ultimate Hyoten Hyakkaso's DMG increases based on Ice Blossoms consumed.",
+    "Tenso Jyurin": "After releasing the Technique Ice Dragon Dive, Toshiro enters Tenso Jyurin, during which his basic attacks are replaced by Ice Dragon Lunge.",
+    "Ice Edge": "A special charge in Bankai state. Reaching 5 stacks release a powerful technique.",
+    "Freeze Point": "Some attacks will inflict Freeze Points on the enemy. At 100 Freeze Points, the enemy will be frozen and become immovable for 2s.",
+    "Build Up": "Releasing the Ultimate Hyoten Hyakkaso consumes all stacks of Build Up. Each stack consumed increases the Ultimate Spirit DMG. If 5 stacks of Build Up are consumed, Toshiro's Spiritual Pressure is instantly filled to maximum at the end of Bankai state.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

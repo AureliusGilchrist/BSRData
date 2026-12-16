@@ -1,0 +1,35 @@
+{
+  "id": "bambi-uryu-candice",
+  "name": "Bambietta Uryu Candice",
+  "group": "general",
+  "rank": 2,
+  "tier": "S",
+  "difficulty": "Easy",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "bambietta-basterbine",
+      "name": "Bambietta Basterbine",
+      "role": "Assault",
+      "damageType": "Finesse",
+      "notes": [""],
+      "swappable": []
+    },
+    {
+      "slug": "uryu-vollstandig",
+      "name": "Uryu Ishida (Vollstandig)",
+      "role": "Tactician",
+      "damageType": "Finesse",
+      "notes": [""],
+      "swappable": []
+    },
+    {
+      "slug": "candice-catnipp",
+      "name": "Candice Catnipp",
+      "role": "Support",
+      "damageType": "Finesse",
+      "notes": [""],
+      "swappable": []
+    }
+  ]
+}

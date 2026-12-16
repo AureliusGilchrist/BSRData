@@ -1,0 +1,35 @@
+{
+  "id": "standard-thrust",
+  "name": "Standard Banner Thrust",
+  "group": "story",
+  "rank": 94,
+  "tier": "C",
+  "difficulty": "Easy",
+  "content": "Story Mode",
+  "members": [
+    {
+      "slug": "ikkaku",
+      "name": "Ikkaku Madarame",
+      "role": "Assault",
+      "damageType": "Thrust",
+      "notes": ["Applies wound on Special Attack"],
+      "swappable": []
+    },
+    {
+      "slug": "tosen",
+      "name": "Kaname Tosen",
+      "role": "Tactician",
+      "damageType": "Thrust",
+      "notes": ["Provides buffs for his team while applying ailment"],
+      "swappable": []
+    },
+    {
+      "slug": "rangiku",
+      "name": "Rangiku Matsumoto",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Off field ailment dmg while buffing ailment and thrust damage"],
+      "swappable": []
+    }
+  ]
+}

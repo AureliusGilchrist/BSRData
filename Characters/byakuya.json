@@ -1,0 +1,269 @@
+{
+  "slug": "byakuya",
+  "name": "Byakuya Kuchiki",
+  "role": "Tactician",
+  "damageType": "Slash",
+  "rarity": "SSR",
+  "color": "Red",
+  "affiliation": "Shinigami",
+  "releaseDate": "21 Nov 2025",
+  "limited": "Permanent",
+  "art": "/Images/byakuya/art.png",
+  "assets": {
+    "portrait": "/Images/byakuya/portrait.png",
+    "nameplate": "/Images/byakuya/nameplate.png",
+    "titlePlate": "/Images/byakuya/title-plate.png",
+    "coreHero": "/Images/byakuya/core-hero.png",
+    "boundarySplash": "/Images/byakuya/boundary-splash.png",
+    "victorySplash": "/Images/byakuya/victory-splash.png",
+    "gachaBanner": "/Images/byakuya/gacha-banner.png",
+    "weaponGachaBanner": "/Images/byakuya/weapon-gacha-banner.png",
+    "weaponBanner": "/Images/byakuya/weapon-banner.png",
+    "coreBanner": "/Images/byakuya/core-banner.png",
+    "showcaseArt": "/Images/byakuya/showcase-art.png",
+    "bossBanner": "/Images/byakuya/boss-banner.png",
+    "combatBust": "/Images/byakuya/combat-bust.png",
+    "awakening": "/Images/byakuya/awakening.png",
+    "avatar": "/Images/byakuya/avatar.png"
+  },
+  "stats": {
+    "atk": "335",
+    "critDamage": "+50%",
+    "critRate": "5%",
+    "def": "325",
+    "hp": "1628"
+  },
+  "weaponStats": {
+    "atk": "201",
+    "def": "118",
+    "hp": "583"
+  },
+  "skills": [
+    {
+      "description": "Byakuya slashes the enemy in front with Senbonzakura up to 4 times, dealing damage equal to 194%~???% of ATK. ~~Dancing Petals~~ Bankai State \n  Byakuya wields the blade formed by sakura petals and attacks the enemy up to 5 times, dealing damage equal to 410%~???% of ATK and accumulating Spiritual Pressure on hit. ~~Piercing Blade~~ In Bankai state, press and hold basic attack when Spiritual Pressure is above 50% \n Byakuya controls the Sakura Blade to release a continuous shockwave on the enemy, consuming Spiritual Pressure over time and dealing damage equal to 594%~???% of ATK. When the attack ends, deals extra damage equal to 360%~???% of ATK. \n While active, pauses all of Byakuya's status timers. Removes Bankai when the attack ends.",
+      "icon": "/Images/byakuya/skill-1.png",
+      "kind": "Basic Attack",
+      "name": "Zanjutsu"
+    },
+    {
+      "description": "Senbonzakura's blade scatters into countless tiny sharp pieces that strike the enemy after 3.5 seconds, dealing damage equal to 287%~???% of ATK. During this time, you can switch on-field characters, and Byakuya will remain on the field until the attack completes. \n While Byakuya's Battlefield Skill is active, releasing this technique grants 4 Battlefield Skill Energy. ~~Absolute Despair~~ Bankai State \n Byakuya controls a massive wave of sakura petals to attack up to 3 times, dealing damage equal to 969% of ATK and accumulating Spiritual Pressure on hit.",
+      "icon": "/Images/byakuya/skill-2.png",
+      "kind": "Technique",
+      "name": "Scatter, Senbonzakura"
+    },
+    {
+      "description": "Byakuya fully splits the blade into tiny blades and strikes multiple times faster than Shikai, dealing damage equal to 264~???% of ATK. He then enters the Bankai state, enhancing both of his basic attacks and techniques. The Bankai state lasts 15s and remains active even if Byakuya is switched out.",
+      "icon": "/Images/byakuya/skill-3.png",
+      "kind": "Ultimate",
+      "name": "Bankai - Senbonsakura Kageyoshi"
+    },
+    {
+      "description": "After countering an attack, Byakuya instantly releases Bakudo to restrain an enemy and follows up with Hado Number 33: Sokatsui, dealing damage equal to ???% of ATK.",
+      "icon": "/Images/byakuya/skill-counter.png",
+      "kind": "Counter",
+      "name": "Counter"
+    },
+    {
+      "description": "~~White Byakuya's Battlefield Skill is active, all teammates' Slash DMG increases by 30%.~~ \n \n Byakuya's Battlefield Skill button will be activated for 2s after any character releases a special attack, technique, or counterattack, but not at any other time. \n Byakuya  transforms fluttering petals into blades and pierces enemies, pinning them to the ground and dealing DMG equal to 159.37% of ATK. \n \n If Byakuya's Battlefield Skill Energy drops to zero after releasing this skill, tap the Battlefield Skill button again to trigger a follow-up attack with the same effect as the 4th strike of basic attack Dancing Petals.",
+      "icon": "/Images/byakuya/skill-bfs.png",
+      "kind": "Battlefield Skill",
+      "name": "Thousand Blade Funeral"
+    },
+    {
+      "description": "Use Flash Step to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Byakuya gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15s.",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": "Flash Step"
+    }
+  ],
+  "corePassives": [
+    {
+      "description": "Releasing the Battlefield Skill, Thousand Blade Funeral, reduces Byakuya's technique cooldown by 1.5 seconds. Each time he releases a technique, he deals 20% more damage with his next Battlefield Skill. This effect lasts 3.5 seconds and stacks up to 4 times.",
+      "icon": "/Images/byakuya/passive-1.png",
+      "name": "Flawless"
+    },
+    {
+      "description": "Byakuya deals 30% more Slash DMG with all of his attacks while he's off-field.",
+      "icon": "/Images/byakuya/passive-2.png",
+      "name": "Noble Dignity"
+    },
+    {
+      "description": "Releasing and Ultimate attack or the Basic Attack Piercing Blade inflicts all enemies with Senka, reducing their slash resistance by 30% for 15 seconds.",
+      "icon": "/Images/byakuya/passive-3.png",
+      "name": "Senka"
+    },
+    {
+      "description": "The Battlefield Skill, Thousand Blade Funeral, inflicts 1 stack of Slaughter on hit. Each stack fo Slaughter reduces the enemy's Slash Resistance by 6% for 15 seconds, stacking up to 4 times.",
+      "icon": "/Images/byakuya/passive-4.png",
+      "name": "Peerless"
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "When Byakuya releases his Ultimate, he immediately gains 30% Spiritual Pressure.",
+      "icon": "/Images/byakuya/boundary-1.png",
+      "level": 1,
+      "name": "Lonely Moon"
+    },
+    {
+      "description": "Each technique released by Byakuya while in Bankai grants him Determination based on the number of successful hits: Each stack of Determination increases all DMG by 2% for 12s. Stacks up to 14 times. When Determination is greater than 8 stacks, Byakuya gains an extra 40% Crit DMG Bonus.",
+      "icon": "/Images/byakuya/boundary-2.png",
+      "level": 2,
+      "name": "Crimson Fade"
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
+      "icon": "/Images/byakuya/boundary-3.png",
+      "level": 3
+    },
+    {
+      "description": "Increases DMG from the techniques Scatter, Senbonzakura and Absolute Despair by 100%.",
+      "icon": "/Images/byakuya/boundary-4.png",
+      "level": 4,
+      "name": "Pride"
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
+      "icon": "/Images/byakuya/boundary-5.png",
+      "level": 5
+    },
+    {
+      "description": "When Byakuya releases Piercing Blade, his Spiritual Pressure consumption rate is reduced by 50%.",
+      "icon": "/Images/byakuya/boundary-6.png",
+      "level": 6,
+      "name": "Fallen Sakura"
+    }
+  ],
+  "recommendedStopBoundary": 0,
+  "recommendedStopBoundaryF2P": 0,
+  "recommendedStopBoundaryP2W": 0,
+  "bondPriority": [],
+  "bestStamp": {
+    "mainStats": "1: Slash DMG > ATK%  •  2: Crit Rate  •  3: ATK% > Ult Charge Rate",
+    "notes": "Tactician who does not provide counters.",
+    "setName": "Mindscape Encroachment (3)",
+    "subStatPriority": "Crit Rate > Crit DMG > ATK% > Ult Charge Rate > Flat ATK"
+  },
+  "builds": [
+    {
+      "label": "Main",
+      "passiveSkills": [
+        "Invigorate",
+        "Restrain"
+      ],
+      "range": "B0W1C1 - B6W5C5",
+      "setName": "Mindscape Encroachment (3)",
+      "setPieces": [
+        {
+          "mainStat": "Slash DMG > ATK%",
+          "slot": 1
+        },
+        {
+          "mainStat": "Crit Rate",
+          "slot": 2
+        },
+        {
+          "mainStat": "ATK% > Ult Charge Rate",
+          "slot": 3
+        }
+      ],
+      "subStatPriority": "Crit Rate > Crit DMG > ATK% > Ult Charge Rate > Flat ATK",
+      "targets": {
+        "ultChargeRate": "Any"
+      }
+    }
+  ],
+  "stamps": {
+    "core": {
+      "ascend1": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 25%",
+        "Battlefield Skill DMG increases by 50%",
+        "Senka passive reduces enemy Slash Resistance by an extra 15%"
+      ],
+      "ascend5": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 50%",
+        "Battlefield Skill DMG increases by 100%",
+        "Senka passive reduces enemy Slash Resistance by an extra 30%"
+      ],
+      "ascend2": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 31.25%",
+        "Battlefield Skill DMG increases by 62.5%",
+        "Senka passive reduces enemy Slash Resistance by an extra 18.75%"
+      ],
+      "ascend3": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 37.5%",
+        "Battlefield Skill DMG increases by 75%",
+        "Senka passive reduces enemy Slash Resistance by an extra 22.5%"
+      ],
+      "ascend4": [
+        "Slash DMG Bonus +8%",
+        "While off-field, Ultimate Energy Charge Rate increases by 43.75%",
+        "Battlefield Skill DMG increases by 87.5%",
+        "Senka passive reduces enemy Slash Resistance by an extra 26.25%"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "coreScope": "self",
+    "weapon": {
+      "ascend1": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +122% DMG"
+      ],
+      "ascend5": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +280% DMG"
+      ],
+      "ascend2": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +161.5% DMG"
+      ],
+      "ascend3": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +201% DMG"
+      ],
+      "ascend4": [
+        "Weapon Stats Boost +50%",
+        "Gains 2 extra Battlefield Skill Energy every time Byakuya releases his Technique",
+        "Increases maximum stacks of Flawless and Peerless passives to 6",
+        "Piercing Blade damage scales progressively over time while active, up to +240.5% DMG"
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponScope": "self",
+    "weaponName": "Shukei Hakuteiken",
+    "weaponRarity": "SSR",
+    "weaponArt": "/Images/byakuya/weapon-stamp.png",
+    "coreArt": "/Images/byakuya/core-stamp.png",
+    "coreName": "All Turn to Dust"
+  },
+  "perfectStamps": [],
+  "tips": [
+    "Byakuya has the easiest battlefield skill to spam; useful in certain events that require battlefield to be  used a certain number of times."
+  ],
+  "rationale": [
+    "As Byakuya's own stamp set does not provide any buffs for the team, White's stamp set is superior."
+  ],
+  "note": "No build guide available on hideoutgacha.com at time of authoring. Tier/role/damage type sourced from the tier list.",
+  "source": null,
+  "wikiSource": "https://bleachsoulresonance.wiki.gg/wiki/Byakuya_Kuchiki"
+}

@@ -1,0 +1,15 @@
+{
+  "character": "renji",
+  "rotations": [
+    {
+      "name": "Standard",
+      "tags": ["Standard"],
+      "steps": [
+        "Technique on cooldown",
+        "Basic Attack",
+        "Special Attack when available",
+        "Ultimate on cooldown"
+      ]
+    }
+  ]
+}

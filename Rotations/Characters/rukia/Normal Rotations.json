@@ -1,0 +1,11 @@
+{
+  "character": "rukia",
+  "rotations": [
+    {
+      "name": "Freeze",
+      "tags": ["Standard"],
+      "steps": ["Battlefield", "Technique", "Ultimate on cooldown", "Battlefield on cooldown"],
+      "notes": "3 buttons"
+    }
+  ]
+}

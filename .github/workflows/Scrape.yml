@@ -3,10 +3,11 @@
 #
 #   1. the wiki scraper (TEXT only: new characters' skill / boundary / passive
 #      text; it downloads no images),
-#   2. curate (rebuilds Characters/Index.json),
+#   2. curate (rebuilds Characters/!index.json; the other folders' indexes are
+#      rebuilt just before the commit),
 #   3. the banner schedule (ScrapeBanners.mjs: each limited character's
 #      banner, dated from the Spanish wiki's Global release date, and the
-#      current banner's end date from AniGacha; then GenerateBannerIndex.mjs),
+#      current banner's end date from AniGacha; then Tools/GenerateBannerIndex.mjs),
 #   4. the language switcher's Spanish text (ScrapeTranslations.mjs ->
 #      Translations/es/).
 #
@@ -57,32 +58,43 @@ jobs:
           go-version: '1.22'
 
       - name: Run scraper (text only)
-        working-directory: ./Scraper
+        working-directory: ./Tools/Scraper
         run: go run .
 
       - name: Run curate
-        working-directory: ./Curate
+        working-directory: ./Tools/Curate
         run: go run .
 
-      # After curate: it reads the roster from Characters/Index.json. Text only.
+      # After curate: it reads the roster from Characters/!index.json. Text only.
       # If anything fails, Banners/ is put back as it was and the character
       # data still gets committed.
       - name: Update the banner schedule
         continue-on-error: true
         run: |
-          if ! { node ScrapeBanners.mjs && node GenerateBannerIndex.mjs; }; then
+          if ! { node Tools/ScrapeBanners.mjs && node Tools/GenerateBannerIndex.mjs; }; then
             echo "::warning::The banner schedule couldn't be updated; Banners/ is left as it was."
             git checkout -- Banners
             git clean -fdq -- Banners
             exit 1
           fi
 
-      # After curate: it reads the roster from Characters/Index.json. Text only,
+      # After curate: it reads the roster from Characters/!index.json. Text only,
       # and a character it can't fetch keeps its old file. If the whole step
       # fails, the character data above still gets committed.
       - name: Scrape translations (Spanish wiki text)
         continue-on-error: true
-        run: node ScrapeTranslations.mjs
+        run: node Tools/ScrapeTranslations.mjs
+
+      # The other !index.json files, so a team or rotation file added by hand
+      # shows up even if nobody ran the generators. A file that doesn't pass
+      # their checks leaves that index as it was and fails only this step.
+      - name: Rebuild the other indexes
+        continue-on-error: true
+        run: |
+          failed=0
+          node Tools/GenerateTeamIndex.mjs || failed=1
+          node Tools/GenerateIndexes.mjs || failed=1
+          exit $failed
 
       - name: Commit refreshed data
         id: commit
@@ -90,11 +102,11 @@ jobs:
           git config user.name "bsrdata-bot"
           git config user.email "bsrdata-bot@users.noreply.github.com"
           # Characters/ holds the per-character JSON (text from the scraper)
-          # and Index.json from curate. Data/ is the hand-maintained
-          # aggregates. Translations/ is the language switcher's text.
+          # and !index.json from curate. The other folders only change here
+          # when their !index.json does. Translations/ is the language switcher's text.
           # Banners/ is the banner schedule. Artwork/ is git-ignored, and
           # artwork links are added by the site's build, not here.
-          git add Characters Data Translations Banners
+          git add Characters Data Translations Banners Teams Rotations Glossary StampSets Contributors
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"

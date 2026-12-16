@@ -1,0 +1,35 @@
+{
+  "id": "pantera-mono",
+  "name": "Pantera Strike Team",
+  "group": "general",
+  "rank": 7,
+  "tier": "S",
+  "difficulty": "Medium",
+  "content": "Co-op / Guild Boss / Events",
+  "members": [
+    {
+      "slug": "soi-fon",
+      "name": "Soi Fon",
+      "role": "Tactician",
+      "damageType": "Strike",
+      "notes": ["Two rotation Tactician."],
+      "swappable": []
+    },
+    {
+      "slug": "grimmjow-pantera",
+      "name": "Grimmjow (Pantera)",
+      "role": "Assault",
+      "damageType": "Strike",
+      "notes": ["Trigger Lacerate as often as possible"],
+      "swappable": []
+    },
+    {
+      "slug": "mayuri",
+      "name": "Kurotsuchi Mayuri",
+      "role": "Support",
+      "damageType": "Thrust",
+      "notes": ["Low field time support"],
+      "swappable": []
+    }
+  ]
+}

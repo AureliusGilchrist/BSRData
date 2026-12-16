@@ -1,0 +1,9 @@
+{
+  "slug": "rangiku",
+  "terms": {
+    "Haineko Mark": "Rangiku's attacks inflict Haineko Mark on enemies. When any teammate releases a special attack or technique, clusters of auto-attacking Ash Blades are generated based on the number of nearby enemies inflicted with Haineko Mark.",
+    "Ash Blade": "Rangiku's attacks inflict Haineko Mark on enemies. When any teammate releases a special attack or technique, clusters of auto-attacking Ash Blades are generated based on the number of nearby enemies inflicted with Haineko Mark.",
+    "Haineko's Assist": "All characters in the team take 10% less damage.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

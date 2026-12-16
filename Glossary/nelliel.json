@@ -1,0 +1,12 @@
+{
+  "slug": "nelliel",
+  "terms": {
+    "Verde Rush": "Upon triggering, deals Ailment DMG to the enemy and applies one stack of Verde Rush Mark.  Each stack of Verde Rush Mark reduces the target's Ailment Resistance.",
+    "Battle Will": "Generated through various attack types. While in Resurreccion, consume these points to release Enhanced Special Attacks, Enhanced Techniques, and Manual Counterattacks.",
+    "Friendship": "Energy required to release the Battlefield Skill: Cero Sincretico.",
+    "Build Up": "Granted after releasing Battlefield Skill: Cero Sincretico. Releasing Special Attack: Instant Conclusion during this state automatically triggers the next teammate's counterattack upon their first switch-in.",
+    "Verde Rush Point": "Every 100 points of Verde Rush accumulated on an enemy will trigger a Verde Rush effect, dealing Ailment DMG and applying a stack of Verde Rush Mark. Each stack of Verde Rush Mark reduces the target's Ailment Resistance.",
+    "Iron Body": "Grant a powerful Super Armor that prevents hit stun and renders the character immune to all forms of control effects.",
+    "True Time Freeze": "Pauses time countdown of the stage. Timers for all buffs and states on characters and enemies will be stopped."
+  }
+}

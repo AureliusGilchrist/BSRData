@@ -1,0 +1,13 @@
+{
+  "team": "bambi-team",
+  "route": "P2W",
+  "rotations": [
+    {
+      "name": "Bambietta Team",
+      "tags": ["Boss"],
+      "video": "https://www.youtube.com/watch?v=_bF7HMNQZ4s",
+      "steps": [""],
+      "footnote": ""
+    }
+  ]
+}

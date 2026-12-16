@@ -1,0 +1,35 @@
+{
+  "id": "f2pspirit-team",
+  "name": "F2P Spirit Team",
+  "group": "frenzy-feast",
+  "rank": 49,
+  "tier": "B",
+  "difficulty": "Easy",
+  "content": "Frenzy Feast",
+  "members": [
+    {
+      "slug": "ulquiorra",
+      "name": "Ulquiorra Shifar (SR+)",
+      "role": "Assault",
+      "damageType": "Spirit",
+      "notes": ["Free unit"],
+      "swappable": ["ururu"]
+    },
+    {
+      "slug": "aizen",
+      "name": "Sosuke Aizen",
+      "role": "Tactician",
+      "damageType": "Spirit",
+      "notes": ["B1 minimum."],
+      "swappable": ["rukia"]
+    },
+    {
+      "slug": "szayelaporro",
+      "name": "Szayelaporro Granz",
+      "role": "Support",
+      "damageType": "Spirit",
+      "notes": ["Low field time support."],
+      "swappable": ["kisuke", "momo"]
+    }
+  ]
+}

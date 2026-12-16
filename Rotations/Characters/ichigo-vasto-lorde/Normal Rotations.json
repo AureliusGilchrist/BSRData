@@ -1,0 +1,31 @@
+{
+  "character": "ichigo-vasto-lorde",
+  "rotations": [
+    {
+      "name": "150% Ult Charge",
+      "tags": ["Sustain", "Boss"],
+      "steps": [
+        "Technique",
+        "Bankai Kisuke Technique",
+        "White Special Attack into Technique",
+        "Counter with Bankai Kisuke, Ultimate into Technique and Special Attack",
+        "Swap VL from backline, finish the combo chain into Technique",
+        "Special Attack",
+        "Manual Counter into basic attack combo",
+        "Special Attack",
+        "Battlefield",
+        "White Special Attack into Manual Counter into Technique",
+        "Counter with VL",
+        "Technique",
+        "Battlefield",
+        "White Ultimate",
+        "Bankai Kisuke Special Attack into Ultimate, re-enter Ultimate",
+        "Swap VL from backline, finish combo chain into Special Attack",
+        "White Ultimate into Special Attack",
+        "Counter with VL",
+        "Enhanced Technique into Ultimate followed by Enhanced Ultimate"
+      ],
+      "notes": "Similar playstyle to Kenny, but will require basic attack spam in addition to quickswaps."
+    }
+  ]
+}
