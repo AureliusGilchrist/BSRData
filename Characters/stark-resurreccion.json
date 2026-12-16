@@ -10,19 +10,37 @@
   "art": "",
   "skills": [
     {
-      "description": "",
+      "description": "Stark suppresses enemies at close range with his two guns and fires continuously, dealing a total of 176% of ATK across 5 hits and building Spiritual Pressure. On the third hit of the Basic Attack, press and hold Basic Attack to release the Special Attack - Disparo Supresivo. \n ~~Disparo Supresivo~~ Special Attack \n Stark fires a continuous stream of suppressive shots at the enemy, each hit dealing damage equal to 18% of ATK and building Spiritual Pressure. Keep holding Basic Attack to keep firing; releasing it unleashes the Special Attack - Disparo Final. While Stark has Spiritual Power, this skill grants 12 Battlefield Skill Energy. \n ~~Disparo Final~~ Special Attack \n After a brief charge, Stark fires a powerful Cero at the enemy, dealing damage equal to 60% of ATK and building Spiritual Pressure. While Stark has Spiritual Power, this skill grants 4 Battlefield Skill Energy. \n ~~Disparo Oscilante~~ Special Attack \n (Tap Basic Attack after a Dodge.) Stark moves at high speed while firing continuously, dealing damage equal to 148% of ATK and building Spiritual Pressure. While it is being released, tap or hold Basic Attack to link into the third hit of the Basic Attack. \n ~~Empuñando espadas dobles~~ Basic Attack \n (In the Manada state) Stark wields two spirit swords, dealing a total of 160% of ATK across 3 hits. After the third hit, if Stark has more than 0 Stock del lobo de llama azul, keep tapping Basic Attack to link into the Basic Attack - Combo del lobo de llama azul, extending the Basic Attack to 6 hits in total; or tap Technique to release Asalto del lobo de llama azul. \n ~~Combo del lobo de llama azul~~ Basic Attack \n (In the Manada state) Stark swings his twin swords as the wolves attack alongside him, then sets off an explosion, consuming 4 Stock del lobo de llama azul and dealing a total of 266% of ATK across the next 3 hits. After the third hit, if Stark has more than 0 Stock del lobo de llama azul, tap Technique to release Asalto del lobo de llama azul and gain Battlefield Skill Energy. Damage dealt by the Lobo de llama azul counts as Thrust DMG.",
       "icon": "",
       "kind": "Basic Attack",
-      "name": ""
+      "name": "Vamos, Lillinet"
     },
     {
-      "description": "",
+      "description": "Stark fires several shots while moving at high speed, then leaps high and fires a powerful shot, dealing a total of 220% of ATK and building Spiritual Pressure. While it is being released, tap or hold Basic Attack to link into the third hit of the Basic Attack. While Stark has Spiritual Power, this skill grants 17 Battlefield Skill Energy. \n ~~Recargar y Recargar Cero~~ Enhanced Technique \n After a brief charge, Stark fires a powerful Cero that consumes all of his Spiritual Pressure, dealing damage equal to 240% of ATK and refilling his Spiritual Power to its cap. He also gains 35 Battlefield Skill Energy, then applies Bloqueo to the target and increases the entire team's Ailment Mastery by 25% for 35 seconds. The first time a teammate enters the field within 8 seconds of this attack, that teammate's Counter is released automatically; this Counter's damage reduction and Spiritual Pressure gain are reduced by 50%. \n ~~Lanzar girando hacia abajo~~ Technique \n (In the Manada state) Stark sweeps a wide area with his spirit sword, then leaps up and stabs downward, dealing damage equal to 236% of ATK. Afterward, if Stark has more than 0 Stock del lobo de llama azul, tap Technique to release Asalto del lobo de llama azul. \n ~~Asalto del lobo de llama azul~~ Enhanced Technique \n (In the Manada state) Stark orders a pack of wolves to make a series of raids on the enemy, then sets off an explosion, consuming 8 Stock del lobo de llama azul, dealing damage equal to 400% of ATK and gaining 20 Battlefield Skill Energy. Damage dealt by the Lobo de llama azul counts as Thrust DMG.",
+      "icon": "",
+      "kind": "Technique",
+      "name": "¡Expulsión a alta velocidad!"
+    },
+    {
+      "description": "Resolved to unleash his own power, Stark splits his soul into fierce wolves, dealing damage equal to 360% of ATK, turns his twin guns into spirit swords and enters the Manada state. On entering it, he gains 24 stacks of Cuerpo de lobo de llama azul. Once while in this state, tap Counter to actively release a Counter and gain Luchar juntos. While Stark holds Luchar juntos, the first time you switch teammates within 8 seconds, Luchar juntos is consumed to automatically release that teammate's Counter; this Counter's damage reduction and Spiritual Pressure gain are reduced by 50%. \n ~~Combo de entierro de lobo de llama azul~~ Ultimate \n (In the Manada state) Stark summons a pack of wolves that charges the enemy and sets off a huge explosion, dealing damage equal to 2380% of ATK, clearing all of his Stock del lobo de llama azul and returning him to his normal state.",
+      "icon": "",
+      "kind": "Ultimate",
+      "name": "¡Vamos, Stark!"
+    },
+    {
+      "description": "After raising his two guns to block the enemy's attack, Stark quickly closes in to counterattack and fires a powerful Cero, dealing damage equal to 568% of ATK and applying Bloqueo. \n ~~Estocada~~ Counter \n (In the Manada state) After blocking the enemy's attack, Stark lunges fiercely at the enemy, then performs a spinning slash, dealing damage equal to 568% of ATK. Afterward, the target's resistencia al estallido is reduced by 15% for 30 seconds.",
       "icon": "",
       "kind": "Counter",
       "name": ""
     },
     {
-      "description": "",
+      "description": "While Stark's Battlefield Skill is active, the Ailment Penetration of every character on the team increases by 40%. In his normal state, Stark gains Battlefield Skill Energy from some of the attacks that consume Spiritual Power; in the Manada state, he gains it by consuming Stock del lobo de llama azul. \n ~~Ataque en cadena~~ Battlefield Skill \n When another teammate deals Ailment DMG or applies an Ailment, Stark's Ataque en cadena triggers, consuming 2 Spiritual Power, dealing damage equal to 140% of ATK and gaining 24 Battlefield Skill Energy. Ataque en cadena can't trigger while Battlefield Skill Energy is full. \n ~~Cero de recarga ilimitada~~ Battlefield Skill \n Stark draws on his Spiritual Power and rains Ceros down on the enemy. The entire team gains Thrust Mastery +30% for 30 seconds; the attack deals damage equal to 1440% of ATK and applies Bloqueo to the target. Stark then enters the Recarga Infinita state for 6.5 seconds: his Technique cooldown drops to 2.2 seconds, he can't gain Battlefield Skill Energy, and his attacks no longer consume Spiritual Power. With three different roles on the team, the Thrust Mastery bonus rises to 60%. \n ~~Blitz del lobo de llama azul~~ Battlefield Skill \n (In the Manada state) Stark summons a pack of wolves that makes a swift attack on the enemy and sets off an explosion, consuming 2 Cuerpo de lobo de llama azul, dealing damage equal to 180% of ATK and gaining 20 Battlefield Skill Energy. Damage dealt by the Lobo de llama azul counts as Thrust DMG. \n ~~Decidido a atacar~~ Battlefield Skill \n (In the Manada state) Stark steels his resolve and unleashes a powerful slash. The entire team gains Determinación: Thrust Mastery +30% for 30 seconds. The attack then deals damage equal to 2560% of ATK. With three different roles on the team, the Thrust Mastery bonus rises to 60%.",
+      "icon": "",
+      "kind": "Battlefield Skill",
+      "name": "¡Somos dos personas en un solo ser!"
+    },
+    {
+      "description": "Use a Dodge to avoid an enemy attack just before it hits. A Perfect Dodge inflicts True Time Freeze on the enemy for 1.5 seconds and increases Stark's ASPD by 15% and Movement Speed by 25% for 4 seconds. Cooldown: 15 seconds. While it is being released, tapping Basic Attack in his normal state releases the Special Attack - Disparo Oscilante.",
       "icon": "/Images/_shared/skill-dodge.svg",
       "kind": "Dodge",
       "name": ""
@@ -30,29 +48,29 @@
   ],
   "corePassives": [
     {
-      "description": "",
+      "description": "Stark's Enhanced Techniques and Battlefield Skills apply Bloqueo to enemies. An enemy under Bloqueo takes increased Ailment DMG, based on Stark's Ailment DMG Bonus: each 1% of Ailment DMG Bonus makes Bloqueo increase the Ailment DMG the enemy takes by 0.22%, up to 20%. Stark gains Spiritual Power by releasing Enhanced Techniques, up to 25 points. While his Spiritual Power is above 0, every Cero Stark fires from his twin guns consumes Spiritual Power and deals Thrust DMG.",
       "icon": "",
-      "name": ""
+      "name": "Recarga psíquica"
     },
     {
-      "description": "",
+      "description": "Increases Thrust DMG dealt by Stark by 11.25%.",
       "icon": "",
-      "name": ""
+      "name": "Golpe Final"
     },
     {
-      "description": "",
+      "description": "For each other Thrust character on the team, Stark's ATK increases by 15%. If that Thrust teammate is an Arrancar or a Hollow, the bonus is increased by 50%.",
       "icon": "",
-      "name": ""
+      "name": "Refugio"
     },
     {
-      "description": "",
+      "description": "On entering battle, any Crit Rate above 100% is converted into Ailment Mastery at a 1:1.5 ratio, up to 22.5% Ailment Mastery.",
       "icon": "",
-      "name": ""
+      "name": "Hacer todo lo posible"
     }
   ],
   "boundaries": [
     {
-      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Ataque combinado: the Valor de energía espiritual it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blitz del lobo de llama azul: the Stock del lobo de llama azul it consumes and the damage it deals are doubled.",
+      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Ataque combinado: the Spiritual Power it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blitz del lobo de llama azul: the Stock del lobo de llama azul it consumes and the damage it deals are doubled.",
       "icon": "",
       "level": 1
     },

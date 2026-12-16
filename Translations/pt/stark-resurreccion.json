@@ -1,0 +1,85 @@
+{
+  "slug": "stark-resurreccion",
+  "lang": "pt",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Vamos, Lillinet",
+      "description": "Stark suprime os inimigos a curta distância com suas duas armas e dispara continuamente, causando dano total igual a 176% do ATK em 5 golpes e ganhando Pressão Espiritual. No terceiro golpe do Ataque Básico, mantenha pressionado o Ataque Básico para liberar o Ataque Especial - Disparo Supresivo. \n ~~Disparo Supresivo~~ Ataque Especial \n Stark dispara uma sequência contínua de tiros supressivos contra o inimigo; cada acerto causa dano igual a 18% do ATK e gera Pressão Espiritual. Continue segurando o Ataque Básico para seguir disparando; ao soltar, libera o Ataque Especial - Disparo Final. Enquanto Stark tiver Poder Espiritual, esta habilidade concede 12 de Energia de Habilidade de Campo. \n ~~Disparo Final~~ Ataque Especial \n Após uma breve carga, Stark dispara um poderoso Cero contra o inimigo, causando dano igual a 60% do ATK e ganhando Pressão Espiritual. Enquanto Stark tiver Poder Espiritual, esta habilidade concede 4 de Energia de Habilidade de Campo. \n ~~Disparo Oscilante~~ Ataque Especial \n (Toque no Ataque Básico após uma Esquiva.) Stark se move em alta velocidade enquanto dispara continuamente, causando dano igual a 148% do ATK e ganhando Pressão Espiritual. Durante a execução, toque ou segure o Ataque Básico para emendar no terceiro golpe do Ataque Básico. \n ~~Empuñando espadas dobles~~ Ataque Básico \n (No estado Manada) Stark empunha duas espadas espirituais, causando dano total igual a 160% do ATK em 3 golpes. Após o terceiro golpe, se Stark tiver mais de 0 Stock del lobo de llama azul, continue tocando no Ataque Básico para emendar no Ataque Básico - Combo del lobo de llama azul, estendendo o Ataque Básico para 6 golpes no total; ou toque na Técnica para liberar Asalto del lobo de llama azul. \n ~~Combo del lobo de llama azul~~ Ataque Básico \n (No estado Manada) Stark brande suas espadas gêmeas enquanto os lobos atacam ao seu lado e então provoca uma explosão, consumindo 4 Stock del lobo de llama azul e causando dano total igual a 266% do ATK nos 3 golpes seguintes. Após o terceiro golpe, se Stark tiver mais de 0 Stock del lobo de llama azul, toque na Técnica para liberar Asalto del lobo de llama azul e ganhar Energia de Habilidade de Campo. O dano causado pelo Lobo de llama azul conta como Dano de Perfuração.",
+      "en": "d28946e3"
+    },
+    "Technique": {
+      "name": "¡Expulsión a alta velocidad!",
+      "description": "Stark dispara várias vezes enquanto se move em alta velocidade, depois salta alto e dispara um tiro poderoso, causando dano total igual a 220% do ATK e ganhando Pressão Espiritual. Durante a execução, toque ou segure o Ataque Básico para emendar no terceiro golpe do Ataque Básico. Enquanto Stark tiver Poder Espiritual, esta habilidade concede 17 de Energia de Habilidade de Campo. \n ~~Recargar y Recargar Cero~~ Técnica Aprimorada \n Após uma breve carga, Stark dispara um poderoso Cero que consome toda a sua Pressão Espiritual, causando dano igual a 240% do ATK e recarregando seu Poder Espiritual até o limite. Ele também ganha 35 de Energia de Habilidade de Campo, depois aplica Bloqueo ao alvo e aumenta a Maestria de Estado de toda a equipe em 25% por 35 segundos. Na primeira vez que um aliado entrar em campo dentro de 8 segundos após este ataque, o Contra-ataque desse aliado é liberado automaticamente; a redução de dano e o ganho de Pressão Espiritual desse Contra-ataque são reduzidos em 50%. \n ~~Lanzar girando hacia abajo~~ Técnica \n (No estado Manada) Stark varre uma ampla área com sua espada espiritual, depois salta e golpeia para baixo, causando dano igual a 236% do ATK. Em seguida, se Stark tiver mais de 0 Stock del lobo de llama azul, toque na Técnica para liberar Asalto del lobo de llama azul. \n ~~Asalto del lobo de llama azul~~ Técnica Aprimorada \n (No estado Manada) Stark ordena que uma matilha de lobos faça uma série de investidas contra o inimigo e então provoca uma explosão, consumindo 8 Stock del lobo de llama azul, causando dano igual a 400% do ATK e ganhando 20 de Energia de Habilidade de Campo. O dano causado pelo Lobo de llama azul conta como Dano de Perfuração.",
+      "en": "5574bf36"
+    },
+    "Ultimate": {
+      "name": "¡Vamos, Stark!",
+      "description": "Decidido a liberar seu próprio poder, Stark divide sua alma em lobos ferozes, causando dano igual a 360% do ATK, transforma suas armas gêmeas em espadas espirituais e entra no estado Manada. Ao entrar nele, ganha 24 acúmulos de Cuerpo de lobo de llama azul. Uma vez durante este estado, toque no Contra-ataque para liberar ativamente um Contra-ataque e ganhar Luchar juntos. Enquanto Stark tiver Luchar juntos, na primeira vez que você trocar de aliado dentro de 8 segundos, Luchar juntos é consumido para liberar automaticamente o Contra-ataque desse aliado; a redução de dano e o ganho de Pressão Espiritual desse Contra-ataque são reduzidos em 50%. \n ~~Combo de entierro de lobo de llama azul~~ Ultimate \n (No estado Manada) Stark invoca uma matilha de lobos que investe contra o inimigo e provoca uma enorme explosão, causando dano igual a 2380% do ATK, esgotando todo o seu Stock del lobo de llama azul e voltando ao estado normal.",
+      "en": "78ef2fce"
+    },
+    "Battlefield Skill": {
+      "name": "¡Somos dos personas en un solo ser!",
+      "description": "Enquanto a Habilidade de Campo de Stark estiver ativa, a Penetração de Estado de todos os personagens da equipe aumenta em 40%. No estado normal, Stark ganha Energia de Habilidade de Campo com alguns dos ataques que consomem Poder Espiritual; no estado Manada, ganha consumindo Stock del lobo de llama azul. \n ~~Ataque en cadena~~ Habilidade de Campo \n Quando outro aliado causa Dano de Estado ou aplica um Estado, o Ataque en cadena de Stark é ativado, consumindo 2 de Poder Espiritual, causando dano igual a 140% do ATK e ganhando 24 de Energia de Habilidade de Campo. Ataque en cadena não pode ser ativado enquanto a Energia de Habilidade de Campo estiver cheia. \n ~~Cero de recarga ilimitada~~ Habilidade de Campo \n Stark concentra seu Poder Espiritual e faz chover Ceros sobre o inimigo. Toda a equipe ganha Maestria de Perfuração +30% por 30 segundos; o ataque causa dano igual a 1440% do ATK e aplica Bloqueo ao alvo. Em seguida, Stark entra no estado Recarga Infinita por 6.5 segundos: a recarga de sua Técnica cai para 2.2 segundos, ele não pode ganhar Energia de Habilidade de Campo e seus ataques deixam de consumir Poder Espiritual. Com três funções diferentes na equipe, o bônus de Maestria de Perfuração sobe para 60%. \n ~~Blitz del lobo de llama azul~~ Habilidade de Campo \n (No estado Manada) Stark invoca uma matilha de lobos que faz um ataque rápido contra o inimigo e provoca uma explosão, consumindo 2 Cuerpo de lobo de llama azul, causando dano igual a 180% do ATK e ganhando 20 de Energia de Habilidade de Campo. O dano causado pelo Lobo de llama azul conta como Dano de Perfuração. \n ~~Decidido a atacar~~ Habilidade de Campo \n (No estado Manada) Stark firma sua determinação e desfere um corte poderoso. Toda a equipe ganha Determinación: Maestria de Perfuração +30% por 30 segundos. Em seguida, o ataque causa dano igual a 2560% do ATK. Com três funções diferentes na equipe, o bônus de Maestria de Perfuração sobe para 60%.",
+      "en": "2375d704"
+    },
+    "Counter": {
+      "description": "Depois de erguer suas duas armas para bloquear o ataque do inimigo, Stark se aproxima rapidamente para contra-atacar e dispara um poderoso Cero, causando dano igual a 568% do ATK e aplicando Bloqueo. \n ~~Estocada~~ Contra-ataque \n (No estado Manada) Depois de bloquear o ataque do inimigo, Stark avança ferozmente contra o inimigo e executa um corte giratório, causando dano igual a 568% do ATK. Em seguida, a resistencia al estallido do alvo é reduzida em 15% por 30 segundos.",
+      "en": "82aa8d66"
+    },
+    "Dodge": {
+      "description": "Use a Esquiva para evitar um ataque inimigo logo antes de acertar. Uma Esquiva Perfeita aplica Congelamento Temporal Verdadeiro ao inimigo por 1.5 segundos e aumenta a velocidade de ataque de Stark em 15% e a velocidade de movimento em 25% por 4 segundos. Recarga: 15 segundos. Durante a execução, tocar no Ataque Básico no estado normal libera o Ataque Especial - Disparo Oscilante.",
+      "en": "207656a8"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "Aumenta a Taxa Crít. em 20%. \n Aprimora a Habilidade de Campo - Ataque combinado: o Poder Espiritual consumido e o dano causado são dobrados. \n Aprimora a Habilidade de Campo - Blitz del lobo de llama azul: o Stock del lobo de llama azul consumido e o dano causado são dobrados.",
+      "en": "e8c7c236"
+    },
+    "2": {
+      "description": "Quando qualquer membro da equipe causa Dano de Estado a um inimigo sob Bloqueo, esse dano ignora 30% da DEF do alvo.",
+      "en": "67646d81"
+    },
+    "3": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate, Contra-ataque e Habilidade de Campo em 2.",
+      "en": "03b365b1"
+    },
+    "4": {
+      "description": "Aumenta o Dano Crít. em 40%. \n No estado Manada, o dano causado por Llama de lobo azul aumenta em 60%.",
+      "en": "f6792078"
+    },
+    "5": {
+      "description": "Aumenta o nível de Ataque Básico, Técnica, Ultimate, Contra-ataque e Habilidade de Campo em 2.",
+      "en": "03b365b1"
+    },
+    "6": {
+      "description": "Aumenta a Maestria de Estado em 10%. \n Após liberar a Ultimate - Vamos, Stark, os lobos atacam imediatamente, causando dano igual a 2000% do ATK. \n Aprimora a Passiva de Núcleo - Recarga psíquica: o limite do bônus de Dano de Estado de Bloqueo aumenta em mais 20%.",
+      "en": "5920433d"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Recarga psíquica",
+      "description": "As Técnicas Aprimoradas e as Habilidades de Campo de Stark aplicam Bloqueo aos inimigos. Um inimigo sob Bloqueo sofre mais Dano de Estado, conforme o Bônus de Dano de Estado de Stark: cada 1% de Bônus de Dano de Estado faz o Bloqueo aumentar o Dano de Estado sofrido pelo inimigo em 0.22%, até 20%. Stark ganha Poder Espiritual ao liberar Técnicas Aprimoradas, até 25 pontos. Enquanto seu Poder Espiritual estiver acima de 0, todo Cero que Stark dispara com suas armas gêmeas consome Poder Espiritual e causa Dano de Perfuração.",
+      "en": "aa70934f"
+    },
+    {
+      "name": "Golpe Final",
+      "description": "Aumenta o Dano de Perfuração causado por Stark em 11.25%.",
+      "en": "b154c1ae"
+    },
+    {
+      "name": "Refugio",
+      "description": "Para cada outro personagem de Perfuração na equipe, o ATK de Stark aumenta em 15%. Se esse aliado de Perfuração for um Arrancar ou um Hollow, o bônus aumenta em 50%.",
+      "en": "694a0699"
+    },
+    {
+      "name": "Hacer todo lo posible",
+      "description": "Ao entrar em batalha, toda Taxa Crít. acima de 100% é convertida em Maestria de Estado na proporção de 1:1.5, até 22.5% de Maestria de Estado.",
+      "en": "a3cfa8a5"
+    }
+  ]
+}

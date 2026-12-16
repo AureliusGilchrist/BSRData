@@ -9,7 +9,9 @@
 #      banner, dated from the Spanish wiki's Global release date, and the
 #      current banner's end date from AniGacha; then Tools/GenerateBannerIndex.mjs),
 #   4. the language switcher's Spanish text (ScrapeTranslations.mjs ->
-#      Translations/es/).
+#      Translations/es/),
+#   5. which shared picture a core passive with no file of its own uses
+#      (MatchSharedPictures.mjs -> Data/SharedPictures.json; text only).
 #
 # Artwork links are not made here and never committed (the owner's choice,
 # 2026-12-15). The site repo's Deploy workflow runs LinkMedia.mjs on its own
@@ -84,6 +86,14 @@ jobs:
       - name: Scrape translations (Spanish wiki text)
         continue-on-error: true
         run: node Tools/ScrapeTranslations.mjs
+
+      # After the translations: it finds each character's wiki page from
+      # Translations/es/. Writes only Data/SharedPictures.json, which the
+      # site's build reads to give a passive with no picture of its own the
+      # identical shared one. If it fails, the rest still gets committed.
+      - name: Match shared passive pictures
+        continue-on-error: true
+        run: node Tools/MatchSharedPictures.mjs
 
       # The other !index.json files, so a team or rotation file added by hand
       # shows up even if nobody ran the generators. A file that doesn't pass

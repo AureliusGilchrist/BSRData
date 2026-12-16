@@ -1,0 +1,12 @@
+{
+  "stark": {
+    "passive-2": "/Images/bambietta-basterbine/passive-3.png",
+    "passive-3": "/Images/bambietta-basterbine/passive-2.png",
+    "passive-4": "/Images/bambietta-basterbine/passive-4.png"
+  },
+  "stark-resurreccion": {
+    "passive-2": "/Images/bambietta-basterbine/passive-2.png",
+    "passive-3": "/Images/bambietta-basterbine/passive-3.png",
+    "passive-4": "/Images/bambietta-basterbine/passive-4.png"
+  }
+}

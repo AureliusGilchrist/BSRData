@@ -110,6 +110,9 @@ All in `Tools/`:
   AniGacha (text only).
 - `ScrapeTranslations.mjs`, `MachineTranslations.mjs`: the language switcher's
   text, see `Translations/README.md`.
+- `MatchSharedPictures.mjs`: for a core passive with no picture of its own,
+  finds the identical shared picture another character already has (from the
+  Spanish wiki) and lists it in `Data/SharedPictures.json` for `LinkMedia.mjs`.
 - `SyncMedia.mjs`: publishes `Artwork/` to the media site / fetches it back.
 - `NameArtwork.mjs`: gives art in the game's own file names its role names too
   (copies; see "The game's own file names"). Publishing does this by itself.
@@ -190,6 +193,14 @@ wiki's. The banner on right now gets its end date from AniGacha's "current
 banner" box. It never changes a date that's already there and never deletes a
 banner; disagreements are printed in the run's log. Its picture is the
 character's `gacha-banner.*`, linked at build time.
+
+**Shared passive pictures fill themselves in.** Passives 2–4 mostly use a
+few pictures the game shares between characters, and a new character's art
+usually has only passive 1. `Tools/MatchSharedPictures.mjs` downloads the
+wiki's picture for each passive that has no file of its own, finds the media
+site's byte-identical copy (the site's shared pictures came from the wiki),
+and records it in `Data/SharedPictures.json`. The site's build links it like
+any other picture; a character's own file always wins.
 
 Artwork links are not part of it: see "Linking files" below.
 

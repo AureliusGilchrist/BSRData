@@ -1,0 +1,85 @@
+{
+  "slug": "stark-resurreccion",
+  "lang": "ja",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Vamos, Lillinet",
+      "description": "スタークは二丁の銃で近距離の敵を制圧しながら連射し、5ヒットで合計攻撃力の176%のダメージを与え、霊圧を獲得する。通常攻撃の三段目で通常攻撃を長押しすると、特殊攻撃「Disparo Supresivo」を放つ。\n~~Disparo Supresivo~~特殊攻撃\nスタークは敵に向けて制圧射撃を連続で行い、命中ごとに攻撃力の18%のダメージを与え、霊圧を獲得する。通常攻撃を押し続けると射撃が続き、離すと特殊攻撃「Disparo Final」を放つ。霊力を持っている間、このスキルを使うと戦場スキルエネルギーを12獲得する。\n~~Disparo Final~~特殊攻撃\nスタークは短くチャージした後、敵に強力な虚閃を放ち、攻撃力の60%のダメージを与え、霊圧を獲得する。霊力を持っている間、このスキルを使うと戦場スキルエネルギーを4獲得する。\n~~Disparo Oscilante~~特殊攻撃\n（回避後に通常攻撃をタップ）スタークは高速で移動しながら連射し、攻撃力の148%のダメージを与え、霊圧を獲得する。発動中に通常攻撃をタップまたは長押しすると、通常攻撃の三段目につながる。\n~~Empuñando espadas dobles~~通常攻撃\n（Manada状態）スタークは二振りの霊刀を振るい、3ヒットで合計攻撃力の160%のダメージを与える。三段目の後、Stock del lobo de llama azulが0より多ければ、通常攻撃をタップし続けると通常攻撃「Combo del lobo de llama azul」につながり、通常攻撃が合計6段に延長される。または戦技をタップしてAsalto del lobo de llama azulを放つ。\n~~Combo del lobo de llama azul~~通常攻撃\n（Manada状態）スタークは双剣を振るい、狼たちと連携して攻撃した後に爆発を起こし、Stock del lobo de llama azulを4消費して、続く3ヒットで合計攻撃力の266%のダメージを与える。三段目の後、Stock del lobo de llama azulが0より多ければ、戦技をタップしてAsalto del lobo de llama azulを放ち、戦場スキルエネルギーを獲得する。Lobo de llama azulによるダメージは刺突ダメージとして扱われる。",
+      "en": "d28946e3"
+    },
+    "Technique": {
+      "name": "¡Expulsión a alta velocidad!",
+      "description": "スタークは高速で移動しながら何度も射撃し、高く跳び上がって強力な一撃を放ち、合計攻撃力の220%のダメージを与え、霊圧を獲得する。発動中に通常攻撃をタップまたは長押しすると、通常攻撃の三段目につながる。霊力を持っている間、このスキルを使うと戦場スキルエネルギーを17獲得する。\n~~Recargar y Recargar Cero~~強化戦技\nスタークは短くチャージした後、霊圧をすべて消費して強力な虚閃を放ち、攻撃力の240%のダメージを与え、霊力を上限まで回復する。さらに戦場スキルエネルギーを35獲得し、対象にBloqueoを付与し、チーム全体の異常熟練を35秒間25%上昇させる。この攻撃から8秒以内に味方が初めてフィールドに入ると、その味方のカウンターが自動で発動する。このカウンターのダメージ軽減効果と霊圧獲得量は50%減少する。\n~~Lanzar girando hacia abajo~~戦技\n（Manada状態）スタークは霊刀で広範囲を薙ぎ払い、跳び上がって下へ突き刺し、攻撃力の236%のダメージを与える。その後、Stock del lobo de llama azulが0より多ければ、戦技をタップしてAsalto del lobo de llama azulを放つ。\n~~Asalto del lobo de llama azul~~強化戦技\n（Manada状態）スタークは狼の群れに敵へ連続で襲いかからせ、爆発を起こし、Stock del lobo de llama azulを8消費して攻撃力の400%のダメージを与え、戦場スキルエネルギーを20獲得する。Lobo de llama azulによるダメージは刺突ダメージとして扱われる。",
+      "en": "5574bf36"
+    },
+    "Ultimate": {
+      "name": "¡Vamos, Stark!",
+      "description": "自らの力を解き放つと決めたスタークは、魂を猛々しい狼たちに分け、攻撃力の360%のダメージを与え、双銃を霊刀に変えてManada状態に入る。この状態に入るとCuerpo de lobo de llama azulを24層獲得する。さらにこの状態中に一度だけ、カウンターボタンをタップして能動的にカウンターを発動し、Luchar juntosを獲得できる。Luchar juntosを持っている間、8秒以内に初めて味方を交代すると、Luchar juntosを消費してその味方のカウンターが自動で発動する。このカウンターのダメージ軽減効果と霊圧獲得量は50%減少する。\n~~Combo de entierro de lobo de llama azul~~必殺技\n（Manada状態）スタークは狼の群れを呼び出して敵に突撃させ、大爆発を起こし、攻撃力の2380%のダメージを与え、Stock del lobo de llama azulをすべて消去して通常状態に戻る。",
+      "en": "78ef2fce"
+    },
+    "Battlefield Skill": {
+      "name": "¡Somos dos personas en un solo ser!",
+      "description": "スタークの戦場スキル発動中、チーム全員の異常貫通が40%上昇する。通常状態では霊力を消費する一部の攻撃で戦場スキルエネルギーを獲得し、Manada状態ではStock del lobo de llama azulを消費して獲得する。\n~~Ataque en cadena~~戦場スキル\n他の味方が異常ダメージを与えるか状態異常を付与すると、スタークのAtaque en cadenaが発動し、霊力を2消費して攻撃力の140%のダメージを与え、戦場スキルエネルギーを24獲得する。戦場スキルエネルギーが満タンの間、Ataque en cadenaは発動しない。\n~~Cero de recarga ilimitada~~戦場スキル\nスタークは霊力を高め、敵に大量の虚閃を浴びせる。チーム全体の刺突熟練が30秒間30%上昇し、攻撃力の1440%のダメージを与え、対象にBloqueoを付与する。その後、スタークは6.5秒間Recarga Infinita状態になる。この状態では戦技のクールタイムが2.2秒に短縮されるが、戦場スキルエネルギーを獲得できず、すべての攻撃が霊力を消費しなくなる。チームに異なるロールが三種類いる場合、刺突熟練の上昇量は60%になる。\n~~Blitz del lobo de llama azul~~戦場スキル\n（Manada状態）スタークは狼の群れを呼び出して敵に素早く攻撃させ、爆発を起こし、Cuerpo de lobo de llama azulを2消費して攻撃力の180%のダメージを与え、戦場スキルエネルギーを20獲得する。Lobo de llama azulによるダメージは刺突ダメージとして扱われる。\n~~Decidido a atacar~~戦場スキル\n（Manada状態）スタークは決意を固め、敵に強力な斬撃を放つ。チーム全体がDeterminaciónを獲得し、刺突熟練が30秒間30%上昇する。その後、攻撃力の2560%のダメージを与える。チームに異なるロールが三種類いる場合、刺突熟練の上昇量は60%になる。",
+      "en": "2375d704"
+    },
+    "Counter": {
+      "description": "スタークは双銃を構えて敵の攻撃を防いだ後、素早く接近して反撃し、強力な虚閃を放ち、攻撃力の568%のダメージを与え、Bloqueoを付与する。\n~~Estocada~~カウンター\n（Manada状態）敵の攻撃を防いだ後、スタークは敵に猛然と踏み込み、回転斬りを放ち、攻撃力の568%のダメージを与える。その後、対象のresistencia al estallidoが30秒間15%低下する。",
+      "en": "82aa8d66"
+    },
+    "Dodge": {
+      "description": "命中直前の敵の攻撃を回避で避ける。ジャスト回避で敵に真・時間停止を1.5秒発生させ、スタークの攻撃速度が15%、移動速度が25%上昇する（4秒間）。クールタイム：15秒。発動中、通常状態で通常攻撃をタップすると特殊攻撃「Disparo Oscilante」を放つ。",
+      "en": "207656a8"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "会心率が20%上昇する。\n戦場スキル「Ataque combinado」を強化：消費する霊力と与えるダメージが倍になる。\n戦場スキル「Blitz del lobo de llama azul」を強化：消費するStock del lobo de llama azulと与えるダメージが倍になる。",
+      "en": "e8c7c236"
+    },
+    "2": {
+      "description": "チームの誰かがBloqueo状態の敵に異常ダメージを与えると、そのダメージは対象の防御力の30%を無視する。",
+      "en": "67646d81"
+    },
+    "3": {
+      "description": "通常攻撃、戦技、必殺技、反撃、戦場スキルのレベルが2上昇する。",
+      "en": "03b365b1"
+    },
+    "4": {
+      "description": "会心ダメージが40%上昇する。\nManada状態中、Llama de lobo azulによるダメージが60%上昇する。",
+      "en": "f6792078"
+    },
+    "5": {
+      "description": "通常攻撃、戦技、必殺技、反撃、戦場スキルのレベルが2上昇する。",
+      "en": "03b365b1"
+    },
+    "6": {
+      "description": "異常熟練が10%上昇する。\n必殺技「Vamos, Stark」を発動した後、狼たちが即座に攻撃し、攻撃力の2000%のダメージを与える。\nコアパッシブ「Recarga psíquica」を強化：Bloqueoによる異常ダメージ上昇の上限がさらに20%上昇する。",
+      "en": "5920433d"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Recarga psíquica",
+      "description": "スタークの強化戦技と戦場スキルは敵にBloqueoを付与する。Bloqueo状態の敵が受ける異常ダメージは、スタークの異常ダメージボーナスに応じて上昇する。異常ダメージボーナス1%ごとに、Bloqueoは敵が受ける異常ダメージを0.22%上昇させる（最大20%）。スタークは強化戦技を発動すると霊力を獲得する（上限25）。霊力が0より多い間、スタークが双銃から放つ虚閃はすべて霊力を消費し、刺突ダメージを与える。",
+      "en": "aa70934f"
+    },
+    {
+      "name": "Golpe Final",
+      "description": "スタークが与える刺突ダメージが11.25%上昇する。",
+      "en": "b154c1ae"
+    },
+    {
+      "name": "Refugio",
+      "description": "チームに自分以外の刺突キャラクターがいるごとに、スタークの攻撃力が15%上昇する。その刺突の味方が破面または虚の場合、上昇効果が50%増加する。",
+      "en": "694a0699"
+    },
+    {
+      "name": "Hacer todo lo posible",
+      "description": "戦闘開始時、会心率が100%を超えている場合、超過分の会心率を1:1.5の比率で異常熟練に変換する（最大22.5%）。",
+      "en": "a3cfa8a5"
+    }
+  ]
+}

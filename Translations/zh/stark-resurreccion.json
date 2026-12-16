@@ -1,0 +1,85 @@
+{
+  "slug": "stark-resurreccion",
+  "lang": "zh",
+  "source": {
+    "machine": true
+  },
+  "skills": {
+    "Basic Attack": {
+      "name": "Vamos, Lillinet",
+      "description": "史塔克用双枪在近距离压制敌人并持续射击，命中5次，合计造成攻击力176%的伤害，并获得灵压。普通攻击第三段时长按普通攻击，释放特殊攻击“Disparo Supresivo”。\n~~Disparo Supresivo~~特殊攻击\n史塔克对敌人持续进行压制射击，每次命中造成攻击力18%的伤害并获得灵压。持续按住普通攻击可不断射击，松开时释放特殊攻击“Disparo Final”。持有灵力时，释放此技能获得12点战场技能能量。\n~~Disparo Final~~特殊攻击\n史塔克短暂蓄力后向敌人射出强力虚闪，造成攻击力60%的伤害，并获得灵压。持有灵力时，释放此技能获得4点战场技能能量。\n~~Disparo Oscilante~~特殊攻击\n（闪避后点击普通攻击）史塔克高速移动并持续射击，造成攻击力148%的伤害，并获得灵压。释放过程中点击或长按普通攻击，可衔接普通攻击第三段。\n~~Empuñando espadas dobles~~普通攻击\n（Manada状态下）史塔克挥舞两把灵剑，命中3次，合计造成攻击力160%的伤害。第三段后，若自身Stock del lobo de llama azul大于0，继续点击普通攻击可衔接普通攻击“Combo del lobo de llama azul”，普通攻击段数延长至共6段；也可点击战技释放Asalto del lobo de llama azul。\n~~Combo del lobo de llama azul~~普通攻击\n（Manada状态下）史塔克挥舞双剑，命令群狼与他协同攻击，随后引发爆炸，消耗4点Stock del lobo de llama azul，在接下来的3段中合计造成攻击力266%的伤害。第三段后，若自身Stock del lobo de llama azul大于0，可点击战技释放Asalto del lobo de llama azul并获得战场技能能量。Lobo de llama azul造成的伤害视为突刺伤害。",
+      "en": "d28946e3"
+    },
+    "Technique": {
+      "name": "¡Expulsión a alta velocidad!",
+      "description": "史塔克在高速移动中多次射击，随后高高跃起射出强力一击，合计造成攻击力220%的伤害，并获得灵压。释放过程中点击或长按普通攻击，可衔接普通攻击第三段。持有灵力时，释放此技能获得17点战场技能能量。\n~~Recargar y Recargar Cero~~强化战技\n史塔克短暂蓄力后射出强力虚闪，消耗全部灵压，造成攻击力240%的伤害，并将灵力回复至上限。同时获得35点战场技能能量，随后对目标施加Bloqueo，并使全队异常精通提升25%，持续35秒。此攻击后8秒内队友首次登场时，自动释放该队友的反击。此次反击的减伤效率与灵压获取降低50%。\n~~Lanzar girando hacia abajo~~战技\n（Manada状态下）史塔克手持灵剑横扫大范围，随后跃起向下突刺，造成攻击力236%的伤害。之后若自身Stock del lobo de llama azul大于0，可点击战技释放Asalto del lobo de llama azul。\n~~Asalto del lobo de llama azul~~强化战技\n（Manada状态下）史塔克命令狼群对敌人发起一连串突袭，随后引发爆炸，消耗8点Stock del lobo de llama azul，造成攻击力400%的伤害，并获得20点战场技能能量。Lobo de llama azul造成的伤害视为突刺伤害。",
+      "en": "5574bf36"
+    },
+    "Ultimate": {
+      "name": "¡Vamos, Stark!",
+      "description": "史塔克决意释放自身力量，将灵魂分化为凶猛的群狼，造成攻击力360%的伤害，将双枪化为灵剑并进入Manada状态。进入该状态时获得24层Cuerpo de lobo de llama azul。此外，在该状态下仅限一次，可点击反击按钮主动释放反击并获得Luchar juntos。持有Luchar juntos时，8秒内首次切换队友，将消耗Luchar juntos自动释放该队友的反击。此次反击的减伤效率与灵压获取降低50%。\n~~Combo de entierro de lobo de llama azul~~必杀技\n（Manada状态下）史塔克召唤狼群向敌人发起突击并引发猛烈爆炸，造成攻击力2380%的伤害，清空自身全部Stock del lobo de llama azul，并回到普通状态。",
+      "en": "78ef2fce"
+    },
+    "Battlefield Skill": {
+      "name": "¡Somos dos personas en un solo ser!",
+      "description": "史塔克的战场技能生效期间，全队所有角色的异常穿透提升40%。普通状态下，史塔克可通过部分消耗灵力的攻击获得战场技能能量；Manada状态下，可通过消耗Stock del lobo de llama azul获得。\n~~Ataque en cadena~~战场技能\n其他队友造成异常伤害或施加异常状态时，触发史塔克的Ataque en cadena，消耗2点灵力，造成攻击力140%的伤害，并获得24点战场技能能量。战场技能能量已满时，Ataque en cadena无法触发。\n~~Cero de recarga ilimitada~~战场技能\n史塔克激发灵力，向敌人倾泻大量虚闪。全队获得突刺精通提升30%的效果，持续30秒，造成攻击力1440%的伤害并对目标施加Bloqueo。随后进入Recarga Infinita状态，持续6.5秒：此状态下战技冷却时间缩短至2.2秒，但无法获得战场技能能量，且所有攻击不再消耗灵力。队伍中有三种不同职业时，突刺精通效果提升至60%。\n~~Blitz del lobo de llama azul~~战场技能\n（Manada状态下）史塔克召唤狼群对敌人发起快速攻击并引发爆炸，消耗2层Cuerpo de lobo de llama azul，造成攻击力180%的伤害，并获得20点战场技能能量。Lobo de llama azul造成的伤害视为突刺伤害。\n~~Decidido a atacar~~战场技能\n（Manada状态下）史塔克坚定决心，向敌人发出强力斩击。全队获得Determinación：突刺精通提升30%，持续30秒。随后造成攻击力2560%的伤害。队伍中有三种不同职业时，突刺精通效果提升至60%。",
+      "en": "2375d704"
+    },
+    "Counter": {
+      "description": "史塔克架起双枪挡住敌人的攻击后，迅速逼近反击并射出强力虚闪，造成攻击力568%的伤害，并施加Bloqueo。\n~~Estocada~~反击\n（Manada状态下）挡住敌人的攻击后，史塔克猛然冲向敌人，随后进行回旋斩，造成攻击力568%的伤害。之后，目标的resistencia al estallido降低15%，持续30秒。",
+      "en": "82aa8d66"
+    },
+    "Dodge": {
+      "description": "在敌人攻击即将命中时使用闪避躲开攻击。完美闪避使敌人进入1.5秒的真·时停，史塔克攻速提升15%、移速提升25%，持续4秒。冷却时间：15秒。释放过程中，普通状态下点击普通攻击可释放特殊攻击“Disparo Oscilante”。",
+      "en": "207656a8"
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "暴击率提升20%。\n强化战场技能“Ataque combinado”：消耗的灵力与造成的伤害翻倍。\n强化战场技能“Blitz del lobo de llama azul”：消耗的Stock del lobo de llama azul与造成的伤害翻倍。",
+      "en": "e8c7c236"
+    },
+    "2": {
+      "description": "队伍中任意成员对处于Bloqueo状态的敌人造成异常伤害时，该伤害无视目标30%的防御力。",
+      "en": "67646d81"
+    },
+    "3": {
+      "description": "普通攻击、战技、必杀技、反击和战场技能的等级提升2级。",
+      "en": "03b365b1"
+    },
+    "4": {
+      "description": "暴击伤害提升40%。\nManada状态下，Llama de lobo azul造成的伤害提升60%。",
+      "en": "f6792078"
+    },
+    "5": {
+      "description": "普通攻击、战技、必杀技、反击和战场技能的等级提升2级。",
+      "en": "03b365b1"
+    },
+    "6": {
+      "description": "异常精通提升10%。\n释放必杀技“Vamos, Stark”后，群狼立即发动攻击，造成攻击力2000%的伤害。\n强化核心被动“Recarga psíquica”：Bloqueo的异常伤害加成上限额外提升20%。",
+      "en": "5920433d"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Recarga psíquica",
+      "description": "史塔克的强化战技与战场技能会对敌人施加Bloqueo。处于该状态的敌人受到的异常伤害提升，数值与史塔克的异常伤害加成相关：每拥有1%异常伤害加成，Bloqueo使敌人受到的异常伤害提升0.22%，最多提升20%。史塔克释放强化战技可获得灵力，上限为25点。灵力大于0时，史塔克以双枪射出的所有虚闪都会消耗灵力，并造成突刺伤害。",
+      "en": "aa70934f"
+    },
+    {
+      "name": "Golpe Final",
+      "description": "史塔克造成的突刺伤害提升11.25%。",
+      "en": "b154c1ae"
+    },
+    {
+      "name": "Refugio",
+      "description": "队伍中除史塔克外每有一名突刺角色，史塔克的攻击力提升15%。若该突刺队友为破面或虚，加成效果提升50%。",
+      "en": "694a0699"
+    },
+    {
+      "name": "Hacer todo lo posible",
+      "description": "进入战斗时，若暴击率超过100%，溢出的暴击率将按1:1.5的比例转化为异常精通，最多可获得22.5%异常精通。",
+      "en": "a3cfa8a5"
+    }
+  ]
+}

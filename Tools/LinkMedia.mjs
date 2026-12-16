@@ -45,6 +45,13 @@
  * under the role name. Publishing also adds a role-named copy of each one
  * (NameArtwork.mjs), so normally the role name is what gets linked.
  *
+ * SHARED PICTURES. Passives 2–4 mostly use pictures the game shares between
+ * characters. When a folder has no file of its own for a role,
+ * Data/SharedPictures.json can name another character's identical file
+ * ("stark-resurreccion": { "passive-2": "/Images/bambietta-basterbine/passive-2.png" }),
+ * which is used while the media site has it. MatchSharedPictures.mjs keeps
+ * that file up to date from the Spanish wiki (Scrape.yml, every 2 hours).
+ *
  * It only ever fills a path that is blank or points at a file the media site
  * doesn't have. A path that points at a real file is never changed, so
  * hand-picked icons (an Entry Skill showing skill-ultimate-3.png, say) stay.
@@ -322,7 +329,11 @@ function linkCharacter(doc, slug, files, problems) {
   /** The /Images/ path for a role, keeping `current`'s extension when it has one. */
   function pick(stem, current) {
     const names = stems.get(stem);
-    if (!names) return null;
+    if (!names) {
+      // No file of its own: another character's identical picture, if any.
+      const borrowed = files.shared?.[slug]?.[stem];
+      return typeof borrowed === 'string' && files.paths.has(borrowed) ? borrowed : null;
+    }
     const ext = typeof current === 'string' ? extname(current).toLowerCase() : '';
     const rank = (n) => IMAGE_EXTS.indexOf(extname(n).toLowerCase());
     const name = names.find((n) => extname(n).toLowerCase() === ext) || [...names].sort((a, b) => rank(a) - rank(b))[0];
@@ -517,6 +528,22 @@ function starterName(slug) {
 
 /* -------------------------------------------------------------------------- */
 
+/**
+ * Data/SharedPictures.json: slug → role → another character's identical file.
+ * Missing or unreadable (older pinned data) means none.
+ */
+function sharedPictures() {
+  const file = join(DATA_ROOT, 'Data', 'SharedPictures.json');
+  if (!existsSync(file)) return {};
+  try {
+    const table = JSON.parse(readFileSync(file, 'utf8'));
+    return table && typeof table === 'object' && !Array.isArray(table) ? table : {};
+  } catch (err) {
+    console.log(`  note: Data/SharedPictures.json isn't valid JSON (${err.message}); no shared pictures used`);
+    return {};
+  }
+}
+
 async function main() {
   const dryRun = ARGS.includes('--dry-run');
   const useLocal = ARGS.includes('--local');
@@ -528,7 +555,8 @@ async function main() {
   // like every file had vanished.
   const keys = savedList ? savedKeys(savedList) : useLocal ? localKeys() : await liveKeys(mediaUrl);
   const files = indexFiles(keys);
-  const from = savedList ? savedList : useLocal ? `${LOCAL_DIR}/` : mediaUrl;
+  files.shared = sharedPictures();
+  const from =savedList ? savedList : useLocal ? `${LOCAL_DIR}/` : mediaUrl;
   console.log(`LinkMedia ← ${from}: ${keys.length} files in ${files.folders.size} folders`);
   if (DATA_ROOT !== ROOT) console.log(`  data: ${DATA_ROOT}`);
 
