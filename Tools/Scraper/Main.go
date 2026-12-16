@@ -327,7 +327,9 @@ func main() {
 			// the ESP pass (additively) when it has no ability TEXT yet — no
 			// boundaries, no skills besides Dodge, or no passives: a character
 			// LinkMedia started from a new artwork folder, or one the wiki hadn't
-			// finished on its first scrape — OR -backfill was passed. With
+			// finished on its first scrape; for one the wiki started, also a
+			// missing Basic / Technique / Ultimate / Counter or boundary (see
+			// missingText) — OR -backfill was passed. With
 			// -images, incomplete images count too. mergeEspIntoJSON preserves
 			// all curated text, so this only fills in what is missing.
 			var gaps []string
@@ -417,6 +419,38 @@ func missingText(slug string) string {
 	}
 	if list, _ := doc["corePassives"].([]interface{}); len(list) == 0 {
 		gaps = append(gaps, "passives")
+	}
+	// A character this scraper started from the wiki (it has _spanishSource)
+	// keeps being re-checked until the wiki has given it every skill kind and
+	// all six boundaries: a page is often published before its Technique and
+	// Ultimate are (Stark Resurrección's had placeholders), and without this
+	// the kinds added later would never arrive. Characters written by hand
+	// are left alone.
+	if _, fromWiki := doc["_spanishSource"]; fromWiki && hasSkill {
+		have := map[string]bool{}
+		for _, item := range list {
+			if m, _ := item.(map[string]interface{}); m != nil {
+				kind, _ := m["kind"].(string)
+				switch strings.ToLower(kind) {
+				case "basic attack", "basic":
+					have["basic"] = true
+				case "technique", "skill":
+					have["technique"] = true
+				case "ultimate":
+					have["ultimate"] = true
+				case "counter", "counterattack":
+					have["counter"] = true
+				}
+			}
+		}
+		for _, k := range []string{"basic", "technique", "ultimate", "counter"} {
+			if !have[k] {
+				gaps = append(gaps, k)
+			}
+		}
+		if list, _ := doc["boundaries"].([]interface{}); len(list) > 0 && len(list) < 6 {
+			gaps = append(gaps, "some boundaries")
+		}
 	}
 	return strings.Join(gaps, ", ")
 }

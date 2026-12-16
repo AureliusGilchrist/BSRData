@@ -52,12 +52,12 @@
   ],
   "boundaries": [
     {
-      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Combined Attack: the Spiritual Energy it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blue Flame Wolf Blitz: the Blue Flame Wolf Stock it consumes and the damage it deals are doubled.",
+      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Ataque combinado: the Valor de energía espiritual it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blitz del lobo de llama azul: the Stock del lobo de llama azul it consumes and the damage it deals are doubled.",
       "icon": "",
       "level": 1
     },
     {
-      "description": "When any member of the team deals Ailment DMG to an enemy under Lockdown, that damage ignores 30% of the target's DEF.",
+      "description": "When any member of the team deals Ailment DMG to an enemy under Bloqueo, that damage ignores 30% of the target's DEF.",
       "icon": "",
       "level": 2
     },
@@ -67,7 +67,7 @@
       "level": 3
     },
     {
-      "description": "Increases Crit DMG by 40%. \n While in the Pack state, damage dealt by Blue Wolf Flame is increased by 60%.",
+      "description": "Increases Crit DMG by 40%. \n While in the Manada state, damage dealt by Llama de lobo azul is increased by 60%.",
       "icon": "",
       "level": 4
     },
@@ -77,7 +77,7 @@
       "level": 5
     },
     {
-      "description": "Increases Ailment Mastery by 10%. \n After releasing the Ultimate - Let's Go, Stark, the wolves immediately attack, dealing damage equal to 2000% of ATK. \n Enhances the Core Passive - Psychic Recharge: the cap on Lockdown's Ailment DMG bonus is increased by a further 20%.",
+      "description": "Increases Ailment Mastery by 10%. \n After releasing the Ultimate - Vamos, Stark, the wolves immediately attack, dealing damage equal to 2000% of ATK. \n Enhances the Core Passive - Recarga psíquica: the cap on Bloqueo's Ailment DMG bonus is increased by a further 20%.",
       "icon": "",
       "level": 6
     }
