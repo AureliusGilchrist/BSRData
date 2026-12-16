@@ -4,55 +4,102 @@
   "role": "Tactician",
   "damageType": "Thrust",
   "rarity": "SSR",
-  "limited": "Limited",
   "affiliation": "Hollow",
   "releaseDate": "16 Dec 2026",
+  "limited": "Limited",
   "art": "",
-  "skills": [],
-  "boundaries": [
+  "skills": [
     {
-      "level": 1,
-      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Combined Attack: the Spiritual Energy it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blue Flame Wolf Blitz: the Blue Flame Wolf Stock it consumes and the damage it deals are doubled.",
-      "icon": ""
+      "description": "",
+      "icon": "",
+      "kind": "Basic Attack",
+      "name": ""
     },
     {
-      "level": 2,
-      "description": "When any member of the team deals Ailment DMG to an enemy under Lockdown, that damage ignores 30% of the target's DEF.",
-      "icon": ""
+      "description": "",
+      "icon": "",
+      "kind": "Counter",
+      "name": ""
     },
     {
-      "level": 3,
-      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
-      "icon": ""
-    },
-    {
-      "level": 4,
-      "description": "Increases Crit DMG by 40%. \n While in the Pack state, damage dealt by Blue Wolf Flame is increased by 60%.",
-      "icon": ""
-    },
-    {
-      "level": 5,
-      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
-      "icon": ""
-    },
-    {
-      "level": 6,
-      "description": "Increases Ailment Mastery by 10%. \n After releasing the Ultimate - Let's Go, Stark, the wolves immediately attack, dealing damage equal to 2000% of ATK. \n Enhances the Core Passive - Psychic Recharge: the cap on Lockdown's Ailment DMG bonus is increased by a further 20%.",
-      "icon": ""
+      "description": "",
+      "icon": "/Images/_shared/skill-dodge.svg",
+      "kind": "Dodge",
+      "name": ""
     }
   ],
-  "corePassives": [],
-  "builds": [],
+  "corePassives": [
+    {
+      "description": "",
+      "icon": "",
+      "name": ""
+    },
+    {
+      "description": "",
+      "icon": "",
+      "name": ""
+    },
+    {
+      "description": "",
+      "icon": "",
+      "name": ""
+    },
+    {
+      "description": "",
+      "icon": "",
+      "name": ""
+    }
+  ],
+  "boundaries": [
+    {
+      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Combined Attack: the Spiritual Energy it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blue Flame Wolf Blitz: the Blue Flame Wolf Stock it consumes and the damage it deals are doubled.",
+      "icon": "",
+      "level": 1
+    },
+    {
+      "description": "When any member of the team deals Ailment DMG to an enemy under Lockdown, that damage ignores 30% of the target's DEF.",
+      "icon": "",
+      "level": 2
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
+      "icon": "",
+      "level": 3
+    },
+    {
+      "description": "Increases Crit DMG by 40%. \n While in the Pack state, damage dealt by Blue Wolf Flame is increased by 60%.",
+      "icon": "",
+      "level": 4
+    },
+    {
+      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
+      "icon": "",
+      "level": 5
+    },
+    {
+      "description": "Increases Ailment Mastery by 10%. \n After releasing the Ultimate - Let's Go, Stark, the wolves immediately attack, dealing damage equal to 2000% of ATK. \n Enhances the Core Passive - Psychic Recharge: the cap on Lockdown's Ailment DMG bonus is increased by a further 20%.",
+      "icon": "",
+      "level": 6
+    }
+  ],
   "bondPriority": [],
+  "builds": [],
   "stamps": {
-    "weapon": {
+    "core": {
       "ascend1": [],
       "ascend5": []
     },
-    "core": {
+    "weapon": {
       "ascend1": [],
       "ascend5": []
     }
   },
-  "perfectStamps": []
+  "perfectStamps": [],
+  "_spanishSource": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Coyote_Stark_%28Resurreccion%29",
+  "_spanishText": {
+    "basic": "",
+    "counter": "",
+    "technique": "",
+    "ultimate": ""
+  }
 }

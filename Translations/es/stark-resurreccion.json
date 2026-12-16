@@ -1,0 +1,68 @@
+{
+  "slug": "stark-resurreccion",
+  "lang": "es",
+  "source": {
+    "title": "Coyote Stark (Resurreccion)",
+    "url": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Coyote_Stark_(Resurreccion)",
+    "revision": 8269
+  },
+  "affiliation": "Hollow",
+  "skills": {
+    "Basic Attack": {
+      "description": "~~Ataque básico - Vamos, Lillinet~~ Stark usa dos armas para reprimir al enemigo a corta distancia y dispara continuamente, causando 5 etapas de daño por un total de 176% de poder de ataque y acumulando presión espiritual. Al lanzar la tercera etapa del ataque báscio, al presionar prolongadamente el botón de ataque bascio se lanzara el ataque especial Disparo Supresivo. ~~Ataque especial - Disparo Supresivo~~ Stark dispara tiros supresivos y continuos al enemigo, causando un daño equivalente al 18% del poder de ataque y acumulando presión espiritual por cada golpe. Cuando mantienes presionado el botón de ataque básico, puedes soltarlo continuamente, y cuando sueltas el botón de ataque básico, lanzarás un ataque especial Disparo final. Cuando tengas Valor de poder espiritual, obtendrás 12 puntos de Cantidad de habilidad de campo al lanzar esta habilidad. ~~Ataque especial - Disparo Final~~ Después de que Stark se carga brevemente, dispara un poderoso cero al enemigo, causando un daño equivalente al 60% del poder de ataque y acumulando presión espiritual. Cuando tengas Valor de poder espiritual, ganarás 4 puntos de Cantidad de habilidad de campo al lanzar esta habilidad. ~~Ataque especial - Disparo Oscilante~~ (Al soltar el dodge, haz clic en el botón de ataque básico) Stark se mueve a gran velocidad y dispara continuamente, causando un daño equivalente al 148% del poder de ataque y acumulando presión espiritual. Durante el proceso de lanzamiento, haga clic o manten presionado el botón de ataque basico para conectarse a la tercera etapa del ataque basico. ~~Ataque básico - Empuñando espadas dobles~~ (En estado Manada) Stark empuña dos espadas espirituales, causando 3 secciones de daño por un total de 160% del poder de ataque al enemigo. Después de lanzar la tercera etapa del ataque básico, si su propio Stock del lobo de llama azul es mayor que 0, continua haciendo clic en el ataque básico se conectará al ataque básico Combo del lobo de llama azul, extendiendo el número de etapas de ataque básico a un total de 6 etapas; También puedes hacer clic en la tecnica para lanzar Asalto del lobo de llama azul. ~~Ataque básico - Combo del lobo de llama azul~~ (En estado manada) Stark empuña sus espadas dobles, ordenando a los lobos que ataquen en coordinación con él, y luego desencadena una explosión, consumiendo 4 Stock de lobo de llama azul, causando un total de 266% de poder de ataque en las siguientes tres etapas de daño. Después de lanzar la tercera etapa del ataque básico, si tu propio Valor de lobo de llama azul es mayor que 0, puedes hacer clic en la tecnica para lanzar Asalto de lobo de llama azul y obtener Cantidad de habilidad de campo. El daño causado por Lobo de llama azul se considera daño Penetrante."
+    },
+    "Technique": {
+      "description": "~~¡Expulsión a alta velocidad!~~ Stark realiza múltiples disparos en movimiento a alta velocidad, luego salta alto y dispara un golpe poderoso, causando un total de 220% de daño de poder de ataque y acumulando presión espiritual. Durante el proceso de lanzamiento, haz clic o manten presionado el botón de ataque basico para conectarse a la tercera etapa del ataque bascio. Cuando tengas Valor de poder espiritual, obtendrás 17 puntos de Cantidad de habilidad de campo al lanzar esta habilidad. ~~Tecnica mejorada - Recargar y Recargar Cero~~ Después de que Stark se cargó brevemente, disparó un poderoso cero, consumiendo toda la presión espiritual, causando un daño de 240% de poder de ataque y reponiendo su valor de poder espiritual hasta el límite superior. Al mismo tiempo, gana 35 puntos de Habilidades de campo, luego aplica Bloqueo al objetivo y aumentó el Ailment Mastery en 25% del equipo durante 35 segundos. La primera vez que un compañero de equipo entra al campo dentro de los 8 segundos posteriores al ataque, el contraataque del compañero de equipo se lanza automáticamente. La eficiencia de reducción del daño y la presión espiritual de este contraataque se reducirá en un 50%. ~~Tecnica - Lanzar girando hacia abajo~~ (En estado manada) Stark sostiene la espada espiritual y recorre un amplio rango, luego salta hacia arriba y apuñala hacia abajo, causando un daño equivalente al 236% del poder de ataque. Después de lanzar esta habilidad, si tu Stock de lobo de llama azul es mayor que 0, puedes hacer clic en la tecnica para lanzar Asalto de lobo de llama azul. ~~Tecnica mejorada - Asalto del lobo de llama azul~~ (En estado manada) Stark ordena a un grupo de lobos que lanzaran una serie de incursiones contra el enemigo y luego provoca una explosión, consumiendo 8 Stock de lobo de llama azul, causando un daño de 400% de poder de ataque y ganando 20 puntos de Habilidad de campo. El daño causado por Lobo de llama azul se considera daño Penetrante."
+    },
+    "Ultimate": {
+      "description": "~~¡Vamos, Stark!~~ Decidido a liberar sus propias habilidades, Stark dividió su alma en lobos feroces, causando un 360% de daño de ataque, transformó sus armas gemelas en espadas espirituales y entró en el Estado Manada. Al entrar en este estado, gana 24 capas de Cuerpo de lobo de llama azul. Además, solo una vez en este estado, puedes hacer clic en el botón de contraataque para lanzar activamente el contraataque y obtener Luchar juntos. Al mantener presionado Luchar juntos, la primera vez que cambies de compañero de equipo dentro de 8 segundos, Luchar juntos se consumirá para lanzar automáticamente el contraataque del compañero de equipo. La eficiencia de reducción del daño y la presión espiritual de este contraataque se reducirá en un 50%. ~~Ultimate - Combo de entierro de lobo de llama azul~~ (En estado manada) Stark convoca una manada de lobos, lanza un asalto contra el enemigo y provoca una fuerte explosión, causando un daño de 2380% de poder de ataque, limpiando todo su Stock de lobo de llama azul y volviendo al estado normal."
+    },
+    "Counter": {
+      "description": "Después de configurar sus dos armas para bloquear el ataque del enemigo, Stark se acerca rápidamente para contraatacar y disparó un poderoso cero, causando un daño de 568% de poder de ataque y aplicándole Bloqueo. ~~Contraataque - Estocada~~ (En estado manada) Después de bloquear el ataque del enemigo, Stark lanza un feroz ataque hacia el enemigo y luego realiza un corte giratorio, causando un daño equivalente al 568% del poder de ataque. Después de esto, la resistencia al estallido del objetivo se reduce en un 15% durante 30 segundos."
+    },
+    "Dodge": {
+      "description": "Cuando el ataque del enemigo está a punto de impactar, puedes usar el dodge para evitar su ataque. Cuando se activa la esquiva extrema, el enemigo entrará en el efecto True Time Stop durante 1,5 segundos, y la velocidad de ataque de Stark aumentará en un 15% y su velocidad de movimiento aumentará en un 25%, con una duración de 4 segundos. Este efecto tiene un tiempo de reutilización de 15 segundos. Durante el proceso de lanzamiento, al hacer clic en el ataque basico se liberará el ataque especial Disparo oscilante en condiciones normales."
+    },
+    "Battlefield Skill": {
+      "description": "~~¡Somos dos personas en un solo ser!~~ Cuando las habilidades de campo de Stark están activas, la penetración de Ailment de todos los personajes del equipo aumenta en un 40%. En el estado normal de Stark, puedes obtener Cantidad de habilidad de campo lanzando parte del ataque que consume Valor de poder espiritual; en el estado de manada, puedes obtener Cantidad de habilidad de campo consumiendo Stock de lobo de llama azul. ~~Habilidad de campo - Ataque en cadena~~ Cuando otros compañeros de equipo causan Ailment DMG o aplican un estado anormal, el ataque en cadena de Stark se activará, consumiendo 2 puntos de Poder espiritual, causando un daño del 140% del poder de ataque y ganando 24 puntos de Cantidad de habilidad de campo. Cuando Cantidad de habilidad en el campo está al máximo, la habilidad en el campo Ataque en cadena no se puede activar. ~~Habilidad de campo - Cero de recarga ilimitada~~ Stark inspira su poder espiritual y derrama una gran cantidad de cero sobre el enemigo. Todo el equipo obtiene un efecto de aumentar la Thrust Mastery en un 30% que dura 30 segundos, causando un daño de 1440% de poder de ataque y aplicando Bloqueo al objetivo. Al mismo tiempo, ingresa al estado Recarga Infinita, que dura 6,5 segundos. En este estado, el tiempo de recuperación de las tecnicas se reduce a 2,2 segundos, pero no se puede obtener cantidad de habilidad de campo y todos los ataques ya no consumen poder espiritual. Cuando hay tres tipos diferentes de profesiones en el equipo, el efecto de Thrust Mastery aumenta al 60%. ~~Habilidad de campo - Blitz del lobo de llama azul~~ (En estado manada) Stark convoca una manada de lobos, lanza un ataque rápido contra el enemigo y provoca una explosión, consumiendo 2 Cuerpo de lobo de llama azul, causando un daño de 180% de poder de ataque y ganando 20 puntos de Habilidades de campo. El daño causado por Lobo de llama azul se considera daño Penetrante. ~~Habilidad de campo - Decidido a atacar~~ (En estado manada) Stark fortaleció su determinación y lanzó un poderoso corte al enemigo. Todo el equipo gana Determinación: la Thrust Mastery aumenta en un 30% durante 30 segundos. Luego causa un daño equivalente al 2560% del poder de ataque. Cuando hay tres tipos diferentes de profesiones en el equipo, el efecto del Thrust Mastery aumenta al 60%."
+    }
+  },
+  "boundaries": {
+    "1": {
+      "description": "• La tasa crítica aumenta en un 20% \n • Se mejora la habilidad del campo Ataque combinado: el Valor de energía espiritual consumido y el daño causado se duplican \n • La habilidad del campo Blitz del lobo de llama azul se ha fortalecido: el Stock del lobo de llama azul consumido y el daño causado se duplican."
+    },
+    "2": {
+      "description": "Cuando todo el equipo causa Ailment DMG a un enemigo sujeto a Bloqueo, ignora el 30% de la defensa del objetivo."
+    },
+    "3": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "4": {
+      "description": "• El daño crítico aumenta en un 40%. \n • En el estado de Manada, el daño causado por Llama de lobo azul aumenta en un 60%"
+    },
+    "5": {
+      "description": "• Aumenta el nivel de habilidades en 2 \n • Ataque básico \n • Técnica \n • Ultimate \n • Contraataque \n • Habilidad de campo"
+    },
+    "6": {
+      "description": "• El Ailment Mastery aumenta en un 10% \n • Después de lanzar ultimate Vamos, Stark, los lobos inmediatamente lanzarán un ataque, causando un daño equivalente al 2000% del poder de ataque \n • Se mejora la pasiva principal Recarga psíquica: el límite superior de la bonificación de Ailment DMG de Bloqueo aumenta en un 20% adicional"
+    }
+  },
+  "corePassives": [
+    {
+      "name": "Recarga psíquica",
+      "description": "Las tecnicas mejoradas de Stark y sus habilidades de campo impondrán un estado Bloqueo al enemigo. El Ailment DMG sufrido por el enemigo sujeto a este estado aumentará y su valor está relacionado con el atributo de bonificación de Ailment DMG de Stark. Por cada bonificación de Ailment DMG del 1% que tengas, Bloqueo aumentará el daño anormal recibido por el enemigo en un 0,22%, hasta un aumento máximo del 20%. Stark puede obtener poder espiritual liberando tecnicas mejoradas, con un límite máximo de 25 puntos. Cuando el Valor de poder espiritual es mayor que 0 puntos, todos los ataques cero de Stark disparados con ambas armas consumirán Valor de poder espiritual y convertirán el daño en daño Penetrante."
+    },
+    {
+      "name": "Golpe Final",
+      "description": "El daño Penetrante causado por Stark aumenta en un 11,25%."
+    },
+    {
+      "name": "Refugio",
+      "description": "Por cada personaje Thrust en el equipo además de él, el poder de ataque de Stark aumenta en un 15%. Si el compañero de equipo Thrust es un Arrancar o un Hollow, el efecto de bonificación aumentará en un 50%."
+    },
+    {
+      "name": "Hacer todo lo posible",
+      "description": "Si la tasa crítica excede el 100% al ingresar a la batalla, la tasa crítica que sobre se convertirá en Ailment Mastery en escala 1:1.5, y de esto se puede obtener un máximo de Ailment Mastery del 22.5%."
+    }
+  ]
+}
