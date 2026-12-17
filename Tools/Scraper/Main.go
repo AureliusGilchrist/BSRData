@@ -1401,6 +1401,10 @@ func mergeEspIntoJSON(slug, page, artPath string, boundaryPaths map[int]string, 
 	doc, _ := charstore.Load(bsrRoot, slug)
 	if doc == nil {
 		doc = map[string]interface{}{}
+		// Started from the Spanish wiki: its English names and text come from
+		// AniGacha later (../FillEnglishFromAniGacha.mjs), never a translation
+		// of the Spanish, which would keep the Spanish names of moves.
+		doc["_englishPending"] = true
 	}
 	if doc["slug"] == nil {
 		doc["slug"] = slug

@@ -3,6 +3,10 @@
 #
 #   1. the wiki scraper (TEXT only: new characters' skill / boundary / passive
 #      text; it downloads no images),
+#   1b. the English text and stamps of a character the wiki scraper started
+#      from the Spanish wiki (FillEnglishFromAniGacha.mjs: official English
+#      names and text, exclusive weapon/core stamps, recommended Stamp 1/2/3
+#      and the character's own stamp set, from AniGacha once it has them),
 #   2. curate (rebuilds Characters/!index.json; the other folders' indexes are
 #      rebuilt just before the commit),
 #   3. the banner schedule (ScrapeBanners.mjs: each limited character's
@@ -62,6 +66,16 @@ jobs:
       - name: Run scraper (text only)
         working-directory: ./Tools/Scraper
         run: go run .
+
+      # A character started from the Spanish wiki gets its English names and
+      # text from AniGacha (English, Global) as soon as AniGacha has its full
+      # kit, and any character with empty stamps gets its exclusive weapon/core
+      # stamps, Stamp 1/2/3 recommendation and own stamp set. Text only. Until
+      # AniGacha has the character it is skipped and tried again next run; if
+      # the step fails, everything else still gets committed.
+      - name: English text and stamps from AniGacha
+        continue-on-error: true
+        run: node Tools/FillEnglishFromAniGacha.mjs
 
       - name: Run curate
         working-directory: ./Tools/Curate

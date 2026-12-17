@@ -110,7 +110,7 @@ var keyOrder = []string{
 	"art", "assets", "stats", "weaponStats", "skills", "corePassives", "boundaries",
 	"recommendedStopBoundary", "recommendedStopBoundaryF2P", "recommendedStopBoundaryP2W",
 	"bondPriority", "bestStamp", "builds", "stamps", "perfectStamps", "tips", "rationale", "note",
-	"source", "wikiSource", "_spanishSource", "_spanishText",
+	"source", "wikiSource", "_spanishSource", "_spanishText", "_englishPending", "_englishSource",
 }
 
 func write(path string, doc map[string]any) error {

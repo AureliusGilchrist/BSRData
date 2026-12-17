@@ -108,6 +108,10 @@ All in `Tools/`:
   committed here.
 - `ScrapeBanners.mjs`: dates and adds banners from the Spanish wiki and
   AniGacha (text only).
+- `FillEnglishFromAniGacha.mjs`: gives a character started from the Spanish
+  wiki its official English names and text, and any character with empty
+  stamps its exclusive weapon/core stamps, Stamp 1/2/3 recommendation and own
+  stamp set, from AniGacha (text only).
 - `ScrapeTranslations.mjs`, `MachineTranslations.mjs`: the language switcher's
   text, see `Translations/README.md`.
 - `MatchSharedPictures.mjs`: for a core passive with no picture of its own,
@@ -179,8 +183,8 @@ the site.
 
 ## Automated refresh
 
-`.github/workflows/Scrape.yml` runs every 2 hours: the text scraper, curate,
-the banner schedule, the Spanish text, and the index generators. It commits
+`.github/workflows/Scrape.yml` runs every 2 hours: the text scraper, the
+English text and stamps from AniGacha, curate, the banner schedule, the Spanish text, and the index generators. It commits
 changes back to `main` and asks the site to rebuild its beta build. The site
 fetches the JSON at runtime through jsDelivr and the media straight from the
 media site.
@@ -201,6 +205,20 @@ wiki's picture for each passive that has no file of its own, finds the media
 site's byte-identical copy (the site's shared pictures came from the wiki),
 and records it in `Data/SharedPictures.json`. The site's build links it like
 any other picture; a character's own file always wins.
+
+**New characters get their English from AniGacha.** When the English wiki
+hasn't written a character up, the Go scraper starts it from the Spanish wiki
+and marks it `"_englishPending": true`. Its English is never a translation of
+the Spanish (that kept the Spanish names of moves, states and stacks).
+`Tools/FillEnglishFromAniGacha.mjs` waits until AniGacha (English, Global) has
+the character's full kit, then writes the official names and text, numbers as
+"base~max" like the other kits, keeps every icon, and replaces the mark with
+`"_englishSource"` so later runs leave hand fixes alone
+(`node Tools/FillEnglishFromAniGacha.mjs --force <slug>` fills it again). The
+same run fills empty stamps: the character's exclusive weapon and core stamp
+(A1 and A5 from AniGacha, A2–A4 in between and marked `estimated`), its
+`bestStamp` (recommended set and Stamp 1/2/3 main stats), and that set in
+`StampSets/`, owned by the character, when the set is new or has no owner.
 
 Artwork links are not part of it: see "Linking files" below.
 

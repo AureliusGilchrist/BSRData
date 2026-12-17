@@ -10,107 +10,184 @@
   "art": "",
   "skills": [
     {
-      "description": "Stark suppresses enemies at close range with his two guns and fires continuously, dealing a total of 176% of ATK across 5 hits and building Spiritual Pressure. On the third hit of the Basic Attack, press and hold Basic Attack to release the Special Attack - Disparo Supresivo. \n ~~Disparo Supresivo~~ Special Attack \n Stark fires a continuous stream of suppressive shots at the enemy, each hit dealing damage equal to 18% of ATK and building Spiritual Pressure. Keep holding Basic Attack to keep firing; releasing it unleashes the Special Attack - Disparo Final. While Stark has Spiritual Power, this skill grants 12 Battlefield Skill Energy. \n ~~Disparo Final~~ Special Attack \n After a brief charge, Stark fires a powerful Cero at the enemy, dealing damage equal to 60% of ATK and building Spiritual Pressure. While Stark has Spiritual Power, this skill grants 4 Battlefield Skill Energy. \n ~~Disparo Oscilante~~ Special Attack \n (Tap Basic Attack after a Dodge.) Stark moves at high speed while firing continuously, dealing damage equal to 148% of ATK and building Spiritual Pressure. While it is being released, tap or hold Basic Attack to link into the third hit of the Basic Attack. \n ~~Empuñando espadas dobles~~ Basic Attack \n (In the Manada state) Stark wields two spirit swords, dealing a total of 160% of ATK across 3 hits. After the third hit, if Stark has more than 0 Stock del lobo de llama azul, keep tapping Basic Attack to link into the Basic Attack - Combo del lobo de llama azul, extending the Basic Attack to 6 hits in total; or tap Technique to release Asalto del lobo de llama azul. \n ~~Combo del lobo de llama azul~~ Basic Attack \n (In the Manada state) Stark swings his twin swords as the wolves attack alongside him, then sets off an explosion, consuming 4 Stock del lobo de llama azul and dealing a total of 266% of ATK across the next 3 hits. After the third hit, if Stark has more than 0 Stock del lobo de llama azul, tap Technique to release Asalto del lobo de llama azul and gain Battlefield Skill Energy. Damage dealt by the Lobo de llama azul counts as Thrust DMG.",
+      "description": "Stark suppresses enemies at close range with sustained fire from his twin pistols, dealing a total damage equal to 95%~190% of ATK over 5 hits and gaining Spiritual Pressure. \n Tap and hold Basic Attack during the 3rd hit to perform the Special Attack - Suppressive Shot. ~~Dual-Blade Swing~~ During Los Lobos state \n Stark swings his twin Reishi blades, performing a 3-hit attack that deals a total damage equal to 101%~202% of ATK. \n After the 3rd hit, if his Flaming Wolf Reserve is above 0, keep tapping Basic Attack to chain into the Basic Attack - Flaming Wolf Combo, extending the combo to 6 hits. You can also tap Technique to release Flaming Wolf Assault. ~~Flaming Wolf Combo~~ After the third hit of Basic Attack - Dual-Blade Swing, with at least 1 Flaming Wolf Reserve \n Stark swings his twin blades and commands the wolfpack to attack alongside him before triggering an explosion. This consumes 4 Flaming Wolf Reserve and deals a total damage equal to 92%~184% of ATK over the next 3 hits. After the 3rd hit of the Basic Attack, if his Flaming Wolf Reserve is above 0, tap Technique to release Flaming Wolf Assault and gain Battlefield Skill Energy. \n Damage dealt by Flaming Wolf counts as Impale DMG. ~~Suppressive Shot~~ Special Attack \n Stark unleashes sustained suppressive fire, dealing damage equal to 9%~18% of ATK and gaining Spiritual Pressure with each hit. \n Hold Basic Attack to keep firing. Release it to perform the Special Attack - Final Shot. \n When Stark has Spiritual Power, using this skill grants 12 Battlefield Skill Energy. ~~Final Shot~~ Special Attack \n After a brief charge, Stark fires a powerful Cero at enemies, dealing damage equal to 34%~68% of ATK and gaining Spiritual Pressure. \n When Stark has Spiritual Power, using this skill grants 4 Battlefield Skill Energy. ~~Spinning Shot~~ Special Attack \n Stark moves at high speed while firing rapid shots, dealing damage equal to 78%~156% of ATK and gaining Spiritual Pressure. Tap (or tap and hold) Basic Attack during this skill to follow up with the 3rd hit of the Basic Attack.",
       "icon": "",
       "kind": "Basic Attack",
-      "name": "Vamos, Lillinet"
+      "name": "Let's Go, Lilynette"
     },
     {
-      "description": "Stark fires several shots while moving at high speed, then leaps high and fires a powerful shot, dealing a total of 220% of ATK and building Spiritual Pressure. While it is being released, tap or hold Basic Attack to link into the third hit of the Basic Attack. While Stark has Spiritual Power, this skill grants 17 Battlefield Skill Energy. \n ~~Recargar y Recargar Cero~~ Enhanced Technique \n After a brief charge, Stark fires a powerful Cero that consumes all of his Spiritual Pressure, dealing damage equal to 240% of ATK and refilling his Spiritual Power to its cap. He also gains 35 Battlefield Skill Energy, then applies Bloqueo to the target and increases the entire team's Ailment Mastery by 25% for 35 seconds. The first time a teammate enters the field within 8 seconds of this attack, that teammate's Counter is released automatically; this Counter's damage reduction and Spiritual Pressure gain are reduced by 50%. \n ~~Lanzar girando hacia abajo~~ Technique \n (In the Manada state) Stark sweeps a wide area with his spirit sword, then leaps up and stabs downward, dealing damage equal to 236% of ATK. Afterward, if Stark has more than 0 Stock del lobo de llama azul, tap Technique to release Asalto del lobo de llama azul. \n ~~Asalto del lobo de llama azul~~ Enhanced Technique \n (In the Manada state) Stark orders a pack of wolves to make a series of raids on the enemy, then sets off an explosion, consuming 8 Stock del lobo de llama azul, dealing damage equal to 400% of ATK and gaining 20 Battlefield Skill Energy. Damage dealt by the Lobo de llama azul counts as Thrust DMG.",
+      "description": "Stark moves at high speed while firing rapid shots multiple times, then leaps high into the air and unleashes a powerful shot, dealing a total damage equal to 30%~60% of ATK and gaining Spiritual Pressure. \n Tap (or tap and hold) Basic Attack during this skill to follow up with the 3rd hit of the Basic Attack. \n When Stark has Spiritual Power, using this skill grants 17 Battlefield Skill Energy. ~~Spinning Downthrust~~ During Los Lobos state \n Stark performs a wide sweep with his Reishi blades, then leaps into the air and thrusts downward, dealing damage equal to 102%~204% of ATK. \n After releasing this skill, if his Flaming Wolf Reserve is above 0, tap Technique to release Flaming Wolf Assault. ~~Flaming Wolf Assault~~ During Los Lobos state, when activated with at least 1 Flaming Wolf Reserve \n Stark commands the wolfpack to launch consecutive assaults on enemies before triggering an explosion, consuming 8 Flaming Wolf Reserve to deal damage equal to 112%~224% of ATK and gain 20 Battlefield Skill Energy. \n Damage dealt by Flaming Wolf counts as Impale DMG. ~~Enhanced Cero Firing~~ When Spiritual Pressure is full \n After a brief charge, Stark fires a powerful Cero, consuming all Spiritual Pressure to deal damage equal to 84%~150% of ATK, fully replenish his Spiritual Power, and gain 35 Battlefield Skill Energy. He then applies Lock-On to the target and increases the entire team's Ailment Mastery by 30% for 35 second(s). \n Switching to a teammate within 8 seconds of landing the hit will automatically trigger their counterattack upon their first switch-in. The damage and Spiritual Pressure Reduction Rate of this counterattack are reduced by 50%.",
       "icon": "",
       "kind": "Technique",
-      "name": "¡Expulsión a alta velocidad!"
+      "name": "Rapid Launch"
     },
     {
-      "description": "Resolved to unleash his own power, Stark splits his soul into fierce wolves, dealing damage equal to 360% of ATK, turns his twin guns into spirit swords and enters the Manada state. On entering it, he gains 24 stacks of Cuerpo de lobo de llama azul. Once while in this state, tap Counter to actively release a Counter and gain Luchar juntos. While Stark holds Luchar juntos, the first time you switch teammates within 8 seconds, Luchar juntos is consumed to automatically release that teammate's Counter; this Counter's damage reduction and Spiritual Pressure gain are reduced by 50%. \n ~~Combo de entierro de lobo de llama azul~~ Ultimate \n (In the Manada state) Stark summons a pack of wolves that charges the enemy and sets off a huge explosion, dealing damage equal to 2380% of ATK, clearing all of his Stock del lobo de llama azul and returning him to his normal state.",
+      "description": "Stark resolves to unleash his power, splitting his soul into a ferocious wolfpack and dealing damage equal to 166%~332% of ATK. He transforms his twin pistols into Reishi blades and enters Los Lobos state. \n Upon entering this state, he gains 24 stack(s) of Flaming Wolf Reserve. During this state, he can tap the Counter button once to launch a counterattack manually and obtain Joint Combat. \n While Joint Combat is active, switching to a teammate within 8 seconds will automatically trigger their counterattack upon their first switch-in, consuming Joint Combat. The damage and Spiritual Pressure Reduction Rate of this counterattack are reduced by 50%. ~~Flaming Wolf Burial Combo~~ Ultimate \n Stark summons a wolfpack to assault enemies and trigger a massive explosion, dealing damage equal to 400%~800% of ATK, consuming all remaining Flaming Wolf Reserve, and returning to Normal state.",
       "icon": "",
       "kind": "Ultimate",
-      "name": "¡Vamos, Stark!"
+      "name": "Let's Go, Stark"
     },
     {
-      "description": "After raising his two guns to block the enemy's attack, Stark quickly closes in to counterattack and fires a powerful Cero, dealing damage equal to 568% of ATK and applying Bloqueo. \n ~~Estocada~~ Counter \n (In the Manada state) After blocking the enemy's attack, Stark lunges fiercely at the enemy, then performs a spinning slash, dealing damage equal to 568% of ATK. Afterward, the target's resistencia al estallido is reduced by 15% for 30 seconds.",
+      "description": "Stark raises his twin pistols to block an enemy attack, then swiftly closes in and counters with a powerful Cero, dealing damage equal to 316%~568% of ATK and applying Lock-On to the target. ~~Piercing Spin~~ Counter \n After blocking an enemy attack, Stark delivers a fierce thrust followed by a spinning slash, dealing damage equal to 316%~568% of ATK. He then reduces the target's Thrust Resistance by 15% for 30 second(s).",
       "icon": "",
       "kind": "Counter",
-      "name": ""
+      "name": "Counter"
     },
     {
-      "description": "While Stark's Battlefield Skill is active, the Ailment Penetration of every character on the team increases by 40%. In his normal state, Stark gains Battlefield Skill Energy from some of the attacks that consume Spiritual Power; in the Manada state, he gains it by consuming Stock del lobo de llama azul. \n ~~Ataque en cadena~~ Battlefield Skill \n When another teammate deals Ailment DMG or applies an Ailment, Stark's Ataque en cadena triggers, consuming 2 Spiritual Power, dealing damage equal to 140% of ATK and gaining 24 Battlefield Skill Energy. Ataque en cadena can't trigger while Battlefield Skill Energy is full. \n ~~Cero de recarga ilimitada~~ Battlefield Skill \n Stark draws on his Spiritual Power and rains Ceros down on the enemy. The entire team gains Thrust Mastery +30% for 30 seconds; the attack deals damage equal to 1440% of ATK and applies Bloqueo to the target. Stark then enters the Recarga Infinita state for 6.5 seconds: his Technique cooldown drops to 2.2 seconds, he can't gain Battlefield Skill Energy, and his attacks no longer consume Spiritual Power. With three different roles on the team, the Thrust Mastery bonus rises to 60%. \n ~~Blitz del lobo de llama azul~~ Battlefield Skill \n (In the Manada state) Stark summons a pack of wolves that makes a swift attack on the enemy and sets off an explosion, consuming 2 Cuerpo de lobo de llama azul, dealing damage equal to 180% of ATK and gaining 20 Battlefield Skill Energy. Damage dealt by the Lobo de llama azul counts as Thrust DMG. \n ~~Decidido a atacar~~ Battlefield Skill \n (In the Manada state) Stark steels his resolve and unleashes a powerful slash. The entire team gains Determinación: Thrust Mastery +30% for 30 seconds. The attack then deals damage equal to 2560% of ATK. With three different roles on the team, the Thrust Mastery bonus rises to 60%.",
+      "description": "While Stark's Battlefield Skill is active, all characters in the team gain 40% increased Ailment Penetration. \n During Normal state, Stark gains Battlefield Skill Energy by using certain attacks that consume Spiritual Power. During Los Lobos state, he gains Battlefield Skill Energy by consuming Flaming Wolf Reserve. ~~Combo Attack~~ During normal state at the backline with Spiritual Power above 0 \n When another teammate deals Ailment DMG or applies a debuff, Stark performs a combo attack, consuming 2 Spiritual Power to deal damage equal to 24%~48% of ATK and gain 24 Battlefield Skill Energy. \n The Battlefield Skill - Combo Attack cannot trigger when Battlefield Skill Energy is full. ~~Cero Metralleta~~ During normal state with maximum Battlefield Skill Energy \n Stark unleashes his Spiritual Power to bombard enemies with a barrage of Ceros, increasing the entire team's Thrust Mastery by 20% for 30 second(s), dealing damage equal to 560%~640% of ATK and applying Lock-On to the target. He also enters Metralleta for 6.5 second(s). During this state, his Technique cooldown is reduced to 2.2 second(s), but he cannot gain Battlefield Skill Energy. All attacks no longer consume Spiritual Power. \n If the team includes three different types, the Thrust Mastery bonus increases to 50%. ~~Flaming Wolf Flash Strike~~ During Los Lobos state \n Stark summons a wolfpack to swiftly assault enemies and trigger an explosion, consuming 2 Flaming Wolf Reserve to deal damage equal to 80% of ATK and gain 20 Battlefield Skill Energy. \n Damage dealt by Flaming Wolf counts as Impale DMG. ~~Resolute Slash~~ During normal state with maximum Battlefield Skill Energy \n Stark steels his resolve and delivers a powerful slash, granting the entire team Determination, which increases Thrust Mastery by 20% for 30 second(s). The slash then deals damage equal to 1680%~1876% of ATK. If the team includes three different types, the Thrust Mastery bonus increases to 50%.",
       "icon": "",
       "kind": "Battlefield Skill",
-      "name": "¡Somos dos personas en un solo ser!"
+      "name": "We Are One"
     },
     {
-      "description": "Use a Dodge to avoid an enemy attack just before it hits. A Perfect Dodge inflicts True Time Freeze on the enemy for 1.5 seconds and increases Stark's ASPD by 15% and Movement Speed by 25% for 4 seconds. Cooldown: 15 seconds. While it is being released, tapping Basic Attack in his normal state releases the Special Attack - Disparo Oscilante.",
+      "description": "Use Sonido to avoid attacks right before they hit. Perfect Dodges inflict True Time Freeze for 1.5 seconds, during which Stark gains 15% ASPD and 25% MSPD for 4 seconds. Cooldown: 15 seconds. While in Normal state, tap Basic Attack during the skill to perform the Special Attack - Spinning Shot.",
       "icon": "/Images/_shared/skill-dodge.svg",
       "kind": "Dodge",
-      "name": ""
+      "name": "Flash Step"
     }
   ],
   "corePassives": [
     {
-      "description": "Stark's Enhanced Techniques and Battlefield Skills apply Bloqueo to enemies. An enemy under Bloqueo takes increased Ailment DMG, based on Stark's Ailment DMG Bonus: each 1% of Ailment DMG Bonus makes Bloqueo increase the Ailment DMG the enemy takes by 0.22%, up to 20%. Stark gains Spiritual Power by releasing Enhanced Techniques, up to 25 points. While his Spiritual Power is above 0, every Cero Stark fires from his twin guns consumes Spiritual Power and deals Thrust DMG.",
+      "description": "Stark's Enhanced Technique and Enhanced Battlefield Skill apply Lock-On to enemies, increasing the Ailment DMG they take based on Stark's Ailment DMG Bonus. For every 1% Ailment DMG Bonus he has, Lock-On increases the target's Ailment DMG taken by 0.22%, up to 20%. \n Using his Enhanced Technique at full Spiritual Pressure grants Stark Spiritual Power, up to a maximum of 25. \n While Spiritual Power is above 0, all Cero attacks fired from his twin pistols consume Spiritual Power and convert their damage into Impale DMG.",
       "icon": "",
-      "name": "Recarga psíquica"
+      "name": "Spiritual Power Reload"
     },
     {
-      "description": "Increases Thrust DMG dealt by Stark by 11.25%.",
+      "description": "Increases Stark's Impale DMG by 9%~12%.",
       "icon": "",
-      "name": "Golpe Final"
+      "name": "Deathblow"
     },
     {
-      "description": "For each other Thrust character on the team, Stark's ATK increases by 15%. If that Thrust teammate is an Arrancar or a Hollow, the bonus is increased by 50%.",
+      "description": "Stark gains 11.25%~15% ATK for each other Thrust character on the team. \n If the Thrust teammate is an Arrancar or Hollow, the bonus provided increases by 50%.",
       "icon": "",
-      "name": "Refugio"
+      "name": "Our Home"
     },
     {
-      "description": "On entering battle, any Crit Rate above 100% is converted into Ailment Mastery at a 1:1.5 ratio, up to 22.5% Ailment Mastery.",
+      "description": "Upon entering battle, any Crit Rate exceeding 100% is converted into Ailment Mastery at a 1:1.5 ratio, up to 22.5%~30%.",
       "icon": "",
-      "name": "Hacer todo lo posible"
+      "name": "Give it Everything"
     }
   ],
   "boundaries": [
     {
-      "description": "Increases Crit Rate by 20%. \n Enhances the Battlefield Skill - Ataque combinado: the Spiritual Power it consumes and the damage it deals are doubled. \n Enhances the Battlefield Skill - Blitz del lobo de llama azul: the Stock del lobo de llama azul it consumes and the damage it deals are doubled.",
+      "description": "Increases Crit Rate by 20%. Enhances the Battlefield Skill - Combo Attack: Doubles its Spiritual Power cost and damage. Enhances the Battlefield Skill - Flaming Wolf Flash Strike: Doubles its Flaming Wolf Reserve cost and damage.",
       "icon": "",
       "level": 1
     },
     {
-      "description": "When any member of the team deals Ailment DMG to an enemy under Bloqueo, that damage ignores 30% of the target's DEF.",
+      "description": "When dealing Ailment DMG to enemies affected by Lock-On, all teammates ignore 30% of the target's DEF.",
       "icon": "",
       "level": 2
     },
     {
-      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
+      "description": "Adds 2 levels to Basic Attack, Technique, Ultimate, Battlefield Skill and Counter.",
       "icon": "",
       "level": 3
     },
     {
-      "description": "Increases Crit DMG by 40%. \n While in the Manada state, damage dealt by Llama de lobo azul is increased by 60%.",
+      "description": "Increases Crit Damage by 30%. During Los Lobos state, increases the damage dealt by Flaming Wolf by 50%.",
       "icon": "",
       "level": 4
     },
     {
-      "description": "Increases Level of Basic Attack, Technique, Ultimate, Counterattack, and Battlefield Skill by 2.",
+      "description": "Adds 2 levels to Basic Attack, Technique, Ultimate, Battlefield Skill and Counter.",
       "icon": "",
       "level": 5
     },
     {
-      "description": "Increases Ailment Mastery by 10%. \n After releasing the Ultimate - Vamos, Stark, the wolves immediately attack, dealing damage equal to 2000% of ATK. \n Enhances the Core Passive - Recarga psíquica: the cap on Bloqueo's Ailment DMG bonus is increased by a further 20%.",
+      "description": "Increases Ailment Mastery by 10%. After releasing the Ultimate - Let's Go, Stark, the wolfpack immediately attacks once, dealing damage equal to 840% of ATK. Enhances the Core Passive - Spiritual Power Reload: Increases the cap on the Ailment DMG taken bonus applied by Lock-On by an extra 20%.",
       "icon": "",
       "level": 6
     }
   ],
   "bondPriority": [],
+  "bestStamp": {
+    "setName": "Soul Rupture (3)",
+    "mainStats": "1: Thrust DMG > ATK%  •  2: Crit Rate  •  3: Ailment DMG Bonus",
+    "subStatPriority": "Crit Rate (over 120%) > Ailment DMG Bonus",
+    "notes": "Recommended by AniGacha's guide."
+  },
   "builds": [],
   "stamps": {
     "core": {
-      "ascend1": [],
-      "ascend5": []
+      "ascend1": [
+        "When Battlefield Skill is activated, the maximum Ailment DMG taken effect applied to enemies by Lock-On from Core Passive - Spiritual Power Reload increases by an extra 10%.",
+        "Increases the maximum Ailment Mastery gained from Passive Boost - Give It Everything by an extra 10%.",
+        "While in Los Lobos state, each time Flaming Wolf Reserve is consumed, gains 1 stack of Flaming Wolf Soul: Increases the damage of the next Ultimate - Flaming Wolf Burial Combo by 3.75%, up to 10 stack(s). Cleared after releasing the Ultimate.",
+        "While in Los Lobos state, manually releasing Counterattack - Piercing Spin increases its resistance reduction effect on enemies by 50%.",
+        "Enhances Ultimate - Let's Go, Stark: While in Los Lobos state, continuously applies Lock-On to all enemies."
+      ],
+      "ascend2": [
+        "When Battlefield Skill is activated, the maximum Ailment DMG taken effect applied to enemies by Lock-On from Core Passive - Spiritual Power Reload increases by an extra 12.5%.",
+        "Increases the maximum Ailment Mastery gained from Passive Boost - Give It Everything by an extra 12.5%.",
+        "While in Los Lobos state, each time Flaming Wolf Reserve is consumed, gains 1 stack of Flaming Wolf Soul: Increases the damage of the next Ultimate - Flaming Wolf Burial Combo by 4.6875%, up to 10 stack(s). Cleared after releasing the Ultimate.",
+        "While in Los Lobos state, manually releasing Counterattack - Piercing Spin increases its resistance reduction effect on enemies by 62.5%.",
+        "Enhances Ultimate - Let's Go, Stark: While in Los Lobos state, continuously applies Lock-On to all enemies."
+      ],
+      "ascend3": [
+        "When Battlefield Skill is activated, the maximum Ailment DMG taken effect applied to enemies by Lock-On from Core Passive - Spiritual Power Reload increases by an extra 15%.",
+        "Increases the maximum Ailment Mastery gained from Passive Boost - Give It Everything by an extra 15%.",
+        "While in Los Lobos state, each time Flaming Wolf Reserve is consumed, gains 1 stack of Flaming Wolf Soul: Increases the damage of the next Ultimate - Flaming Wolf Burial Combo by 5.625%, up to 10 stack(s). Cleared after releasing the Ultimate.",
+        "While in Los Lobos state, manually releasing Counterattack - Piercing Spin increases its resistance reduction effect on enemies by 75%.",
+        "Enhances Ultimate - Let's Go, Stark: While in Los Lobos state, continuously applies Lock-On to all enemies."
+      ],
+      "ascend4": [
+        "When Battlefield Skill is activated, the maximum Ailment DMG taken effect applied to enemies by Lock-On from Core Passive - Spiritual Power Reload increases by an extra 17.5%.",
+        "Increases the maximum Ailment Mastery gained from Passive Boost - Give It Everything by an extra 17.5%.",
+        "While in Los Lobos state, each time Flaming Wolf Reserve is consumed, gains 1 stack of Flaming Wolf Soul: Increases the damage of the next Ultimate - Flaming Wolf Burial Combo by 6.5625%, up to 10 stack(s). Cleared after releasing the Ultimate.",
+        "While in Los Lobos state, manually releasing Counterattack - Piercing Spin increases its resistance reduction effect on enemies by 87.5%.",
+        "Enhances Ultimate - Let's Go, Stark: While in Los Lobos state, continuously applies Lock-On to all enemies."
+      ],
+      "ascend5": [
+        "When Battlefield Skill is activated, the maximum Ailment DMG taken effect applied to enemies by Lock-On from Core Passive - Spiritual Power Reload increases by an extra 20%.",
+        "Increases the maximum Ailment Mastery gained from Passive Boost - Give It Everything by an extra 20%.",
+        "While in Los Lobos state, each time Flaming Wolf Reserve is consumed, gains 1 stack of Flaming Wolf Soul: Increases the damage of the next Ultimate - Flaming Wolf Burial Combo by 7.5%, up to 10 stack(s). Cleared after releasing the Ultimate.",
+        "While in Los Lobos state, manually releasing Counterattack - Piercing Spin increases its resistance reduction effect on enemies by 100%.",
+        "Enhances Ultimate - Let's Go, Stark: While in Los Lobos state, continuously applies Lock-On to all enemies."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
     },
     "weapon": {
-      "ascend1": [],
-      "ascend5": []
-    }
+      "ascend1": [
+        "Increases Crit Rate by 25%.",
+        "Enhances the Battlefield Skills Cero Metralleta and Resolute Slash: 1. On use, increases Stark's Thrust DMG by 15%. 2. During Metralleta, each attack that normally consumes Spiritual Power increases the damage of subsequent attacks that normally consume Spiritual Power by 2%, up to 30%. This bonus is cleared when Metralleta ends.",
+        "At the start of the battle and upon releasing Ultimate Let's Go, Stark, your own Spiritual Pressure immediately increases to max."
+      ],
+      "ascend2": [
+        "Increases Crit Rate by 31.25%.",
+        "Enhances the Battlefield Skills Cero Metralleta and Resolute Slash: 1. On use, increases Stark's Thrust DMG by 18.75%. 2. During Metralleta, each attack that normally consumes Spiritual Power increases the damage of subsequent attacks that normally consume Spiritual Power by 2.5%, up to 37.5%. This bonus is cleared when Metralleta ends.",
+        "At the start of the battle and upon releasing Ultimate Let's Go, Stark, your own Spiritual Pressure immediately increases to max."
+      ],
+      "ascend3": [
+        "Increases Crit Rate by 37.5%.",
+        "Enhances the Battlefield Skills Cero Metralleta and Resolute Slash: 1. On use, increases Stark's Thrust DMG by 22.5%. 2. During Metralleta, each attack that normally consumes Spiritual Power increases the damage of subsequent attacks that normally consume Spiritual Power by 3%, up to 45%. This bonus is cleared when Metralleta ends.",
+        "At the start of the battle and upon releasing Ultimate Let's Go, Stark, your own Spiritual Pressure immediately increases to max."
+      ],
+      "ascend4": [
+        "Increases Crit Rate by 43.75%.",
+        "Enhances the Battlefield Skills Cero Metralleta and Resolute Slash: 1. On use, increases Stark's Thrust DMG by 26.25%. 2. During Metralleta, each attack that normally consumes Spiritual Power increases the damage of subsequent attacks that normally consume Spiritual Power by 3.5%, up to 52.5%. This bonus is cleared when Metralleta ends.",
+        "At the start of the battle and upon releasing Ultimate Let's Go, Stark, your own Spiritual Pressure immediately increases to max."
+      ],
+      "ascend5": [
+        "Increases Crit Rate by 50%.",
+        "Enhances the Battlefield Skills Cero Metralleta and Resolute Slash: 1. On use, increases Stark's Thrust DMG by 30%. 2. During Metralleta, each attack that normally consumes Spiritual Power increases the damage of subsequent attacks that normally consume Spiritual Power by 4%, up to 60%. This bonus is cleared when Metralleta ends.",
+        "At the start of the battle and upon releasing Ultimate Let's Go, Stark, your own Spiritual Pressure immediately increases to max."
+      ],
+      "estimated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "weaponName": "Unleash Your Full Power",
+    "weaponRarity": "SSR",
+    "weaponScope": "self",
+    "coreName": "Weaponize the Soul",
+    "coreScope": "self"
   },
   "perfectStamps": [],
   "_spanishSource": "https://bleach-soul-resonance-esp.fandom.com/es/wiki/Coyote_Stark_%28Resurreccion%29",
@@ -119,5 +196,6 @@
     "counter": "",
     "technique": "",
     "ultimate": ""
-  }
+  },
+  "_englishSource": "https://anigacha.com/bleach-soul-resonance/characters/stark-resurreccion"
 }

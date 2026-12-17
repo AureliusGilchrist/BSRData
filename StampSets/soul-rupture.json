@@ -1,0 +1,9 @@
+{
+  "id": "soul-rupture",
+  "name": "Soul Rupture",
+  "ownerSlug": "stark-resurreccion",
+  "placeholder": false,
+  "threePiece": {
+    "text": "Increases Thrust DMG by 15%. Increases Battlefield Skill DMG by 20%. After releasing a Battlefield Skill, the entire team gains 35% increased Ailment DMG and increases your Impale DMG by 15% for 20 seconds. Unstackable."
+  }
+}
