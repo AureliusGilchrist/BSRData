@@ -1,6 +1,6 @@
 {
   "slug": "stark-resurreccion",
-  "name": "Coyote Stark (Resurrección)",
+  "name": "Coyote Starrk (Resurrección)",
   "role": "Tactician",
   "damageType": "Thrust",
   "rarity": "SSR",
@@ -103,7 +103,7 @@
   "bondPriority": [],
   "bestStamp": {
     "setName": "Soul Rupture (3)",
-    "mainStats": "1: Thrust DMG > ATK%  •  2: Crit Rate  •  3: Ailment DMG Bonus",
+    "mainStats": "1: ATK% > Thrust  •  2: Crit Rate  •  3: Ailment DMG Bonus",
     "subStatPriority": "Crit Rate (over 120%) > Ailment DMG Bonus",
     "notes": "Recommended by AniGacha's guide."
   },
